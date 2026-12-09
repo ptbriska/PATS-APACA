@@ -1,6 +1,6 @@
 /* ==========================================================================
    PATS PORTAL - SCORING ENGINE KU9: APACA Work Decision-Making & Judgment Test (WDJT)
-   Modul Penilaian 20 Skenario SJT Best-Worst Response Format (CDS & DCI %)
+   Modul Penilaian 20 Skenario SJT Best-Worst Response Format (CDS & DCI %))
    ========================================================================== */
 
 const REKAP_GAS_ENDPOINT = "https://script.google.com/macros/s/AKfycbxMq4NjUbe0YCiYRrMXG4TvztEi8B7xpc04Te3JNNV7BBnQSCMFD1CgB0lRBUFDINWY/exec";
