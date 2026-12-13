@@ -1,44 +1,520 @@
 {
   "kode_tes": "KS7",
   "nama_tes": "OSN Screen Test (OST) - Pre-Screening Kelayakan Mental & Karakter OSN",
+  "versi_rubrik": "2.0-comprehensive-insight",
+  "penanggung_jawab_asesmen": {
+    "nama_psikolog": "Tim Asesmen APACA",
+    "nomor_sipp": "-",
+    "instansi_pelaksana": "APACA Consulting",
+    "catatan_metodologis": "Hasil skrining mencerminkan kondisi kesiapan mental, kebiasaan belajar, dan respons karakter pada saat asesmen berlangsung. Karakter dan keterampilan regulasi diri bersifat plastis serta dapat berkembang melalui pembinaan, pendampingan, dan intervensi yang terarah."
+  },
   "informasi_metodologis": {
     "tujuan": "Skrining awal mandiri dan hemat biaya untuk menguji Minimum Viable Persona (MVP) karakter petarung OSN sebelum melangkah ke tes diagnostik presisi tinggi (OTM Test).",
-    "skala_parameter": "15 Parameter Karakter General (P01 - P15) diukur melalui 30 butir soal silang.",
-    "formula_indeks": "SOST = (Total Akumulasi Skor 15 Parameter / 75) * 100"
+    "skala_parameter": "15 Parameter Karakter General (P01 - P15) diukur melalui 30 butir soal silang (2 butir per parameter).",
+    "skala_skor_parameter": {
+      "min": 1.0,
+      "max": 5.0,
+      "ambang_tinggi": 3.8,
+      "ambang_sedang": 2.5
+    },
+    "formula_indeks": "SOST = (Total Akumulasi Skor 15 Parameter / 75) * 100",
+    "benchmark_ideal_persen": 75.0,
+    "ambang_konsistensi_selisih_maks": 1.5
+  },
+  "konsistensi_jawaban": {
+    "sangat_konsisten": {
+      "label": "Sangat Konsisten",
+      "badge": "emerald",
+      "deskripsi": "Seluruh pasangan butir soal silang menunjukkan pola respons yang selaras. Data asesmen memiliki keandalan tinggi untuk dijadikan dasar keputusan."
+    },
+    "cukup_konsisten": {
+      "label": "Cukup Konsisten",
+      "badge": "amber",
+      "deskripsi": "Sebagian besar pasangan soal selaras dengan sedikit variasi situasional. Hasil dapat dibaca dengan baik sambil memperhatikan beberapa parameter yang fluktuatif."
+    },
+    "perlu_verifikasi": {
+      "label": "Perlu Verifikasi (Respons Fluktuatif)",
+      "badge": "crimson",
+      "deskripsi": "Terdapat beberapa selisih cukup lebar antarbutir soal pada parameter yang sama. Kemungkinan siswa menjawab berdasarkan suasana hati sesaat, terburu-buru, atau menafsirkan situasi secara berbeda. Disarankan diskusi klarifikasi sebelum mengambil keputusan besar."
+    }
   },
   "pilar_karakter_osn": {
     "Pilar_1_Ketahanan_Emosional": {
+      "kode_pilar": "pilar1",
       "nama_pilar": "Pilar Ketahanan Emosional & Mental (Emotio-Resilience)",
+      "nama_singkat": "Ketahanan Emosional",
       "parameter_terkait": ["P01", "P02", "P12", "P15"],
-      "deskripsi": "Mengukur kapasitas mental siswa dalam mengelola stres, kebingungan materi, tekanan waktu, serta daya bangkit saat menghadapi soal sulit tanpa mengalami kelumpuhan emosional (panic attack)."
+      "skor_maksimal_akumulasi": 20,
+      "deskripsi": "Mengukur kapasitas mental siswa dalam mengelola stres, kebingungan materi, tekanan waktu, serta daya bangkit saat menghadapi soal sulit tanpa mengalami kelumpuhan emosional (panic attack).",
+      "interpretasi_level": {
+        "tinggi": {
+          "status": "Zona Tangguh (High Resilience)",
+          "badge": "emerald",
+          "analisis": "Siswa mampu menjaga kestabilan emosi saat menghadapi jalan buntu, batas waktu ketat, dan soal yang belum pernah ditemui sebelumnya. Peluang mengalami blank atau panic attack saat kompetisi relatif rendah.",
+          "implikasi_osn": "Memiliki fondasi mental yang kuat untuk bertahan dalam simulasi soal berstandar olimpiade yang menguras energi."
+        },
+        "sedang": {
+          "status": "Zona Transisi (Moderate Resilience)",
+          "badge": "amber",
+          "analisis": "Siswa cukup mampu bertahan pada tingkat kesulitan menengah, namun mulai menunjukkan ketegangan atau penurunan fokus ketika tekanan waktu meningkat atau soal terasa sangat asing.",
+          "implikasi_osn": "Membutuhkan latihan manajemen stres, simulasi berwaktu bertahap, dan penguatan daya tahan menghadapi kebuntuan agar tidak mudah goyah saat lomba."
+        },
+        "rendah": {
+          "status": "Zona Rentan (Low Resilience)",
+          "badge": "crimson",
+          "analisis": "Siswa mudah mengalami tekanan emosional, frustrasi, atau kehilangan fokus ketika dihadapkan pada soal sulit dan situasi kompetitif. Beban mental berisiko menghambat kemampuan berpikir jernih.",
+          "implikasi_osn": "Pembinaan OSN yang intensif dan kompetitif berpotensi memicu kelelahan mental berlebih jika tidak didahului penguatan regulasi emosi."
+        }
+      }
     },
     "Pilar_2_Inisiatif_Kedisiplinan": {
+      "kode_pilar": "pilar2",
       "nama_pilar": "Pilar Inisiatif & Kedisiplinan Mandiri (Autonomous Drive)",
+      "nama_singkat": "Inisiatif & Kedisiplinan",
       "parameter_terkait": ["P04", "P05", "P06", "P11", "P14"],
-      "deskripsi": "Menilai dorongan internal untuk unggul secara kompetitif, kemandirian belajar tanpa disuruh, daya tahan membaca modul tebal, serta komitmen mengorbankan waktu luang demi latihan rutin."
+      "skor_maksimal_akumulasi": 25,
+      "deskripsi": "Menilai dorongan internal untuk unggul secara kompetitif, kemandirian belajar tanpa disuruh, daya tahan membaca modul tebal, serta komitmen mengorbankan waktu luang demi latihan rutin.",
+      "interpretasi_level": {
+        "tinggi": {
+          "status": "Zona Mandiri & Terarah (High Drive)",
+          "badge": "emerald",
+          "analisis": "Siswa menunjukkan kemandirian belajar yang kuat, konsistensi latihan rutin, kesediaan membaca bahan ajar mendalam, serta kemampuan mengatur waktu luang untuk target jangka panjang.",
+          "implikasi_osn": "Sangat mendukung proses pembinaan OSN yang menuntut jam terbang mandiri di luar jam bimbingan tatap muka."
+        },
+        "sedang": {
+          "status": "Zona Perlu Pengawalan (Moderate Drive)",
+          "badge": "amber",
+          "analisis": "Siswa memiliki niat dan usaha dasar, tetapi konsistensi belajar harian, stamina membaca materi panjang, atau pengaturan waktu luang masih naik-turun.",
+          "implikasi_osn": "Memerlukan jadwal belajar terstruktur, target mingguan yang jelas, serta pendampingan rutin agar tidak tertinggal materi."
+        },
+        "rendah": {
+          "status": "Zona Bergantung Eksternal (Low Drive)",
+          "badge": "crimson",
+          "analisis": "Siswa masih sangat bergantung pada dorongan luar, cepat merasa lelah atau bosan saat menghadapi bacaan panjang, dan belum terbiasa menyisihkan waktu luang secara konsisten.",
+          "implikasi_osn": "Menjadi titik rawan utama karena persiapan OSN menuntut kemandirian dan rutinitas latihan berkelanjutan."
+        }
+      }
     },
     "Pilar_3_Kapasitas_Kognitif_Adaptasi": {
+      "kode_pilar": "pilar3",
       "nama_pilar": "Pilar Kapasitas Kognitif & Adaptasi (Cognitive Agility)",
+      "nama_singkat": "Kapasitas Kognitif & Adaptasi",
       "parameter_terkait": ["P03", "P07", "P08", "P09", "P10", "P13"],
-      "deskripsi": "Mengukur ketelitian prosedural, ketertarikan pada konsep abstrak dan fenomena nyata, kepekaan sebab-akibat, kecepatan menyerap materi baru, serta keterbukaan dibimbing pembina (coachability)."
+      "skor_maksimal_akumulasi": 30,
+      "deskripsi": "Mengukur ketelitian prosedural, ketertarikan pada konsep abstrak dan fenomena nyata, kepekaan sebab-akibat, kecepatan menyerap materi baru, serta keterbukaan dibimbing pembina (coachability).",
+      "interpretasi_level": {
+        "tinggi": {
+          "status": "Zona Adaptif & Analitis (High Agility)",
+          "badge": "emerald",
+          "analisis": "Siswa menunjukkan kelenturan berpikir yang baik, rasa ingin tahu pada pola maupun fenomena, pemahaman hubungan sebab-akibat, serta keterbukaan menerima masukan.",
+          "implikasi_osn": "Memiliki modal kognitif yang kondusif untuk menyerap konsep sains lanjutan dan menyesuaikan strategi penyelesaian masalah."
+        },
+        "sedang": {
+          "status": "Zona Berkembang (Moderate Agility)",
+          "badge": "amber",
+          "analisis": "Siswa mampu mengikuti alur penalaran dasar hingga menengah, namun pada konsep abstrak kompleks, ketelitian detail, atau penyesuaian metode baru masih memerlukan waktu lebih lama.",
+          "implikasi_osn": "Dapat berkembang dengan pendekatan bertahap dari konsep konkret menuju abstrak serta pengecekan langkah kerja yang sistematis."
+        },
+        "rendah": {
+          "status": "Zona Perlu Fondasi bertahap (Low Agility)",
+          "badge": "crimson",
+          "analisis": "Siswa cenderung menghadapi hambatan saat mengolah konsep abstrak, menelusuri hubungan sebab-akibat yang berlapis, atau menyesuaikan diri dengan umpan balik korektif.",
+          "implikasi_osn": "Perlu penguatan fondasi pemahaman konsep dasar terlebih dahulu sebelum diarahkan ke soal analisis tingkat kompetisi."
+        }
+      }
     }
   },
   "rubrik_parameter": {
-    "P01": { "kode": "P01", "nama": "Kesabaran Mendapat Tekanan", "deskripsi": "Ketahanan menghadapi kebingungan materi dan kebuntuan logika tanpa memicu frustrasi emosional." },
-    "P02": { "kode": "P02", "nama": "Sikap Pantang Menyerah (Growth Mindset)", "deskripsi": "Keyakinan mendalam bahwa kapasitas nalar sains dapat terus ditingkatkan melalui gemblengan latihan." },
-    "P03": { "kode": "P03", "nama": "Ketelitian (Procedural Rigor)", "deskripsi": "Kedisiplinan memeriksa langkah pengerjaan dan asumsi perhitungan hingga detail terkecil." },
-    "P04": { "kode": "P04", "nama": "Suka Kompetitif (Competitive Drive)", "deskripsi": "Dorongan internal untuk menguji batas kemampuan diri dan unggul di atas standar rata-rata populasi." },
-    "P05": { "kode": "P05", "nama": "Kemandirian Belajar (Autonomous)", "deskripsi": "Inisiatif pribadi mencari draf materi dan modul tingkat lanjut tanpa perlu dorongan eksternal." },
-    "P06": { "kode": "P06", "nama": "Sanggup & Konsisten Latihan Rutin", "deskripsi": "Komitmen waktu yang tidak tergoyahkan dalam mengalokasikan jam belajar sains harian secara konsisten." },
-    "P07": { "kode": "P07", "nama": "Suka Tantangan Abstrak", "deskripsi": "Gairah kognitif dalam memecahkan teka-teki logika dan konsep teoritis tanpa wujud fisik langsung." },
-    "P08": { "kode": "P08", "nama": "Suka Eksplorasi Fenomena Nyata", "deskripsi": "Antusiasme mengamati, mempertanyakan, dan menganalisis gejala alam serta sosial berbasis sains." },
-    "P09": { "kode": "P09", "nama": "Rasa Ingin Tahu Sebab-Akibat", "deskripsi": "Dorongan mengejar alasan mendalam (why & how) serta asal-usul penurunan rumus." },
-    "P10": { "kode": "P10", "nama": "Kecepatan Belajar Materi Baru", "deskripsi": "Kelenturan sirkuit kognitif dalam menyerap dan mengadaptasi konsep asing yang sulit dalam waktu singkat." },
-    "P11": { "kode": "P11", "nama": "Kemauan Membaca Modul Tebal", "deskripsi": "Daya tahan membaca literatur teknis, teks perguruan tinggi, dan modul tebal beratus halaman." },
-    "P12": { "kode": "P12", "nama": "Kemauan Mencari Solusi Soal Sulit", "deskripsi": "Kegigihan bertahan pada 1 nomor soal rumit hingga berhari-hari sampai menemukan solusinya." },
-    "P13": { "kode": "P13", "nama": "Kemampuan Dibimbing (Coachability)", "deskripsi": "Keterbukaan mental menerima kritik tajam, koreksi alur pengerjaan, dan arahan mentor." },
-    "P14": { "kode": "P14", "nama": "Manajemen Waktu Belajar Extra", "deskripsi": "Kedisiplinan mengorbankan waktu hiburan dan bermain demi alokasi porsi latihan olimpiade." },
-    "P15": { "kode": "P15", "nama": "Kontrol Diri (Panic Attack Management)", "deskripsi": "Kemampuan menjaga ketenangan emosi dan berpikir jernih di bawah ancaman batas waktu mepet." }
+    "P01": {
+      "kode": "P01",
+      "pilar": "Pilar_1_Ketahanan_Emosional",
+      "nama": "Kesabaran Mendapat Tekanan",
+      "deskripsi": "Ketahanan menghadapi kebingungan materi dan kebuntuan logika tanpa memicu frustrasi emosional.",
+      "interpretasi": {
+        "tinggi": "Tetap tenang dan terukur saat menghadapi kebuntuan analisis sehingga tidak mudah terpancing emosi.",
+        "sedang": "Cukup sabar pada kebuntuan ringan, namun mulai mudah kesal ketika menghadapi jalan buntu berulang.",
+        "rendah": "Cepat merasa frustrasi atau jengkel saat materi sulit dipahami atau langkah penyelesaian tidak kunjung ketemu."
+      },
+      "micro_habit": "Latihan jeda napas 30 detik dan mencatat langkah yang sudah dicoba sebelum memutuskan berhenti sejenak pada soal buntu."
+    },
+    "P02": {
+      "kode": "P02",
+      "pilar": "Pilar_1_Ketahanan_Emosional",
+      "nama": "Sikap Pantang Menyerah (Growth Mindset)",
+      "deskripsi": "Keyakinan mendalam bahwa kapasitas nalar sains dapat terus ditingkatkan melalui gemblengan latihan.",
+      "interpretasi": {
+        "tinggi": "Memandang kesalahan dan kesulitan sebagai bagian wajar dari proses peningkatan kapasitas berpikir.",
+        "sedang": "Memiliki keyakinan berkembang yang cukup baik, meski terkadang ragu saat hasil latihan belum sesuai harapan.",
+        "rendah": "Cenderung menganggap kemampuan sebagai bawaan tetap sehingga mudah pesimis saat menemui hambatan."
+      },
+      "micro_habit": "Menulis catatan evaluasi singkat berupa 1 pelajaran yang didapat dari setiap kesalahan latihan harian."
+    },
+    "P03": {
+      "kode": "P03",
+      "pilar": "Pilar_3_Kapasitas_Kognitif_Adaptasi",
+      "nama": "Ketelitian (Procedural Rigor)",
+      "deskripsi": "Kedisiplinan memeriksa langkah pengerjaan dan asumsi perhitungan hingga detail terkecil.",
+      "interpretasi": {
+        "tinggi": "Cermat memeriksa syarat, satuan, asumsi, dan setiap tahapan kerja sebelum menyimpulkan jawaban.",
+        "sedang": "Cukup teliti pada langkah umum, tetapi masih berpotensi melewatkan detail kecil saat terburu-buru.",
+        "rendah": "Rawan melakukan kekeliruan prosedural atau mengabaikan syarat/detail penting dalam soal."
+      },
+      "micro_habit": "Menerapkan checklist 3 langkah sebelum finalisasi jawaban: cek satuan/syarat, cek asumsi, dan cek ulang hitung akhir."
+    },
+    "P04": {
+      "kode": "P04",
+      "pilar": "Pilar_2_Inisiatif_Kedisiplinan",
+      "nama": "Suka Kompetitif (Competitive Drive)",
+      "deskripsi": "Dorongan internal untuk menguji batas kemampuan diri dan unggul di atas standar rata-rata populasi.",
+      "interpretasi": {
+        "tinggi": "Memiliki motivasi kompetitif yang kuat dan terpacu untuk menguji kemampuan diri pada standar yang lebih tinggi.",
+        "sedang": "Memiliki dorongan bersaing yang cukup, terutama saat suasana belajar terasa menantang atau terukur.",
+        "rendah": "Kurang tertarik pada suasana kompetisi dan lebih nyaman belajar tanpa perbandingan peringkat atau target kompetitif."
+      },
+      "micro_habit": "Menetapkan target pribadi mingguan yang terukur (misalnya jumlah soal terbahas tuntas) tanpa membandingkan diri secara berlebihan."
+    },
+    "P05": {
+      "kode": "P05",
+      "pilar": "Pilar_2_Inisiatif_Kedisiplinan",
+      "nama": "Kemandirian Belajar (Autonomous)",
+      "deskripsi": "Inisiatif pribadi mencari draf materi dan modul tingkat lanjut tanpa perlu dorongan eksternal.",
+      "interpretasi": {
+        "tinggi": "Proaktif mencari sumber belajar, ringkasan, atau latihan lanjutan secara mandiri tanpa menunggu perintah.",
+        "sedang": "Mau belajar mandiri ketika topik sudah jelas, namun masih menunggu arahan saat memulai materi baru.",
+        "rendah": "Sangat bergantung pada instruksi guru, jadwal kelas, atau pengingat eksternal untuk mulai belajar."
+      },
+      "micro_habit": "Menyisihkan 15–20 menit belajar mandiri terarah per hari untuk membaca atau meringkas 1 subtopik pilihan sendiri."
+    },
+    "P06": {
+      "kode": "P06",
+      "pilar": "Pilar_2_Inisiatif_Kedisiplinan",
+      "nama": "Sanggup & Konsisten Latihan Rutin",
+      "deskripsi": "Komitmen waktu yang tidak tergoyahkan dalam mengalokasikan jam belajar sains harian secara konsisten.",
+      "interpretasi": {
+        "tinggi": "Mampu menjaga ritme latihan secara berkala dan konsisten meski di tengah aktivitas rutin.",
+        "sedang": "Konsistensi latihan masih fluktuatif; aktif saat bersemangat, namun mudah terputus ketika jadwal padat.",
+        "rendah": "Kesulitan mempertahankan rutinitas latihan secara berkelanjutan dari hari ke hari."
+      },
+      "micro_habit": "Mengunci blok waktu latihan pendek yang realistis (misalnya 25–30 menit) di jam yang sama setiap hari."
+    },
+    "P07": {
+      "kode": "P07",
+      "pilar": "Pilar_3_Kapasitas_Kognitif_Adaptasi",
+      "nama": "Suka Tantangan Abstrak",
+      "deskripsi": "Gairah kognitif dalam memecahkan teka-teki logika dan konsep teoritis tanpa wujud fisik langsung.",
+      "interpretasi": {
+        "tinggi": "Nyaman dan tertarik mengolah model, pola simbolik, serta gagasan abstrak yang tidak tampak secara fisik.",
+        "sedang": "Dapat mengikuti konsep abstrak dengan bantuan ilustrasi, analogi, atau contoh kasus konkret.",
+        "rendah": "Lebih mudah memahami hal yang nyata dan langsung terlihat dibanding penalaran abstrak murni."
+      },
+      "micro_habit": "Menerjemahkan konsep abstrak menjadi diagram, skema panah, atau contoh angka sederhana sebelum menarik kesimpulan."
+    },
+    "P08": {
+      "kode": "P08",
+      "pilar": "Pilar_3_Kapasitas_Kognitif_Adaptasi",
+      "nama": "Suka Eksplorasi Fenomena Nyata",
+      "deskripsi": "Antusiasme mengamati, mempertanyakan, dan menganalisis gejala alam serta sosial berbasis sains.",
+      "interpretasi": {
+        "tinggi": "Peka terhadap fenomena di sekitar dan terdorong mengaitkannya dengan prinsip atau penjelasan ilmiah.",
+        "sedang": "Menaruh perhatian pada fenomena nyata tertentu, terutama yang dekat dengan pengalaman sehari-hari.",
+        "rendah": "Kurang terbiasa mengaitkan peristiwa sehari-hari dengan analisis atau prinsip ilmiah yang mendasarinya."
+      },
+      "micro_habit": "Mencatat 1 fenomena menarik setiap hari dan menuliskan dugaan awal penyebab terjadinya peristiwa tersebut."
+    },
+    "P09": {
+      "kode": "P09",
+      "pilar": "Pilar_3_Kapasitas_Kognitif_Adaptasi",
+      "nama": "Rasa Ingin Tahu Sebab-Akibat",
+      "deskripsi": "Dorongan mengejar alasan mendalam (why & how) serta asal-usul penurunan rumus.",
+      "interpretasi": {
+        "tinggi": "Tidak puas sekadar menghafal hasil akhir; terdorong memahami alur logika dan asal-usul suatu konsep.",
+        "sedang": "Kadang menanyakan alasan di balik suatu aturan, namun pada materi padat sering langsung memakai rumus jadi.",
+        "rendah": "Cenderung mengutamakan hafalan atau langkah cepat tanpa menelusuri hubungan sebab-akibat yang mendasarinya."
+      },
+      "micro_habit": "Membiasakan bertanya 'mengapa pola ini terjadi dan apa syarat berlakunya?' setiap kali mempelajari konsep baru."
+    },
+    "P10": {
+      "kode": "P10",
+      "pilar": "Pilar_3_Kapasitas_Kognitif_Adaptasi",
+      "nama": "Kecepatan Belajar Materi Baru",
+      "deskripsi": "Kelenturan sirkuit kognitif dalam menyerap dan mengadaptasi konsep asing yang sulit dalam waktu singkat.",
+      "interpretasi": {
+        "tinggi": "Cepat menangkap inti konsep baru dan mampu mengaitkannya dengan pengetahuan yang sudah dimiliki.",
+        "sedang": "Memerlukan waktu pemrosesan yang wajar untuk memahami materi baru, terutama bila istilahnya asing.",
+        "rendah": "Membutuhkan waktu lebih panjang dan pengulangan terstruktur untuk mencerna materi baru yang kompleks."
+      },
+      "micro_habit": "Membaca ringkasan struktur bab terlebih dahulu (preview 5 menit) sebelum mempelajari isi materi secara rinci."
+    },
+    "P11": {
+      "kode": "P11",
+      "pilar": "Pilar_2_Inisiatif_Kedisiplinan",
+      "nama": "Kemauan Membaca Modul Tebal",
+      "deskripsi": "Daya tahan membaca literatur teknis, teks perguruan tinggi, dan modul tebal beratus halaman.",
+      "interpretasi": {
+        "tinggi": "Memiliki daya tahan baca yang baik terhadap teks panjang, teknis, dan modul mendalam.",
+        "sedang": "Sanggup membaca modul panjang secara bertahap, namun cepat jenuh jika tidak ada target bagian yang jelas.",
+        "rendah": "Mudah merasa berat atau kewalahan ketika berhadapan dengan modul tebal dan teks akademik yang padat."
+      },
+      "micro_habit": "Membagi bacaan modul per bagian kecil (misalnya 5–10 halaman per sesi) dengan jeda istirahat singkat."
+    },
+    "P12": {
+      "kode": "P12",
+      "pilar": "Pilar_1_Ketahanan_Emosional",
+      "nama": "Kemauan Mencari Solusi Soal Sulit",
+      "deskripsi": "Kegigihan bertahan pada 1 nomor soal rumit hingga berhari-hari sampai menemukan solusinya.",
+      "interpretasi": {
+        "tinggi": "Memiliki daya juang tinggi untuk menuntaskan soal menantang dan tidak mudah melepas masalah sebelum tuntas.",
+        "sedang": "Berusaha memecahkan soal sulit, namun cenderung beralih jika terlalu lama tidak menemukan titik terang.",
+        "rendah": "Cepat menyerah atau melewati soal yang membutuhkan eksplorasi mendalam dan ketekunan bertahap."
+      },
+      "micro_habit": "Menetapkan aturan 'tuntas bertahap': jika buntu, istirahatkan pikiran lalu kembali mencoba dengan pendekatan berbeda."
+    },
+    "P13": {
+      "kode": "P13",
+      "pilar": "Pilar_3_Kapasitas_Kognitif_Adaptasi",
+      "nama": "Kemampuan Dibimbing (Coachability)",
+      "deskripsi": "Keterbukaan mental menerima kritik tajam, koreksi alur pengerjaan, dan arahan mentor.",
+      "interpretasi": {
+        "tinggi": "Terbuka terhadap koreksi, saran perbaikan metode, dan umpan balik pembina secara konstruktif.",
+        "sedang": "Dapat menerima arahan pembina dengan baik, meski terkadang defensif bila koreksi disampaikan terlalu langsung.",
+        "rendah": "Kurang nyaman atau sulit menerima koreksi dan masukan perbaikan terhadap cara berpikir maupun pengerjaannya."
+      },
+      "micro_habit": "Memisahkan antara 'nilai diri sebagai pribadi' dan 'koreksi atas langkah pengerjaan' saat menerima evaluasi mentor."
+    },
+    "P14": {
+      "kode": "P14",
+      "pilar": "Pilar_2_Inisiatif_Kedisiplinan",
+      "nama": "Manajemen Waktu Belajar Extra",
+      "deskripsi": "Kedisiplinan mengorbankan waktu hiburan dan bermain demi alokasi porsi latihan olimpiade.",
+      "interpretasi": {
+        "tinggi": "Mampu memprioritaskan waktu belajar tambahan dan membatasi hiburan saat mendekati target penting.",
+        "sedang": "Bisa mengatur waktu pada kondisi tertentu, namun hiburan/gawai masih sering menggeser jam belajar tambahan.",
+        "rendah": "Kesulitan membatasi waktu santai atau hiburan sehingga porsi latihan tambahan sering tergeser."
+      },
+      "micro_habit": "Mengatur timer/batas waktu hiburan harian dan menjadwalkan waktu luang setelah sesi belajar utama selesai."
+    },
+    "P15": {
+      "kode": "P15",
+      "pilar": "Pilar_1_Ketahanan_Emosional",
+      "nama": "Kontrol Diri (Panic Attack Management)",
+      "deskripsi": "Kemampuan menjaga ketenangan emosi dan berpikir jernih di bawah ancaman batas waktu mepet.",
+      "interpretasi": {
+        "tinggi": "Tetap mampu mengendalikan diri dan menjaga kejernihan berpikir saat waktu tersisa semakin sempit.",
+        "sedang": "Cukup terkendali pada batas waktu normal, tetapi mulai terburu-buru atau cemas saat waktu kritis.",
+        "rendah": "Mudah panik, tergesa-gesa, atau kehilangan ketenangan ketika menghadapi tekanan waktu yang ketat."
+      },
+      "micro_habit": "Melatih manajemen waktu pengerjaan soal dan teknik pernapasan lambat saat simulasi berbatas waktu."
+    }
+  },
+  "arketipe_profil_osn": [
+    {
+      "kode": "ARK_01",
+      "nama": "The Complete Contender",
+      "kondisi": { "pilar1": "tinggi", "pilar2": "tinggi", "pilar3": "tinggi" },
+      "gambaran": "Siswa menampilkan keseimbangan kuat antara ketahanan emosi, kemandirian disiplin, dan kelenturan kognitif. Kombinasi ini menjadi modal dasar yang sangat solid untuk menghadapi proses pembinaan maupun iklim kompetisi sains.",
+      "kekuatan_alami": "Stabil saat tertekan, mandiri mengatur ritme latihan, dan adaptif terhadap konsep baru.",
+      "risiko_tersembunyi": "Overconfidence atau beban target yang terlalu tinggi sehingga lupa menjaga pemulihan fisik dan mental."
+    },
+    {
+      "kode": "ARK_02",
+      "nama": "The Fragile Genius",
+      "kondisi": { "pilar1": "rendah", "pilar2": "tinggi", "pilar3": "tinggi" },
+      "gambaran": "Kapasitas kognitif dan disiplin belajar tergolong kuat, namun ketahanan emosional saat tertekan masih menjadi titik rawan. Siswa berpotensi mengalami penurunan performa mendadak ketika menghadapi kebuntuan atau batas waktu yang ketat.",
+      "kekuatan_alami": "Daya tangkap cepat, pola pikir analitis kuat, dan kemauan belajar mandiri yang tinggi.",
+      "risiko_tersembunyi": "Tekanan ujian, rasa takut gagal, atau kebuntuan soal dapat memicu ketegangan berlebih yang menurunkan akurasi."
+    },
+    {
+      "kode": "ARK_03",
+      "nama": "The Relentless Grinder",
+      "kondisi": { "pilar1": "tinggi", "pilar2": "tinggi", "pilar3": "sedang_rendah" },
+      "gambaran": "Siswa menonjol dalam ketabahan mental dan ketekunan latihan rutin, sementara kelenturan kognitif pada soal kompleks atau materi baru masih berada pada tahap berkembang. Kekuatan utamanya ada pada daya tahan proses yang konsisten.",
+      "kekuatan_alami": "Sangat tekun, tidak mudah goyah menghadapi rutinitas latihan, dan siap bekerja keras.",
+      "risiko_tersembunyi": "Menghabiskan banyak waktu dengan metode kurang efisien apabila tidak dibantu strategi pemahaman konsep yang tepat."
+    },
+    {
+      "kode": "ARK_04",
+      "nama": "The Unfocused Spark",
+      "kondisi": { "pilar1": "tinggi", "pilar2": "rendah", "pilar3": "tinggi" },
+      "gambaran": "Memiliki ketenangan emosi dan daya serap kognitif yang baik, namun inisiatif mandiri, konsistensi latihan, atau ketahanan membaca materi panjang masih rendah. Siswa sering merasa 'bisa mengejar belakangan' sehingga kurang terasah secara sistematis.",
+      "kekuatan_alami": "Cepat menangkap ide pokok dan relatif tenang menghadapi situasi sulit.",
+      "risiko_tersembunyi": "Kurang jam terbang latihan mendalam dan mudah tertinggal pada materi yang menuntut ketekunan jangka panjang."
+    },
+    {
+      "kode": "ARK_05",
+      "nama": "The Anxious Striver",
+      "kondisi": { "pilar1": "rendah", "pilar2": "sedang_tinggi", "pilar3": "sedang_rendah" },
+      "gambaran": "Siswa memiliki kemauan atau usaha untuk berprestasi, tetapi ketahanan emosional menghadapi tekanan dan kebuntuan masih rendah. Pola ini membuat proses belajar mudah diwarnai rasa cemas atau kelelahan mental.",
+      "kekuatan_alami": "Memiliki kepedulian terhadap hasil dan kesediaan untuk berusaha.",
+      "risiko_tersembunyi": "Rentan kelelahan emosional dan kehilangan kepercayaan diri ketika hasil belum sesuai harapan."
+    },
+    {
+      "kode": "ARK_06",
+      "nama": "The Steady Explorer",
+      "kondisi": { "pilar1": "sedang_tinggi", "pilar2": "sedang", "pilar3": "tinggi" },
+      "gambaran": "Kapasitas kognitif dan adaptasi tergolong menonjol dengan kestabilan emosi yang cukup baik, sementara aspek kemandirian serta konsistensi latihan masih berada pada tingkat menengah.",
+      "kekuatan_alami": "Terbuka mengeksplorasi gagasan baru dan cukup adaptif terhadap variasi soal.",
+      "risiko_tersembunyi": "Potensi kognitif belum termaksimalkan secara penuh bila ritme belajar masih bergantung pada situasi."
+    },
+    {
+      "kode": "ARK_07",
+      "nama": "The Dormant Potential",
+      "kondisi": { "pilar1": "sedang", "pilar2": "rendah", "pilar3": "sedang_tinggi" },
+      "gambaran": "Terdapat modal awal pemahaman dan kestabilan yang cukup, tetapi kebiasaan belajar mandiri, daya tahan baca, dan manajemen waktu belum terbentuk kuat sebagai rutinitas.",
+      "kekuatan_alami": "Memiliki ruang tumbuh yang jelas apabila dibantu membangun kebiasaan belajar teratur.",
+      "risiko_tersembunyi": "Mudah kehilangan momentum belajar ketika tidak ada struktur pendampingan yang jelas."
+    },
+    {
+      "kode": "ARK_08",
+      "nama": "The Non-Competition Learner",
+      "kondisi": { "pilar1": "default", "pilar2": "default", "pilar3": "default" },
+      "gambaran": "Profil kesiapan mental, kemandirian latihan, dan adaptasi kognitif untuk kompetisi sains intensif saat ini belum terbentuk secara optimal. Siswa lebih sesuai diarahkan pada penguatan fondasi belajar yang sehat serta eksplorasi minat sesuai kenyamanan dirinya.",
+      "kekuatan_alami": "Dapat berkembang lebih optimal pada jalur belajar yang sesuai dengan ritme dan minat alaminya.",
+      "risiko_tersembunyi": "Tekanan kompetisi yang terlalu tinggi sejak awal berisiko menurunkan motivasi belajar dan kenyamanan psikologis siswa."
+    }
+  ],
+  "deteksi_friksi_psikodinamika": [
+    {
+      "kode": "FRK_AMBISI_PANIK",
+      "judul": "Ambisi Kompetitif vs Kontrol Diri Saat Tertekan",
+      "parameter_a": "P04",
+      "parameter_b": "P15",
+      "kondisi_tipe": "a_tinggi_b_rendah",
+      "status": "Perlu Diwaspadai",
+      "analisis": "Dorongan bersaing cukup tinggi, namun kontrol diri di bawah tekanan waktu relatif rendah. Keinginan untuk tampil maksimal berpotensi memicu ketergesaan atau kepanikan saat waktu semakin sempit."
+    },
+    {
+      "kode": "FRK_CEPAT_CEROBOH",
+      "judul": "Kecepatan Menyerap Materi vs Ketelitian Prosedural",
+      "parameter_a": "P10",
+      "parameter_b": "P03",
+      "kondisi_tipe": "a_tinggi_b_rendah",
+      "status": "Perlu Diwaspadai",
+      "analisis": "Siswa cenderung cepat menangkap gambaran besar materi baru, namun ketelitian memeriksa detail dan langkah kerja masih rendah. Risiko kehilangan poin akibat kesalahan teknis atau kelalaian kecil cukup tinggi."
+    },
+    {
+      "kode": "FRK_MANDIRI_KAKU",
+      "judul": "Kemandirian Belajar vs Keterbukaan Dibimbing (Coachability)",
+      "parameter_a": "P05",
+      "parameter_b": "P13",
+      "kondisi_tipe": "a_tinggi_b_rendah",
+      "status": "Perlu Diperhatikan",
+      "analisis": "Siswa terbiasa belajar secara mandiri, namun keterbukaan menerima koreksi atau arahan pembina belum optimal. Hal ini dapat membuat perbaikan strategi penyelesaian masalah berjalan lebih lambat."
+    },
+    {
+      "kode": "FRK_MINAT_STAMINA",
+      "judul": "Minat Tantangan/Fenomena vs Daya Tahan Modul & Rutinitas",
+      "parameter_a": "P07",
+      "parameter_b": "P11",
+      "kondisi_tipe": "a_tinggi_b_rendah",
+      "status": "Perlu Diwaspadai",
+      "analisis": "Ketertarikan pada tantangan atau fenomena sains cukup ada, tetapi daya tahan membaca modul tebal dan konsistensi latihan belum seimbang. Minat awal berisiko meredup saat menghadapi materi mendalam."
+    },
+    {
+      "kode": "FRK_NIAT_WAKTU",
+      "judul": "Sikap Pantang Menyerah vs Manajemen Waktu Belajar Extra",
+      "parameter_a": "P02",
+      "parameter_b": "P14",
+      "kondisi_tipe": "a_tinggi_b_rendah",
+      "status": "Perlu Diperhatikan",
+      "analisis": "Keyakinan untuk terus berkembang cukup baik, namun pengaturan waktu belajar tambahan dan pengelolaan hiburan masih kurang konsisten sehingga alokasi latihan sering tergeser."
+    },
+    {
+      "kode": "SINERGI_POSITIF_DEFAULT",
+      "judul": "Keseimbangan & Sinergi Karakter Utama",
+      "parameter_a": "P02",
+      "parameter_b": "P06",
+      "kondisi_tipe": "sinergi_positif",
+      "status": "Sinergi Positif",
+      "analisis": "Tidak terdeteksi friksi tajam antar-indikator utama yang berlawanan ekstrem. Pola respons menunjukkan keselarasan yang cukup sehat antara sikap belajar dan ketahanan menghadapi proses."
+    }
+  ],
+  "proyeksi_perilaku_lapangan": {
+    "simulasi_ruang_ujian": {
+      "judul": "Proyeksi Perilaku di Ruang Ujian & Simulasi",
+      "tinggi": "Siswa cenderung mampu mengelola waktu, bertahan menghadapi soal sulit tanpa panik berlebihan, dan menjaga ketelitian langkah pengerjaan sepanjang durasi asesmen.",
+      "sedang": "Siswa umumnya mampu mengerjakan bagian awal dengan cukup baik, namun saat menemui kebuntuan atau sisa waktu menipis perlu menjaga ketenangan agar tidak tergesa-gesa.",
+      "rendah": "Siswa berpotensi mengalami penurunan konsentrasi, rasa tertekan, atau terburu-buru ketika menghadapi soal sulit maupun batas waktu yang ketat."
+    },
+    "gaya_belajar_pembimbingan": {
+      "judul": "Proyeksi Gaya Belajar & Kebutuhan Pendampingan",
+      "mandiri_analitis": "Cocok dengan belajar mandiri terarah menggunakan modul/catatan terstruktur, latihan bertahap, dan sesi evaluasi berkala bersama pembina.",
+      "terbimbing_terstruktur": "Lebih optimal dengan pendampingan rutin, target mingguan yang jelas, serta umpan balik langsung atas langkah pengerjaan soal.",
+      "bertahap_suportif": "Membutuhkan pendekatan bertahap mulai dari pemahaman konsep dasar, porsi latihan yang terukur, dan dukungan emosional yang membangun rasa percaya diri."
+    }
+  },
+  "sinyal_kecenderungan_rumpun": {
+    "abstrak_analitis": {
+      "kode": "RUMPUN_ABSTRAK_ANALITIS",
+      "label": "Kecenderungan Pola Pikir Analitis-Abstrak & Logis",
+      "bidang_ilustrasi": "Matematika, Informatika/Komputer, Fisika, atau cabang sains berbasis pemodelan dan logika formal",
+      "catatan": "Merupakan sinyal awal karakter kognitif dari skrining OST. Untuk memastikan kecocokan pada 1 dari 10 bidang OSN secara spesifik, tetap dianjurkan mengikuti pemetaan diagnostik lanjutan (OTM Test)."
+    },
+    "empiris_observasional": {
+      "kode": "RUMPUN_EMPIRIS_OBSERVASIONAL",
+      "label": "Kecenderungan Pola Pikir Empiris-Observasional",
+      "bidang_ilustrasi": "Biologi, Kebumian, Geografi, Astronomi, atau pengamatan fenomena alam dan sistem kehidupan",
+      "catatan": "Merupakan sinyal awal karakter kognitif dari skrining OST. Penetapan bidang spesifik yang paling sesuai tetap memerlukan evaluasi diagnostik lanjutan (OTM Test)."
+    },
+    "seimbang_eksploratif": {
+      "kode": "RUMPUN_SEIMBANG_EKSPLORATIF",
+      "label": "Kecenderungan Eksploratif Seimbang (Abstrak & Fenomena)",
+      "bidang_ilustrasi": "Kimia, Ekonomi, atau lintas bidang sains yang memadukan konsep teoretis dengan analisis kasus",
+      "catatan": "Merupakan sinyal awal karakter kognitif dari skrining OST. Pemetaan bidang paling presisi dari 10 bidang OSN diarahkan melalui OTM Test."
+    },
+    "alternatif_non_osn": {
+      "kode": "JALUR_ALTERNATIF_NON_OSN",
+      "label": "Rekomendasi Jalur Pengembangan & Prestasi Non-OSN",
+      "bidang_ilustrasi": "Karya Ilmiah Remaja (KIR), proyek kreativitas/inovasi, riset tema harian, atau kompetisi minat/keterampilan non-olimpiade sains",
+      "catatan": "Mengalihkan fokus dari kompetisi OSN yang berintensitas tinggi ke jalur pengembangan yang lebih selaras membantu menjaga kesehatan mental sekaligus menghemat biaya pembinaan."
+    }
+  },
+  "panduan_intervensi_3_pihak": {
+    "orang_tua": {
+      "judul": "Panduan untuk Orang Tua di Rumah",
+      "do": [
+        "Apresiasi proses usaha, ketekunan, dan cara anak menyelesaikan masalah, bukan hanya skor atau peringkat semata.",
+        "Sediakan ruang dan waktu belajar yang tenang serta sepakati batas waktu gawai/hiburan secara terbuka.",
+        "Diskusikan hasil skrining secara suportif dan hindari melabeli anak secara negatif."
+      ],
+      "dont": [
+        "Jangan memaksa anak mengikuti pembinaan atau kompetisi berat hanya karena gengsi atau ikut-ikutan.",
+        "Jangan membandingkan anak secara keras dengan teman sebaya yang memicu rasa cemas atau rendah diri.",
+        "Jangan mengabaikan tanda kelelahan mental, stres berlebih, atau hilangnya minat belajar pada anak."
+      ]
+    },
+    "pembina_guru": {
+      "judul": "Panduan untuk Pembina / Guru Pendamping",
+      "do": [
+        "Susun tahapan latihan dari tingkat dasar ke kompleks dengan target capaian mingguan yang realistis.",
+        "Berikan umpan balik yang spesifik pada langkah berpikir dan ketelitian prosedur agar mudah dipahami siswa.",
+        "Latih strategi manajemen waktu dan ketenangan menghadapi soal sulit secara bertahap."
+      ],
+      "dont": [
+        "Jangan langsung memberikan beban soal kompetisi tingkat tinggi tanpa memastikan fondasi konsep dan ketahanan mentalnya.",
+        "Jangan memberikan kritik yang menjatuhkan mental saat siswa melakukan kesalahan berulang.",
+        "Jangan mengabaikan perbedaan kecepatan adaptasi antarpeserta binaan."
+      ]
+    },
+    "roadmap_30_hari": {
+      "recommended": [
+        { "minggu": "Minggu 1", "fokus": "Pemetaan & Kalibrasi Target", "aktivitas": "Meninjau kekuatan utama, menetapkan jadwal latihan rutin, dan mempersiapkan pendaftaran OTM Test untuk pemetaan 10 bidang OSN." },
+        { "minggu": "Minggu 2", "fokus": "Penguatan Ketelitian & Prosedur", "aktivitas": "Menerapkan checklist pengecekan langkah kerja dan membiasakan pencatatan alur penyelesaian soal secara rapi." },
+        { "minggu": "Minggu 3", "fokus": "Latihan Soal Menantang & Manajemen Waktu", "aktivitas": "Melatih ketahanan pada soal tingkat lanjut serta simulasi pengaturan waktu pengerjaan tanpa terburu-buru." },
+        { "minggu": "Minggu 4", "fokus": "Evaluasi & Penentuan Langkah Lanjut", "aktivitas": "Mengevaluasi progres 3 minggu pertama, merapikan catatan belajar, dan menentukan rencana pembinaan lanjutan." }
+      ],
+      "optional": [
+        { "minggu": "Minggu 1", "fokus": "Penambalan Titik Kritis Prioritas", "aktivitas": "Fokus memperbaiki 2–3 parameter terendah melalui kebiasaan mikro harian dan penataan jadwal belajar." },
+        { "minggu": "Minggu 2", "fokus": "Pembangunan Rutinitas & Bacaan Bertahap", "aktivitas": "Melatih konsistensi sesi belajar singkat dan membaca materi/modul secara bertahap sesuai daya tahan." },
+        { "minggu": "Minggu 3", "fokus": "Latihan Terbimbing & Kontrol Tekanan", "aktivitas": "Mengerjakan latihan dengan pendampingan pembina serta berlatih menjaga ketenangan saat menghadapi soal sulit." },
+        { "minggu": "Minggu 4", "fokus": "Review Kesiapan Sebelum OTM Test", "aktivitas": "Menilai perubahan konsistensi dan kesiapan mental siswa sebelum memutuskan langkah ke OTM Test." }
+      ],
+      "not_recommended": [
+        { "minggu": "Minggu 1", "fokus": "Pemulihan & Penyesuaian Ritme", "aktivitas": "Memberi jeda dari tekanan kompetisi sains dan berdiskusi santai mengenai minat serta kenyamanan belajar siswa." },
+        { "minggu": "Minggu 2", "fokus": "Eksplorasi Minat & Jalur Alternatif", "aktivitas": "Mengenali aktivitas atau bidang pengembangan non-OSN yang sesuai dengan kekuatan dan ketertarikan siswa." },
+        { "minggu": "Minggu 3", "fokus": "Pembiasaan Belajar Sehat", "aktivitas": "Membangun kebiasaan belajar teratur berdurasi wajar tanpa target kompetitif yang membebani." },
+        { "minggu": "Minggu 4", "fokus": "Evaluasi Kenyamanan & Rencana Jangka Menengah", "aktivitas": "Menyusun rencana kegiatan pengembangan diri yang berkelanjutan, efektif secara biaya, dan ramah mental siswa." }
+      ]
+    }
   },
   "norma_kategorisasi_global": [
     {
@@ -47,7 +523,7 @@
       "status_kelayakan": "RECOMMENDED FOR OTM",
       "badge_color": "emerald",
       "deskripsi_profil": "Siswa memiliki DNA dan karakter Minimum Viable Persona (MVP) petarung OSN yang sangat pekat. Memiliki daya tahan emosional tinggi, kemandirian belajar otonom, dan dahaga kompetitif yang siap ditempa dalam iklim persaingan olimpiade.",
-      "rekomendasi_sistem": "SANGAT DISARANKAN LANJUT OTM TEST! Siswa memiliki mentalitas pembawa medali[cite: 11]. Sangat layak mengambil tes diagnostik presisi tinggi (OTM Test) untuk menentukan 1 dari 10 bidang OSN yang paling cocok dengan bakat kognitifnya.",
+      "rekomendasi_sistem": "SANGAT DISARANKAN LANJUT OTM TEST! Siswa memiliki mentalitas pembawa medali. Sangat layak mengambil tes diagnostik presisi tinggi (OTM Test) untuk menentukan 1 dari 10 bidang OSN yang paling cocok dengan bakat kognitifnya.",
       "action_type": "SHOW_OTM_CTA"
     },
     {
@@ -65,7 +541,7 @@
       "status_kelayakan": "NOT RECOMMENDED",
       "badge_color": "crimson",
       "deskripsi_profil": "Profil karakter emosional, daya tahan membaca, dan ketahanan terhadap tekanan belajar saat ini belum selaras dengan beban pembinaan OSN yang sangat padat dan berat.",
-      "rekomendasi_sistem": "TIDAK DISARANKAN UNTUK OSN / OTM TEST! Karakter emosional dan daya tahan siswa belum sesuai untuk iklim persaingan OSN. Disarankan mengarahkan siswa ke ekstrakurikuler non-kompetisi sains demi menghindarkan siswa dari stres berlebih dan menghemat biaya pendaftaran OTM/pembinaan[cite: 11].",
+      "rekomendasi_sistem": "TIDAK DISARANKAN UNTUK OSN / OTM TEST! Karakter emosional dan daya tahan siswa belum sesuai untuk iklim persaingan OSN. Disarankan mengarahkan siswa ke ekstrakurikuler non-kompetisi sains demi menghindarkan siswa dari stres berlebih dan menghemat biaya pendaftaran OTM/pembinaan.",
       "action_type": "SHOW_SAVE_BUDGET_NOTE"
     }
   ]
