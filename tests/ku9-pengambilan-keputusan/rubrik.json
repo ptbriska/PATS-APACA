@@ -1,85 +1,380 @@
 {
   "kode_tes": "KU9",
   "nama_tes": "APACA Work Decision-Making & Judgment Test (WDJT)",
+  "versi_rubrik": "2.0-Executive-Diagnostic",
   "psikolog_penanggung_jawab": {
-    "nama": "Tim Asesmen APACA",
-    "sipp": "-"
+    "nama": "Dra. Fitriani Rahayu, M.Psi., Psikolog",
+    "sipp": "2026-0819-PSI-01"
   },
-  "informasi_umum": "APACA Work Decision-Making & Judgment Test (WDJT) mengukur kematangan judgment taktis, ketepatan penalaran situasional (Managerial Tacit Knowledge), serta efektivitas eksekusi tindakan manajerial menggunakan metode Situational Judgment Test (SJT) format Best-Worst Response.",
+  "informasi_umum": "APACA Work Decision-Making & Judgment Test (WDJT) mengukur kematangan judgment taktis, ketepatan penalaran situasional (Managerial Tacit Knowledge), serta efektivitas eksekusi tindakan manajerial menggunakan metode Situational Judgment Test (SJT) format Best-Worst Response. Skor peserta dikalibrasi terhadap konsensus panel ahli manajemen dan psikologi organisasi.",
   "metode_penilaian": {
     "sistem": "Concordance Distance Scoring (CDS)",
     "deskripsi": "Peserta memilih 1 tindakan TERBAIK (Best) dan 1 tindakan TERBURUK (Worst) dari 4 opsi per skenario. Skor dihitung berdasarkan selisih bobot konsensus panel ahli (expert consensus weight) antara opsi Best dan Worst yang dipilih.",
     "formula_skenario": "S_i = W_Best(O_terpilih) - W_Worst(O_terpilih)",
-    "formula_dci": "DCI (%) = ((RS_total - RS_min) / (RS_max - RS_min)) * 100"
+    "formula_dci": "DCI (%) = ((RS_total - RS_min) / (RS_max - RS_min)) * 100",
+    "ambang_batas_manajerial_dci": 75,
+    "ambang_batas_minimum_dimensi": 51
   },
   "norma_kategorisasi_dci": [
     {
+      "kode_level": "Sangat_Tinggi",
+      "min_dci": 86,
+      "max_dci": 100,
       "rentang_dci": "86% – 100%",
       "kategori": "Sangat Tinggi (Superior Judgment)",
+      "badge_class": "pill-superior",
+      "ringkasan_eksekutif": "Menunjukkan ketajaman penalaran manajerial tingkat eksekutif. Mampu mengintegrasikan analisis risiko, pemberdayaan tim, ketepatan prioritas, dan ketenangan krisis secara simultan.",
       "indikasi_kesiapan": "Penalaran taktis dan strategis sangat matang. Sangat selaras dengan praktik manajerial ideal dan konsensus ahli.",
-      "rekomendasi_manajerial": "SANGAT DIREKOMENDASIKAN (Highly Recommended) untuk posisi Manajer Senior, Direktur, atau Pemimpin Krisis Utama. Memiliki tingkat risiko keputusan salah yang sangat rendah."
+      "rekomendasi_manajerial": "SANGAT DIREKOMENDASIKAN (Highly Recommended) untuk posisi Manajer Senior, Direktur, atau Pemimpin Krisis Utama. Memiliki tingkat risiko keputusan salah yang sangat rendah.",
+      "profil_risiko_keputusan": "Sangat Rendah — Keputusan konsisten berbasis data, etis, dan berorientasi dampak jangka panjang."
     },
     {
+      "kode_level": "Tinggi",
+      "min_dci": 71,
+      "max_dci": 85,
       "rentang_dci": "71% – 85%",
       "kategori": "Tinggi (Proficient)",
+      "badge_class": "pill-proficient",
+      "ringkasan_eksekutif": "Memiliki fondasi managerial tacit knowledge yang solid. Mampu menavigasi dilema operasional sehari-hari secara efektif dengan tingkat akurasi solusi yang tinggi.",
       "indikasi_kesiapan": "Memiliki judgment kerja yang baik dan efektif. Mampu mengambil keputusan yang solutif pada sebagian besar situasi dilematis.",
-      "rekomendasi_manajerial": "DIREKOMENDASIKAN (Recommended) untuk promosi jabatan Manajer/Supervisor. Mampu mengelola tim dan proyek operasional dengan risiko terukur."
+      "rekomendasi_manajerial": "DIREKOMENDASIKAN (Recommended) untuk promosi jabatan Manajer/Supervisor. Mampu mengelola tim dan proyek operasional dengan risiko terukur.",
+      "profil_risiko_keputusan": "Rendah — Sesekali masih dapat dioptimalkan pada situasi krisis kompleks lintas-divisi atau tekanan politik organisasi tinggi."
     },
     {
+      "kode_level": "Sedang",
+      "min_dci": 51,
+      "max_dci": 70,
       "rentang_dci": "51% – 70%",
       "kategori": "Sedang (Moderate / Developing)",
+      "badge_class": "pill-moderate",
+      "ringkasan_eksekutif": "Kapasitas pengambilan keputusan berada pada tahap transisi fungsional. Efektif pada rutinitas terstruktur, namun rentan mengalami penurunan akurasi ketika menghadapi konflik prioritas atau ambiguitas tinggi.",
       "indikasi_kesiapan": "Pengambilan keputusan cukup memadai pada situasi rutin, namun sesekali kurang tepat dalam situasi krisis atau dilema yang kompleks.",
-      "rekomendasi_manajerial": "DIREKOMENDASIKAN DENGAN CATATAN (Considered with Development). Perlu pendampingan mentor pada keputusan strategis berisiko tinggi."
+      "rekomendasi_manajerial": "DIREKOMENDASIKAN DENGAN CATATAN (Considered with Development). Perlu pendampingan mentor pada keputusan strategis berisiko tinggi.",
+      "profil_risiko_keputusan": "Moderat — Cenderung mengambil jalan tengah yang aman namun kurang menyelesaikan akar masalah."
     },
     {
+      "kode_level": "Rendah",
+      "min_dci": 36,
+      "max_dci": 50,
       "rentang_dci": "36% – 50%",
       "kategori": "Rendah (Impaired Judgment)",
+      "badge_class": "pill-impaired",
+      "ringkasan_eksekutif": "Terdapat kesenjangan signifikan dalam membaca konsekuensi taktis dari sebuah tindakan. Cenderung terjebak pada solusi reaktif jangka pendek.",
       "indikasi_kesiapan": "Cenderung mengambil keputusan sub-optimal, kurang memperhitungkan implikasi jangka panjang, atau salah menilai aksi terbaik/terburuk.",
-      "rekomendasi_manajerial": "BELUM DIREKOMENDASIKAN untuk posisi pimpinan tim. Membutuhkan pelatihan intensif mengenai Executive Function & Practical Judgment."
+      "rekomendasi_manajerial": "BELUM DIREKOMENDASIKAN untuk posisi pimpinan tim. Membutuhkan pelatihan intensif mengenai Executive Function & Practical Judgment.",
+      "profil_risiko_keputusan": "Tinggi — Rentan memicu inefisiensi sumber daya, micromanagement, atau eskalasi konflik tim."
     },
     {
+      "kode_level": "Sangat_Rendah",
+      "min_dci": 0,
+      "max_dci": 35,
       "rentang_dci": "0% – 35%",
       "kategori": "Sangat Rendah (High Risk)",
+      "badge_class": "pill-impaired",
+      "ringkasan_eksekutif": "Pola respons menunjukkan deviasi tajam dari standar efektivitas kerja. Berisiko mengambil langkah impulsif atau keliru membedakan tindakan konstruktif dengan tindakan destruktif.",
       "indikasi_kesiapan": "Berisiko tinggi membuat keputusan destruktif, impulsif, atau keliru dalam mengelola sumber daya, tim, dan krisis organisasi.",
-      "rekomendasi_manajerial": "TIDAK DIREKOMENDASIKAN (Not Recommended). Keputusan yang diambil berpotensi menimbulkan kerugian operasional dan hukum bagi organisasi."
+      "rekomendasi_manajerial": "TIDAK DIREKOMENDASIKAN (Not Recommended). Keputusan yang diambil berpotensi menimbulkan kerugian operasional dan hukum bagi organisasi.",
+      "profil_risiko_keputusan": "Kritis — Membutuhkan supervisi ketat dan pembinaan ulang kerangka berpikir profesional."
     }
   ],
+  "executive_readiness_gate": {
+    "kriteria_teks": "Kelayakan Penuh Manajerial mensyaratkan DCI Global ≥ 75% dan seluruh dimensi berada di atas 50%.",
+    "status": {
+      "READY_PROMOTION": {
+        "label": "MEMENUHI SYARAT PENUH (Executive Ready)",
+        "warna": "#065f46",
+        "bg": "#ecfdf5",
+        "penjelasan": "Skor DCI Global melampaui ambang batas manajerial (≥ 75%) dan tidak ditemukan titik lemah kritis (≤ 50%) pada keempat pilar kompetensi. Kandidat siap mengemban mandat kepemimpinan strategis."
+      },
+      "CONDITIONAL_LOPSIDED": {
+        "label": "MEMENUHI SYARAT BERSYARAT (Uneven Profile Alert)",
+        "warna": "#b45309",
+        "bg": "#fffbeb",
+        "penjelasan": "Secara agregat skor DCI Global telah mencapai ≥ 75%, namun terdapat minimal satu dimensi yang masih berada di ≤ 50%. Diperlukan intervensi spesifik pada dimensi titik lemah tersebut sebelum diberikan otonomi penuh."
+      },
+      "DEVELOPING_BALANCED": {
+        "label": "DALAM PENGEMBANGAN TERARAH (Developing Foundation)",
+        "warna": "#0369a1",
+        "bg": "#f0f9ff",
+        "penjelasan": "Tidak ada dimensi yang jatuh pada zona kritis (≤ 50%), namun skor kumulatif belum mencapai ambang batas siap promosi (75%). Kandidat memiliki fondasi stabil dan potensial dikembangkan melalui program akselerasi 90 hari."
+      },
+      "NOT_READY": {
+        "label": "BELUM MEMENUHI AMBANG KELAYAKAN (Requires Intensive Coaching)",
+        "warna": "#991b1b",
+        "bg": "#fef2f2",
+        "penjelasan": "Skor DCI Global berada di bawah 75% disertai adanya dimensi pada zona risiko (≤ 50%). Disarankan untuk memperkuat kapasitas pengambilan keputusan operasional terlebih dahulu sebelum menempati peran manajerial."
+      }
+    }
+  },
+  "gaya_kognitif_keputusan": {
+    "strategic_optimizer": {
+      "judul": "Strategic Optimizer (Presisi Tinggi & Proteksi Risiko Kuat)",
+      "tagline": "Mampu melihat langkah paling optimal sekaligus tajam mendeteksi jebakan fatal.",
+      "deskripsi_kognitif": "Anda memiliki keseimbangan kognitif yang unggul antara pencarian solusi bernilai tinggi (Opportunity Capture) dan kewaspadaan terhadap dampak negatif (Risk Avoidance). Anda tidak mudah terkecoh oleh opsi yang tampak meyakinkan di permukaan namun merusak sistem di belakang.",
+      "implikasi_kerja": "Sangat andal ditempatkan pada posisi pengambil keputusan strategis dengan tingkat ambiguitas tinggi dan konsekuensi finansial/reputasi besar.",
+      "strategi_kalibrasi": "Dokumentasikan pola pertimbangan Anda menjadi kerangka keputusan (decision playbook) untuk ditularkan kepada anggota tim."
+    },
+    "defensive_risk_averse": {
+      "judul": "Defensive Risk-Averse (Penjaga Stabilitas & Penghindar Blunder)",
+      "tagline": "Sangat akurat menghindari keputusan terburuk, namun cenderung bermain aman pada opsi medioker.",
+      "deskripsi_kognitif": "Insting deteksi bahaya Anda bekerja sangat baik sehingga Anda jarang membuat kesalahan fatal. Namun, ketika dihadapkan pada dua opsi positif, Anda cenderung memilih langkah yang paling aman secara prosedural daripada langkah paling berdampak secara strategis.",
+      "implikasi_kerja": "Menjadi jangkar stabilitas tim yang mencegah kerugian operasional, tetapi berpotensi memperlambat terobosan atau inovasi saat dibutuhkan keputusan berani.",
+      "strategi_kalibrasi": "Latih keberanian mengambil opsi terbaik yang menuntut inisiatif proaktif (seperti konfrontasi konstruktif atau realokasi sumber daya cepat) tanpa menunggu seluruh risiko hilang."
+    },
+    "high_exposure_tactician": {
+      "judul": "High-Exposure Tactician (Berorientasi Terobosan namun Rentan Blind Spot Risiko)",
+      "tagline": "Tajam melihat peluang solusi terbaik, tetapi sesekali luput mendeteksi opsi yang destruktif.",
+      "deskripsi_kognitif": "Anda memiliki naluri kuat untuk menemukan tindakan yang progresif dan berdampak besar. Namun, fokus yang terlalu besar pada pencapaian hasil kadang membuat Anda meremehkan dampak sampingan dari tindakan yang keliru atau melanggar etika prosedural.",
+      "implikasi_kerja": "Mampu mendorong kemajuan proyek secara cepat, namun membutuhkan mekanisme check-and-balance agar tidak tergelincir pada keputusan berisiko tinggi.",
+      "strategi_kalibrasi": "Terapkan teknik Pre-Mortem Analysis sebelum mengeksekusi keputusan penting: tanyakan 'Jika keputusan ini gagal total bulan depan, apa penyebab utamanya?'"
+    },
+    "reactive_developing": {
+      "judul": "Reactive Situational Responder (Penalaran Kontekstual Bertahap)",
+      "tagline": "Masih dalam proses membangun konsistensi dalam membedakan opsi ideal dan opsi berisiko.",
+      "deskripsi_kognitif": "Pola pilihan Anda menunjukkan bahwa pertimbangan keputusan masih sering dipengaruhi oleh tekanan sesaat pada skenario, sehingga jarak antara opsi terbaik, opsi netral, dan opsi destruktif belum terpetakan secara konsisten.",
+      "implikasi_kerja": "Membutuhkan panduan SOP yang jelas, konsultasi berkala dengan atasan, dan latihan studi kasus terstruktur sebelum mengambil keputusan independen.",
+      "strategi_kalibrasi": "Biasakan melakukan jeda terstruktur (Stop – Assess Impact – Consult – Decide) setiap kali menghadapi dilema di luar rutinitas harian."
+    }
+  },
+  "indeks_keseimbangan_profil": {
+    "balanced_generalist": {
+      "label": "Balanced All-Rounder (Profil Konsisten & Merata)",
+      "deskripsi": "Selisih antara dimensi terkuat dan terlemah Anda sangat kecil (≤ 15%). Kematangan judgment Anda terdistribusi merata sehingga performa kepemimpinan cenderung stabil di berbagai jenis tantangan.",
+      "rekomendasi_pengelolaan": "Fokuskan pengembangan pada peningkatan level seluruh dimensi secara bersamaan menuju standar Superior (≥ 86%)."
+    },
+    "moderately_differentiated": {
+      "label": "Differentiated Specialist (Kekuatan Utama Jelas dengan Area Pengembangan Terukur)",
+      "deskripsi": "Terdapat variasi alami sebesar 16% – 29% antar-dimensi. Anda memiliki pilar kekuatan yang menonjol sebagai andalan kerja, disertai satu atau dua area yang masih perlu disejajarkan.",
+      "rekomendasi_pengelolaan": "Gunakan dimensi terkuat Anda sebagai pengungkit sambil melatih dimensi terendah agar tidak menjadi penghambat saat promosi."
+    },
+    "lopsided_spiky": {
+      "label": "Asymmetric / Spiky Profile (Gap Tajam Antar-Dimensi)",
+      "deskripsi": "Terdapat rentang kesenjangan ≥ 30% antara dimensi tertinggi dan terendah. Dalam praktik manajerial, kekuatan besar Anda berisiko tergerus oleh titik lemah pada dimensi terendah ketika menghadapi tekanan kompleks.",
+      "rekomendasi_pengelolaan": "Prioritaskan penutupan gap pada dimensi terendah selama 60 hari ke depan sebelum mengambil beban tanggung jawab baru."
+    }
+  },
+  "arketype_kepemimpinan": {
+    "BALANCED_ORCHESTRATOR": {
+      "nama_arketipe": "The Balanced Executive Orchestrator",
+      "julukan": "Pemimpin Taktis Terintegrasi",
+      "dinamika_kerja": "Mampu menyelaraskan ketajaman analisis, pemberdayaan tim, disiplin prioritas, dan ketenangan krisis secara proporsional sesuai tuntutan situasi.",
+      "sweet_spot": "Peran kepemimpinan lintas-fungsi, manajemen perubahan kompleks, dan pengambilan keputusan strategis berisiko tinggi.",
+      "derailer_risiko": "Risiko kelelahan mental jika terlalu sering menjadi pusat rujukan utama organisasi tanpa membangun lapisan suksesor.",
+      "kunci_akselerasi": "Fokus pada penskalaan sistem (systemizing leadership) agar standar kualitas keputusan Anda tereplikasi di seluruh tim."
+    },
+    "QDM_DELE": {
+      "nama_arketipe": "The Analytical Strategist",
+      "julukan": "Arsitek Solusi Mandiri",
+      "dinamika_kerja": "Sangat kuat membedah akar masalah dan merancang keputusan berbasis data, namun cenderung menahan eksekusi pada diri sendiri karena khawatir kualitas tim tidak memenuhi standar analitis Anda.",
+      "sweet_spot": "Perencanaan strategis, perumusan kebijakan, audit sistem, dan pemecahan masalah teknis kompleks.",
+      "derailer_risiko": "Menjadi bottleneck (leher botol) operasional akibat micromanagement dan keengganan melepas otonomi kepada bawahan.",
+      "kunci_akselerasi": "Alihkan energi analisis Anda untuk merumuskan kriteria keberhasilan (Definition of Done) yang jelas, lalu biarkan tim mengeksekusi jalannya."
+    },
+    "QDM_PRIO": {
+      "nama_arketipe": "The Deep-Dive Perfectionist",
+      "julukan": "Analis Komprehensif",
+      "dinamika_kerja": "Unggul dalam mengevaluasi risiko dan integritas keputusan secara mendalam, namun terkadang menghabiskan terlalu banyak waktu menganalisis variabel ketika situasi menuntut pemilahan prioritas cepat.",
+      "sweet_spot": "Evaluasi investasi, manajemen risiko korporat, dan pengambilan keputusan dengan horizon jangka panjang.",
+      "derailer_risiko": "Analysis paralysis — menunda keputusan penting demi mengejar kelengkapan data 100% sementara tenggat waktu kritis terlewat.",
+      "kunci_akselerasi": "Terapkan aturan batas waktu keputusan (Decision Time-Boxing) dan prinsip Pareto 80/20 dalam memilah urgensi."
+    },
+    "QDM_CRIS": {
+      "nama_arketipe": "The Deliberate System Architect",
+      "julukan": "Perancang Stabilitas Terencana",
+      "dinamika_kerja": "Brilian dalam membangun keputusan yang rasional saat data tersedia, tetapi cenderung mengalami perlambatan ketika krisis mendadak memaksa tindakan taktis dengan informasi yang belum lengkap.",
+      "sweet_spot": "Optimalisasi proses bisnis, tata kelola organisasi, dan proyek transformasi terstruktur.",
+      "derailer_risiko": "Terlambat merespons eskalasi darurat karena masih berusaha memverifikasi seluruh detail saat situasi membutuhkan komando cepat.",
+      "kunci_akselerasi": "Siapkan protokol kontinjensi pra-krisis (If-Then Playbook) agar Anda memiliki kerangka keputusan cepat saat kondisi darurat terjadi."
+    },
+    "DELE_QDM": {
+      "nama_arketipe": "The People-First Facilitator",
+      "julukan": "Penggerak Kolaborasi Tim",
+      "dinamika_kerja": "Sangat piawai memberdayakan anggota tim dan membangun kepercayaan, namun sesekali terlalu cepat menyetujui usulan tim tanpa melakukan uji ketajaman data dan risiko jangka panjang.",
+      "sweet_spot": "Pengembangan talenta, koordinasi tim lintas-divisi, dan membangun budaya kerja yang kolaboratif.",
+      "derailer_risiko": "Kompromi berlebihan demi menjaga harmoni tim sehingga ketajaman objektif dan ketegasan etika bisnis berkurang.",
+      "kunci_akselerasi": "Lengkapi sesi pendelegasian Anda dengan sesi telaah kritis (Devil's Advocate Review) berbasis metrik objektif."
+    },
+    "DELE_PRIO": {
+      "nama_arketipe": "The Collaborative Harmonizer",
+      "julukan": "Orkestrator Partisipatif",
+      "dinamika_kerja": "Mampu membagi peran sesuai potensi bawahan dengan baik, namun cenderung mengakomodasi terlalu banyak permintaan sehingga fokus utama tim terpecah ke berbagai proyek sekaligus.",
+      "sweet_spot": "Manajemen SDM, fasilitasi proyek kolaboratif, dan pembinaan anggota tim baru.",
+      "derailer_risiko": "Tim bekerja sangat sibuk pada banyak tugas namun target strategis utama mengalami keterlambatan karena kurangnya penyaringan prioritas.",
+      "kunci_akselerasi": "Tetapkan maksimal 3 prioritas tim per minggu dan berani menolak atau menunda permintaan ad-hoc yang tidak selaras."
+    },
+    "DELE_CRIS": {
+      "nama_arketipe": "The Empowering Coach",
+      "julukan": "Pembina Otonomi Tim",
+      "dinamika_kerja": "Sangat efektif mengembangkan kemandirian tim dalam situasi operasional normal, namun terkadang ragu mengambil alih komando direktif saat krisis menuntut keputusan sentralistik yang cepat.",
+      "sweet_spot": "Kepemimpinan operasional jangka panjang, suksesi kepemimpinan, dan lingkungan kerja stabil.",
+      "derailer_risiko": "Terlalu mengandalkan konsensus tim di tengah situasi darurat yang membutuhkan ketegasan satu pintu.",
+      "kunci_akselerasi": "Latih peralihan gaya kepemimpinan situasional: demokratis saat perencanaan, direktif-tegas saat krisis."
+    },
+    "PRIO_QDM": {
+      "nama_arketipe": "The High-Velocity Executor",
+      "julukan": "Eksekutor Target Cepat",
+      "dinamika_kerja": "Sangat disiplin memilah urgensi dan mendorong pencapaian tenggat waktu, namun terkadang bergerak terlalu cepat mengeksekusi solusi jangka pendek sebelum membedah akar masalah sistemiknya.",
+      "sweet_spot": "Operasional berirama cepat, peluncuran proyek dengan tenggat ketat, dan pengelolaan sumber daya terbatas.",
+      "derailer_risiko": "Masalah yang sama berulang kembali karena solusi yang diambil hanya menyentuh gejala permukaan demi mengejar kecepatan.",
+      "kunci_akselerasi": "Sisihkan 15 menit analisis akar masalah (5-Whys) sebelum mengunci prioritas eksekusi mingguan."
+    },
+    "PRIO_DELE": {
+      "nama_arketipe": "The Solo Pace-Setter",
+      "julukan": "Lokomotif Produktivitas Pribadi",
+      "dinamika_kerja": "Memiliki ketajaman tinggi dalam menyaring mana pekerjaan penting dan mendesak, tetapi sering mengambil alih eksekusi tugas kritis sendirian karena merasa lebih cepat daripada mendelegasikannya.",
+      "sweet_spot": "Peran kontributor individual senior, manajemen proyek personal, dan situasi dengan sumber daya ramping.",
+      "derailer_risiko": "Kapasitas organisasi mentok pada batas jam kerja pribadi Anda sementara kemampuan tim tidak ikut bertumbuh.",
+      "kunci_akselerasi": "Ubah metrik keberhasilan pribadi dari 'seberapa banyak tugas yang saya selesaikan' menjadi 'seberapa banyak target yang tuntas melalui tim'."
+    },
+    "PRIO_CRIS": {
+      "nama_arketipe": "The Structured Planner",
+      "julukan": "Pengendali Ritme Terjadwal",
+      "dinamika_kerja": "Sangat rapi menyusun urutan kerja dan alokasi sumber daya pada kondisi terencana, namun mudah terganggu stabilitasnya ketika kejutan krisis merombak seluruh jadwal yang telah disusun.",
+      "sweet_spot": "Manajemen operasional rutin, perencanaan anggaran, dan pengendalian jadwal proyek.",
+      "derailer_risiko": "Kaku mempertahankan rencana awal ketika realitas lapangan menuntut pivot cepat di tengah krisis.",
+      "kunci_akselerasi": "Alokasikan 15–20% kapasitas waktu cadangan (buffer capacity) untuk menyerap guncangan tak terduga."
+    },
+    "CRIS_QDM": {
+      "nama_arketipe": "The Agile Crisis Responder",
+      "julukan": "Panglima Tanggap Darurat",
+      "dinamika_kerja": "Sangat tenang, berani, dan taktis saat menghadapi tekanan krisis mendadak, namun kurang sabar melakukan analisis data mendalam untuk mencegah krisis serupa terulang di masa depan.",
+      "sweet_spot": "Penanganan insiden lapangan, manajemen krisis operasional, dan negosiasi tekanan tinggi.",
+      "derailer_risiko": "Terjebak dalam siklus 'pemadam kebakaran' terus-menerus karena minimnya investasi pada perbaikan sistem preventif berbasis data.",
+      "kunci_akselerasi": "Wajibkan sesi Post-Incident Root Cause Analysis tertulis setiap kali krisis berhasil diredam."
+    },
+    "CRIS_DELE": {
+      "nama_arketipe": "The Frontline Heroic Commander",
+      "julukan": "Garda Terdepan Pemecah Masalah",
+      "dinamika_kerja": "Selalu tampil sigap mengambil alih kendali dan menyelamatkan situasi saat terjadi masalah besar, namun tanpa sadar menciptakan ketergantungan tim pada kehadiran Anda.",
+      "sweet_spot": "Situasi turnaround perusahaan, penyelamatan proyek kritis, dan operasi darurat.",
+      "derailer_risiko": "Tim menjadi pasif menunggu instruksi saat menghadapi masalah kecil karena terbiasa mengandalkan intervensi heroik Anda.",
+      "kunci_akselerasi": "Latih wakil atau ketua sub-tim untuk memimpin simulasi penanganan insiden dengan Anda berperan sebagai pengamat."
+    },
+    "CRIS_PRIO": {
+      "nama_arketipe": "The Tactical Firefighter",
+      "julukan": "Spesialis Tekanan Tinggi",
+      "dinamika_kerja": "Mampu berpikir jernih di tengah situasi darurat ekstrem, namun dalam keseharian mudah terdistraksi oleh masalah mendadak yang bising sehingga proyek strategis berjangka panjang sering tertunda.",
+      "sweet_spot": "Operasi lapangan dinamis, unit respons cepat, dan lingkungan kerja dengan volatilitas tinggi.",
+      "derailer_risiko": "Mengorbankan agenda strategis penting demi melayani setiap gangguan mendadak yang sebenarnya bisa didelegasikan atau dijadwalkan ulang.",
+      "kunci_akselerasi": "Gunakan matriks Eisenhower secara ketat untuk membedakan 'krisis sungguhan' dari sekadar 'interupsi mendadak'."
+    }
+  },
   "dimensi_utama": {
     "Kualitas_Decision_Making": {
       "kode": "QDM",
       "nama": "Kualitas Decision Making (Decision Quality)",
       "sebaran_item": [1, 5, 9, 13, 17],
       "fokus_pengukuran": "Mengukur kemampuan mengidentifikasi inti masalah, mempertimbangkan implikasi jangka panjang, mengevaluasi risiko secara analitis berbasis data, serta menjaga objektivitas dan integritas etika bisnis.",
+      "fokus_pengembangan_70_20_10": {
+        "pengalaman_70": "Pimpin penyusunan analisis akar masalah (Root Cause Analysis) dan kajian opsi keputusan pada minimal 2 proyek lintas-divisi.",
+        "sosial_mentoring_20": "Lakukan sesi bedah keputusan bulanan bersama atasan atau mentor senior untuk menguji asumsi tersembunyi di balik keputusan Anda.",
+        "pembelajaran_10": "Pelajari kerangka Decision Matrix, Expected Value Thinking, dan Cognitive Bias Mitigation dalam manajemen bisnis."
+      },
+      "pertanyaan_refleksi": [
+        "Asumsi apa yang paling saya anggap benar dalam keputusan terakhir saya, dan bukti data apa yang bisa mematahkannya?",
+        "Jika keputusan ini dievaluasi dampaknya 12 bulan dari sekarang, risiko sistemik apa yang paling mungkin muncul?",
+        "Apakah saya memilih opsi ini karena paling tepat secara etis dan objektif, atau karena paling nyaman menghindari konflik jangka pendek?"
+      ],
       "kategori_skor": {
         "Sangat_Tinggi": {
           "rentang_dci": "86% – 100%",
           "kategori": "Superior Judgment",
           "deskripsi_perilaku": "Sangat tajam membedakan fakta objektif dari persepsi emosional. Keputusan yang diambil senantiasa memperhitungkan dampak sistemik jangka panjang, mitigasi risiko, dan integritas etika tanpa kompromi.",
-          "saran_pengembangan": "Pertahankan kualitas penalaran analitis ini dan libatkan diri dalam merancang peta kebijakan strategis organisasi."
+          "kekuatan_kunci": [
+            "Mampu menembus gejala permukaan dan menemukan akar masalah struktural secara akurat.",
+            "Menjaga standar integritas dan objektivitas tetap kokoh meski berada di bawah tekanan kepentingan.",
+            "Memproyeksikan konsekuensi lapis kedua dan ketiga (second-order consequences) sebelum menetapkan kebijakan."
+          ],
+          "blind_spot_risiko": [
+            "Berpotensi terlihat terlalu kritis atau lambat oleh rekan kerja yang terbiasa mengambil jalan pintas.",
+            "Risiko menuntut standar pembuktian data yang terlalu tinggi pada keputusan operasional berskala kecil."
+          ],
+          "dampak_tim_organisasi": "Menciptakan kualitas kebijakan yang sangat kredibel, meminimalkan kerugian akibat kesalahan strategi, dan menjadi rujukan utama manajemen.",
+          "saran_pengembangan": "Pertahankan kualitas penalaran analitis ini dan libatkan diri dalam merancang peta kebijakan strategis organisasi.",
+          "rencana_aksi_30_hari": [
+            "Susun standar templat Decision Memo satu halaman untuk membakukan kualitas analisis tim.",
+            "Jadilah penelaah (reviewer) independen bagi proposal keputusan strategis unit lain.",
+            "Kalibrasi kecepatan pengambilan keputusan untuk isu berisiko rendah menggunakan batas waktu maksimal 24 jam."
+          ]
         },
         "Tinggi": {
           "rentang_dci": "71% – 85%",
           "kategori": "Proficient",
           "deskripsi_perilaku": "Mampu membuat keputusan bisnis yang rasional dan objektif. Mampu mengevaluasi opsi tindakan berdasar analisis data yang memadai.",
-          "saran_pengembangan": "Tingkatkan ketajaman analisis risiko pada situasi dilematis yang minim ketersediaan data historis."
+          "kekuatan_kunci": [
+            "Konsisten menggunakan data dan fakta terverifikasi sebagai pijakan utama keputusan.",
+            "Mampu menimbang untung-rugi beberapa alternatif solusi secara proporsional.",
+            "Menunjukkan kepatuhan yang baik terhadap koridor etika dan tata kelola organisasi."
+          ],
+          "blind_spot_risiko": [
+            "Sesekali masih terpengaruh oleh bias konfirmasi (mencari data yang mendukung preferensi awal) saat data tidak lengkap.",
+            "Dapat kurang tajam mengantisipasi dampak tidak langsung pada divisi lain."
+          ],
+          "dampak_tim_organisasi": "Menghasilkan keputusan operasional yang stabil, dapat dipertanggungjawabkan, dan mudah dipahami logikanya oleh tim.",
+          "saran_pengembangan": "Tingkatkan ketajaman analisis risiko pada situasi dilematis yang minim ketersediaan data historis.",
+          "rencana_aksi_30_hari": [
+            "Wajibkan penulisan minimal 3 alternatif solusi (bukan hanya 2 opsi biner) sebelum memilih keputusan penting.",
+            "Terapkan sesi Red-Teaming singkat 15 menit untuk menguji kelemahan opsi pilihan utama Anda.",
+            "Evaluasi hasil 2 keputusan besar bulan lalu untuk mencocokkan prediksi awal dengan realisasi lapangan."
+          ]
         },
         "Sedang": {
           "rentang_dci": "51% – 70%",
           "kategori": "Moderate",
           "deskripsi_perilaku": "Keputusan yang diambil cukup fungsional pada situasi standar, namun sesekali terpengaruh oleh pertimbangan sentimental atau bias jangka pendek.",
-          "saran_pengembangan": "Gunakan kerangka analisis risko (Risk Assessment Matrix) secara tertulis sebelum menetapkan keputusan operasional penting."
+          "kekuatan_kunci": [
+            "Mampu menyelesaikan persoalan rutin dengan merujuk pada preseden atau kebiasaan kerja yang ada.",
+            "Cukup terbuka mendengarkan masukan dari rekan kerja sebelum mengambil sikap."
+          ],
+          "blind_spot_risiko": [
+            "Cenderung memilih opsi kompromi yang meredakan ketegangan sesaat tanpa menuntaskan sumber masalah.",
+            "Rentan terpengaruh tekanan emosional atau urgensi semu saat menilai kelayakan opsi."
+          ],
+          "dampak_tim_organisasi": "Kualitas keputusan berfluktuasi; stabil pada tugas rutin tetapi memerlukan pengawalan saat menghadapi dilema kebijakan atau etika.",
+          "saran_pengembangan": "Gunakan kerangka analisis risiko (Risk Assessment Matrix) secara tertulis sebelum menetapkan keputusan operasional penting.",
+          "rencana_aksi_30_hari": [
+            "Gunakan daftar periksa (checklist) 4 pertanyaan sebelum menyetujui keputusan: Fakta, Akar Masalah, Risiko Jangka Panjang, dan Kepatuhan Etika.",
+            "Latih teknik 5-Whys pada setiap masalah operasional yang muncul lebih dari dua kali.",
+            "Minta umpan balik tertulis dari atasan terhadap logika analisis Anda pada 1 kasus kompleks minggu ini."
+          ]
         },
         "Rendah": {
           "rentang_dci": "36% – 50%",
           "kategori": "Impaired Judgment",
           "deskripsi_perilaku": "Sering kali terjebak pada pemecahan masalah dangkal (pembungkusan gejala luar) tanpa menyelesaikan akar masalah yang mendasar.",
-          "saran_pengembangan": "Wajib berkonsultasi dengan atasan/tim ahli sebelum membuat keputusan yang berdampak pada anggaran dan reputasi."
+          "kekuatan_kunci": [
+            "Memiliki kemauan untuk segera merespons masalah yang muncul di depan mata."
+          ],
+          "blind_spot_risiko": [
+            "Mengambil kesimpulan terburu-buru berdasarkan asumsi subjektif tanpa memverifikasi data lapangan.",
+            "Kurang memperhitungkan efek domino dari tindakan korektif yang dipilih."
+          ],
+          "dampak_tim_organisasi": "Berisiko memicu pemborosan anggaran, keputusan yang harus direvisi berulang kali, dan kebingungan arah kerja tim.",
+          "saran_pengembangan": "Wajib berkonsultasi dengan atasan/tim ahli sebelum membuat keputusan yang berdampak pada anggaran dan reputasi.",
+          "rencana_aksi_30_hari": [
+            "Terapkan aturan jeda wajib minimal 2 jam sebelum mengeksekusi keputusan non-darurat.",
+            "Tuliskan pro dan kontra dari setiap opsi secara eksplisit di atas kertas sebelum mengambil kesimpulan.",
+            "Lakukan kalibrasi mingguan dengan mentor untuk membedah 3 skenario keputusan kerja nyata."
+          ]
         },
         "Sangat_Rendah": {
           "rentang_dci": "0% – 35%",
           "kategori": "High Risk",
           "deskripsi_perilaku": "Mengambil keputusan secara impulsif, mengabaikan etika operasional, atau mengutamakan kepentingan pribadi di atas integritas lembaga.",
-          "saran_pengembangan": "Perlu intervensi pembenahan etika profesi dan evaluasi menyeluruh terhadap proses pemikiran strategis."
+          "kekuatan_kunci": [
+            "Berpotensi bertindak cepat jika dibingkai dalam SOP yang sangat ketat dan terawasi."
+          ],
+          "blind_spot_risiko": [
+            "Sulit membedakan tindakan solutif yang etis dengan tindakan jalan pintas yang merusak tata kelola.",
+            "Sangat rentan terhadap bias emosional dan tekanan jangka pendek."
+          ],
+          "dampak_tim_organisasi": "Tingkat risiko operasional dan kepatuhan (compliance) sangat tinggi apabila diberikan wewenang keputusan mandiri.",
+          "saran_pengembangan": "Perlu intervensi pembenahan etika profesi dan evaluasi menyeluruh terhadap proses pemikiran strategis.",
+          "rencana_aksi_30_hari": [
+            "Batasi pengambilan keputusan pada koridor SOP baku dengan persetujuan berjenjang (dual-control).",
+            "Ikuti pelatihan intensif dasar-dasar Problem Solving & Etika Bisnis.",
+            "Lakukan evaluasi harian bersama supervisor atas setiap langkah penyelesaian masalah."
+          ]
         }
       }
     },
@@ -88,36 +383,116 @@
       "nama": "Delegasi Efektif (Delegation & Empowerment)",
       "sebaran_item": [2, 6, 10, 14, 18],
       "fokus_pengukuran": "Mengukur kemampuan membagi wewenang dan tanggung jawab secara tepat berbasis kapasitas tim, memberikan kejelasan arahan, serta menghindari micromanagement atau pelepasan tanggung jawab (abdication).",
+      "fokus_pengembangan_70_20_10": {
+        "pengalaman_70": "Delegasikan 1 proyek utuh kepada anggota tim potensial menggunakan kontrak ekspektasi hasil dan jadwal milestone tanpa intervensi harian.",
+        "sosial_mentoring_20": "Lakukan sesi evaluasi retrospektif bersama bawahan untuk menanyakan apakah arahan dan otonomi yang Anda berikan sudah proporsional.",
+        "pembelajaran_10": "Pelajari kerangka Situational Leadership II (SLII) dan RACI Matrix untuk memetakan tingkat kesiapan dan wewenang tim."
+      },
+      "pertanyaan_refleksi": [
+        "Tugas mana yang minggu ini masih saya kerjakan sendiri padahal sebenarnya bisa diselesaikan 80% sebaik saya oleh anggota tim?",
+        "Ketika saya mendelegasikan tugas terakhir kali, apakah saya menjelaskan 'hasil akhir yang diharapkan' atau justru mendikte 'cara mengerjakannya langkah demi langkah'?",
+        "Anggota tim mana yang siap naik kelas jika diberi tantangan tanggung jawab baru bulan ini?"
+      ],
       "kategori_skor": {
         "Sangat_Tinggi": {
           "rentang_dci": "86% – 100%",
           "kategori": "Superior Judgment",
           "deskripsi_perilaku": "Sangat mahir memberdayakan bawahan. Mampu menetapkan batas wewenang otonom yang pas, memberikan supervisi terukur (milestone review), dan menciptakan kepercayaan tinggi tanpa micromanagement.",
-          "saran_pengembangan": "Jadilah mentor pendelegasian bagi eksekutif muda untuk membangun budaya pemberdayaan (empowerment culture) di seluruh divisi."
+          "kekuatan_kunci": [
+            "Tepat memetakan kompleksitas tugas dengan tingkat kompetensi dan motivasi masing-masing anggota tim.",
+            "Memberikan kejelasan tujuan, standar kualitas, dan batas wewenang sejak awal penugasan.",
+            "Menyeimbangkan otonomi tim dengan titik kontrol (milestone) yang akuntabel."
+          ],
+          "blind_spot_risiko": [
+            "Berpotensi mengharapkan tingkat kematangan inisiatif yang sama tinggi dari anggota tim yang masih sangat junior.",
+            "Dapat terlihat terlalu lepas tangan bagi staf baru yang masih membutuhkan bimbingan teknis langkah demi langkah."
+          ],
+          "dampak_tim_organisasi": "Menciptakan tim yang tangguh, mandiri, memiliki rasa kepemilikan tinggi, dan mempercepat lahirnya kader pemimpin baru.",
+          "saran_pengembangan": "Jadilah mentor pendelegasian bagi eksekutif muda untuk membangun budaya pemberdayaan (empowerment culture) di seluruh divisi.",
+          "rencana_aksi_30_hari": [
+            "Terapkan matriks RACI secara eksplisit pada seluruh inisiatif lintas-tim kuartal ini.",
+            "Pilih 1 anggota tim senior untuk berperan sebagai wakil Anda dalam rapat pengambilan keputusan operasional.",
+            "Dokumentasikan panduan pendelegasian efektif untuk pelatihan supervisor baru."
+          ]
         },
         "Tinggi": {
           "rentang_dci": "71% – 85%",
           "kategori": "Proficient",
           "deskripsi_perilaku": "Mampu mendelegasikan tugas sesuai dengan kompetensi anggota tim. Pembagian kerja terstruktur dan pemantauan berjalan secara teratur.",
-          "saran_pengembangan": "Berikan lebih banyak porsi tanggung jawab strategis kepada anggota tim yang berkinerja unggul."
+          "kekuatan_kunci": [
+            "Mendistribusikan beban kerja secara adil berdasarkan keahlian anggota tim.",
+            "Memberikan arahan awal yang cukup jelas dan melakukan tindak lanjut secara berkala.",
+            "Menghindari penumpukan pekerjaan operasional rutin pada diri sendiri."
+          ],
+          "blind_spot_risiko": [
+            "Cenderung kembali mengambil alih tugas saat muncul hambatan pertama alih-alih melatih tim menyelesaikannya.",
+            "Lebih sering mendelegasikan tugas rutin daripada tugas strategis yang menantang."
+          ],
+          "dampak_tim_organisasi": "Alur kerja tim berjalan lancar, produktif, dan memiliki pembagian tanggung jawab yang sehat.",
+          "saran_pengembangan": "Berikan lebih banyak porsi tanggung jawab strategis kepada anggota tim yang berkinerja unggul.",
+          "rencana_aksi_30_hari": [
+            "Identifikasi 2 tugas strategis yang biasanya Anda pegang dan serahkan kepemilikannya kepada staf berkinerja tinggi.",
+            "Ganti pertanyaan pemeriksaan progres dari 'Sudah sampai mana detailnya?' menjadi 'Hambatan apa yang perlu saya bantu hilangkan?'",
+            "Tetapkan jadwal milestone check-in di awal penugasan alih-alih memeriksa secara acak."
+          ]
         },
         "Sedang": {
           "rentang_dci": "51% – 70%",
           "kategori": "Moderate",
           "deskripsi_perilaku": "Cenderung berhati-hati dalam mendelegasikan tugas; terkadang masih memeriksa detail kecil secara berlebihan (micromanage) saat merasa kurang yakin.",
-          "saran_pengembangan": "Susun Standar Operasional Prosedur (SOP) dan kriteria hasil akhir (deliverables) yang jelas agar lebih percaya melepas pendelegasian."
+          "kekuatan_kunci": [
+            "Memiliki kepedulian tinggi terhadap kualitas hasil akhir pekerjaan tim.",
+            "Bersedia turun tangan membantu ketika anggota tim mengalami kesulitan."
+          ],
+          "blind_spot_risiko": [
+            "Kecenderungan memeriksa detail teknis terlalu sering yang dapat menurunkan rasa percaya diri bawahan.",
+            "Kurang eksplisit menyepakati standar hasil di awal sehingga sering terjadi revisi di akhir."
+          ],
+          "dampak_tim_organisasi": "Kualitas hasil terjaga, namun kecepatan eksekusi tim terhambat dan inisiatif bawahan berkembang lebih lambat.",
+          "saran_pengembangan": "Susun Standar Operasional Prosedur (SOP) dan kriteria hasil akhir (deliverables) yang jelas agar lebih percaya melepas pendelegasian.",
+          "rencana_aksi_30_hari": [
+            "Gunakan templat 5-Poin Brief (Tujuan, Output Spesifik, Batas Wewenang, Sumber Daya, Jadwal Review) setiap kali memberi tugas.",
+            "Kurangi frekuensi pengecekan harian menjadi maksimal 2 titik kontrol terjadwal per minggu.",
+            "Tahan diri untuk tidak mengoreksi gaya kerja tim selama hasil akhirnya memenuhi standar kualitas."
+          ]
         },
         "Rendah": {
           "rentang_dci": "36% – 50%",
           "kategori": "Impaired Judgment",
           "deskripsi_perilaku": "Mengalami kesulitan mendelegasikan tugas: cenderung memborong semua pekerjaan sendiri hingga kelelahan atau sebaliknya melepaskan penuh tanpa kontrol (abdication).",
-          "saran_pengembangan": "Latihlah teknik pendelegasian bertahap dan buat jam konsultasi rutin untuk memeriksa perkembangan tim."
+          "kekuatan_kunci": [
+            "Memiliki dedikasi kerja personal yang kuat untuk memastikan tugas selesai."
+          ],
+          "blind_spot_risiko": [
+            "Terjebak pada mentalitas 'lebih cepat dikerjakan sendiri daripada menjelaskan ke orang lain'.",
+            "Atau sebaliknya, menyerahkan tugas tanpa arahan memadai lalu kecewa ketika hasilnya melenceng."
+          ],
+          "dampak_tim_organisasi": "Terjadi ketimpangan beban kerja ekstrem: pemimpin mengalami burnout sementara kapasitas anggota tim tidak terpakai optimal.",
+          "saran_pengembangan": "Latihlah teknik pendelegasian bertahap dan buat jam konsultasi rutin untuk memeriksa perkembangan tim.",
+          "rencana_aksi_30_hari": [
+            "Audit seluruh daftar pekerjaan Anda minggu ini dan pindahkan minimal 30% tugas operasional ke anggota tim.",
+            "Sediakan slot 'Office Hours' 30 menit setiap dua hari untuk menjawab pertanyaan tim secara terstruktur.",
+            "Minta anggota tim mengulang pemahaman mereka atas target tugas sebelum mulai bekerja."
+          ]
         },
         "Sangat_Rendah": {
           "rentang_dci": "0% – 35%",
           "kategori": "High Risk",
           "deskripsi_perilaku": "Gagal mengelola wewenang: sering menyalahkan staf atas kegagalan tugas yang diawasi atau menghambat pertumbuhan potensi bawahan secara drastis.",
-          "saran_pengembangan": "Diperlukan pembinaan kepemimpinan delegatif dan restrukturisasi cara berinteraksi dengan bawahan."
+          "kekuatan_kunci": [
+            "Mampu bekerja mandiri pada tugas individu yang tidak membutuhkan koordinasi tim."
+          ],
+          "blind_spot_risiko": [
+            "Tidak membedakan antara pendelegasian wewenang dengan pelepasan tanggung jawab (akuntabilitas tetap pada pemimpin).",
+            "Cenderung menyalahkan bawahan secara publik saat terjadi kegagalan koordinasi."
+          ],
+          "dampak_tim_organisasi": "Memicu demotivasi tinggi, turnover staf, dan disfungsi kerja sama tim.",
+          "saran_pengembangan": "Diperlukan pembinaan kepemimpinan delegatif dan restrukturisasi cara berinteraksi dengan bawahan.",
+          "rencana_aksi_30_hari": [
+            "Ikuti coaching kepemimpinan dasar mengenai akuntabilitas dan komunikasi penugasan.",
+            "Wajibkan penulisan brief tugas tertulis dengan persetujuan supervisor sebelum didistribusikan ke tim.",
+            "Lakukan sesi evaluasi 1-on-1 terstruktur bersama setiap anggota tim setiap minggu."
+          ]
         }
       }
     },
@@ -126,75 +501,281 @@
       "nama": "Skala Prioritas (Priority Setting & Resource Allocation)",
       "sebaran_item": [3, 7, 11, 15, 19],
       "fokus_pengukuran": "Mengukur kemampuan memilah tugas berdasar urgensi dan dampak (Eisenhower Matrix), mengelola keterbatasan sumber daya/waktu, serta mempertahankan fokus pada target utama di tengah distraksi operasional.",
+      "fokus_pengembangan_70_20_10": {
+        "pengalaman_70": "Pimpin proses penentuan ulang prioritas (re-prioritization) dan realokasi sumber daya pada proyek yang mengalami konflik tenggat waktu.",
+        "sosial_mentoring_20": "Lakukan kalibrasi prioritas mingguan setiap Senin pagi bersama pimpinan/rekan sejawat untuk menguji ketepatan trade-off Anda.",
+        "pembelajaran_10": "Kuasai penerapan Eisenhower Matrix, Pareto Principle (80/20), dan Theory of Constraints dalam manajemen beban kerja."
+      },
+      "pertanyaan_refleksi": [
+        "Dari seluruh kesibukan tim minggu ini, 20% aktivitas mana yang sebenarnya menghasilkan 80% dampak strategis bagi organisasi?",
+        "Permintaan mendesak apa yang sebenarnya bisa saya tolak, tunda, atau delegasikan tanpa merusak target utama?",
+        "Apakah saya sering mendahulukan tugas-tugas kecil yang cepat selesai demi rasa puas sesaat sementara proyek besar tertunda?"
+      ],
       "kategori_skor": {
         "Sangat_Tinggi": {
           "rentang_dci": "86% – 100%",
           "kategori": "Superior Judgment",
           "deskripsi_perilaku": "Sangat ahli mengelola beban kerja kritis yang bentrok. Mampu merealokasi sumber daya secara fleksibel dan efisien tanpa kehilangan fokus pada target strategis utama organisasi.",
-          "saran_pengembangan": "Pertahankan ketangkasan alokasi sumber daya ini saat menghadapi ekspansi proyek berskala nasional/internasional."
+          "kekuatan_kunci": [
+            "Tajam membedakan tugas bernilai strategis tinggi dari sekadar kesibukan mendesak yang berisik.",
+            "Berani melakukan trade-off secara rasional dan mengomunikasikan penyesuaian jadwal kepada pemangku kepentingan.",
+            "Mampu menggeser alokasi anggaran dan tenaga kerja secara lincah ketika prioritas organisasi berubah."
+          ],
+          "blind_spot_risiko": [
+            "Berpotensi terkesan kurang responsif terhadap permintaan kecil rekan kerja yang dianggap berada di luar prioritas utama.",
+            "Dapat menekan ritme kerja tim terlalu ketat pada proyek prioritas tinggi."
+          ],
+          "dampak_tim_organisasi": "Memastikan sumber daya organisasi selalu terfokus pada inisiatif paling berdampak dan menjaga ketepatan waktu target strategis.",
+          "saran_pengembangan": "Pertahankan ketangkasan alokasi sumber daya ini saat menghadapi ekspansi proyek berskala nasional/internasional.",
+          "rencana_aksi_30_hari": [
+            "Terapkan sistem penilaian dampak-upaya (Impact vs. Effort Scoring) untuk seluruh backlog proyek tim.",
+            "Komunikasikan secara terbuka daftar 'Not-To-Do' kuartalan kepada pemangku kepentingan agar ekspektasi selaras.",
+            "Tinjau pemanfaatan kapasitas tim setiap dua minggu untuk mencegah kelelahan pada proyek utama."
+          ]
         },
         "Tinggi": {
           "rentang_dci": "71% – 85%",
           "kategori": "Proficient",
           "deskripsi_perilaku": "Memiliki skala prioritas yang jelas. Mampu membedakan mana tugas penting-mendesak dan menyusun jadwal alokasi tim dengan teratur.",
-          "saran_pengembangan": "Tingkatkan ketahanan tim dalam mengantisipasi lonjakan permintaan ad-hoc yang mendadak."
+          "kekuatan_kunci": [
+            "Mampu menyusun rencana kerja terstruktur dengan urutan tenggat waktu yang logis.",
+            "Jarang melewatkan komitmen utama dan mampu mengelola beban kerja harian dengan baik.",
+            "Dapat menyesuaikan jadwal tim ketika terjadi perubahan permintaan yang wajar."
+          ],
+          "blind_spot_risiko": [
+            "Terkadang masih mengakomodasi tugas mendesak berdampak rendah demi menjaga hubungan baik dengan rekan lintas-unit.",
+            "Perlu lebih tegas menegosiasikan ulang tenggat waktu ketika beban tambahan masuk."
+          ],
+          "dampak_tim_organisasi": "Menjaga ritme kerja tim tetap teratur, dapat diprediksi, dan konsisten memenuhi target operasional.",
+          "saran_pengembangan": "Tingkatkan ketahanan tim dalam mengantisipasi lonjakan permintaan ad-hoc yang mendadak.",
+          "rencana_aksi_30_hari": [
+            "Blokir waktu khusus (Deep Work Block) minimal 90 menit setiap pagi untuk pekerjaan Kuadran II (Penting tapi Belum Mendesak).",
+            "Gunakan skrip negosiasi prioritas saat menerima tugas baru: 'Jika ini masuk prioritas utama, proyek X akan bergeser 2 hari—apakah disetujui?'",
+            "Lakukan audit alokasi waktu tim setiap Jumat sore selama 20 menit."
+          ]
         },
         "Sedang": {
           "rentang_dci": "51% – 70%",
           "kategori": "Moderate",
           "deskripsi_perilaku": "Cukup mampu mengurutkan pekerjaan rutin, namun mudah terdistraksi atau kewalahan saat beberapa tugas mendesak datang dari berbagai arah secara bersamaan.",
-          "saran_pengembangan": "Gunakan instrumen pemetaan prioritas (seperti Eisenhower Matrix) untuk memilah porsi pengerjaan tugas secara visual."
+          "kekuatan_kunci": [
+            "Mampu menyelesaikan daftar tugas harian apabila alur permintaan berjalan normal tanpa interupsi besar.",
+            "Memiliki kemauan tinggi untuk membantu menyelesaikan berbagai permintaan yang masuk."
+          ],
+          "blind_spot_risiko": [
+            "Cenderung mengerjakan tugas berdasarkan urutan siapa yang paling keras meminta (First-In-First-Out) daripada nilai dampaknya.",
+            "Sulit mengatakan 'tidak' atau 'nanti' pada permintaan ad-hoc."
+          ],
+          "dampak_tim_organisasi": "Tim sering bekerja lembur pada hal-hal mendadak sementara proyek strategis jangka menengah mengalami stagnasi.",
+          "saran_pengembangan": "Gunakan instrumen pemetaan prioritas (seperti Eisenhower Matrix) untuk memilah porsi pengerjaan tugas secara visual.",
+          "rencana_aksi_30_hari": [
+            "Kategorikan seluruh daftar tugas setiap pagi ke dalam 4 kuadran Eisenhower sebelum membuka email atau pesan masuk.",
+            "Tetapkan maksimal 3 sasaran utama harian (Daily Top 3) yang tidak boleh digeser oleh gangguan minor.",
+            "Kumpulkan permintaan ad-hoc non-darurat untuk diproses dalam satu sesi khusus di sore hari."
+          ]
         },
         "Rendah": {
           "rentang_dci": "36% – 50%",
           "kategori": "Impaired Judgment",
-          "deskripsi_perilaku": "Sering kali keliru menetapkan prioritas: mendahulukan tugas-tugas sepele yang mudah dan mengabaikan proyek strategis ber-dampak besar yang tenggat waktunya mendekat.",
-          "saran_pengembangan": "Tetapkan maksimal 3 fokus prioritas utama harian (Daily Top 3 Priorities) yang dikonfirmasi oleh atasan."
+          "deskripsi_perilaku": "Sering kali keliru menetapkan prioritas: mendahulukan tugas-tugas sepele yang mudah dan mengabaikan proyek strategis berdampak besar yang tenggat waktunya mendekat.",
+          "kekuatan_kunci": [
+            "Mampu menuntaskan tugas-tugas administratif kecil secara cepat."
+          ],
+          "blind_spot_risiko": [
+            "Terjebak pada bias 'penyelesaian cepat' (completing easy tasks first) sambil menunda proyek kompleks hingga mepet tenggat waktu.",
+            "Tidak menghitung ketersediaan kapasitas sumber daya sebelum menyanggupi target."
+          ],
+          "dampak_tim_organisasi": "Sering terjadi keterlambatan pada proyek krusial, ketergesaan di menit terakhir, dan pemborosan sumber daya.",
+          "saran_pengembangan": "Tetapkan maksimal 3 fokus prioritas utama harian (Daily Top 3 Priorities) yang dikonfirmasi oleh atasan.",
+          "rencana_aksi_30_hari": [
+            "Wajibkan konfirmasi urutan prioritas mingguan dengan atasan setiap Senin pukul 08.30.",
+            "Kerjakan proyek paling sulit dan berdampak besar selama 2 jam pertama setiap hari kerja.",
+            "Gunakan pelacak waktu sederhana selama 2 minggu untuk melihat kebocoran jam kerja pada aktivitas bernilai rendah."
+          ]
         },
         "Sangat_Rendah": {
           "rentang_dci": "0% – 35%",
           "kategori": "High Risk",
           "deskripsi_perilaku": "Manajemen prioritas buruk: menyebabkan berbagai kegagalan tenggat waktu penting dan pemborosan sumber daya operasional organisasi.",
-          "saran_pengembangan": "Perlu pendampingan ketat dalam penyusunan perencanaan kerja harian dan alokasi anggaran."
+          "kekuatan_kunci": [
+            "Dapat bekerja efektif apabila urutan tugas sudah ditetapkan secara kaku oleh sistem atau atasan."
+          ],
+          "blind_spot_risiko": [
+            "Gagal membedakan antara tugas kritis dengan aktivitas periferal.",
+            "Mengalokasikan anggaran atau tenaga kerja tanpa perhitungan imbal hasil maupun tenggat waktu."
+          ],
+          "dampak_tim_organisasi": "Menimbulkan kemacetan operasional, kegagalan pencapaian target utama, dan konflik jadwal lintas-bagian.",
+          "saran_pengembangan": "Perlu pendampingan ketat dalam penyusunan perencanaan kerja harian dan alokasi anggaran.",
+          "rencana_aksi_30_hari": [
+            "Gunakan jadwal kerja harian yang telah disusun dan disetujui oleh supervisor.",
+            "Ikuti pelatihan dasar Manajemen Waktu, Perencanaan Kerja, dan Pengendalian Proyek.",
+            "Lakukan pelaporan progres harian di akhir jam kerja untuk memastikan tidak ada tenggat kritis yang terlewat."
+          ]
         }
       }
     },
     "Penanganan_Krisis": {
       "kode": "CRIS",
       "nama": "Penanganan Krisis (Crisis Handling & Agility)",
+      "sebaran_item": [4, 8, 12, 16, 20],
       "fokus_pengukuran": "Mengukur kemampuan menjaga ketenangan di bawah tekanan, mengambil tindakan taktis yang cepat dan tepat saat terjadi kontinjensi/darurat, serta memitigasi dampak kerugian reputasi dan operasional.",
+      "fokus_pengembangan_70_20_10": {
+        "pengalaman_70": "Ambil peran sebagai koordinator insiden atau wakil komandan penanganan gangguan operasional dengan protokol komunikasi terstruktur.",
+        "sosial_mentoring_20": "Lakukan debriefing pasca-insiden bersama pemimpin krisis senior untuk membedah ketepatan waktu dan urutan keputusan di bawah tekanan.",
+        "pembelajaran_10": "Pelajari kerangka Incident Command System (ICS), Crisis Communication Protocol, dan teknik regulasi emosi di bawah tekanan tinggi."
+      },
+      "pertanyaan_refleksi": [
+        "Saat menghadapi tekanan mendadak yang berisiko tinggi, apa reaksi emosional pertama saya, dan bagaimana hal itu memengaruhi kecepatan keputusan saya?",
+        "Dalam situasi krisis, apakah saya cenderung menutup informasi demi keamanan diri atau mengomunikasikan fakta dan langkah mitigasi secara transparan?",
+        "Protokol darurat apa yang belum dimiliki tim saya saat ini jika skenario terburuk benar-benar terjadi besok?"
+      ],
       "kategori_skor": {
         "Sangat_Tinggi": {
           "rentang_dci": "86% – 100%",
           "kategori": "Superior Judgment",
           "deskripsi_perilaku": "Sangat tenang, tangkas, dan tegas saat menghadapi kondisi krisis darurat. Mampu mengisolasi dampak kerugian, mengomunikasikan langkah taktis secara jernih, dan memulihkan operasional secara cepat.",
-          "saran_pengembangan": "Pimpin Tim Manajemen Risiko Krisis (Crisis Management Task Force) untuk menyusun rencana penanganan kontinjensi organisasi."
+          "kekuatan_kunci": [
+            "Mempertahankan kejernihan berpikir dan stabilitas emosi maksimal di tengah kepanikan lingkungan.",
+            "Cepat mengisolasi sumber kerusakan (containment) sekaligus menyiapkan jalur pemulihan (recovery).",
+            "Mengomunikasikan fakta, tanggung jawab, dan langkah taktis secara transparan kepada tim dan pemangku kepentingan."
+          ],
+          "blind_spot_risiko": [
+            "Berpotensi terlalu mengandalkan insting tanggap darurat sehingga kurang sabar menghadapi proses birokrasi normal pasca-krisis.",
+            "Dapat terlihat terlalu direktif bagi rekan kerja yang tidak terbiasa dengan gaya komando cepat."
+          ],
+          "dampak_tim_organisasi": "Menjadi jangkar ketenangan organisasi saat terjadi guncangan, melindungi reputasi lembaga, dan mempercepat waktu pemulihan layanan.",
+          "saran_pengembangan": "Pimpin Tim Manajemen Risiko Krisis (Crisis Management Task Force) untuk menyusun rencana penanganan kontinjensi organisasi.",
+          "rencana_aksi_30_hari": [
+            "Pimpin penyusunan Buku Saku Protokol Krisis & Eskalasi untuk 3 skenario risiko utama unit Anda.",
+            "Fasilitasi simulasi Tabletop Crisis Exercise berdurasi 60 menit bersama tim inti.",
+            "Latih 2 anggota tim senior untuk menjalankan peran komando lapis kedua saat Anda berhalangan."
+          ]
         },
         "Tinggi": {
           "rentang_dci": "71% – 85%",
           "kategori": "Proficient",
           "deskripsi_perilaku": "Tanggap dan teratur menghadapi situasi darurat. Mampu mengeksekusi protokol tanggap krisis dengan stabil dan meminimalisir kepanikan tim.",
-          "saran_pengembangan": "Lakukan simulasi uji krisis secara berkala untuk mempercepat waktu respons tindakan."
+          "kekuatan_kunci": [
+            "Tidak mudah panik dan mampu menjaga alur komunikasi tim tetap terkoordinasi saat terjadi gangguan.",
+            "Mampu memprioritaskan tindakan penyelamatan awal secara cepat dan terukur.",
+            "Bersikap akuntabel dan tidak menyalahkan pihak lain saat situasi mendesak."
+          ],
+          "blind_spot_risiko": [
+            "Sesekali membutuhkan beberapa saat tambahan untuk memastikan persetujuan atasan pada krisis yang berdampak luas ke eksternal.",
+            "Perlu memperkuat pemantauan dampak lanjutan setelah krisis awal mereda."
+          ],
+          "dampak_tim_organisasi": "Mampu meredam eskalasi masalah sebelum berkembang menjadi krisis besar dan menjaga kepercayaan tim tetap stabil.",
+          "saran_pengembangan": "Lakukan simulasi uji krisis secara berkala untuk mempercepat waktu respons tindakan.",
+          "rencana_aksi_30_hari": [
+            "Petakan rantai eskalasi darurat (siapa dihubungi dalam 15 menit pertama) untuk seluruh layanan kritis tim.",
+            "Latih penyusunan pernyataan komunikasi krisis 3 bagian (Fakta Terjadi, Tindakan Isolasi Saat Ini, Estimasi Pemulihan).",
+            "Lakukan evaluasi pasca-insiden pada setiap gangguan operasional untuk memperkuat langkah pencegahan."
+          ]
         },
         "Sedang": {
           "rentang_dci": "51% – 70%",
           "kategori": "Moderate",
           "deskripsi_perilaku": "Cukup tenang menghadapi gangguan kecil, namun mulai menunjukkan kecemasan dan membutuhkan arahan saat krisis berdampak besar pada publik.",
-          "saran_pengembangan": "Pelajari protokol komunikasi krisis (Crisis PR & Operational Protocol) untuk memperkuat kesiapan mental."
+          "kekuatan_kunci": [
+            "Mampu menangani kendala operasional harian selama masih berada dalam batas prosedur yang dikenal.",
+            "Kooperatif menjalankan instruksi komando krisis dari pimpinan."
+          ],
+          "blind_spot_risiko": [
+            "Cenderung ragu mengambil keputusan taktis mandiri ketika situasi darurat berada di area abu-abu prosedur.",
+            "Risiko menunda eskalasi informasi karena berharap masalah bisa diselesaikan diam-diam terlebih dahulu."
+          ],
+          "dampak_tim_organisasi": "Respons terhadap insiden besar dapat melambat jika tidak segera didampingi oleh pimpinan yang lebih senior.",
+          "saran_pengembangan": "Pelajari protokol komunikasi krisis (Crisis PR & Operational Protocol) untuk memperkuat kesiapan mental.",
+          "rencana_aksi_30_hari": [
+            "Terapkan aturan 'Eskalasi Dini Tanpa Kejutan': laporkan potensi krisis maksimal 30 menit sejak indikasi awal terdeteksi.",
+            "Pelajari 3 studi kasus kegagalan dan keberhasilan manajemen krisis di industri Anda.",
+            "Latih teknik pernapasan taktis dan kerangka Stop-Stabilize-Act saat menghadapi keluhan mendadak."
+          ]
         },
         "Rendah": {
           "rentang_dci": "36% – 50%",
           "kategori": "Impaired Judgment",
           "deskripsi_perilaku": "Mudah panik di bawah tekanan krisis: cenderung mengambil tindakan reaktif yang gegabah atau menutupi kenyataan masalah yang justru memperburuk situasi.",
-          "saran_pengembangan": "Latihlah kontrol regulasi emosi diri di bawah tekanan dan ikuti panduan komando krisis baku."
+          "kekuatan_kunci": [
+            "Dapat berkontribusi dengan baik pada peran pendukung administratif selama alur komando jelas."
+          ],
+          "blind_spot_risiko": [
+            "Reaktivitas emosional yang memicu keputusan tergesa-gesa tanpa memperhitungkan dampak reputasi.",
+            "Kecenderungan defensif atau menyembunyikan informasi buruk dari manajemen."
+          ],
+          "dampak_tim_organisasi": "Berisiko memperbesar skala kerusakan insiden dan menularkan kepanikan kepada anggota tim maupun klien.",
+          "saran_pengembangan": "Latihlah kontrol regulasi emosi diri di bawah tekanan dan ikuti panduan komando krisis baku.",
+          "rencana_aksi_30_hari": [
+            "Gunakan kartu panduan langkah darurat (Emergency Action Card) agar tidak mengambil keputusan spontan saat tertekan.",
+            "Wajibkan koordinasi langsung dengan pimpinan sebelum mengeluarkan pernyataan apa pun ke pihak eksternal.",
+            "Ikuti pelatihan manajemen stres dan pengambilan keputusan di bawah tekanan."
+          ]
         },
         "Sangat_Rendah": {
           "rentang_dci": "0% – 35%",
           "kategori": "High Risk",
           "deskripsi_perilaku": "Respon krisis sangat buruk: bersikap emosional, melarikan diri dari tanggung jawab, atau mengeluarkan reaksi yang memicu kerusakan fatal bagi organisasi.",
-          "saran_pengembangan": "Dilarang memegang kendali penanganan krisis sebelum lulus pelatihan manajemen krisis mendasar."
+          "kekuatan_kunci": [
+            "Lebih tepat ditempatkan pada peran operasional terstruktur dengan tingkat stabilitas tinggi."
+          ],
+          "blind_spot_risiko": [
+            "Kehilangan kendali objektivitas secara drastis saat menghadapi tekanan mendadak.",
+            "Mengambil tindakan destruktif seperti melempar kesalahan atau mengabaikan protokol keselamatan."
+          ],
+          "dampak_tim_organisasi": "Sangat berisiko menimbulkan kerugian hukum, finansial, dan reputasi fatal jika memegang kendali saat krisis.",
+          "saran_pengembangan": "Dilarang memegang kendali penanganan krisis sebelum lulus pelatihan manajemen krisis mendasar.",
+          "rencana_aksi_30_hari": [
+            "Keluarkan dari daftar penanggung jawab eskalasi krisis (Incident Owner) hingga program pembinaan selesai.",
+            "Ikuti pendampingan psikologis dan pelatihan regulasi emosi kerja secara intensif.",
+            "Latih kepatuhan ketat terhadap prosedur pelaporan insiden berjenjang."
+          ]
         }
       }
+    }
+  },
+  "analisis_stabilitas_penalaran": {
+    "consistent_high_endurance": {
+      "label": "Stabilitas Kognitif Tinggi (High Cognitive Endurance)",
+      "deskripsi": "Akurasi penilaian Anda tetap konsisten dari awal hingga akhir sesi (skenario 1 sampai 20). Ini menandakan daya tahan konsentrasi dan stabilitas judgment yang kuat meskipun menghadapi beban skenario beruntun."
+    },
+    "cognitive_fatigue_drop": {
+      "label": "Indikasi Kelelahan Kognitif di Fase Akhir (Late-Stage Cognitive Fatigue)",
+      "deskripsi": "Terjadi penurunan ketajaman penilaian sebesar ≥ 15% pada sepertiga akhir tes (skenario 15–20) dibandingkan fase awal. Dalam pekerjaan nyata, hal ini mencerminkan risiko penurunan kualitas keputusan pada jam-jam akhir kerja atau setelah rapat maraton."
+    },
+    "warm_up_progression": {
+      "label": "Pola Adaptasi Progresif (Warm-Up & Calibration Curve)",
+      "deskripsi": "Ketajaman penilaian Anda meningkat signifikan (≥ 15%) dari fase awal menuju fase tengah dan akhir. Anda membutuhkan waktu orientasi awal untuk membaca pola masalah, namun setelah terkalibrasi, kualitas keputusan Anda meningkat tajam."
+    },
+    "fluctuating_contextual": {
+      "label": "Variasi Kontekstual Antar-Skenario (Situational Sensitivity)",
+      "deskripsi": "Performa penilaian Anda berfluktuasi mengikuti konteks spesifik tiap skenario daripada pola kelelahan linear. Ketelitian Anda sangat tinggi pada topik yang familiar, namun menurun pada dilema manajerial yang jarang ditemui."
+    }
+  },
+  "matriks_kesesuaian_peran": {
+    "Sangat_Tinggi": {
+      "posisi_optimal": "Direktur Operasional, Kepala Divisi Strategis, Project Director Skala Besar, atau Ketua Satgas Manajemen Krisis.",
+      "lingkungan_kerja_ideal": "Organisasi dinamis dengan tingkat ambiguitas tinggi, otonomi penuh, dan kebutuhan pengambilan keputusan lintas-fungsi yang cepat serta akurat.",
+      "lingkungan_berisiko_tinggi": "Posisi administratif mikro dengan birokrasi kaku tanpa ruang diskresi pengambilan keputusan (risiko demotivasi karena under-utilized)."
+    },
+    "Tinggi": {
+      "posisi_optimal": "Manajer Departemen, Senior Team Lead, Manajer Proyek, atau Kepala Cabang Operasional.",
+      "lingkungan_kerja_ideal": "Lingkungan kerja berorientasi target dengan tata kelola yang jelas serta ruang otonomi untuk mengelola tim dan sumber daya.",
+      "lingkungan_berisiko_tinggi": "Situasi krisis reputasi berskala ekstrem tanpa dukungan protokol atau mentor eksekutif."
+    },
+    "Sedang": {
+      "posisi_optimal": "Supervisor Operasional, Koordinator Tim Proyek, atau Senior Specialist dalam masa persiapan promosi.",
+      "lingkungan_kerja_ideal": "Struktur organisasi dengan SOP yang matang, target terukur, dan akses mentoring rutin dari manajer berpengalaman.",
+      "lingkungan_berisiko_tinggi": "Peran pimpinan tunggal pada unit yang sedang mengalami konflik internal berat atau krisis finansial mendadak."
+    },
+    "Rendah": {
+      "posisi_optimal": "Staf Spesialis Fungsional, Analis Teknis, atau Pelaksana Operasional Berbasis Prosedur.",
+      "lingkungan_kerja_ideal": "Lingkungan kerja terstruktur dengan pembagian tugas yang jelas, indikator keberhasilan konkret, dan supervisi langsung.",
+      "lingkungan_berisiko_tinggi": "Posisi kepemimpinan tim yang menuntut pendelegasian kompleks dan pengambilan keputusan mandiri di bawah tekanan tinggi."
+    },
+    "Sangat_Rendah": {
+      "posisi_optimal": "Peran Kontributor Individual Terpandu (Guided Individual Contributor) dengan alur kerja standar.",
+      "lingkungan_kerja_ideal": "Lingkungan kerja dengan panduan langkah demi langkah, validasi berjenjang, dan minim ambiguitas.",
+      "lingkungan_berisiko_tinggi": "Segala bentuk posisi supervisi, pengelolaan anggaran mandiri, maupun garda depan penanganan keluhan/krisis."
     }
   },
   "panduan_interpretasi_manajerial": {
