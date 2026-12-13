@@ -5,454 +5,1644 @@
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
-  "informasi_umum": "APACA Work Personality & Core Motivation Inventory (WPCM-Enneagram) mengukur motivasi kerja inti, ketakutan mendasar di tempat kerja, mekanisme pertahanan emosional, serta arah perkembangan profesional berdasarkan model integrasi Enneagram kerja.",
+  "informasi_umum": "APACA Work Personality & Core Motivation Inventory (WPCM-Enneagram) adalah instrumen pemetaan psikometri kerja berbasis metodologi Forced-Choice Pairwise yang mengukur struktur motivasi bawah sadar, mekanisme pertahanan emosional, dinamika pengambilan keputusan, serta arah pertumbuhan kepemimpinan individu di lingkungan profesional.",
   "triad_centers": {
     "Gut": {
-      "nama": "Gut / Instinctive Center (Pusat Insting & Otonomi)",
+      "kode": "Gut",
+      "nama": "Gut / Instinctive Center (Pusat Insting, Batas Diri & Otonomi)",
       "tipe": [8, 9, 1],
-      "fokus": "Pengendalian batas diri, otonomi kerja, etika, serta respon terhadap konflik dan insting.",
-      "emosi_dominan": "Kemarahan / Reaksi Pembatasan (Anger / Resentment)"
+      "skor_maksimal": 21,
+      "fokus": "Pengendalian batas diri (boundaries), otonomi keputusan, integritas standar, ketegasan eksekusi, serta cara merespons konflik dan tekanan langsung.",
+      "emosi_dominan": "Kemarahan / Reaksi Pembatasan (Anger & Resistance) — energi yang muncul ketika kontrol, keadilan, atau ketenangan diri terganggu.",
+      "peran_primer": "Sebagai pusat energi utama Anda, Anda memproses realitas kerja melalui insting, naluri tindakan, dan kepekaan terhadap kendali situasi. Anda cenderung bertindak cepat berdasarkan 'rasa benar atau salah' secara naluriah sebelum menganalisis terlalu panjang.",
+      "peran_sekunder": "Sebagai pusat energi pendukung, naluri otonomi dan ketegasan batas diri membantu Anda mengeksekusi keputusan serta menjaga konsistensi sikap di tengah dinamika tim."
     },
     "Heart": {
-      "nama": "Heart / Feeling Center (Pusat Perasaan & Citra Diri)",
+      "kode": "Heart",
+      "nama": "Heart / Feeling Center (Pusat Perasaan, Relasi & Citra Profesional)",
       "tipe": [2, 3, 4],
-      "fokus": "Pencapaian citra profesional, relasi interpersonal, dan apresiasi identitas karya.",
-      "emosi_dominan": "Kecemasan Citra / Rasa Malu (Shame / Image-Anxiety)"
+      "skor_maksimal": 21,
+      "fokus": "Pencapaian reputasi profesional, kecerdasan interpersonal, empati sosial, pengakuan kontribusi, dan autentisitas identitas karya.",
+      "emosi_dominan": "Kecemasan Citra & Penerimaan (Image-Anxiety & Shame) — kepekaan mendalam terhadap bagaimana nilai diri dan kontribusi Anda dipersepsikan oleh lingkungan.",
+      "peran_primer": "Sebagai pusat energi utama Anda, motivasi kerja Anda sangat digerakkan oleh koneksi antarmanusia, makna kontribusi, dan validasi nilai diri. Anda sangat peka membaca atmosfer emosional tim dan kebutuhan pemangku kepentingan.",
+      "peran_sekunder": "Sebagai pusat energi pendukung, kepekaan interpersonal dan kesadaran citra membantu Anda mengemas hasil kerja secara persuasif serta membangun jejaring kolaborasi."
     },
     "Head": {
-      "nama": "Head / Thinking Center (Pusat Pikiran & Keamanan)",
+      "kode": "Head",
+      "nama": "Head / Thinking Center (Pusat Pikiran, Analisis & Keamanan Sistem)",
       "tipe": [5, 6, 7],
-      "fokus": "Analisis data, antisipasi risiko krisis, kepastian panduan, dan eksplorasi peluang.",
-      "emosi_dominan": "Kecemasan Masa Depan / Rasa Takut (Fear / Anxiety)"
+      "skor_maksimal": 21,
+      "fokus": "Pengolahan data objektif, antisipasi risiko krisis, kepastian struktur panduan, pemetaan skenario masa depan, dan eksplorasi inovasi.",
+      "emosi_dominan": "Kecemasan Masa Depan & Ketidakpastian (Fear & Anticipation) — dorongan kuat untuk memahami situasi secara kognitif agar terhindar dari bahaya atau kebuntuan.",
+      "peran_primer": "Sebagai pusat energi utama Anda, Anda memproses dunia kerja melalui kerangka berpikir, kalkulasi risiko, dan simulasi mental. Anda membutuhkan kejelasan logika, informasi yang memadai, atau ruang eksplorasi ide sebelum merasa aman melangkah.",
+      "peran_sekunder": "Sebagai pusat energi pendukung, kapasitas analisis dan antisipasi risiko Anda berfungsi sebagai penyeimbang rasional dalam mengevaluasi peluang maupun ancaman kerja."
+    }
+  },
+  "analisis_pola_skor": {
+    "terfokus_tajam": {
+      "kategori": "Profil Terfokus Tajam (High Differentiation)",
+      "deskripsi": "Sebaran skor Anda menunjukkan konsentrasi energi yang sangat jelas pada satu atau dua motivasi inti. Anda memiliki identitas gaya kerja yang konsisten, mudah diprediksi oleh rekan tim, dan memiliki kekuatan spesifik yang menonjol, namun perlu mewaspadai kecenderungan kaku ketika situasi menuntut gaya pendekatan yang berlawanan."
+    },
+    "terdiferensiasi_sehat": {
+      "kategori": "Profil Terdiferensiasi Seimbang (Balanced Dominance)",
+      "deskripsi": "Anda memiliki motivasi utama yang tegas sebagai jangkar kepribadian kerja, namun tetap didukung oleh skor moderat pada beberapa tipe lain. Pola ini mencerminkan fleksibilitas psikologis yang sehat: Anda tahu prioritas utama Anda, sekaligus mampu menyesuaikan gaya komunikasi dengan berbagai karakter rekan kerja."
+    },
+    "adaptif_merata": {
+      "kategori": "Profil Adaptif-Situasional (Broad Spectrum)",
+      "deskripsi": "Distribusi skor Anda relatif merata di berbagai dimensi motivasi. Anda adalah individu yang sangat adaptif dan mampu memainkan beragam peran tergantung tuntutan lingkungan. Tantangan utama pola ini adalah menjaga fokus prioritas agar energi tidak tersebar terlalu tipis ke terlalu banyak arah sekaligus."
+    }
+  },
+  "tritype_catalog": {
+    "1-2-5": {
+      "kode": "1-2-5",
+      "julukan": "The Technical Mentor (Penasihat Teknis Berintegritas)",
+      "deskripsi_dinamika": "Kombinasi ketelitian etis (Tipe 1), kepedulian membimbing (Tipe 2), dan kedalaman riset objektif (Tipe 5). Anda bekerja dengan memadukan standar kualitas tinggi, analisis data yang tajam, dan keinginan tulus untuk membantu tim memahami solusi yang benar."
+    },
+    "1-2-6": {
+      "kode": "1-2-6",
+      "julukan": "The Conscientious Guardian (Penjaga Kepatuhan & Harmoni Tim)",
+      "deskripsi_dinamika": "Perpaduan disiplin moral (Tipe 1), kehangatan suportif (Tipe 2), dan kewaspadaan risiko (Tipe 6). Anda adalah tulang punggung stabilitas organisasi yang memastikan aturan dipatuhi, risiko dimitigasi sejak dini, dan setiap anggota tim merasa terlindungi."
+    },
+    "1-2-7": {
+      "kode": "1-2-7",
+      "julukan": "The Principled Catalyst (Penggerak Perbaikan Positif)",
+      "deskripsi_dinamika": "Menggabungkan idealisme kualitas (Tipe 1), empati sosial (Tipe 2), dan optimisme visioner (Tipe 7). Anda mampu menyuntikkan energi antusias saat melakukan pembenahan sistem, sehingga perubahan standar terasa menginspirasi alih-alih kaku."
+    },
+    "1-3-5": {
+      "kode": "1-3-5",
+      "julukan": "The Precision Strategist (Ahli Strategi Akurasi Tinggi)",
+      "deskripsi_dinamika": "Sinergi antara standar perfeksionis (Tipe 1), dorongan pencapaian terukur (Tipe 3), dan penguasaan teknis mendalam (Tipe 5). Anda menuntut keunggulan berbasis bukti nyata dan sangat unggul dalam merancang sistem kerja yang efisien sekaligus presisi."
+    },
+    "1-3-6": {
+      "kode": "1-3-6",
+      "julukan": "The Compliant Achiever (Eksekutor Target Disiplin)",
+      "deskripsi_dinamika": "Memadukan etika prosedur (Tipe 1), fokus KPI (Tipe 3), dan kehati-hatian analitis (Tipe 6). Anda mengejar target tinggi tanpa pernah mengambil jalan pintas yang melanggar aturan, menjadikan Anda sosok andalan dalam proyek berisiko tinggi."
+    },
+    "1-3-7": {
+      "kode": "1-3-7",
+      "julukan": "The Dynamic Reformer (Inovator Sistem Berorientasi Hasil)",
+      "deskripsi_dinamika": "Kombinasi struktur kualitas (Tipe 1), ambisi performa (Tipe 3), dan kelincahan ide (Tipe 7). Anda tidak hanya melihat celah perbaikan pada sistem yang ada, tetapi juga gesit mengeksekusi terobosan baru dengan standar eksekusi kelas atas."
+    },
+    "1-4-5": {
+      "kode": "1-4-5",
+      "julukan": "The Analytical Idealist (Perancang Konsep Otentik)",
+      "deskripsi_dinamika": "Perpaduan prinsip etis (Tipe 1), kedalaman estetika/orisinalitas (Tipe 4), dan ketajaman intelektual (Tipe 5). Anda menghasilkan karya yang sangat terstruktur, orisinal, dan dipikirkan hingga ke akar konseptualnya."
+    },
+    "1-4-6": {
+      "kode": "1-4-6",
+      "julukan": "The Ethical Troubleshooter (Penguji Integritas & Keamanan)",
+      "deskripsi_dinamika": "Menggabungkan kepekaan moral (Tipe 1), kepekaan nuansa emosional (Tipe 4), dan insting deteksi masalah (Tipe 6). Anda sangat jeli menemukan inkonsistensi kebijakan maupun potensi krisis sebelum orang lain menyadarinya."
+    },
+    "1-4-7": {
+      "kode": "1-4-7",
+      "julukan": "The Creative Reformer (Arsitek Visi & Pembaruan)",
+      "deskripsi_dinamika": "Sinergi idealisme perbaikan (Tipe 1), kreativitas ekspresif (Tipe 4), dan eksplorasi kemungkinan masa depan (Tipe 7). Anda terdorong menciptakan solusi baru yang lebih indah, lebih manusiawi, dan lebih tertib daripada cara-cara lama."
+    },
+    "8-2-5": {
+      "kode": "8-2-5",
+      "julukan": "The Protective Mastermind (Ahli Strategi & Pelindung Tim)",
+      "deskripsi_dinamika": "Perpaduan ketegasan otonom (Tipe 8), naluri mengayomi (Tipe 2), dan kedalaman kalkulasi strategis (Tipe 5). Anda membaca peta kekuatan secara dingin dan objektif, lalu pasang badan melindungi kepentingan tim Anda dengan langkah taktis."
+    },
+    "8-2-6": {
+      "kode": "8-2-6",
+      "julukan": "The Fierce Protector (Komandan Loyal & Penjaga Krisis)",
+      "deskripsi_dinamika": "Menggabungkan keberanian mengambil keputusan (Tipe 8), dedikasi interpersonal (Tipe 2), dan kewaspadaan ancaman (Tipe 6). Anda sangat setia kepada lingkaran tim Anda dan siap bertarung di garis depan ketika situasi krisis mengancam."
+    },
+    "8-2-7": {
+      "kode": "8-2-7",
+      "julukan": "The Charismatic Trailblazer (Pelopor Ekspansif & Persuasif)",
+      "deskripsi_dinamika": "Sinergi kekuatan eksekusi (Tipe 8), kehangatan karismatik (Tipe 2), dan energi peluang baru (Tipe 7). Anda memiliki daya dorong besar untuk membuka terobosan bisnis sekaligus mampu memobilisasi dukungan orang lain dengan antusiasme tinggi."
+    },
+    "8-3-5": {
+      "kode": "8-3-5",
+      "julukan": "The Strategic Executor (Eksekutor Strategis Berdaya Saing Tinggi)",
+      "deskripsi_dinamika": "Kombinasi kendali tegas (Tipe 8), orientasi kemenangan KPI (Tipe 3), dan penguasaan data mendalam (Tipe 5). Anda adalah pengambil keputusan yang sangat tangguh, rasional, fokus pada dampak besar, dan tidak mudah terpengaruh drama emosional."
+    },
+    "8-3-6": {
+      "kode": "8-3-6",
+      "julukan": "The Tactical Commander (Pemimpin Taktis & Tangguh)",
+      "deskripsi_dinamika": "Memadukan otoritas langsung (Tipe 8), efektivitas pencapaian (Tipe 3), dan perhitungan kontingensi (Tipe 6). Anda memimpin dengan ketegasan yang terukur—berani melangkah cepat namun selalu menyiapkan rencana cadangan."
+    },
+    "8-3-7": {
+      "kode": "8-3-7",
+      "julukan": "The Bold Rainmaker (Akselerator Bisnis & Ekspansi)",
+      "deskripsi_dinamika": "Perpaduan keberanian mengambil risiko (Tipe 8), ambisi performa puncak (Tipe 3), dan visi peluang tanpa batas (Tipe 7). Anda sangat cocok di lingkungan kompetitif yang menuntut kecepatan gerak, negosiasi tingkat tinggi, dan pertumbuhan agresif."
+    },
+    "8-4-5": {
+      "kode": "8-4-5",
+      "julukan": "The Independent Disruptor (Pemikir Independen & Pendobrak)",
+      "deskripsi_dinamika": "Menggabungkan otonomi kuat (Tipe 8), orisinalitas sudut pandang (Tipe 4), dan analisis konseptual (Tipe 5). Anda menolak mengikuti arus konvensional dan sering melahirkan terobosan radikal berdasarkan keyakinan intelektual Anda sendiri."
+    },
+    "8-4-6": {
+      "kode": "8-4-6",
+      "julukan": "The Uncompromising Challenger (Penjaga Kebenaran & Integritas)",
+      "deskripsi_dinamika": "Sinergi keberanian konfrontatif (Tipe 8), kejujuran emosional (Tipe 4), dan kepekaan terhadap potensi bahaya (Tipe 6). Anda tidak ragu menyuarakan fakta pahit di ruang rapat demi mencegah organisasi terjebak dalam ilusi."
+    },
+    "8-4-7": {
+      "kode": "8-4-7",
+      "julukan": "The Passionate Maverick (Inovator Berani & Ekspresif)",
+      "deskripsi_dinamika": "Kombinasi energi eksekusi (Tipe 8), kreativitas otentik (Tipe 4), dan spontanitas ide (Tipe 7). Anda bergerak dengan intensitas tinggi untuk mewujudkan gagasan-gagasan besar yang orisinal dan berdampak luas."
+    },
+    "9-2-5": {
+      "kode": "9-2-5",
+      "julukan": "The Empathetic Analyst (Penyelesai Masalah yang Tenang & Objektif)",
+      "deskripsi_dinamika": "Perpaduan ketenangan stabil (Tipe 9), empati mendengarkan (Tipe 2), dan ketajaman observasi (Tipe 5). Anda mampu menyerap berbagai sudut pandang tanpa penghakiman, lalu merumuskan solusi yang adil sekaligus logis."
+    },
+    "9-2-6": {
+      "kode": "9-2-6",
+      "julukan": "The Loyal Harmonizer (Perekat Tim & Penjaga Stabilitas)",
+      "deskripsi_dinamika": "Menggabungkan sikap inklusif (Tipe 9), kepedulian suportif (Tipe 2), dan kesetiaan kelompok (Tipe 6). Anda menciptakan iklim kerja yang aman, nyaman, dan kooperatif sehingga seluruh anggota tim betah berkolaborasi."
+    },
+    "9-2-7": {
+      "kode": "9-2-7",
+      "julukan": "The Optimistic Connector (Penghubung Positif & Pembangun Semangat)",
+      "deskripsi_dinamika": "Sinergi pembawaan damai (Tipe 9), kehangatan relasi (Tipe 2), dan antusiasme optimis (Tipe 7). Anda meredakan ketegangan tim dengan energi positif dan kemampuan menyatukan beragam kepentingan secara menyenangkan."
+    },
+    "9-3-5": {
+      "kode": "9-3-5",
+      "julukan": "The Pragmatic Diplomat (Diplomat Efisien & Berbasis Data)",
+      "deskripsi_dinamika": "Kombinasi stabilitas emosional (Tipe 9), orientasi hasil praktis (Tipe 3), dan ketenangan analitis (Tipe 5). Anda bekerja tanpa banyak kegaduhan, fokus menyelesaikan target secara efisien sambil menjaga hubungan lintas divisi tetap mulus."
+    },
+    "9-3-6": {
+      "kode": "9-3-6",
+      "julukan": "The Reliable Team Builder (Mediator Produktif & Konsisten)",
+      "deskripsi_dinamika": "Memadukan kemampuan mediasi (Tipe 9), dorongan kontribusi nyata (Tipe 3), dan kehati-hatian sistematis (Tipe 6). Anda menjaga ritme kerja tim tetap stabil, terukur, dan bebas dari konflik yang merusak produktivitas."
+    },
+    "9-3-7": {
+      "kode": "9-3-7",
+      "julukan": "The Engaging Facilitator (Fasilitator Adaptif & Persuasif)",
+      "deskripsi_dinamika": "Perpaduan fleksibilitas sosial (Tipe 9), kecakapan komunikasi kinerja (Tipe 3), dan energi kreatif (Tipe 7). Anda unggul dalam menjembatani perbedaan ide dan mendorong kolaborasi lintas fungsi berjalan dinamis."
+    },
+    "9-4-5": {
+      "kode": "9-4-5",
+      "julukan": "The Quiet Synthesizer (Pemikir Reflektif & Perangkai Konsep)",
+      "deskripsi_dinamika": "Menggabungkan ketenangan batin (Tipe 9), kedalaman makna personal (Tipe 4), dan eksplorasi intelektual (Tipe 5). Anda memiliki kapasitas refleksi mendalam untuk menyatukan ide-ide kompleks menjadi konsep yang utuh."
+    },
+    "9-4-6": {
+      "kode": "9-4-6",
+      "julukan": "The Thoughtful Anchorer (Penjaga Keseimbangan & Kepekaan Tim)",
+      "deskripsi_dinamika": "Sinergi penerimaan tulus (Tipe 9), empati mendalam (Tipe 4), dan kewaspadaan situasional (Tipe 6). Anda sangat peka terhadap dinamika psikologis tim dan mampu menjadi jangkar ketenangan saat situasi berubah tidak menentu."
+    },
+    "9-4-7": {
+      "kode": "9-4-7",
+      "julukan": "The Imaginative Harmonizer (Kreator Solusi Damai & Inovatif)",
+      "deskripsi_dinamika": "Kombinasi keterbukaan pikiran (Tipe 9), imajinasi orisinal (Tipe 4), dan keluasan ide (Tipe 7). Anda membawa pendekatan segar yang penuh empati untuk menyelesaikan kebuntuan kerja secara kreatif dan non-konfrontatif."
     }
   },
   "tipe_detail": {
     "1": {
       "tipe_id": 1,
       "julukan": "The Strict Quality Control / Quality Reformer",
-      "triad": "Gut / Instinctive Center",
-      "ringkasan_perilaku": "Individu yang sangat disiplin, memegang teguh integritas etika, berorientasi pada akurasi tinggi, dan senantiasa berusaha memperbaiki standar kualitas di lingkungannya.",
-      "core_desire": "Memastikan akurasi, etika kerja, perbaikan standar, dan kepatuhan moral tanpa kompromi.",
-      "core_fear": "Membuat kesalahan fatal, kecacatan hasil kerja, kecerobohan, serta pelanggaran etika.",
-      "kekuatan_utama": [
-        "Integritas & Etika Tinggi",
-        "Pengendali Kualitas (QC) Andal",
-        "Disiplin Prosedur Baku",
-        "Teliti & Sangat Akurat",
-        "Organisatoris yang Tertib"
+      "triad": "Gut",
+      "triad_label": "Gut / Instinctive Center",
+      "ringkasan_perilaku": [
+        "Individu dengan profil Tipe 1 adalah penjaga standar, integritas, dan kualitas di dalam organisasi. Anda memiliki radar internal yang sangat peka terhadap ketidaksesuaian, kecacatan proses, maupun potensi kesalahan prosedural, sehingga secara naluriah terdorong untuk memperbaiki dan menyempurnakan segala sesuatu yang Anda sentuh.",
+        "Di lingkungan kerja, Anda dikenal sebagai pribadi yang dapat diandalkan, beretika tinggi, dan konsisten antara ucapan serta tindakan. Anda tidak sekadar bekerja untuk menggugurkan kewajiban, melainkan didorong oleh kebutuhan mendalam untuk memastikan hasil kerja benar-benar akurat, adil, dan memenuhi standar keunggulan tertinggi."
       ],
-      "kelemahan_utama": [
-        "Terlalu Kritis & Perfeksionis",
-        "Kaku terhadap Fleksibilitas",
-        "Mudah Frustrasi pada Kecerobohan",
-        "Memendam Amarah Tersembunyi"
-      ],
-      "gaya_komunikasi": "Jelas, terstruktur, korektif, berpatokan pada standar baku, dan mengutamakan fakta etis.",
-      "gaya_kepemimpinan": "Memimpin lewat keteladanan standar tinggi, menegakkan aturan yang adil, dan memastikan kepatuhan sistem.",
-      "lingkungan_ideal": "Lingkungan yang tertib, memiliki SOP jelas, mengagungkan kejujuran, dan menghargai kualitas tinggi.",
-      "pemicu_stres": "Prosedur yang acak-acakan, rekan kerja yang ceroboh, serta kompromi terhadap pelanggaran etika.",
-      "potensi_karir": [
-        "Quality Assurance Manager",
-        "Auditor Eksternal / Internal",
-        "Compliance Officer",
-        "Sistem Analis SOP",
-        "Kepala Editor / QC Specialist"
-      ],
+      "core_desire": {
+        "inti": "Memastikan akurasi mutlak, integritas etika kerja, perbaikan kualitas berkelanjutan, dan kepatuhan pada prinsip kebenaran.",
+        "manifestasi_kerja": "Dalam praktik harian, dorongan ini membuat Anda selalu mengecek ulang detail pekerjaan sebelum diserahkan, menyusun SOP secara rapi, dan merasa bertanggung jawab penuh atas reputasi kualitas tim."
+      },
+      "core_fear": {
+        "inti": "Membuat kesalahan fatal, menghasilkan pekerjaan yang cacat, bersikap ceroboh, atau melanggar standar etika profesional.",
+        "manifestasi_kerja": "Ketakutan ini sering memicu kritik internal yang sangat keras pada diri sendiri, membuat Anda sulit mendelegasikan tugas penting karena khawatir standar kualitasnya akan menurun."
+      },
       "wings": {
         "1w9": {
           "nama": "1w9 - The Idealist Mediator",
-          "deskripsi": "Lebih tenang, teratur secara halus, cenderung menghindari konflik terbuka, dan memiliki perspektif idealis yang stabil."
+          "deskripsi": "Pengaruh sayap Tipe 9 membuat ekspresi ketegasan Anda lebih tenang, diplomatis, dan tidak reaktif secara emosional. Anda menjaga prinsip dengan konsistensi yang kalem.",
+          "gaya_kerja_spesifik": "Lebih menyukai perbaikan sistem di balik layar melalui penataan SOP dan analisis objektif dibandingkan konfrontasi terbuka di ruang rapat."
         },
         "1w2": {
           "nama": "1w2 - The Advocate Supporter",
-          "deskripsi": "Lebih komunikatif, aktif membantu orang lain mematuhi standar, serta vokal dalam menyuarakan perbaikan etika sosial."
+          "deskripsi": "Pengaruh sayap Tipe 2 memberikan sentuhan interpersonal yang lebih hangat, komunikatif, dan berorientasi pada pembinaan orang lain agar tumbuh sesuai standar.",
+          "gaya_kerja_spesifik": "Aktif turun tangan membimbing rekan kerja, menyuarakan perbaikan etika tim secara vokal, dan terdorong memastikan kesejahteraan bersama berjalan adil."
         }
       },
-      "disintegration_target": 4,
-      "disintegration_desc": "Saat berada di bawah tekanan berat, menjadi murung, merasa beban kerja tidak adil, kritis secara sinis, dan menarik diri secara emosional (beralih ke sisi negatif Tipe 4).",
-      "integration_target": 7,
-      "integration_desc": "Saat berkembang dan sehat secara mental, menjadi lebih rileks, spontan, ceria, dan terbuka menerima ragam alternatif solusi (beralih ke sisi positif Tipe 7).",
-      "saran_pengembangan": "Belajarlah menerima bahwa ketidaksempurnaan kecil adalah bagian alami dari proses pertumbuhan, bukan kegagalan moral."
+      "perbandingan_sayap": "Jika skor sayap Tipe 9 lebih menonjol, Anda cenderung membenahi sistem secara tenang dan menjaga stabilitas emosi; jika Tipe 2 lebih menonjol, Anda lebih proaktif melibatkan diri membimbing orang lain secara langsung.",
+      "blindspot_profile": {
+        "judul_titik_buta": "Kelenturan terhadap Detail & Standar Prosedur",
+        "dampak_kerja": "Skor rendah pada Tipe 1 menunjukkan Anda lebih memprioritaskan gambaran besar, kecepatan gerak, atau harmoni daripada ketaatan kaku pada aturan mikro. Terkadang detail administratif atau ketertiban dokumentasi bisa terlewat.",
+        "potensi_friksi": "Berpotensi memicu ketegangan dengan rekan kerja perfeksionis atau auditor yang menilai pendekatan kerja Anda terlalu kasual atau kurang terstruktur.",
+        "saran_kompensasi": "Gunakan daftar periksa (checklist) sederhana pada tahap akhir proyek atau bermitralah dengan rekan yang teliti untuk melakukan quality control sebelum rilis."
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Integritas & Etika Profesional Tanpa Kompromi",
+          "deskripsi": "Menjadi kompas moral tim yang menjaga kepercayaan klien dan mencegah organisasi mengambil jalan pintas yang berisiko secara hukum maupun reputasi."
+        },
+        {
+          "judul": "Pengendali Kualitas (Quality Control) Andal",
+          "deskripsi": "Mampu mendeteksi celah kesalahan kecil, inkonsistensi data, dan cacat logika yang sering luput dari pengamatan rekan kerja lain."
+        },
+        {
+          "judul": "Disiplin Eksekusi & Ketaatan Prosedur",
+          "deskripsi": "Bekerja secara sistematis, tepat waktu, dan menghormati komitmen sehingga menciptakan prediktabilitas tinggi dalam alur proyek."
+        },
+        {
+          "judul": "Kemampuan Strukturisasi & Tata Kelola",
+          "deskripsi": "Unggul dalam mengubah alur kerja yang semrawut menjadi panduan operasional (SOP) yang tertib, jelas, dan mudah diaudit."
+        },
+        {
+          "judul": "Tanggung Jawab Pribadi Tinggi",
+          "deskripsi": "Tidak melempar kesalahan kepada orang lain; selalu mengambil kepemilikan penuh atas kualitas output yang dihasilkan."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Perfeksionisme yang Menghambat Kecepatan (Over-Refining)",
+          "akar_masalah": "Ketakutan mendalam terhadap kritik dan kesalahan membuat Anda terus memoles detail melampaui titik efisiensi optimal.",
+          "dampak_risiko": "Berisiko mengalami kelelahan energi dan keterlambatan penyelesaian tugas pada proyek yang menuntut iterasi cepat."
+        },
+        {
+          "judul": "Kaku terhadap Pendekatan Non-Konvensional",
+          "akar_masalah": "Keyakinan kuat bahwa hanya ada satu cara 'paling benar' dalam menjalankan proses kerja.",
+          "dampak_risiko": "Dapat menghambat kreativitas tim ketika menghadapi situasi dinamis yang membutuhkan eksperimen atau improvisasi."
+        },
+        {
+          "judul": "Nada Korektif yang Terkesan Menghakimi",
+          "akar_masalah": "Fokus langsung tertuju pada apa yang salah atau kurang saat mengevaluasi hasil kerja orang lain.",
+          "dampak_risiko": "Rekan kerja yang sensitif bisa merasa dikritik secara personal meskipun niat Anda murni memperbaiki kualitas pekerjaan."
+        },
+        {
+          "judul": "Memendam Frustrasi (Simmering Resentment)",
+          "akar_masalah": "Menahan ekspresi amarah karena menganggap kemarahan terbuka sebagai sikap yang tidak profesional.",
+          "dampak_risiko": "Ketegangan emosional menumpuk di dalam diri dan keluar dalam bentuk sikap dingin atau sinisme halus."
+        }
+      ],
+      "gaya_komunikasi": {
+        "karakteristik": "Lugas, terstruktur, objektif, berpatokan pada fakta serta aturan baku, dan menghindari basa-basi yang tidak relevan.",
+        "cara_menerima_kritik": "Menerima masukan dengan baik apabila disampaikan secara logis, berbasis data objektif, dan disertai standar perbaikan yang jelas—namun defensif terhadap tuduhan emosional.",
+        "kata_kunci_efektif": "Akurasi, standar kualitas, keadilan, transparansi, perbaikan proses, dan integritas."
+      },
+      "gaya_kepemimpinan": {
+        "gaya_utama": "Principled & Standard-Driven Leadership — memimpin melalui keteladanan disiplin pribadi dan penegakan aturan yang konsisten.",
+        "cara_memotivasi_tim": "Memberikan kejelasan ekspektasi, menghargai ketelitian kerja, dan membangun budaya profesionalisme yang adil tanpa pilih kasih.",
+        "tantangan_delegasi": "Cenderung melakukan pengecekan ulang berlebihan (over-checking); perlu melatih kepercayaan pada metode kerja tim selama hasil akhirnya memenuhi standar."
+      },
+      "pengambilan_keputusan_dan_konflik": {
+        "pola_keputusan": "Mengukur setiap opsi berdasarkan prinsip kebenaran, kepatuhan regulasi, dan dampak kualitas jangka panjang sebelum menetapkan pilihan.",
+        "respons_konflik": "Berusaha tetap rasional dan berargumen berdasarkan aturan/fakta, namun dapat menjadi sangat keras kepala jika merasa prinsip etis dilanggar."
+      },
+      "lingkungan_kerja": {
+        "ideal": "Organisasi dengan tata kelola yang rapi, ekspektasi peran yang jelas, menghargai kejujuran profesional, dan mengutamakan kualitas output jangka panjang.",
+        "red_flag": "Budaya kerja serba dadakan tanpa SOP, toleransi tinggi terhadap kecerobohan berulang, atau lingkungan yang membenarkan manipulasi demi target."
+      },
+      "user_manual": {
+        "dos": [
+          "Berikan ekspektasi standar kualitas dan tenggat waktu yang jelas sejak awal proyek dimulai.",
+          "Akui ketelitian, integritas, dan usaha mereka dalam menjaga kualitas sistem tim.",
+          "Sertakan alasan logis dan prinsip yang mendasari setiap perubahan kebijakan."
+        ],
+        "donts": [
+          "Jangan mengubah aturan di tengah jalan secara mendadak tanpa penjelasan yang masuk akal.",
+          "Hindari menyerahkan pekerjaan yang asal-asalan dengan mentalitas 'yang penting selesai dulu'.",
+          "Jangan mengkritik integritas pribadi mereka di depan umum."
+        ],
+        "partner_sinergi": "Tipe 5 (memperkaya dasar analisis data) dan Tipe 2 atau 9 (membantu menghaluskan komunikasi interpersonal saat menyampaikan koreksi).",
+        "tipe_rawan_friksi": "Tipe 7 (terkesan terlalu impulsif dan melompati detail) serta Tipe 8 (berpotensi bentrok saat masing-masing memaksakan standar kendali)."
+      },
+      "pemicu_stres": [
+        "Rekan kerja yang berulang kali ceroboh dan tidak belajar dari kesalahan yang sama.",
+        "Instruksi atasan yang ambigu, berubah-ubah, atau menabrak prosedur resmi.",
+        "Tuntutan untuk berkompromi terhadap standar kualitas dan kejujuran demi mengejar jalan pintas.",
+        "Beban kerja menumpuk akibat harus membereskan kekacauan pekerjaan orang lain."
+      ],
+      "disintegration": {
+        "target_tipe": 4,
+        "judul": "Arah Tekanan ke Sisi Negatif Tipe 4 (Melankolis & Sinis)",
+        "sinyal_peringatan_dini": [
+          "Mulai mengeluh dalam hati bahwa hanya diri sendiri yang peduli pada kualitas kerja.",
+          "Menjadi sangat sensitif terhadap masukan kecil dan merasa usaha keras tidak dihargai.",
+          "Menarik diri dari diskusi tim dengan nada sinis atau pesimistis."
+        ],
+        "deskripsi_perilaku": "Di bawah tekanan kronis, kendali rasional Tipe 1 melemah sehingga berubah menjadi murung, merasa paling terbebani secara tidak adil, terjebak dalam perbandingan diri, dan kehilangan objektivitas.",
+        "protokol_pemulihan_cepat": "Lakukan 'Triage Prioritas': pisahkan tugas mana yang wajib sempurna (20%) dan mana yang cukup 'selesai dengan baik' (80%), lalu ambil jeda fisik menjauh dari layar kerja."
+      },
+      "integration": {
+        "target_tipe": 7,
+        "judul": "Arah Pertumbuhan Optimal ke Sisi Positif Tipe 7 (Spontan & Visioner)",
+        "deskripsi_perilaku": "Ketika berkembang pada tingkat kematangan tinggi, Tipe 1 melepaskan kekakuan perfeksionismenya dan menyerap optimisme, kelincahan ide, serta keterbukaan pikiran Tipe 7 tanpa kehilangan integritasnya.",
+        "indikator_kematangan": [
+          "Mampu tertawa saat terjadi kesalahan kecil dan langsung fokus pada solusi kreatif.",
+          "Terbuka menerima beragam cara kerja rekan tim selama tujuan utamanya tercapai.",
+          "Mampu menikmati proses kerja dengan antusiasme, bukan semata-mata beban kewajiban."
+        ]
+      },
+      "karir_dan_peran": {
+        "peran_alami_tim": "The Quality Guardian & System Architect",
+        "alasan_psikologis": "Peran yang menuntut akurasi tinggi, tata kelola sistem, dan penegakan standar memberikan kepuasan intrinsik karena selaras dengan kebutuhan akan ketertiban dan integritas.",
+        "rekomendasi_jabatan": [
+          "Quality Assurance & Compliance Manager",
+          "Internal / External Auditor",
+          "Corporate Legal & Governance Specialist",
+          "Operations & SOP System Analyst",
+          "Chief Editor / Head of Risk Control"
+        ]
+      },
+      "roadmap_pengembangan": {
+        "mindset_shift": "Geser standar penilaian dari 'Harus Sempurna 100% Tanpa Celah' menjadi 'Optimal Sesuai Konteks dan Waktu yang Tersedia'.",
+        "daily_micro_habit": "Awali setiap sesi pemberian umpan balik kepada rekan tim dengan menyebutkan minimal 2 hal yang sudah berjalan baik sebelum menyampaikan poin perbaikan.",
+        "behavioral_challenge_30_hari": "Pilih satu tugas rutin setiap minggu dan sengaja selesaikan pada level kualitas '85% Sangat Baik' untuk melatih kecepatan eksekusi tanpa over-editing.",
+        "pertanyaan_refleksi": [
+          "Standar perfeksionisme mana yang saat ini sebenarnya lebih menguras energi tim daripada menambah nilai nyata bagi hasil akhir?",
+          "Bagaimana saya bisa menyampaikan koreksi kualitas agar rekan kerja merasa didukung untuk tumbuh, bukan dihakimi?",
+          "Kapan terakhir kali saya memberikan apresiasi tulus kepada diri sendiri atas pencapaian hari ini tanpa catatan 'seharusnya bisa lebih baik'?"
+        ]
+      }
     },
     "2": {
       "tipe_id": 2,
       "julukan": "The Team Supporter / Team Helper",
-      "triad": "Heart / Feeling Center",
-      "ringkasan_perilaku": "Individu yang hangat, empati, peka terhadap kebutuhan sosial, dan mendedikasikan energinya untuk mendukung kenyamanan serta kesejahteraan rekan kerja.",
-      "core_desire": "Membantu sesama, mendukung keharmonisan tim, dan merasa dibutuhkan serta dihargai.",
-      "core_fear": "Dianggap tidak berguna, diabaikan oleh lingkungan, serta ditolak secara emosional.",
-      "kekuatan_utama": [
-        "Empati Interpersonal Tinggi",
-        "Penyokong Kesejahteraan Tim",
-        "Membangun Relasi Cepat",
-        "Suka Membantu Tanpa Ragu",
-        "Penghidup Kehangatan Kerja"
+      "triad": "Heart",
+      "triad_label": "Heart / Feeling Center",
+      "ringkasan_perilaku": [
+        "Individu dengan profil Tipe 2 adalah katalisator kehangatan, empati, dan kohesi sosial di tempat kerja. Anda memiliki kepekaan alami untuk membaca kebutuhan emosional maupun praktis orang-orang di sekitar Anda, sering kali sebelum mereka menyatakannya secara langsung.",
+        "Dalam dinamika tim, Anda hadir sebagai sosok yang suportif, mudah didekati, dan berdedikasi tinggi membantu rekan maupun klien meraih keberhasilan. Motivasi inti Anda berakar pada keinginan untuk membangun hubungan kerja yang bermakna serta menjadi kontributor yang kehadirannya benar-benar dirasakan manfaatnya."
       ],
-      "kelemahan_utama": [
-        "Sulit Menetapkan Batasan Diri",
-        "Mengabaikan Kebutuhan Pribadi",
-        "Rentan Terjebak 'People Pleasing'",
-        "Harapan Balasan Emosional Terselubung"
-      ],
-      "gaya_komunikasi": "Warm, ramah, meyakinkan, suportif, penuh perhatian emosional, dan personal.",
-      "gaya_kepemimpinan": "Memimpin secara mengayomi (Servant Leadership), berfokus pada motivasi kawan, dan membangun loyalitas relasi.",
-      "lingkungan_ideal": "Lingkungan kolaboratif, berbasis kekeluargaan, berfokus pada pelayanan manusia, dan kaya apresiasi.",
-      "pemicu_stres": "Lingkungan yang dingin/individualis, masukan keras yang impersonal, dan rasa tidak dihargai.",
-      "potensi_karir": [
-        "Human Resources Welfare",
-        "Client Relationship Manager",
-        "Corporate Counselor",
-        "Community Development Lead",
-        "Customer Success Specialist"
-      ],
+      "core_desire": {
+        "inti": "Membangun koneksi interpersonal yang hangat, memberdayakan sesama, dan merasa dihargai serta dibutuhkan atas kontribusi tulus.",
+        "manifestasi_kerja": "Dalam aktivitas kerja sehari-hari, Anda proaktif menawarkan bantuan saat melihat rekan kewalahan, menjaga moral tim tetap tinggi, dan membangun loyalitas klien melalui pelayanan personal."
+      },
+      "core_fear": {
+        "inti": "Dianggap tidak berguna, diabaikan oleh lingkungan kerja, ditolak secara relasional, atau dipandang sebagai sosok yang egois.",
+        "manifestasi_kerja": "Ketakutan ini membuat Anda sulit menolak permintaan tambahan meskipun beban kerja sendiri sudah penuh, karena khawatir penolakan akan merusak hubungan baik."
+      },
       "wings": {
         "2w1": {
           "nama": "2w1 - The Devoted Reformer",
-          "deskripsi": "Lebih terstruktur, memiliki prinsip etika bantuan yang kaku, serta sangat tertib dalam menjalankan aksi sosial."
+          "deskripsi": "Pengaruh sayap Tipe 1 memberikan struktur prinsip, rasa tanggung jawab moral yang kuat, dan ketertiban dalam cara Anda membantu orang lain.",
+          "gaya_kerja_spesifik": "Cenderung membantu melalui pelayanan praktis yang terorganisir, menjaga etika profesional, dan memastikan bantuan diberikan secara adil."
         },
         "2w3": {
-          "nama": "2w3 - The Host / Charismatic Supporter",
-          "deskripsi": "Lebih ekstrovert, supel, berorientasi pada pencapaian sosial, dan mahir membangun jejaring kemitraan."
+          "nama": "2w3 - The Charismatic Host",
+          "deskripsi": "Pengaruh sayap Tipe 3 menambah energi ekstrovert, kepercayaan diri sosial, dan orientasi pada pencapaian serta jaringan relasi luas.",
+          "gaya_kerja_spesifik": "Sangat unggul dalam peran representasi publik, negosiasi kemitraan, memotivasi tim besar, dan menghubungkan berbagai pemangku kepentingan."
         }
       },
-      "disintegration_target": 8,
-      "disintegration_desc": "Saat tertekan berat, menjadi mendominasi, menuntut balasan secara agresif, konfrontatif, dan memaksakan kehendak (beralih ke sisi negatif Tipe 8).",
-      "integration_target": 4,
-      "integration_desc": "Saat berkembang sehat, menjadi lebih mandiri, menyadari batasan diri, serta mampu menikmati refleksi pribadi tanpa ketergantungan pujian (beralih ke sisi positif Tipe 4).",
-      "saran_pengembangan": "Prioritaskan perawatan diri sendiri sebelum membantu orang lain dan latihlah keberanian untuk berkata 'tidak'."
+      "perbandingan_sayap": "Jika sayap Tipe 1 lebih dominan, pelayanan Anda bersifat lebih terstruktur, tenang, dan berprinsip; jika sayap Tipe 3 lebih dominan, gaya relasi Anda lebih ekspresif, dinamis, dan berorientasi pada jejaring luas.",
+      "blindspot_profile": {
+        "judul_titik_buta": "Kepekaan Dinamika Emosional & Pelayanan Interpersonal",
+        "dampak_kerja": "Skor rendah pada Tipe 2 mengindikasikan fokus Anda lebih tertuju pada tugas, sistem, atau otonomi pribadi dibandingkan membaca nuansa perasaan rekan kerja secara proaktif.",
+        "potensi_friksi": "Rekan kerja yang berorientasi relasi mungkin mempersepsikan gaya komunikasi Anda terlalu dingin, transaksional, atau kurang memberikan apresiasi emosional.",
+        "saran_kompensasi": "Luangkan 2–3 menit di awal rapat atau diskusi untuk menanyakan kabar dan mengapresiasi kontribusi rekan sebelum langsung masuk ke daftar tugas."
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Kecerdasan Empati & Pembaca Kebutuhan Tim",
+          "deskripsi": "Mampu menangkap sinyal kelelahan, kebingungan, atau kebutuhan klien secara cepat sehingga masalah relasi dapat ditangani sebelum membesar."
+        },
+        {
+          "judul": "Pembangun Kepercayaan & Loyalitas Klien",
+          "deskripsi": "Menciptakan pengalaman interaksi yang hangat dan personal sehingga klien maupun mitra kerja merasa diperhatikan secara istimewa."
+        },
+        {
+          "judul": "Perekat Kohesi & Moral Kelompok",
+          "deskripsi": "Menjaga suasana kerja tetap manusiawi dan penuh semangat kebersamaan, terutama saat tim menghadapi tekanan target berat."
+        },
+        {
+          "judul": "Responsivitas & Inisiatif Membantu Tinggi",
+          "deskripsi": "Cepat tanggap mengisi celah dukungan operasional agar rekan satu tim dapat menyelesaikan tugasnya dengan lebih lancar."
+        },
+        {
+          "judul": "Kemampuan Pemberdayaan Potensi Orang Lain",
+          "deskripsi": "Pandai melihat kelebihan rekan kerja dan memberikan dorongan motivasi yang membuat orang lain merasa percaya diri."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Kesulitan Menetapkan Batasan Diri (Over-Giving)",
+          "akar_masalah": "Keinginan kuat untuk selalu hadir membantu membuat Anda mengesampingkan kapasitas waktu dan energi pribadi.",
+          "dampak_risiko": "Rentan mengalami kelelahan emosional (compassion fatigue) sementara prioritas pekerjaan utama sendiri terbengkalai."
+        },
+        {
+          "judul": "Harapan Apresiasi yang Tidak Terucap",
+          "akar_masalah": "Memberi bantuan secara maksimal sambil diam-diam berharap orang lain otomatis peka membalas perhatian yang sama.",
+          "dampak_risiko": "Memicu rasa kecewa atau sakit hati terselubung ketika rekan kerja bersikap biasa saja atau lupa mengucapkan terima kasih."
+        },
+        {
+          "judul": "Menghindari Konfrontasi yang Diperlukan",
+          "akar_masalah": "Kekhawatiran bahwa penyampaian fakta pahit akan melukai perasaan atau merusak kedekatan relasi.",
+          "dampak_risiko": "Masalah kinerja rekan kerja dibiarkan berlarut-larut karena umpan balik korektif terlalu diperhalus."
+        },
+        {
+          "judul": "Ketergantungan pada Validasi Eksternal",
+          "akar_masalah": "Mengukur harga diri profesional terutama dari seberapa besar penerimaan dan pujian orang lain.",
+          "dampak_risiko": "Kepercayaan diri mudah goyah saat ditempatkan di lingkungan kerja yang individualis atau minim apresiasi verbal."
+        }
+      ],
+      "gaya_komunikasi": {
+        "karakteristik": "Hangat, ramah, empatik, penuh perhatian personal, serta menggunakan bahasa yang merangkul dan membesarkan hati.",
+        "cara_menerima_kritik": "Lebih mudah menerima masukan apabila diawali dengan pengakuan atas niat baik dan kontribusi mereka, serta disampaikan secara empatik empat mata.",
+        "kata_kunci_efektif": "Kolaborasi, dukungan tim, kepercayaan, apresiasi, kepedulian, dan pertumbuhan bersama."
+      },
+      "gaya_kepemimpinan": {
+        "gaya_utama": "Servant & People-Centered Leadership — memimpin dengan melayani kebutuhan tim, membangun kedekatan personal, dan menumbuhkan loyalitas.",
+        "cara_memotivasi_tim": "Memberikan dukungan personal, mengenali kebutuhan unik tiap anggota tim, dan merayakan setiap kontribusi kecil maupun besar.",
+        "tantangan_delegasi": "Sering kali justru mengambil alih beban bawahan karena tidak tega melihat mereka kesulitan; perlu belajar memberi ruang kemandirian."
+      },
+      "pengambilan_keputusan_dan_konflik": {
+        "pola_keputusan": "Mempertimbangkan dampak keputusan terhadap kesejahteraan manusia, keharmonisan hubungan, dan penerimaan emosional pihak terkait.",
+        "respons_konflik": "Berusaha mendamaikan pihak yang berselisih dan meredam ketegangan, namun jika merasa tidak dihargai terus-menerus dapat bereaksi emosional."
+      },
+      "lingkungan_kerja": {
+        "ideal": "Budaya kerja kolaboratif, saling menghargai kontribusi antarindividu, berorientasi pada pelayanan manusia/klien, dan memiliki kepemimpinan yang suportif.",
+        "red_flag": "Lingkungan kerja yang sangat dingin, transaksional, penuh sikut-sikutan politik internal, atau tidak pernah mengapresiasi kerja keras tim."
+      },
+      "user_manual": {
+        "dos": [
+          "Berikan apresiasi spesifik dan tulus atas bantuan serta kepedulian yang telah mereka berikan.",
+          "Libatkan mereka dalam diskusi yang berkaitan dengan dampak manusia, budaya tim, atau kepuasan klien.",
+          "Tanyakan secara aktif bagaimana kondisi beban kerja mereka agar tidak menanggung semuanya sendirian."
+        ],
+        "donts": [
+          "Jangan bersikap ketus, dingin, atau memperlakukan mereka sekadar sebagai alat produksi tanpa sapaan manusiawi.",
+          "Hindari memanfaatkan kebaikan hati mereka untuk melimpahkan tugas-tugas di luar tanggung jawabnya.",
+          "Jangan memberikan kritik tajam di depan umum tanpa konteks empati."
+        ],
+        "partner_sinergi": "Tipe 8 (memberikan ketegasan batas dan perlindungan) serta Tipe 1 atau 5 (membantu menjaga objektivitas struktur dan data).",
+        "tipe_rawan_friksi": "Tipe 5 (terkadang terasa terlalu menarik diri dan dingin secara emosional) serta Tipe 3 (bisa terasa terlalu fokus pada target hingga mengabaikan perasaan)."
+      },
+      "pemicu_stres": [
+        "Bekerja dalam isolasi tanpa interaksi tim yang hangat dan suportif.",
+        "Merasa bantuan dan dedikasi yang diberikan dianggap remeh (taken for granted).",
+        "Terjebak dalam konflik antarpersonal di tim yang tidak kunjung menemukan titik damai.",
+        "Menghadapi kritik keras yang disampaikan secara kasar tanpa menghargai niat baik."
+      ],
+      "disintegration": {
+        "target_tipe": 8,
+        "judul": "Arah Tekanan ke Sisi Negatif Tipe 8 (Mengontrol & Konfrontatif)",
+        "sinyal_peringatan_dini": [
+          "Mulai mengungkit-ungkit semua jasa dan bantuan yang pernah diberikan di masa lalu.",
+          "Nada bicara berubah menjadi menuntut, mengatur, dan menyalahkan ketidakpekaan orang lain.",
+          "Merasa kelelahan fisik namun menolak beristirahat sambil marah dalam diam."
+        ],
+        "deskripsi_perilaku": "Saat kelelahan memberi tanpa batas, Tipe 2 bergeser menjadi agresif, mendominasi situasi, menuntut timbal balik secara emosional, dan memaksakan kehendak demi merasa kembali memegang kendali.",
+        "protokol_pemulihan_cepat": "Lakukan 'Audit Energi Pribadi': hentikan semua bantuan sukarela selama 24 jam, fokus hanya pada 2 prioritas tugas pribadi Anda, dan komunikasikan kebutuhan istirahat secara jujur."
+      },
+      "integration": {
+        "target_tipe": 4,
+        "judul": "Arah Pertumbuhan Optimal ke Sisi Positif Tipe 4 (Otentik & Mandiri Secara Emosional)",
+        "deskripsi_perilaku": "Pada tingkat kematangan psikologis tinggi, Tipe 2 belajar mengenali dan menghargai kebutuhan batinnya sendiri dengan jujur tanpa perlu mencari validasi melalui pengorbanan berlebihan.",
+        "indikator_kematangan": [
+          "Mampu berkata 'tidak' secara tenang dan asertif tanpa dibayangi rasa bersalah.",
+          "Memberikan bantuan secara tulus tanpa ekspektasi balasan emosional terselubung.",
+          "Nyaman meluangkan waktu untuk refleksi dan perawatan diri sendiri di tengah kesibukan."
+        ]
+      },
+      "karir_dan_peran": {
+        "peran_alami_tim": "The Culture Builder & Client Champion",
+        "alasan_psikologis": "Peran yang memadukan pelayanan manusia, pengembangan potensi orang lain, dan pemeliharaan hubungan jangka panjang memberikan energi intrinsik tertinggi.",
+        "rekomendasi_jabatan": [
+          "Human Resources & People Development Manager",
+          "Client Relationship / Key Account Manager",
+          "Customer Success & Experience Lead",
+          "Corporate Counselor / Employee Engagement Specialist",
+          "Community & Partnership Development Manager"
+        ]
+      },
+      "roadmap_pengembangan": {
+        "mindset_shift": "Ubah keyakinan dari 'Nilai saya ditentukan oleh seberapa banyak saya membantu orang lain' menjadi 'Saya tetap berharga meskipun menetapkan batasan waktu dan energi'.",
+        "daily_micro_habit": "Sebelum menyetujui permintaan bantuan baru setiap hari, biasakan menjawab: 'Beri saya waktu 10 menit untuk mengecek jadwal prioritas saya terlebih dahulu.'",
+        "behavioral_challenge_30_hari": "Praktikkan menyuarakan satu kebutuhan atau preferensi pribadi Anda secara langsung setiap minggu tanpa menunggunya ditebak oleh rekan kerja.",
+        "pertanyaan_refleksi": [
+          "Bantuan apa yang selama ini saya berikan karena benar-benar tulus, dan mana yang saya lakukan karena takut ditolak atau tidak disukai?",
+          "Jika saya berani berkata 'tidak' pada satu komitmen minggu ini, energi apa yang bisa saya selamatkan untuk kualitas kerja utama saya?",
+          "Bagaimana cara saya merawat kebutuhan diri sendiri minggu ini tanpa merasa bersalah?"
+        ]
+      }
     },
     "3": {
       "tipe_id": 3,
       "julukan": "The Target Achiever / Performer",
-      "triad": "Heart / Feeling Center",
-      "ringkasan_perilaku": "Individu yang sangat dinamis, berorientasi hasil, efisien, kompetitif, dan memiliki dorongan kuat untuk diakui atas keberhasilan kinerjanya.",
-      "core_desire": "Mencapai target kinerja tinggi (KPI), efisiensi maksimal, reputasi profesional, dan pengakuan status.",
-      "core_fear": "Kegagalan eksekusi, ketidakberhasilan, kekalahan dalam persaingan, serta dipandang tidak kompeten.",
-      "kekuatan_utama": [
-        "Fokus Tinggi pada Target (KPI)",
-        "Eksekutor Efisien & Cepat",
-        "Presentasi & Personal Branding",
-        "Kompetitif & Penuh Ambisi",
-        "Adaptif terhadap Dinamika Pasar"
+      "triad": "Heart",
+      "triad_label": "Heart / Feeling Center",
+      "ringkasan_perilaku": [
+        "Individu dengan profil Tipe 3 adalah mesin penggerak produktivitas, efisiensi, dan pencapaian target di dalam organisasi. Anda memiliki insting tajam untuk membaca indikator keberhasilan di setiap lingkungan, lalu menyusun strategi paling efektif untuk melampauinya dengan standar performa tinggi.",
+        "Di tempat kerja, Anda tampil energik, fokus pada solusi, adaptif terhadap perubahan pasar, dan memiliki kemampuan presentasi yang meyakinkan. Anda terdorong untuk membuktikan kompetensi melalui hasil nyata yang terukur serta membangun reputasi profesional yang kredibel dan unggul."
       ],
-      "kelemahan_utama": [
-        "Rentan Workaholism",
-        "Mengabaikan Proses Demi Hasil",
-        "Cenderung Memendam Emosi Diri",
-        "Terlalu Fokus pada Citra Luar"
-      ],
-      "gaya_komunikasi": "Lugas, meyakinkan, fokus pada poin pencapaian, rasional, dan berorientasi solutif.",
-      "gaya_kepemimpinan": "Memimpin dengan menetapkan target ambisius, memacu efisiensi tim, dan memberikan contoh performa tinggi.",
-      "lingkungan_ideal": "Lingkungan yang kompetitif, berpatokan pada KPI jelas, berbasis performa (meritokrasi), dan kaya insentif.",
-      "pemicu_stres": "Birokrasi yang membuang waktu, kegagalan proyek publik, serta tiadanya indikator keberhasilan jelas.",
-      "potensi_karir": [
-        "Sales & Marketing Director",
-        "Business Development Executive",
-        "Investment Banker",
-        "Corporate Strategy Manager",
-        "Management Consultant"
-      ],
+      "core_desire": {
+        "inti": "Meraih keberhasilan kinerja terukur (KPI), efisiensi eksekusi maksimal, kompetensi unggul, dan pengakuan reputasi profesional.",
+        "manifestasi_kerja": "Dalam praktik harian, dorongan ini membuat Anda sangat berorientasi pada output, cekatan memangkas hambatan birokrasi, dan selalu mencari cara agar proyek selesai lebih cepat dengan hasil menonjol."
+      },
+      "core_fear": {
+        "inti": "Mengalami kegagalan eksekusi, dipandang tidak kompeten, tertinggal dalam persaingan, atau tidak memiliki nilai kontribusi nyata.",
+        "manifestasi_kerja": "Ketakutan ini mendorong Anda bekerja ekstra keras menjaga citra keberhasilan, terkadang membuat Anda enggan menunjukkan keraguan atau meminta bantuan saat menghadapi kebuntuan."
+      },
       "wings": {
         "3w2": {
-          "nama": "3w2 - The Charm Achiever",
-          "deskripsi": "Sangat karismatik, pandai bernegosiasi secara interpersonal, dan berorientasi pada panggung kepemimpinan umum."
+          "nama": "3w2 - The Charismatic Achiever",
+          "deskripsi": "Pengaruh sayap Tipe 2 menambah daya tarik interpersonal, kehangatan sosial, dan kemampuan memotivasi orang lain untuk bersama-sama meraih target.",
+          "gaya_kerja_spesifik": "Sangat unggul dalam membangun aliansi strategis, negosiasi penjualan, presentasi publik, dan memimpin tim melalui energi positif."
         },
         "3w4": {
           "nama": "3w4 - The Expert Professional",
-          "deskripsi": "Lebih serius, berfokus pada kualitas karya yang otentik, cenderung spesialis, dan menjaga standar tinggi."
+          "deskripsi": "Pengaruh sayap Tipe 4 memberikan kedalaman kualitas karya, standar keahlian spesialis, dan dorongan untuk menciptakan pencapaian yang orisinal.",
+          "gaya_kerja_spesifik": "Lebih fokus pada penguasaan keahlian mendalam, estetika eksekusi, dan kredibilitas substansi dibandingkan sekadar popularitas luas."
         }
       },
-      "disintegration_target": 9,
-      "disintegration_desc": "Saat tertekan berat, menjadi pasif-agresif, kehilangan fokus target, menunda pengerjaan tugas, dan apatis (beralih ke sisi negatif Tipe 9).",
-      "integration_target": 6,
-      "integration_desc": "Saat berkembang sehat, menjadi sosok pembangun tim yang setia, kooperatif, serta mendedikasikan keberhasilannya bagi keutuhan kelompok (beralih ke sisi positif Tipe 6).",
-      "saran_pengembangan": "Hargailah nilai diri Anda berdasarkan proses dan integritas karakter, bukan hanya sekadar deretan piagam pencapaian."
+      "perbandingan_sayap": "Jika sayap Tipe 2 lebih menonjol, Anda meraih target melalui kekuatan jejaring dan karisma sosial; jika sayap Tipe 4 lebih menonjol, Anda menekankan keunggulan keahlian spesialis dan kualitas karya yang khas.",
+      "blindspot_profile": {
+        "judul_titik_buta": "Orientasi Pencapaian Kompetitif & Personal Branding",
+        "dampak_kerja": "Skor rendah pada Tipe 3 menunjukkan Anda tidak terlalu terdorong oleh persaingan status, pencitraan luar, atau pengejaran target agresif semata.",
+        "potensi_friksi": "Bisa merasa kurang nyaman di lingkungan kerja yang sangat kompetitif, atau dinilai kurang proaktif mempromosikan hasil kerja tim ke manajemen puncak.",
+        "saran_kompensasi": "Biasakan mendokumentasikan capaian kerja tim secara terukur dan komunikasikan progres penting secara berkala agar kontribusi Anda terlihat jelas."
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Fokus Tajam pada Target & Hasil Nyata (Result-Driven)",
+          "deskripsi": "Mampu menerjemahkan visi abstrak menjadi rencana eksekusi konkret dengan indikator keberhasilan yang terukur."
+        },
+        {
+          "judul": "Efisiensi Tinggi & Pengurai Hambatan",
+          "deskripsi": "Cepat menemukan jalur terpendek dan paling efektif untuk menyelesaikan pekerjaan tanpa terjebak dalam kerumitan yang tidak perlu."
+        },
+        {
+          "judul": "Adaptabilitas & Pembaca Dinamika Lingkungan",
+          "deskripsi": "Sangat lincah menyesuaikan gaya komunikasi dan strategi kerja sesuai ekspektasi klien, pimpinan, maupun perubahan situasi pasar."
+        },
+        {
+          "judul": "Kecakapan Presentasi & Komunikasi Persuasif",
+          "deskripsi": "Mampu mengemas ide dan laporan kinerja secara meyakinkan sehingga mudah mendapatkan dukungan pemangku kepentingan."
+        },
+        {
+          "judul": "Daya Juang & Ketahanan Mengejar Sasaran",
+          "deskripsi": "Memiliki energi kompetitif yang sehat untuk terus mendorong standar performa tim melampaui batas rata-rata."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Kecenderungan Workaholism & Kelelahan Terselubung",
+          "akar_masalah": "Menyamakan harga diri pribadi sepenuhnya dengan produktivitas dan daftar pencapaian kerja.",
+          "dampak_risiko": "Sulit benar-benar beristirahat tanpa merasa bersalah, yang berujung pada kelelahan fisik dan mental jangka panjang."
+        },
+        {
+          "judul": "Mengabaikan Nuansa Proses & Emosi Demi Kecepatan",
+          "akar_masalah": "Terlalu fokus pada garis finis sehingga menganggap diskusi emosional atau proses lambat sebagai penghambat.",
+          "dampak_risiko": "Rekan kerja dapat merasa terburu-buru, kurang didengarkan perasaannya, atau sekadar menjadi pelaksana target."
+        },
+        {
+          "judul": "Terlalu Menjaga Citra Kompetensi",
+          "akar_masalah": "Ketakutan terlihat lemah atau tidak menguasai masalah di hadapan atasan maupun tim.",
+          "dampak_risiko": "Cenderung menutupi kesulitan sejak dini dan baru meminta bantuan ketika masalah sudah telanjur besar."
+        },
+        {
+          "judul": "Ketidaksabaran terhadap Ritme Kerja yang Lambat",
+          "akar_masalah": "Standar kecepatan internal yang tinggi saat berhadapan dengan rekan kerja yang lebih reflektif atau berhati-hati.",
+          "dampak_risiko": "Berpotensi mengambil alih pekerjaan orang lain secara sepihak daripada melatih mereka berkembang."
+        }
+      ],
+      "gaya_komunikasi": {
+        "karakteristik": "Lugas, energik, berorientasi pada solusi, terstruktur pada poin-poin inti pencapaian, dan sangat persuasif.",
+        "cara_menerima_kritik": "Menerima masukan dengan cepat apabila dibingkai sebagai cara meningkatkan efektivitas, keunggulan kompetitif, atau peluang sukses berikutnya.",
+        "kata_kunci_efektif": "Target, efisiensi, dampak nyata, keunggulan, strategi menang, dan pencapaian."
+      },
+      "gaya_kepemimpinan": {
+        "gaya_utama": "High-Performance & Goal-Oriented Leadership — memimpin dengan menetapkan standar target yang ambisius dan memberi teladan kecepatan eksekusi.",
+        "cara_memotivasi_tim": "Memberikan tantangan yang jelas, menghubungkan kontribusi individu dengan kesuksesan besar tim, dan merayakan kemenangan bersama.",
+        "tantangan_delegasi": "Perlu menahan dorongan untuk langsung mengambil alih tugas saat anggota tim bergerak lebih lambat dari ekspektasi."
+      },
+      "pengambilan_keputusan_dan_konflik": {
+        "pola_keputusan": "Pragmatis, cepat, dan berorientasi pada rasio dampak-terhadap-usaha (ROI) tertinggi agar momentum eksekusi tidak hilang.",
+        "respons_konflik": "Berusaha segera mengalihkan perdebatan menuju solusi praktis; namun jika reputasi pribadinya diserang, dapat bereaksi defensif."
+      },
+      "lingkungan_kerja": {
+        "ideal": "Organisasi berbasis meritokrasi dengan indikator KPI yang transparan, jalur pengembangan karier cepat, dan penghargaan berbasis kinerja nyata.",
+        "red_flag": "Birokrasi berbelit tanpa kejelasan target, budaya kerja pasif yang tidak menghargai prestasi, atau rapat panjang tanpa keputusan eksekusi."
+      },
+      "user_manual": {
+        "dos": [
+          "Sampaikan tujuan utama, indikator keberhasilan, dan tenggat waktu secara ringkas dan langsung ke inti.",
+          "Berikan pengakuan publik yang objektif atas pencapaian dan efisiensi kerja mereka.",
+          "Berikan ruang otonomi untuk merancang strategi eksekusi terbaik mencapai target."
+        ],
+        "donts": [
+          "Jangan membuang waktu mereka dengan rapat berlarut-larut tanpa agenda dan keputusan konkret.",
+          "Hindari mempermalukan kegagalan mereka di depan umum atau meragukan kompetensinya tanpa data.",
+          "Jangan mengikat mereka pada prosedur kaku yang memperlambat pencapaian hasil."
+        ],
+        "partner_sinergi": "Tipe 6 (mengingatkan mitigasi risiko di balik kecepatan) dan Tipe 1 (memastikan kualitas detail tetap terjaga).",
+        "tipe_rawan_friksi": "Tipe 4 (terkadang terasa terlalu lambat karena menunggu suasana hati atau idealisme) serta Tipe 9 (ritme kerjanya dapat terasa kurang mendesak)."
+      },
+      "pemicu_stres": [
+        "Birokrasi berlapis yang menghambat kecepatan eksekusi dan pengambilan keputusan.",
+        "Proyek yang gagal secara terbuka atau penurunan reputasi profesional di depan pemangku kepentingan.",
+        "Ketiadaan indikator keberhasilan yang jelas sehingga kerja keras tidak terukur.",
+        "Bekerja dalam tim yang pasif, lamban, dan kurang memiliki rasa urgensi."
+      ],
+      "disintegration": {
+        "target_tipe": 9,
+        "judul": "Arah Tekanan ke Sisi Negatif Tipe 9 (Apatis & Kehilangan Fokus)",
+        "sinyal_peringatan_dini": [
+          "Tiba-tiba kehilangan antusiasme pada target yang biasanya dikejar dengan penuh semangat.",
+          "Menunda pekerjaan penting dengan menyibukkan diri pada aktivitas rutin yang tidak berdampak.",
+          "Menjadi pasif-agresif, menarik diri secara emosional, dan sekadar mengikuti arus."
+        ],
+        "deskripsi_perilaku": "Ketika mengalami kelelahan ekstrem atau kegagalan besar yang mengancam citra diri, energi tinggi Tipe 3 mendadak padam—bergeser menjadi mati rasa emosional, menunda keputusan, dan melepaskan keterlibatan.",
+        "protokol_pemulihan_cepat": "Lakukan 'De-escalate & Recharge': matikan notifikasi kerja di luar jam kantor, pilih 1 kemenangan kecil berdurasi 30 menit, dan bicarakan beban pikiran secara jujur dengan mentor terpercaya."
+      },
+      "integration": {
+        "target_tipe": 6,
+        "judul": "Arah Pertumbuhan Optimal ke Sisi Positif Tipe 6 (Kolaboratif & Setia pada Tim)",
+        "deskripsi_perilaku": "Pada tingkat kematangan psikologis tinggi, Tipe 3 melepaskan kebutuhan untuk selalu tampil sebagai bintang tunggal dan mendedikasikan kekuatannya untuk membangun kesetiaan, keamanan, serta keberhasilan kolektif tim.",
+        "indikator_kematangan": [
+          "Berani mengakui keterbatasan atau kesalahan secara terbuka tanpa merasa kehilangan wibawa.",
+          "Lebih memprioritaskan keberhasilan jangka panjang tim dibandingkan sekadar pencitraan pribadi.",
+          "Mampu hadir secara autentik dan empatik dalam membangun kepercayaan rekan kerja."
+        ]
+      },
+      "karir_dan_peran": {
+        "peran_alami_tim": "The Execution Accelerator & Growth Driver",
+        "alasan_psikologis": "Peran yang menuntut pencapaian target terukur, strategi ekspansi, dan visibilitas dampak memberikan bahan bakar motivasi alami.",
+        "rekomendasi_jabatan": [
+          "Business Development & Commercial Director",
+          "Sales & Marketing Strategy Manager",
+          "Management Consultant / Project Lead",
+          "Product Growth & Performance Lead",
+          "Corporate Transformation Manager"
+        ]
+      },
+      "roadmap_pengembangan": {
+        "mindset_shift": "Geser definisi sukses dari 'Apa yang orang lain kagumi dari pencapaian saya' menjadi 'Seberapa otentik dan berkelanjutan proses yang saya bangun'.",
+        "daily_micro_habit": "Sisihkan 15 menit setiap sore tanpa perangkat digital untuk mengecek kondisi emosi pribadi dan kualitas hubungan dengan tim, bukan hanya daftar centang tugas.",
+        "behavioral_challenge_30_hari": "Dalam satu proyek bulan ini, mintalah masukan atau bantuan secara terbuka sejak tahap awal saat menemui kendala alih-alih menyelesaikannya sendirian.",
+        "pertanyaan_refleksi": [
+          "Target apa yang saat ini saya kejar karena benar-benar bermakna bagi saya, dan mana yang semata-mata demi pengakuan luar?",
+          "Bagaimana kecepatan kerja saya memengaruhi ruang belajar dan kenyamanan emosional anggota tim di sekitar saya?",
+          "Siapa diri saya dan apa nilai berharga yang saya miliki ketika sedang tidak memproduksi pencapaian apa pun?"
+        ]
+      }
     },
     "4": {
       "tipe_id": 4,
       "julukan": "The Creative Specialist / Individualist",
-      "triad": "Heart / Feeling Center",
-      "ringkasan_perilaku": "Individu yang otentik, kreatif, memiliki kedalaman emosional mendalam, dan selalu berusaha menghasilkan kontribusi unik yang membedakannya dari orang lain.",
-      "core_desire": "Autentisitas karya, ekspresi identitas diri yang khas, dan kontribusi yang bermakna mendalam.",
-      "core_fear": "Disamaratakan, kehilangan identitas personal, dan terpaksa menghasilkan karya seragam yang biasa saja.",
-      "kekuatan_utama": [
-        "Kreativitas & Orisinalitas Ide",
-        "Kedalaman Estetika & Karsa",
-        "Peka terhadap Keunikan Konsep",
-        "Introspektif & Jujur pada Emosi",
-        "Pencetus Solusi 'Out of the Box'"
+      "triad": "Heart",
+      "triad_label": "Heart / Feeling Center",
+      "ringkasan_perilaku": [
+        "Individu dengan profil Tipe 4 adalah sumber orisinalitas, kedalaman makna, dan kepekaan estetika di dalam organisasi. Anda melihat pekerjaan bukan sekadar deretan tugas mekanis, melainkan medium untuk mengekspresikan identitas unik dan menciptakan karya yang benar-benar berjiwa serta berbeda dari arus utama.",
+        "Di lingkungan kerja, Anda memiliki intuisi tajam terhadap nuansa emosional, kualitas desain, dan kedalaman konsep. Anda unggul ketika diberi ruang kebebasan untuk mengeksplorasi gagasan baru, memecahkan masalah dengan sudut pandang 'out-of-the-box', dan menyentuh sisi kemanusiaan di balik setiap proyek."
       ],
-      "kelemahan_utama": [
-        "Mood Sangat Mempengaruhi Kinerja",
-        "Cenderung Menarik Diri saat Kecewa",
-        "Kesusahan Menyesuaikan Rutinitas Baku",
-        "Sering Merasa Tidak Dipahami"
-      ],
-      "gaya_komunikasi": "Penuh nuansa emosional, ekspresif, mendalam, kiasan estetis, dan sangat personal.",
-      "gaya_kepemimpinan": "Memimpin dengan menginspirasi kebebasan berkreasi, menghargai keunikan tiap individu, dan mendorong batas desain.",
-      "lingkungan_ideal": "Lingkungan kreatif, kaya akan fleksibilitas berekspresi, menghargai desain/konsep, dan bebas dari monotoni.",
-      "pemicu_stres": "Tugas-tugas seragam yang kaku, penolakan atas identitas pribadi, dan lingkungan yang dangkal.",
-      "potensi_karir": [
-        "Creative Director",
-        "UI/UX Conceptor",
-        "Brand Identity Specialist",
-        "Penulis / Content Architect",
-        "R&D Design Lead"
-      ],
+      "core_desire": {
+        "inti": "Mengekspresikan autentisitas diri, menghasilkan karya yang bermakna mendalam, dan diakui atas keunikan perspektif personal.",
+        "manifestasi_kerja": "Dalam praktik harian, dorongan ini membuat Anda menolak solusi klise, selalu mencari sentuhan khas pada setiap hasil kerja, dan sangat berkomitmen pada proyek yang selaras dengan nilai pribadi."
+      },
+      "core_fear": {
+        "inti": "Disamaratakan menjadi biasa saja, kehilangan identitas personal, atau terjebak dalam rutinitas mekanis tanpa makna.",
+        "manifestasi_kerja": "Ketakutan ini membuat Anda merasa sangat terkuras jika dipaksa mengerjakan tugas administratif berulang yang tidak memberi ruang kreativitas."
+      },
       "wings": {
         "4w3": {
           "nama": "4w3 - The Elite Performer",
-          "deskripsi": "Lebih ambisius, memikirkan daya jual karya di pasar, serta pandai mempresentasikan keunikan gagasannya."
+          "deskripsi": "Pengaruh sayap Tipe 3 menambah ambisi pencapaian, kesadaran akan daya jual karya di pasar, dan kecakapan mempresentasikan gagasan kreatif.",
+          "gaya_kerja_spesifik": "Lebih berorientasi pada pengakuan publik atas orisinalitas karya serta lihai menjembatani idealisme kreatif dengan kebutuhan audiens."
         },
         "4w5": {
-          "nama": "4w5 - The Boheman Analyst",
-          "deskripsi": "Lebih soliter, sangat mendalam secara intelektual, teoretis, dan menciptakan konsep abstrak yang rumit."
+          "nama": "4w5 - The Bohemian Analyst",
+          "deskripsi": "Pengaruh sayap Tipe 5 memperdalam sisi introspektif, eksplorasi intelektual abstrak, dan kemandirian berkarya secara soliter.",
+          "gaya_kerja_spesifik": "Sangat unggul dalam merumuskan konsep teoretis yang mendalam, riset kreatif, dan pengembangan ide-ide konseptual yang kompleks."
         }
       },
-      "disintegration_target": 2,
-      "disintegration_desc": "Saat tertekan berat, menjadi sangat tergantung pada validasi orang lain, merasa paling teraniaya, dan manipulative emosional (beralih ke sisi negatif Tipe 2).",
-      "integration_target": 1,
-      "integration_desc": "Saat berkembang sehat, menjadi sangat disiplin, terstruktur, objektif mengeksekusi ide, serta konsisten menyelesaikan karya (beralih ke sisi positif Tipe 1).",
-      "saran_pengembangan": "Imbangi pemikiran idealis Anda dengan ketaatan pada jadwal dan aksi disiplin harian."
+      "perbandingan_sayap": "Jika sayap Tipe 3 lebih dominan, Anda terdorong mengemas keunikan karya agar diakui secara luas; jika sayap Tipe 5 lebih dominan, Anda lebih tertarik menggali kedalaman konsep secara mandiri di balik layar.",
+      "blindspot_profile": {
+        "judul_titik_buta": "Kepekaan Nuansa Estetika & Kedalaman Ekspresi Personal",
+        "dampak_kerja": "Skor rendah pada Tipe 4 menunjukkan Anda cenderung lebih praktis, fungsional, dan objektif dibandingkan larut dalam eksplorasi nuansa emosional atau keunikan identitas.",
+        "potensi_friksi": "Bisa terasa kurang sabar menghadapi rekan kreatif yang sangat sensitif atau membutuhkan waktu lama mencari 'inspirasi' sebelum mengeksekusi tugas.",
+        "saran_kompensasi": "Saat berkolaborasi dalam proyek kreatif atau komunikasi merek, luangkan waktu menggali cerita dan emosi di balik pesan, bukan hanya fitur fungsionalnya."
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Orisinalitas Ide & Perspektif Out-of-the-Box",
+          "deskripsi": "Mampu menemukan sudut pandang segar dan terobosan konseptual ketika tim terjebak dalam pola pikir konvensional."
+        },
+        {
+          "judul": "Kedalaman Empati & Kecerdasan Nuansa",
+          "deskripsi": "Sangat peka membaca emosi yang tidak terucapkan di dalam tim maupun kebutuhan batin audiens dan pelanggan."
+        },
+        {
+          "judul": "Standar Estetika & Autentisitas Karya",
+          "deskripsi": "Menjaga agar produk, tulisan, atau strategi organisasi memiliki karakter kuat, elegan, dan tidak terasa generik."
+        },
+        {
+          "judul": "Kejujuran Emosional & Ketulusan Sikap",
+          "deskripsi": "Berani tampil apa adanya tanpa topeng kepura-puraan sehingga menciptakan interaksi yang mendalam dan bermakna."
+        },
+        {
+          "judul": "Ketahanan Menghadapi Kompleksitas Emosional",
+          "deskripsi": "Tidak mudah panik saat menghadapi situasi krisis yang penuh muatan emosi karena terbiasa menyelami kedalaman perasaan."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Fluktuasi Suasana Hati Memengaruhi Konsistensi",
+          "akar_masalah": "Keterikatan kuat antara energi eksekusi kerja dengan kondisi inspirasi dan perasaan internal saat itu.",
+          "dampak_risiko": "Produktivitas bisa melonjak luar biasa saat terinspirasi, namun melambat drastis pada tugas rutin yang terasa hambar."
+        },
+        {
+          "judul": "Sensitivitas Tinggi terhadap Penolakan Ide",
+          "akar_masalah": "Menganggap karya atau gagasan sebagai perpanjangan langsung dari identitas diri pribadi.",
+          "dampak_risiko": "Revisi atau kritik terhadap hasil kerja mudah dipersepsikan sebagai penolakan terhadap diri sendiri."
+        },
+        {
+          "judul": "Kecenderungan Menarik Diri saat Kecewa",
+          "akar_masalah": "Perasaan bahwa lingkungan kerja tidak cukup mendalam untuk memahami perspektif unik Anda.",
+          "dampak_risiko": "Memilih mundur atau menjaga jarak secara emosional alih-alih mengomunikasikan kebutuhan secara langsung."
+        },
+        {
+          "judul": "Kesulitan Mengikuti Rutinitas Administratif Kaku",
+          "akar_masalah": "Kebutuhan akan kebebasan berekspresi dan variasi makna dalam setiap aktivitas.",
+          "dampak_risiko": "Tugas-tugas pelaporan standar atau kepatuhan jadwal mikro sering tertunda hingga mendekati tenggat akhir."
+        }
+      ],
+      "gaya_komunikasi": {
+        "karakteristik": "Ekspresif, kaya nuansa makna, menggunakan perumpamaan yang hidup, jujur pada perasaan, dan menghargai percakapan substantif.",
+        "cara_menerima_kritik": "Membutuhkan validasi atas niat dan keunikan konsep terlebih dahulu sebelum masuk ke poin revisi teknis agar tidak terasa menghakimi.",
+        "kata_kunci_efektif": "Autentik, makna, visi kreatif, keunikan, kualitas mendalam, dan ekspresi."
+      },
+      "gaya_kepemimpinan": {
+        "gaya_utama": "Visionary & Individualized Leadership — memimpin dengan menginspirasi makna di balik pekerjaan dan menghargai keunikan tiap anggota tim.",
+        "cara_memotivasi_tim": "Memberikan ruang kebebasan bereksperimen, menggali potensi unik setiap individu, dan menghubungkan tugas harian dengan visi besar.",
+        "tantangan_delegasi": "Perlu memperkuat sistem pemantauan rutin dan tenggat bertahap agar ide-ide besar tetap tereksekusi tepat waktu."
+      },
+      "pengambilan_keputusan_dan_konflik": {
+        "pola_keputusan": "Menggunakan intuisi nilai dan keselarasan batin: memilih opsi yang terasa paling otentik, bermakna, dan berintegritas secara estetis.",
+        "respons_konflik": "Merespons secara emosional dan mendalam; membutuhkan ruang sejenak untuk memproses perasaan sebelum berdiskusi jernih."
+      },
+      "lingkungan_kerja": {
+        "ideal": "Budaya kerja kreatif yang menghargai orisinalitas, memberikan fleksibilitas cara kerja, terbuka pada ide baru, dan menghormati individualitas.",
+        "red_flag": "Lingkungan birokratis yang menyeragamkan semua hal, komunikasi dangkal, atau budaya kerja yang memandang kreativitas sebagai pemborosan."
+      },
+      "user_manual": {
+        "dos": [
+          "Jelaskan 'mengapa' dan makna besar di balik proyek sebelum membahas detail teknisnya.",
+          "Berikan ruang kebebasan untuk mengeksplorasi pendekatan orisinal dalam menyelesaikan masalah.",
+          "Hargai keunikan perspektif mereka secara spesifik saat memberikan umpan balik."
+        ],
+        "donts": [
+          "Jangan membandingkan karya mereka secara merendahkan dengan standar seragam orang lain.",
+          "Hindari mengecilkan perasaan atau intuisi mereka dengan komentar 'kamu terlalu sensitif'.",
+          "Jangan mengurung mereka pada pekerjaan klerikal repetitif tanpa ruang kreasi."
+        ],
+        "partner_sinergi": "Tipe 1 (membantu menerjemahkan ide kreatif menjadi struktur disiplin) dan Tipe 9 (memberikan ketenangan yang menstabilkan emosi).",
+        "tipe_rawan_friksi": "Tipe 3 (terkadang terasa terlalu mengejar kemasan populer) serta Tipe 8 (gaya komunikasi blak-blakan dapat terasa kasar)."
+      },
+      "pemicu_stres": [
+        "Terjebak dalam pekerjaan rutin yang mekanis, seragam, dan kehilangan nilai kreativitas.",
+        "Merasa gagasan orisinal diabaikan atau dipaksa mengikuti cetakan standar yang biasa saja.",
+        "Lingkungan kerja yang dingin, dangkal, dan tidak memberi ruang bagi kejujuran ekspresi.",
+        "Kritik tajam yang menyerang hasil karya tanpa memahami konteks visi di baliknya."
+      ],
+      "disintegration": {
+        "target_tipe": 2,
+        "judul": "Arah Tekanan ke Sisi Negatif Tipe 2 (Bergantung Validasi & Emosional)",
+        "sinyal_peringatan_dini": [
+          "Mulai terus-menerus mencari kepastian apakah orang lain menyukai atau menghargai karya Anda.",
+          "Merasa disalahpahami namun tetap memaksakan diri menyenangkan orang lain demi mendapat perhatian.",
+          "Suasana hati naik-turun drastis berdasarkan respons kecil dari rekan atau atasan."
+        ],
+        "deskripsi_perilaku": "Di bawah tekanan berat, Tipe 4 kehilangan kemandirian emosionalnya dan bergeser menjadi sangat bergantung pada validasi eksternal, merasa teraniaya, serta menuntut perhatian secara emosional.",
+        "protokol_pemulihan_cepat": "Lakukan 'Grounding ke Fakta Objektif': pisahkan antara 'revisi terhadap dokumen/desain' dengan 'nilai diri Anda sebagai manusia', lalu selesaikan satu langkah teknis kecil."
+      },
+      "integration": {
+        "target_tipe": 1,
+        "judul": "Arah Pertumbuhan Optimal ke Sisi Positif Tipe 1 (Disiplin & Objektif)",
+        "deskripsi_perilaku": "Pada tingkat kematangan psikologis tinggi, Tipe 4 memadukan kedalaman kreativitasnya dengan disiplin struktur, konsistensi harian, dan objektivitas eksekusi Tipe 1 sehingga ide-ide besarnya terwujud nyata.",
+        "indikator_kematangan": [
+          "Tetap konsisten menyelesaikan komitmen kerja sesuai jadwal meskipun suasana hati sedang datar.",
+          "Mampu mengevaluasi karya sendiri secara objektif tanpa terjebak drama emosional.",
+          "Menyalurkan kepekaan unik menjadi sistem atau karya nyata yang bermanfaat luas bagi organisasi."
+        ]
+      },
+      "karir_dan_peran": {
+        "peran_alami_tim": "The Creative Conceptor & Meaning Architect",
+        "alasan_psikologis": "Peran yang memadukan eksplorasi gagasan orisinal, desain pengalaman, dan kedalaman narasi memungkinkan autentisitas diri bersinar penuh.",
+        "rekomendasi_jabatan": [
+          "Creative Director / Brand Concept Architect",
+          "UI/UX Experience & Product Designer",
+          "Content Strategist / Narrative Copywriter",
+          "R&D Innovation & Design Thinker",
+          "Organizational Culture & Talent Coach"
+        ]
+      },
+      "roadmap_pengembangan": {
+        "mindset_shift": "Geser prinsip kerja dari 'Saya harus menunggu suasana hati yang tepat untuk berkarya' menjadi 'Aksi disiplin yang konsisten justru akan melahirkan inspirasi'.",
+        "daily_micro_habit": "Gunakan aturan '15 Menit Mulai': saat menghadapi tugas rutin yang membosankan, kerjakan selama 15 menit pertama tanpa menilai kualitasnya.",
+        "behavioral_challenge_30_hari": "Buat jadwal tetap mingguan untuk menuntaskan seluruh administrasi dan tindak lanjut proyek sebelum masuk ke sesi eksplorasi ide baru.",
+        "pertanyaan_refleksi": [
+          "Bagaimana saya bisa menjaga konsistensi eksekusi harian tanpa bergantung pada naik-turunnya suasana hati?",
+          "Dalam situasi kerja apa saya cenderung menganggap masukan teknis sebagai penolakan pribadi?",
+          "Langkah konkret apa yang bisa saya ambil minggu ini untuk mewujudkan satu ide besar menjadi hasil nyata?"
+        ]
+      }
     },
     "5": {
       "tipe_id": 5,
       "julukan": "The Data & Knowledge Expert / Investigator",
-      "triad": "Head / Thinking Center",
-      "ringkasan_perilaku": "Individu yang analitis, terobsesi pada penguasaan data, rasional, mandiri, dan sangat menjaga efisiensi energi mental dari gangguan luar.",
-      "core_desire": "Penguasaan keahlian teknis, pemrosesan data objektif, kecukupan wawasan, dan privasi kerja.",
-      "core_fear": "Keterbatasan data saat ditanya, kehabisan energi emosional, serta tuntutan interaksi yang terlalu invasif.",
-      "kekuatan_utama": [
-        "Pemikiran Analitis & Sistematis",
-        "Penguasaan Kepakaran Teknis",
-        "Objektif & Sangat Rasional",
-        "Mandiri Memecahkan Masalah",
-        "Tenang di Tengah Kekacauan"
+      "triad": "Head",
+      "triad_label": "Head / Thinking Center",
+      "ringkasan_perilaku": [
+        "Individu dengan profil Tipe 5 adalah pusat kecerdasan analitis, penguasaan kepakaran teknis, dan objektivitas rasional di dalam organisasi. Anda terdorong untuk memahami cara kerja suatu sistem secara menyeluruh hingga ke akar mekanismenya sebelum mengambil kesimpulan atau bertindak.",
+        "Di tempat kerja, Anda tampil tenang, mandiri, hemat kata namun berbobot, dan tidak mudah terombang-ambing oleh kepanikan emosional tim. Anda memberikan nilai strategis yang sangat tinggi melalui riset mendalam, analisis data yang jernih, dan perancangan solusi jangka panjang yang kokoh."
       ],
-      "kelemahan_utama": [
-        "Dingin secara Emosional",
-        "Cenderung Terlalu Menarik Diri",
-        "Terjebak dalam 'Analysis Paralysis'",
-        "Kurang Berbagi Informasi ke Tim"
-      ],
-      "gaya_komunikasi": "Faktual, hemat kata, konseptual, berbasis riset empiris, dan bebas dari muatan emosional.",
-      "gaya_kepemimpinan": "Memimpin berbasis keahlian teknis, memberikan ruang otonomi riset pada tim, dan fokus pada strategi data.",
-      "lingkungan_ideal": "Lingkungan kerja yang tenang, menyediakan ruang privasi, berfokus pada riset/data, dan tidak banyak gangguan sosial.",
-      "pemicu_stres": "Tuntutan respons cepat tanpa data, rapat sosial yang berlarut-larut, dan invasi pada ruang kerja pribadi.",
-      "potensi_karir": [
-        "Data Scientist / Chief Architect",
-        "Cyber Security Specialist",
-        "Riset & Pengembangan (R&D)",
-        "Financial Quantitative Analyst",
-        "Spesialis Sistem Kompleks"
-      ],
+      "core_desire": {
+        "inti": "Penguasaan keahlian teknis mendalam, kecukupan data objektif, kemandirian berpikir, dan perlindungan ruang energi mental.",
+        "manifestasi_kerja": "Dalam praktik harian, dorongan ini membuat Anda melakukan riset tuntas sebelum rapat, menyusun argumen berbasis bukti empiris, dan menjaga fokus mendalam tanpa gangguan."
+      },
+      "core_fear": {
+        "inti": "Keterbatasan kompetensi saat diuji, kehabisan energi mental akibat tuntutan sosial berlebihan, atau bergantung pada pihak yang tidak kompeten.",
+        "manifestasi_kerja": "Ketakutan ini membuat Anda cenderung menahan pendapat hingga merasa 100% menguasai seluruh data, serta sangat menjaga privasi ruang dan waktu kerja."
+      },
       "wings": {
         "5w4": {
           "nama": "5w4 - The Iconoclastic Specialist",
-          "deskripsi": "Lebih imajinatif, menyukai teori abstrak yang tidak biasa, cenderung intuitif, dan menjaga independensi penuh."
+          "deskripsi": "Pengaruh sayap Tipe 4 menambah imajinasi konseptual, orisinalitas sudut pandang, dan minat pada teori atau solusi yang tidak konvensional.",
+          "gaya_kerja_spesifik": "Sangat kuat dalam merancang arsitektur konsep baru, riset eksploratif, dan menemukan pola tersembunyi di balik data kompleks."
         },
         "5w6": {
           "nama": "5w6 - The Technical System Analyst",
-          "deskripsi": "Lebih praktis, berfokus pada keamanan sistem, sangat terstruktur, dan suka menguji reliabilitas data."
+          "deskripsi": "Pengaruh sayap Tipe 6 memperkuat ketelitian praktis, pengujian reliabilitas sistem, serta fokus pada keamanan dan struktur kerja sama.",
+          "gaya_kerja_spesifik": "Unggul dalam analisis risiko teknis, rekayasa sistem yang andal, dan menguji validitas hipotesis secara sistematis."
         }
       },
-      "disintegration_target": 7,
-      "disintegration_desc": "Saat tertekan berat, menjadi tidak fokus, impulsif mengambil keputusan tanpa kalkulasi, dan mencari pelarian dangkal (beralih ke sisi negatif Tipe 7).",
-      "integration_target": 8,
-      "integration_desc": "Saat berkembang sehat, menjadi sangat percaya diri, berani memimpin eksekusi langsung, dan membagikan ilmunya secara tegas (beralih ke sisi positif Tipe 8).",
-      "saran_pengembangan": "Keluarlah dari zona teori konseptual dan ujilah pemikiran Anda lewat tindakan eksekusi riil di lapangan."
+      "perbandingan_sayap": "Jika sayap Tipe 4 lebih menonjol, analisis Anda lebih konseptual, imajinatif, dan independen; jika sayap Tipe 6 lebih menonjol, pendekatan Anda lebih terstruktur, praktis, dan berorientasi pada keandalan sistem.",
+      "blindspot_profile": {
+        "judul_titik_buta": "Kedalaman Analisis Data & Jarak Refleksi Objektif",
+        "dampak_kerja": "Skor rendah pada Tipe 5 menunjukkan Anda lebih mengandalkan intuisi tindakan, pengalaman langsung, atau konsultasi sosial daripada riset teoretis mendalam sebelum melangkah.",
+        "potensi_friksi": "Bisa melompat terlalu cepat ke kesimpulan atau tindakan tanpa memverifikasi data pendukung secara menyeluruh.",
+        "saran_kompensasi": "Sebelum mengambil keputusan besar, biasakan meminta ringkasan data historis atau melibatkan rekan analitis untuk menguji asumsi Anda."
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Pemikiran Analitis & Pemecahan Masalah Kompleks",
+          "deskripsi": "Mampu mengurai persoalan rumit menjadi komponen logis yang jernih dan menemukan akar penyebab masalah secara presisi."
+        },
+        {
+          "judul": "Ketenangan & Objektivitas di Tengah Krisis",
+          "deskripsi": "Tetap jernih dan rasional ketika lingkungan kerja dilanda kepanikan emosional sehingga mampu memberikan perspektif strategis."
+        },
+        {
+          "judul": "Penguasaan Kepakaran Teknis Mendalam",
+          "deskripsi": "Memiliki kapasitas belajar mandiri yang luar biasa untuk menjadi rujukan ahli (subject matter expert) di bidangnya."
+        },
+        {
+          "judul": "Kemandirian Kerja & Efisiensi Sumber Daya",
+          "deskripsi": "Mampu bekerja secara otonom dengan supervisi minimal dan merancang solusi yang hemat energi serta tepat sasaran."
+        },
+        {
+          "judul": "Visi Konseptual Jangka Panjang",
+          "deskripsi": "Mampu melihat pola tren dan implikasi sistemik ke depan yang sering terlewat oleh pemikiran jangka pendek."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Terjebak dalam Analysis Paralysis",
+          "akar_masalah": "Keyakinan bahwa informasi yang dimiliki belum cukup lengkap untuk mulai mengeksekusi tindakan.",
+          "dampak_risiko": "Momentum bisnis atau peluang eksekusi cepat dapat terlewat karena terlalu lama berada di fase riset dan simulasi."
+        },
+        {
+          "judul": "Komunikasi yang Terlalu Hemat & Terkesan Dingin",
+          "akar_masalah": "Menghemat energi interaksi sosial dan berfokus murni pada substansi logis tanpa pengantar emosional.",
+          "dampak_risiko": "Rekan kerja dapat salah mengartikan sikap tenang Anda sebagai ketidakpedulian atau keengganan berkolaborasi."
+        },
+        {
+          "judul": "Menahan Informasi Sebelum Merasa Sempurna",
+          "akar_masalah": "Enggan membagikan progres kerja setengah matang karena khawatir dipertanyakan sebelum data tuntas.",
+          "dampak_risiko": "Tim kehilangan visibilitas atas perkembangan proyek sehingga koordinasi lintas divisi menjadi terhambat."
+        },
+        {
+          "judul": "Kelelahan Sosial pada Rapat Intensif",
+          "akar_masalah": "Kapasitas baterai sosial yang terbatas ketika terus-menerus dituntut merespons secara spontan.",
+          "dampak_risiko": "Menarik diri dari diskusi tim dan membatasi kontribusi hanya pada area teknis sempit."
+        }
+      ],
+      "gaya_komunikasi": {
+        "karakteristik": "Faktual, ringkas, logis, konseptual, bebas dari drama emosional, dan mengutamakan presisi istilah.",
+        "cara_menerima_kritik": "Sangat terbuka terhadap koreksi berbasis data, logika valid, dan bukti empiris; namun langsung menutup diri terhadap argumen yang emosional atau tidak akurat.",
+        "kata_kunci_efektif": "Data, bukti empiris, efisiensi sistem, arsitektur logika, otonomi, dan objektivitas."
+      },
+      "gaya_kepemimpinan": {
+        "gaya_utama": "Expert & Autonomy-Granting Leadership — memimpin melalui kedalaman strategi konseptual dan memberikan kebebasan penuh kepada tim yang kompeten.",
+        "cara_memotivasi_tim": "Menyediakan kejelasan kerangka berpikir, menghormati ruang kerja mandiri tim, dan mendorong penguasaan keahlian.",
+        "tantangan_delegasi": "Perlu meningkatkan frekuensi komunikasi proaktif dan kehadiran emosional agar anggota tim tidak merasa berjalan sendirian."
+      },
+      "pengambilan_keputusan_dan_konflik": {
+        "pola_keputusan": "Mengumpulkan data secara menyeluruh, menganalisis berbagai variabel dan skenario, lalu memilih opsi paling rasional secara objektif.",
+        "respons_konflik": "Mengambil jarak emosional untuk menganalisis duduk perkara secara dingin; memilih mundur jika perdebatan berubah menjadi adu emosi."
+      },
+      "lingkungan_kerja": {
+        "ideal": "Organisasi berbasis pengetahuan dan data yang menghormati privasi fokus kerja, memiliki agenda rapat terstruktur, dan memberi ruang riset mendalam.",
+        "red_flag": "Budaya rapat dadakan sepanjang hari, mikro-manajemen yang terus menginterupsi fokus, atau pengambilan keputusan tanpa dasar data."
+      },
+      "user_manual": {
+        "dos": [
+          "Kirimkan agenda rapat dan bahan bacaan lebih awal agar mereka punya waktu memproses dan menyiapkan analisis terbaik.",
+          "Hormati blok waktu fokus mendalam (deep work) mereka tanpa interupsi yang tidak mendesak.",
+          "Dukung argumen atau permintaan Anda dengan data, logika jernih, dan tujuan strategis."
+        ],
+        "donts": [
+          "Jangan menodong jawaban strategis secara mendadak di tengah forum tanpa memberi ruang berpikir.",
+          "Hindari memaksa mereka terlibat dalam basa-basi sosial berlebihan atau rapat tanpa agenda jelas.",
+          "Jangan meremehkan analisis teknis mereka hanya berdasarkan asumsi emosional."
+        ],
+        "partner_sinergi": "Tipe 8 (membantu menerjemahkan analisis mendalam menjadi eksekusi cepat) dan Tipe 2 atau 9 (menjembatani komunikasi dengan pemangku kepentingan).",
+        "tipe_rawan_friksi": "Tipe 2 (kebutuhan kedekatan emosional tinggi dapat terasa menguras energi) serta Tipe 7 (terkadang terasa melompat-lompat tanpa pendalaman)."
+      },
+      "pemicu_stres": [
+        "Tuntutan merespons secara spontan di bawah tekanan tanpa kecukupan data pendukung.",
+        "Jadwal rapat beruntun yang menyita seluruh waktu fokus dan privasi mental.",
+        "Intervensi mikro-manajemen yang membatasi otonomi cara berpikir dan bekerja.",
+        "Lingkungan kerja yang penuh drama emosional dan tidak menghargai objektivitas."
+      ],
+      "disintegration": {
+        "target_tipe": 7,
+        "judul": "Arah Tekanan ke Sisi Negatif Tipe 7 (Tersebar & Impulsif)",
+        "sinyal_peringatan_dini": [
+          "Mulai melompat dari satu topik riset ke topik lain tanpa menuntaskan satu pun kesimpulan.",
+          "Mencari pelarian kognitif (browsing tanpa arah) untuk menghindari tuntutan eksekusi yang menekan.",
+          "Menjadi gelisah, sinis, dan mengambil keputusan tergesa-gesa di luar karakter analitis biasanya."
+        ],
+        "deskripsi_perilaku": "Saat energi mental terkuras habis oleh tuntutan luar, fokus tajam Tipe 5 pecah—bergeser menjadi tidak terarah, hiperaktif secara mental, impulsif, dan kehilangan kedalaman analisis.",
+        "protokol_pemulihan_cepat": "Lakukan 'Isolasi Pemulihan 60 Menit': tutup seluruh kanal komunikasi, pilih satu masalah paling krusial, dan tuangkan analisisnya dalam 3 poin keputusan konkret."
+      },
+      "integration": {
+        "target_tipe": 8,
+        "judul": "Arah Pertumbuhan Optimal ke Sisi Positif Tipe 8 (Tegas & Berani Memimpin)",
+        "deskripsi_perilaku": "Pada tingkat kematangan psikologis tinggi, Tipe 5 keluar dari menara gading konsep dan menyalurkan kecerdasannya menjadi kepemimpinan yang berani, tegas mengambil keputusan, dan berdampak langsung di lapangan.",
+        "indikator_kematangan": [
+          "Berani mengambil keputusan strategis meski data baru tersedia 80% tanpa menunda momentum.",
+          "Menyampaikan kepakaran dan posisi strategis secara vokal, percaya diri, dan memengaruhi arah tim.",
+          "Mampu hadir secara utuh dan melindungi kepentingan tim dalam situasi negosiasi maupun krisis."
+        ]
+      },
+      "karir_dan_peran": {
+        "peran_alami_tim": "The Knowledge Architect & Strategic Analyst",
+        "alasan_psikologis": "Peran yang menuntut pemecahan masalah kompleks, penguasaan kepakaran spesialis, dan otonomi berpikir memberikan kepuasan intelektual maksimal.",
+        "rekomendasi_jabatan": [
+          "Data Scientist / Quantitative Research Lead",
+          "Enterprise Systems & Solution Architect",
+          "Cyber Security & Intelligence Specialist",
+          "R&D Principal Investigator",
+          "Corporate Strategy & Economic Analyst"
+        ]
+      },
+      "roadmap_pengembangan": {
+        "mindset_shift": "Ubah prinsip dari 'Saya harus tahu 100% sebelum berbicara atau bertindak' menjadi 'Pengetahuan terbaik diuji dan disempurnakan melalui eksekusi nyata'.",
+        "daily_micro_habit": "Bagikan satu ringkasan progres singkat (3 kalimat) kepada tim atau pimpinan di akhir hari tanpa menunggu seluruh riset selesai sempurna.",
+        "behavioral_challenge_30_hari": "Dalam setiap rapat minggu ini, targetkan menyampaikan satu pandangan strategis dalam 15 menit pertama diskusi sebelum diminta.",
+        "pertanyaan_refleksi": [
+          "Keputusan penting apa yang saat ini tertunda bukan karena kurangnya data, melainkan karena kekhawatiran menghadapi eksekusi lapangan?",
+          "Bagaimana saya bisa membagikan wawasan teknis saya dengan bahasa yang lebih mudah dipahami dan menggerakkan rekan non-teknis?",
+          "Batasan waktu fokus apa yang perlu saya komunikasikan secara asertif kepada tim agar energi mental saya tetap optimal?"
+        ]
+      }
     },
     "6": {
       "tipe_id": 6,
       "julukan": "The Risk & Compliance Analyst / Loyalist",
-      "triad": "Head / Thinking Center",
-      "ringkasan_perilaku": "Individu yang sangat setia, waspada terhadap risiko krisis, teliti menguji keandalan sistem, dan sangat menghargai kepastian panduan organisasi.",
-      "core_desire": "Keamanan posisi kerja, mitigasi risiko krisis, kejelasan petunjuk, dan loyalitas kelompok.",
-      "core_fear": "Ketidakpastian arah, ketiadaan panduan baku, ancaman krisis tak terduga, dan pengkhianatan.",
-      "kekuatan_utama": [
-        "Kewaspadaan & Mitigasi Risiko",
-        "Loyalitas Organisasi Tinggi",
-        "Pencegah Krisis Masa Depan",
-        "Cermat Menguji Keandalan Sistem",
-        "Pekerja Tim yang Sangat Andal"
+      "triad": "Head",
+      "triad_label": "Head / Thinking Center",
+      "ringkasan_perilaku": [
+        "Individu dengan profil Tipe 6 adalah penjaga keandalan sistem, mitigasi risiko, dan loyalitas kolektif di dalam organisasi. Anda memiliki radar kognitif yang sangat terlatih untuk mendeteksi celah kerentanan, menguji asumsi yang terlalu optimistis, dan menyiapkan rencana cadangan sebelum krisis benar-benar terjadi.",
+        "Di lingkungan kerja, Anda dikenal sebagai anggota tim yang sangat setia, bertanggung jawab tinggi terhadap komitmen bersama, dan cermat memastikan kepatuhan pada panduan keselamatan maupun regulasi. Keberadaan Anda membuat organisasi mampu bertumbuh di atas fondasi yang aman dan teruji."
       ],
-      "kelemahan_utama": [
-        "Rentan Kecemasan Berlebih (Anxiety)",
-        "Curiga Berlebihan pada Perubahan",
-        "Lambat Mengambil Keputusan Mandiri",
-        "Terjebak pada Skenario Terburuk"
-      ],
-      "gaya_komunikasi": "Hati-hati, mempertanyakan asumsi, terstruktur, mencari kepastian, dan fokus pada prosedur proteksi.",
-      "gaya_kepemimpinan": "Memimpin dengan melindungi tim dari ancaman, memastikan patuh arahan pusat, dan membangun konsensus bersama.",
-      "lingkungan_ideal": "Lingkungan yang stabil, beraturan jelas, memiliki kepemimpinan yang dapat dipercaya, dan menjamin kepastian karier.",
-      "pemicu_stres": "Keputusan instan tanpa mitigasi risiko, instruksi dari pimpinan yang mencla-mencle, dan suasana serba instabil.",
-      "potensi_karir": [
-        "Risk Management Director",
-        "Occupational Safety Specialist (HSE)",
-        "Legal & Regulatory Analyst",
-        "Chief Operations Officer (COO)",
-        "Spesialis Mitigasi Bencana / Krisis"
-      ],
+      "core_desire": {
+        "inti": "Keamanan dan kepastian arah kerja, kejelasan struktur panduan, mitigasi risiko krisis, serta dukungan kelompok yang dapat dipercaya.",
+        "manifestasi_kerja": "Dalam praktik harian, dorongan ini membuat Anda selalu menyusun skenario 'bagaimana jika terjadi masalah' (what-if analysis), memverifikasi keabsahan informasi, dan setia membela tim yang dipimpin secara adil."
+      },
+      "core_fear": {
+        "inti": "Berada dalam ketidakpastian tanpa panduan jelas, menghadapi krisis tak terduga tanpa persiapan, atau dikhianati oleh otoritas/rekan kerja.",
+        "manifestasi_kerja": "Ketakutan ini membuat Anda sangat peka terhadap inkonsistensi kebijakan pimpinan dan terdorong menguji komitmen orang lain sebelum memberikan kepercayaan penuh."
+      },
       "wings": {
         "6w5": {
           "nama": "6w5 - The Defender Analyst",
-          "deskripsi": "Lebih independen, mengandalkan analisis teknis mendalam untuk mengurangi rasa cemas, dan sangat analitis."
+          "deskripsi": "Pengaruh sayap Tipe 5 menambah kemandirian analitis, ketelitian teknis, dan kecenderungan meredakan kecemasan melalui penguasaan data.",
+          "gaya_kerja_spesifik": "Lebih tenang, fokus pada analisis sistemik, investigasi risiko secara mendalam, dan bekerja mandiri mengawal keandalan operasional."
         },
         "6w7": {
           "nama": "6w7 - The Buddy Catalyst",
-          "deskripsi": "Lebih ekstrovert, ramah, mencoba mengatasi kecemasan lewat humor dan pergaulan dinamis dengan kawan tim."
+          "deskripsi": "Pengaruh sayap Tipe 7 menambah kehangatan sosial, selera humor, dan kemampuan membangun solidaritas tim yang dinamis.",
+          "gaya_kerja_spesifik": "Sangat komunikatif, lihai mencairkan ketegangan rapat, membangun konsensus kelompok, dan sigap berkoordinasi lintas divisi."
         }
       },
-      "disintegration_target": 3,
-      "disintegration_desc": "Saat tertekan berat, menjadi berpura-pura tangguh secara kompetitif, defensif menutupi kesalahan, dan mengejar status luar (beralih ke sisi negatif Tipe 3).",
-      "integration_target": 9,
-      "integration_desc": "Saat berkembang sehat, menjadi sosok yang tenang, optimis, percaya pada alur kerja, serta memancarkan kedamaian internal (beralih ke sisi positif Tipe 9).",
-      "saran_pengembangan": "Percayalah pada intuisi dan kemampuan diri sendiri untuk mengatasi situasi yang belum terprediksi."
+      "perbandingan_sayap": "Jika sayap Tipe 5 lebih menonjol, Anda mengatasi ketidakpastian melalui analisis teknis mendalam secara mandiri; jika sayap Tipe 7 lebih menonjol, Anda mengandalkan komunikasi aktif dan solidaritas tim.",
+      "blindspot_profile": {
+        "judul_titik_buta": "Antisipasi Risiko Dini & Kewaspadaan Kontingensi",
+        "dampak_kerja": "Skor rendah pada Tipe 6 menunjukkan Anda cenderung melangkah dengan optimisme tinggi atau kepercayaan spontan tanpa terlalu banyak memikirkan skenario terburuk.",
+        "potensi_friksi": "Bisa kurang menyiapkan rencana cadangan (Plan B) saat menghadapi perubahan mendadak atau mempersepsikan rekan yang berhati-hati sebagai penghambat kemajuan.",
+        "saran_kompensasi": "Sebelum meluncurkan proyek baru, lakukan sesi 'Pre-Mortem' singkat 15 menit untuk mengidentifikasi 3 risiko utama dan langkah mitigasinya."
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Kewaspadaan Tinggi & Mitigasi Risiko Dini",
+          "deskripsi": "Mampu memprediksi potensi hambatan operasional, celah keamanan, dan skenario krisis jauh sebelum berdampak pada organisasi."
+        },
+        {
+          "judul": "Loyalitas & Dedikasi Tinggi pada Kelompok",
+          "deskripsi": "Menunjukkan kesetiaan luar biasa terhadap misi tim dan selalu hadir mendukung rekan saat menghadapi masa sulit."
+        },
+        {
+          "judul": "Penguji Keandalan Sistem & Asumsi (Devil's Advocate)",
+          "deskripsi": "Mengajukan pertanyaan kritis yang menyelamatkan tim dari keputusan gegabah atau perencanaan yang terlalu optimistis."
+        },
+        {
+          "judul": "Kepatuhan Regulasi & Tata Kelola Aman",
+          "deskripsi": "Memastikan setiap langkah eksekusi berjalan sesuai koridor hukum, standar keselamatan, dan kebijakan resmi perusahaan."
+        },
+        {
+          "judul": "Kesiapsiagaan & Ketahanan Saat Krisis Terjadi",
+          "deskripsi": "Karena sudah memikirkan berbagai skenario buruk sebelumnya, Anda justru sangat sigap dan terorganisir ketika krisis nyata tiba."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Overthinking & Kecemasan Skenario Terburuk",
+          "akar_masalah": "Pikiran terus-menerus memindai potensi ancaman dan ketidakpastian di masa depan.",
+          "dampak_risiko": "Menguras energi mental sebelum pekerjaan dimulai dan membuat langkah eksekusi terasa lebih berat dari kenyataannya."
+        },
+        {
+          "judul": "Keraguan Mengambil Keputusan Otonom Tanpa Validasi",
+          "akar_masalah": "Kekhawatiran menanggung risiko sendirian apabila keputusan ternyata keliru.",
+          "dampak_risiko": "Cenderung mencari persetujuan berlapis dari atasan atau konsensus tim sehingga memperlambat kecepatan respons."
+        },
+        {
+          "judul": "Skeptisisme Berlebihan terhadap Perubahan Baru",
+          "akar_masalah": "Mencurigai motif tersembunyi atau dampak negatif di balik kebijakan maupun inisiatif mendadak.",
+          "dampak_risiko": "Dapat terkesan pesimistis atau resisten di mata rekan kerja yang antusias mendorong inovasi baru."
+        },
+        {
+          "judul": "Proyeksi Kekhawatiran ke Lingkungan Tim",
+          "akar_masalah": "Menyuarakan seluruh daftar potensi masalah sekaligus tanpa membedakan tingkat probabilitasnya.",
+          "dampak_risiko": "Dapat menularkan rasa cemas dan keraguan kepada anggota tim yang kurang siap secara mental."
+        }
+      ],
+      "gaya_komunikasi": {
+        "karakteristik": "Hati-hati, analitis, mengajukan pertanyaan klarifikasi untuk memastikan kepastian, jujur, dan berfokus pada perlindungan tim.",
+        "cara_menerima_kritik": "Menerima masukan dengan baik apabila disampaikan oleh figur yang konsisten, adil, dan memiliki niat tulus membantu mengamankan kinerja—bukan jebakan.",
+        "kata_kunci_efektif": "Kepastian, mitigasi risiko, kejelasan panduan, kepercayaan, rencana cadangan, dan solidaritas."
+      },
+      "gaya_kepemimpinan": {
+        "gaya_utama": "Protective & Consensus-Building Leadership — memimpin dengan melindungi tim dari ancaman luar, menjaga kejelasan aturan, dan membangun kekompakan.",
+        "cara_memotivasi_tim": "Menciptakan rasa aman psikologis, bersikap transparan mengenai situasi organisasi, dan memperjuangkan hak serta perlindungan tim.",
+        "tantangan_delegasi": "Perlu melatih keberanian mengambil keputusan final secara mandiri dan menumbuhkan kepercayaan diri anggota tim dalam menghadapi ketidakpastian."
+      },
+      "pengambilan_keputusan_dan_konflik": {
+        "pola_keputusan": "Mengevaluasi tingkat keamanan, membandingkan pro-kontra dan rencana cadangan, serta berkonsultasi dengan pihak terpercaya sebelum memutuskan.",
+        "respons_konflik": "Waspada dan berhati-hati menguji niat lawan bicara; akan membela posisi secara gigih apabila merasa nilai keadilan atau keamanan tim terancam."
+      },
+      "lingkungan_kerja": {
+        "ideal": "Organisasi yang stabil dengan kepemimpinan yang konsisten dan transparan, memiliki SOP perlindungan risiko jelas, serta budaya saling percaya.",
+        "red_flag": "Kebijakan pimpinan yang plin-plan dan tidak dapat diprediksi, budaya politik saling menjatuhkan, atau tuntutan bergerak tanpa jaring pengaman."
+      },
+      "user_manual": {
+        "dos": [
+          "Bersikaplah konsisten, transparan, dan tepati setiap komitmen agar kepercayaan mereka terbangun kokoh.",
+          "Libatkan mereka sejak tahap perencanaan untuk memetakan potensi risiko dan menyiapkan rencana cadangan.",
+          "Berikan kejelasan batasan wewenang sehingga mereka tahu seberapa jauh boleh mengambil keputusan mandiri."
+        ],
+        "donts": [
+          "Jangan memberikan kejutan perubahan kebijakan mendadak tanpa konteks alasan yang jujur.",
+          "Hindari menyepelekan kekhawatiran risiko mereka dengan mengatakan 'tenang saja, pasti beres' tanpa data.",
+          "Jangan bersikap ambigu atau menyembunyikan informasi penting yang berdampak pada pekerjaan mereka."
+        ],
+        "partner_sinergi": "Tipe 9 (memberikan ketenangan emosional) dan Tipe 8 atau 3 (membantu mendorong keberanian eksekusi setelah risiko dipetakan).",
+        "tipe_rawan_friksi": "Tipe 7 (terkadang terasa terlalu gegabah mengabaikan risiko) serta Tipe 3 (bisa terasa terlalu berfokus pada citra daripada substansi keamanan)."
+      },
+      "pemicu_stres": [
+        "Instruksi pimpinan yang berubah-ubah tanpa kejelasan arah dan alasan logis.",
+        "Dipaksa mengambil keputusan berisiko tinggi tanpa data valid maupun dukungan otoritas.",
+        "Ketidakjujuran atau inkonsistensi sikap dari rekan kerja maupun manajemen.",
+        "Situasi krisis mendadak di mana tidak tersedia prosedur penanganan standar."
+      ],
+      "disintegration": {
+        "target_tipe": 3,
+        "judul": "Arah Tekanan ke Sisi Negatif Tipe 3 (Defensif & Berpura-pura Tangguh)",
+        "sinyal_peringatan_dini": [
+          "Mulai bekerja secara reaktif berlebihan demi membuktikan diri tidak bersalah atau kompeten.",
+          "Menjadi defensif, menutupi keraguan dengan sikap terlalu percaya diri yang kaku.",
+          "Terlalu mencemaskan penilaian atasan sehingga mengorbankan kejujuran komunikasi."
+        ],
+        "deskripsi_perilaku": "Di bawah tekanan kecemasan ekstrem, Tipe 6 menutupi rasa tidak amannya dengan bergeser ke sisi negatif Tipe 3—menjadi kompetitif secara defensif, terobsesi pada citra aman, dan menyangkal kerentanan.",
+        "protokol_pemulihan_cepat": "Lakukan 'Matriks Probabilitas vs Dampak': tuliskan 3 skenario terburuk di kertas, beri skor kemungkinan terjadinya (1–5), dan fokus hanya pada mitigasi untuk skor di atas 3."
+      },
+      "integration": {
+        "target_tipe": 9,
+        "judul": "Arah Pertumbuhan Optimal ke Sisi Positif Tipe 9 (Tenang & Percaya pada Proses)",
+        "deskripsi_perilaku": "Pada tingkat kematangan psikologis tinggi, Tipe 6 melepaskan kecemasan berlebihnya dan menyerap ketenangan batin, optimisme stabil, serta kepercayaan diri Tipe 9 dalam menghadapi dinamika hidup.",
+        "indikator_kematangan": [
+          "Mampu membedakan antara risiko nyata yang perlu dimitigasi dengan kekhawatiran imajiner.",
+          "Mempercayai intuisi dan kapasitas diri sendiri untuk menyelesaikan masalah yang belum terprediksi.",
+          "Memancarkan ketenangan yang menstabilkan tim di tengah perubahan lingkungan bisnis."
+        ]
+      },
+      "karir_dan_peran": {
+        "peran_alami_tim": "The Risk Strategist & Operational Anchor",
+        "alasan_psikologis": "Peran yang menuntut kewaspadaan sistemik, tata kelola keselamatan, dan perlindungan stabilitas organisasi menyalurkan kecerdasan analitis secara konstruktif.",
+        "rekomendasi_jabatan": [
+          "Enterprise Risk Management & Compliance Director",
+          "Health, Safety, Security & Environment (HSSE) Lead",
+          "Legal, Regulatory & Audit Analyst",
+          "Operations & Business Continuity Manager",
+          "Information Security & Governance Officer"
+        ]
+      },
+      "roadmap_pengembangan": {
+        "mindset_shift": "Ubah pertanyaan internal dari 'Apa saja yang bisa salah jika saya melangkah?' menjadi 'Saya memiliki kapasitas untuk menangani apa pun yang muncul di depan'.",
+        "daily_micro_habit": "Catat 1 keputusan mandiri yang berhasil Anda ambil setiap hari beserta hasil positifnya untuk membangun bukti kepercayaan pada diri sendiri.",
+        "behavioral_challenge_30_hari": "Ambil satu keputusan operasional tingkat menengah setiap minggu tanpa meminta persetujuan ulang dari orang lain setelah analisis risiko dasar selesai.",
+        "pertanyaan_refleksi": [
+          "Kekhawatiran mana minggu ini yang didasarkan pada bukti nyata, dan mana yang murni skenario imajinasi di kepala saya?",
+          "Bukti keberhasilan masa lalu apa yang menunjukkan bahwa saya sebenarnya mampu mengatasi situasi tak terduga?",
+          "Bagaimana saya bisa menyampaikan analisis risiko kepada tim secara konstruktif sehingga tetap menjaga optimisme mereka?"
+        ]
+      }
     },
     "7": {
       "tipe_id": 7,
       "julukan": "The Innovation Catalyst / Enthusiast",
-      "triad": "Head / Thinking Center",
-      "ringkasan_perilaku": "Individu yang energik, optimis, kaya akan ide inovatif, menyukai variasi tugas, dan selalu mencari peluang pertumbuhan baru di masa depan.",
-      "core_desire": "Variasi tantangan baru, kebebasan berekspresi, ide-ide inovatif, dan peluang masa depan yang cerah.",
-      "core_fear": "Terjebak dalam rutinitas membosankan, keterbatasan opsi, dan perasaan terkekang.",
-      "kekuatan_utama": [
-        "Inovasi & Multitalenta Cepat",
-        "Optimisme & Motivator Tim",
-        "Menemukan Peluang Bisnis Baru",
-        "Fleksibilitas & Adaptasi Tinggi",
-        "Pencetus Solusi Praktis-Kreatif"
+      "triad": "Head",
+      "triad_label": "Head / Thinking Center",
+      "ringkasan_perilaku": [
+        "Individu dengan profil Tipe 7 adalah mesin inovasi, optimisme visioner, dan kelincahan berpikir di dalam organisasi. Pikiran Anda bekerja dengan kecepatan tinggi untuk menghubungkan beragam disiplin ide, melihat peluang baru di tengah kebuntuan, dan mengubah tantangan berat menjadi proyek yang menarik.",
+        "Di lingkungan kerja, Anda membawa energi antusiasme yang menular, kemampuan multitalenta yang cepat beradaptasi, dan keberanian mengeksplorasi terobosan masa depan. Anda memberikan nilai luar biasa pada tahap inisiasi proyek, brainstorming strategi, dan pembukaan pasar maupun solusi baru."
       ],
-      "kelemahan_utama": [
-        "Kurang Fokus / Mudah Terdistraksi",
-        "Sulit Menuntaskan Detail Panjang",
-        "Lari dari Masalah Teknis Rumit",
-        "Impulsif Memulai Proyek Baru"
-      ],
-      "gaya_komunikasi": "Energik, antusias, persuasif, bercerita visi masa depan, serba cepat, dan kaya inspirasi.",
-      "gaya_kepemimpinan": "Memimpin lewat visi inovatif, memberikan semangat kebebasan mencoba, dan mendorong terobosan baru.",
-      "lingkungan_ideal": "Lingkungan yang dinamis, kaya variasi proyek, tidak kaku, serta menghargai ide-ide terobosan.",
-      "pemicu_stres": "Tugas administratif berulang (repetitif), mikro-manajemen, dan keharusan duduk diam pada prosedur kaku.",
-      "potensi_karir": [
-        "Innovation Manager / Strategist",
-        "Venture Capitalist Analyst",
-        "Serial Entrepreneur",
-        "Chief Marketing Officer (CMO)",
-        "Event Lead Innovator"
-      ],
+      "core_desire": {
+        "inti": "Kebebasan mengeksplorasi peluang masa depan, variasi tantangan kreatif, stimulasi intelektual, dan kepuasan antusiasme kerja.",
+        "manifestasi_kerja": "Dalam praktik harian, dorongan ini membuat Anda selalu mencari cara kerja yang lebih segar, cepat bosan dengan pola lama yang lamban, dan bersemangat menginisiasi proyek terobosan."
+      },
+      "core_fear": {
+        "inti": "Terjebak dalam rutinitas membosankan, kehilangan kebebasan opsi, mengalami kebuntuan tanpa jalan keluar, atau terkekang aturan kaku.",
+        "manifestasi_kerja": "Ketakutan ini membuat Anda cenderung menjaga banyak opsi tetap terbuka sekaligus dan segera berpindah fokus ketika suatu pekerjaan terasa terlalu repetitif."
+      },
       "wings": {
         "7w6": {
           "nama": "7w6 - The Collaborative Catalyst",
-          "deskripsi": "Lebih bertanggung jawab pada komitmen tim, hangat dalam relasi sosial, dan memperhatikan faktor keamanan."
+          "deskripsi": "Pengaruh sayap Tipe 6 menambah kepekaan terhadap dinamika tim, kehangatan humor sosial, dan rasa tanggung jawab pada komitmen bersama.",
+          "gaya_kerja_spesifik": "Lebih berorientasi pada kolaborasi kelompok, lihai membangun semangat tim yang solid, dan lebih memperhatikan faktor keamanan proyek."
         },
         "7w8": {
           "nama": "7w8 - The Realist Challenger",
-          "deskripsi": "Sangat pragmatis, tegas, berani mengambil risiko besar, kompetitif, dan berorientasi eksekusi cepat."
+          "deskripsi": "Pengaruh sayap Tipe 8 menambah ketegasan pragmatis, keberanian mengambil risiko besar, dan dorongan kuat untuk mengeksekusi visi secara nyata.",
+          "gaya_kerja_spesifik": "Sangat kompetitif, berorientasi pada kendali bisnis, cepat mengambil keputusan strategis, dan tidak takut menghadapi hambatan besar."
         }
       },
-      "disintegration_target": 1,
-      "disintegration_desc": "Saat tertekan berat, menjadi sangat kaku, suka menyalahkan orang lain, kritis tanpa alasan jelas, dan perfeksionis sempit (beralih ke sisi negatif Tipe 1).",
-      "integration_target": 5,
-      "integration_desc": "Saat berkembang sehat, menjadi sangat fokus, mendalam pada satu prioritas, mampu mencerna data kompleks, dan tuntas berkarya (beralih ke sisi positif Tipe 5).",
-      "saran_pengembangan": "Disiplinkan diri Anda untuk menyelesaikan komitmen utama hingga tuntas sebelum berpindah ke peluang baru."
+      "perbandingan_sayap": "Jika sayap Tipe 6 lebih menonjol, energi inovasi Anda sangat kolaboratif dan berorientasi pada tim; jika sayap Tipe 8 lebih menonjol, gaya Anda lebih tegas, pragmatis, dan berfokus pada ekspansi bisnis.",
+      "blindspot_profile": {
+        "judul_titik_buta": "Kelincahan Ide Visioner & Optimisme Eksploratif",
+        "dampak_kerja": "Skor rendah pada Tipe 7 menunjukkan Anda lebih memilih stabilitas, pendalaman fokus pada satu jalur, dan kehati-hatian realistis dibandingkan terus mengejar ide atau variasi baru.",
+        "potensi_friksi": "Bisa merasa kewalahan atau terganggu oleh rekan kerja yang terus melempar ide baru di tengah proyek yang sedang berjalan.",
+        "saran_kompensasi": "Jadwalkan sesi brainstorming khusus secara berkala untuk mengeksplorasi alternatif inovasi tanpa mengganggu fokus operasional harian."
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Katalisator Inovasi & Pemikiran Visioner",
+          "deskripsi": "Mampu melihat tren peluang masa depan dan menghubungkan konsep-konsep berbeda menjadi ide produk atau strategi baru."
+        },
+        {
+          "judul": "Kelincahan Belajar & Multitalenta Cepat",
+          "deskripsi": "Sangat cepat menangkap inti dari bidang baru sehingga mampu beradaptasi secara gesit dalam proyek lintas fungsi."
+        },
+        {
+          "judul": "Optimisme & Pembangkit Energi Tim",
+          "deskripsi": "Mampu mengangkat semangat rekan kerja saat menghadapi kebuntuan dengan menghadirkan sudut pandang baru yang penuh harapan."
+        },
+        {
+          "judul": "Kreativitas Solusi Praktis-Spontan",
+          "deskripsi": "Unggul dalam menemukan jalan keluar kreatif (reframing) ketika rencana awal terbentur kendala lapangan."
+        },
+        {
+          "judul": "Kecakapan Persuasi & Komunikasi Visioner",
+          "deskripsi": "Mampu mempresentasikan visi besar dengan antusiasme menular yang menggerakkan dukungan klien maupun tim."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Terlalu Banyak Inisiatif Tanpa Penyelesaian Tuntas",
+          "akar_masalah": "Antusiasme tinggi pada fase awal ide namun minat menurun cepat ketika memasuki fase detail operasional yang panjang.",
+          "dampak_risiko": "Proyek-proyek menjanjikan menumpuk di tahap 70% selesai karena perhatian sudah berpindah ke peluang baru berikutnya."
+        },
+        {
+          "judul": "Mudah Terdistraksi & Kurang Sabar pada Detail Mikro",
+          "akar_masalah": "Pikiran bergerak melompat dari satu asosiasi ide ke ide lain dengan kecepatan tinggi.",
+          "dampak_risiko": "Celah administratif, akurasi angka kecil, atau tindak lanjut rutin berisiko terlewat jika tidak dibantu sistem."
+        },
+        {
+          "judul": "Kecenderungan Menghindari Masalah Teknis/Emosional yang Berat",
+          "akar_masalah": "Dorongan bawah sadar untuk menjaga suasana tetap positif dan terhindar dari rasa tertekan atau kebosanan.",
+          "dampak_risiko": "Masalah sulit sering diperhalus dengan optimisme berlebih alih-alih dibedah akar penyebabnya secara tuntas."
+        },
+        {
+          "judul": "Komitmen Berlebih (Over-Promising)",
+          "akar_masalah": "Mengatakan 'ya' pada terlalu banyak peluang menarik karena tidak ingin melewatkan potensi kesuksesan.",
+          "dampak_risiko": "Kapasitas waktu tim terbagi terlalu tipis dan tenggat waktu menjadi sulit dipenuhi secara konsisten."
+        }
+      ],
+      "gaya_komunikasi": {
+        "karakteristik": "Energik, antusias, cepat, kaya cerita visi dan kemungkinan baru, persuasif, serta penuh humor.",
+        "cara_menerima_kritik": "Menerima masukan dengan baik apabila disampaikan secara ringkas, berorientasi pada peningkatan peluang masa depan, dan tidak terasa menghakimi.",
+        "kata_kunci_efektif": "Inovasi, peluang baru, kebebasan kreasi, visi masa depan, variasi, dan terobosan."
+      },
+      "gaya_kepemimpinan": {
+        "gaya_utama": "Inspirational & Entrepreneurial Leadership — memimpin dengan menyebarkan visi besar, mendorong eksperimen berani, dan menciptakan suasana kerja dinamis.",
+        "cara_memotivasi_tim": "Memberikan kebebasan berkreasi, menghargai inisiatif segar, dan menjadikan target kerja sebagai petualangan pertumbuhan yang menarik.",
+        "tantangan_delegasi": "Sangat pandai mendelegasikan ide besar, namun perlu membangun mekanisme pemantauan rutin agar tim tidak bingung oleh perubahan arah terlalu cepat."
+      },
+      "pengambilan_keputusan_dan_konflik": {
+        "pola_keputusan": "Cepat melihat peluang positif dan memilih opsi yang membuka ruang ekspansi terluas; cenderung menghindari pilihan yang terasa membatasi.",
+        "respons_konflik": "Berusaha mencairkan ketegangan dengan humor atau mengalihkan fokus ke solusi masa depan; menghindari konfrontasi emosional yang berkepanjangan."
+      },
+      "lingkungan_kerja": {
+        "ideal": "Organisasi dinamis yang menghargai inovasi, memberikan variasi proyek strategis, memiliki fleksibilitas kerja tinggi, dan minim birokrasi kaku.",
+        "red_flag": "Pekerjaan administratif repetitif sepanjang hari, mikro-manajemen ketat, atau budaya kerja konservatif yang menolak perubahan."
+      },
+      "user_manual": {
+        "dos": [
+          "Berikan ruang untuk brainstorming dan jelaskan gambaran besar visi proyek sebelum masuk ke aturan teknis.",
+          "Ciptakan variasi tantangan dan berikan otonomi cara mencapai hasil.",
+          "Sandingkan mereka dengan rekan eksekutor detail yang dapat mengawal implementasi ide mereka hingga tuntas."
+        ],
+        "donts": [
+          "Jangan mengurung mereka pada tugas klerikal berulang tanpa variasi atau ruang inovasi.",
+          "Hindari melakukan mikro-manajemen atas setiap langkah kecil cara kerja mereka.",
+          "Jangan mematikan ide baru mereka secara mentah-mentah tanpa membuka ruang diskusi peluang."
+        ],
+        "partner_sinergi": "Tipe 5 atau Tipe 1 (membantu menyaring, mendalami, dan mengeksekusi ide-ide inovatif menjadi sistem yang presisi hingga tuntas).",
+        "tipe_rawan_friksi": "Tipe 1 (terkadang terasa terlalu kaku dan mengkritik detail) serta Tipe 6 (bisa terasa terlalu fokus pada hambatan risiko)."
+      },
+      "pemicu_stres": [
+        "Terjebak dalam pekerjaan rutin berulang tanpa variasi tantangan intelektual.",
+        "Aturan birokrasi kaku dan mikro-manajemen yang membatasi kebebasan bergerak.",
+        "Rapat panjang yang berputar-putar pada keluhan masalah tanpa mencari terobosan solusi.",
+        "Kehilangan pilihan atau merasa terperangkap dalam komitmen jangka panjang yang monoton."
+      ],
+      "disintegration": {
+        "target_tipe": 1,
+        "judul": "Arah Tekanan ke Sisi Negatif Tipe 1 (Kritis Kaku & Menyalahkan)",
+        "sinyal_peringatan_dini": [
+          "Kehilangan keceriaan alami dan berubah menjadi mudah tersinggung oleh kesalahan kecil orang lain.",
+          "Menjadi kaku, sinis, dan mengkritik prosedur atau ketidakkompetenan tim secara tajam.",
+          "Merasa terperangkap oleh tanggung jawab dan melampiaskannya melalui perfeksionisme sempit."
+        ],
+        "deskripsi_perilaku": "Di bawah tekanan berat atau saat merasa terkurung tanpa opsi, Tipe 7 bergeser ke sisi negatif Tipe 1—menjadi sangat kritis, tidak toleran, kaku, dan suka menyalahkan lingkungan.",
+        "protokol_pemulihan_cepat": "Lakukan 'Rule of Three Focus': tuliskan seluruh ide yang berputar di kepala ke dalam daftar parkir (Idea Parking Lot), lalu kunci hanya 3 prioritas untuk dituntaskan hari ini."
+      },
+      "integration": {
+        "target_tipe": 5,
+        "judul": "Arah Pertumbuhan Optimal ke Sisi Positif Tipe 5 (Fokus Mendalam & Tuntas)",
+        "deskripsi_perilaku": "Pada tingkat kematangan psikologis tinggi, Tipe 7 memadukan kelincahan visinya dengan ketenangan, kedalaman fokus, dan ketuntasan analisis Tipe 5 sehingga setiap inovasinya benar-benar matang dan berdampak.",
+        "indikator_kematangan": [
+          "Mampu bertahan mendalami satu prioritas penting hingga tuntas tanpa tergoda distraksi baru.",
+          "Mampu duduk tenang menghadapi masalah kompleks dan membedahnya secara objektif.",
+          "Menghargai kedalaman kualitas dan ketenangan batin sama besarnya dengan stimulasi pengalaman baru."
+        ]
+      },
+      "karir_dan_peran": {
+        "peran_alami_tim": "The Innovation Catalyst & Opportunity Explorer",
+        "alasan_psikologis": "Peran yang memadukan penciptaan terobosan baru, strategi pertumbuhan dinamis, dan komunikasi visioner memberikan stimulasi energi berkelanjutan.",
+        "rekomendasi_jabatan": [
+          "Head of Innovation & New Business Ventures",
+          "Chief Marketing Officer (CMO) / Brand Strategist",
+          "Startup Founder / Entrepreneurial Lead",
+          "Product Vision & Creative Strategist",
+          "Corporate Change & Transformation Catalyst"
+        ]
+      },
+      "roadmap_pengembangan": {
+        "mindset_shift": "Ubah ukuran pencapaian dari 'Berapa banyak ide baru yang saya mulai' menjadi 'Berapa banyak terobosan yang benar-benar saya kawal hingga selesai 100%'.",
+        "daily_micro_habit": "Gunakan buku catatan khusus 'Idea Parking Lot': setiap kali muncul ide baru saat sedang bekerja, catat di sana dan kembali ke tugas utama hingga selesai.",
+        "behavioral_challenge_30_hari": "Pilih satu proyek terbengkalai yang sudah mencapai 70% dan berkomitmenlah menuntaskan 30% sisanya bulan ini sebelum memulai inisiatif baru.",
+        "pertanyaan_refleksi": [
+          "Proyek penting apa yang saat ini saya hindari bagian detailnya karena terasa membosankan atau menantang?",
+          "Bagaimana saya bisa menyederhanakan jumlah komitmen saya minggu ini agar energi saya menghasilkan dampak paling mendalam?",
+          "Apa yang terjadi ketika saya memberi diri ruang hening 15 menit tanpa stimulasi baru setiap hari?"
+        ]
+      }
     },
     "8": {
       "tipe_id": 8,
       "julukan": "The Executive Leader / Challenger",
-      "triad": "Gut / Instinctive Center",
-      "ringkasan_perilaku": "Individu yang sangat tegas, dominan, berani mengambil risiko besar, berorientasi eksekusi langsung, dan berjiwa pelindung bagi kelompoknya.",
-      "core_desire": "Otonomi penuh, kendali atas keputusan, ketegasan eksekusi, dan perlindungan terhadap integritas tim.",
-      "core_fear": "Dikendalikan oleh pihak lain, diatur secara mikro (micromanaged), dimanipulasi, atau terlihat lemah.",
-      "kekuatan_utama": [
-        "Keberanian & Ketegasan Eksekusi",
-        "Pelindung Tim Andal saat Krisis",
-        "Pengambil Keputusan Cepat",
-        "Tahan Banting & Pantang Mungkir",
-        "Memegang Kendali Otonom"
+      "triad": "Gut",
+      "triad_label": "Gut / Instinctive Center",
+      "ringkasan_perilaku": [
+        "Individu dengan profil Tipe 8 adalah kekuatan eksekusi, ketegasan keputusan, dan perlindungan strategis di dalam organisasi. Anda memiliki insting kepemimpinan yang kuat untuk mengambil kendali di saat krisis, memotong kebuntuan dengan tindakan nyata, dan memastikan tim bergerak maju tanpa keraguan.",
+        "Di tempat kerja, Anda tampil blak-blakan, tahan banting, berani mengambil risiko terukur, dan sangat menghargai kejujuran langsung. Anda memiliki naluri keadilan yang tinggi untuk pasang badan melindungi tim yang berada di bawah tanggung jawab Anda dari perlakuan tidak adil."
       ],
-      "kelemahan_utama": [
-        "Konfrontatif & Cenderung Otoritatif",
-        "Terkesan Mengintimidasi Orang Lain",
-        "Sulit Menunjukkan Sisi Lemah Diri",
-        "Kurang Sabar pada Kelambatan"
-      ],
-      "gaya_komunikasi": "Direct, to-the-point, tegas, bernada memimpin, vokal, dan tidak menyukai bahasa berbelit-belit.",
-      "gaya_kepemimpinan": "Memimpin dari depan (Directive Leadership), pasang badan memikul beban krisis, dan menuntut eksekusi cepat.",
-      "lingkungan_ideal": "Lingkungan yang memberikan wewenang penuh, dinamis, berorientasi hasil nyata, dan bebas dari politik terselubung.",
-      "pemicu_stres": "Diatur mikro oleh atasan yang tidak kompeten, ketidakberdayaan sistemik, dan kepemimpinan yang ragu-ragu.",
-      "potensi_karir": [
-        "Chief Executive Officer (CEO)",
-        "Crisis Management Director",
-        "Head of Field Operations",
-        "Litigation Advocate",
-        "Strategic Turnaround Lead"
-      ],
+      "core_desire": {
+        "inti": "Otonomi penuh atas keputusan, kendali terhadap arah nasib sendiri, ketegasan eksekusi, dan perlindungan bagi orang-orang yang dipercaya.",
+        "manifestasi_kerja": "Dalam praktik harian, dorongan ini membuat Anda cepat mengambil inisiatif memimpin saat terjadi kekosongan arah, berani menantang status quo, dan bertanggung jawab penuh atas hasil akhir."
+      },
+      "core_fear": {
+        "inti": "Dikendalikan atau diatur secara mikro oleh pihak lain, dimanipulasi, dikhianati, atau terlihat lemah dan tidak berdaya.",
+        "manifestasi_kerja": "Ketakutan ini membuat Anda selalu menjaga posisi otonomi, menguji ketangguhan orang di sekitar Anda, dan sangat tidak menyukai politik terselubung."
+      },
       "wings": {
         "8w7": {
           "nama": "8w7 - The Nonconformist Leader",
-          "deskripsi": "Sangat ekspansif, berani mengambil risiko besar, penuh gairah inovasi, dan tidak menyukai keterbatasan aturan."
+          "deskripsi": "Pengaruh sayap Tipe 7 menambah energi ekspansif, kecepatan inovasi, keberanian mengambil risiko besar, dan karisma visioner.",
+          "gaya_kerja_spesifik": "Sangat cocok memimpin ekspansi bisnis agresif, negosiasi tingkat tinggi, dan situasi perubahan cepat yang menuntut keberanian."
         },
         "8w9": {
           "nama": "8w9 - The Quiet Bear",
-          "deskripsi": "Lebih tenang, terkesan santai namun sangat kokoh saat terdesak, serta menggunakan kekuatannya untuk stabilitas."
+          "deskripsi": "Pengaruh sayap Tipe 9 memberikan ketenangan pembawaan, kesabaran mendengarkan, dan kekuatan stabil yang tidak mudah terpancing emosi.",
+          "gaya_kerja_spesifik": "Memimpin dengan wibawa yang tenang namun sangat kokoh saat prinsip diganggu; sangat unggul dalam menjaga stabilitas organisasi besar."
         }
       },
-      "disintegration_target": 5,
-      "disintegration_desc": "Saat tertekan berat, menjadi menarik diri secara emosional, curiga pada konspirasi lingkungan, dan mengisolasi diri secara dingin (beralih ke sisi negatif Tipe 5).",
-      "integration_target": 2,
-      "integration_desc": "Saat berkembang sehat, menjadi sangat empati, mengayomi, bersahabat, dan menggunakan kekuatannya untuk memberdayakan orang lain (beralih ke sisi positif Tipe 2).",
-      "saran_pengembangan": "Latihlah kelembutan dalam menyampaikan instruksi dan izinkan diri Anda mendengarkan masukan emosional tim."
+      "perbandingan_sayap": "Jika sayap Tipe 7 lebih menonjol, gaya kepemimpinan Anda lebih ekspansif, vokal, dan cepat bertindak; jika sayap Tipe 9 lebih menonjol, ketegasan Anda tampil lebih tenang, sabar, dan strategis di balik layar.",
+      "blindspot_profile": {
+        "judul_titik_buta": "Ketegasan Otonom & Keberanian Konfrontasi Konstruktif",
+        "dampak_kerja": "Skor rendah pada Tipe 8 menunjukkan Anda lebih mengutamakan harmoni, analisis, atau kepatuhan daripada menggunakan otoritas konfrontatif untuk memaksakan keputusan.",
+        "potensi_friksi": "Bisa kesulitan bersikap tegas saat menghadapi rekan kerja yang dominan atau menunda pengambilan keputusan sulit yang berisiko memicu gesekan.",
+        "saran_kompensasi": "Latihlah komunikasi asertif dengan menyatakan posisi dan batasan secara langsung sejak awal tanpa harus menunggu situasi menjadi mendesak."
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Keberanian Eksekusi & Ketegasan Keputusan",
+          "deskripsi": "Mampu mengambil keputusan cepat dan krusial di tengah ketidakpastian ketika orang lain masih ragu-ragu."
+        },
+        {
+          "judul": "Pelindung Tangguh & Pembela Keadilan Tim",
+          "deskripsi": "Pasang badan memikul beban krisis dan melindungi anggota tim dari tekanan politik maupun ketidakadilan luar."
+        },
+        {
+          "judul": "Ketahanan Mental Tinggi (High Resilience)",
+          "deskripsi": "Tidak mudah gentar menghadapi konflik terbuka, kegagalan besar, maupun negosiasi bertekanan tinggi."
+        },
+        {
+          "judul": "Kejujuran Langsung & Anti-Manipulasi",
+          "deskripsi": "Menyampaikan maksud secara terang-terangan tanpa agenda tersembunyi sehingga memudahkan kejelasan posisi."
+        },
+        {
+          "judul": "Kapasitas Mobilisasi & Penggerak Perubahan",
+          "deskripsi": "Memiliki energi pengaruh kuat untuk mendobrak kebuntuan birokrasi dan menggerakkan organisasi menuju hasil nyata."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Gaya Komunikasi Terkesan Mengintimidasi",
+          "akar_masalah": "Intensitas energi dan penyampaian blak-blakan tanpa memperhalus nada bicara.",
+          "dampak_risiko": "Rekan kerja yang lebih sensitif atau introvert dapat merasa tertekan dan enggan menyampaikan masukan jujur."
+        },
+        {
+          "judul": "Kecenderungan Mengambil Alih Kendali Berlebihan",
+          "akar_masalah": "Ketidaksabaran melihat kelambatan atau keragu-raguan di dalam tim.",
+          "dampak_risiko": "Anggota tim menjadi pasif dan terlalu bergantung pada arahan Anda karena merasa ruang inisiatifnya tertutup."
+        },
+        {
+          "judul": "Sulit Menunjukkan Kerentanan & Kebutuhan Bantuan",
+          "akar_masalah": "Keyakinan bahwa menunjukkan keraguan atau kelelahan akan menurunkan wibawa kekuatan.",
+          "dampak_risiko": "Menanggung beban berat sendirian terlalu lama dan menutup kesempatan membangun kedekatan emosional yang lebih dalam."
+        },
+        {
+          "judul": "Reaktivitas Cepat terhadap Ketidakadilan",
+          "akar_masalah": "Insting melindungi diri dan tim yang langsung menyala ketika mencium indikasi manipulasi atau kecurangan.",
+          "dampak_risiko": "Dapat memicu eskalasi konflik secara cepat sebelum seluruh fakta di balik layar terverifikasi."
+        }
+      ],
+      "gaya_komunikasi": {
+        "karakteristik": "Direct, to-the-point, tegas, percaya diri, berorientasi pada tindakan nyata, dan tidak menyukai basa-basi berbelit.",
+        "cara_menerima_kritik": "Menghormati masukan yang disampaikan secara jujur, setara, langsung ke inti masalah, dan tidak bersembunyi di balik sindiran.",
+        "kata_kunci_efektif": "Otonomi, eksekusi nyata, keadilan, kejujuran langsung, kendali, dan dampak."
+      },
+      "gaya_kepemimpinan": {
+        "gaya_utama": "Decisive & Protective Leadership — memimpin dari garis depan, menetapkan arah tegas, dan memberdayakan tim yang berani bertanggung jawab.",
+        "cara_memotivasi_tim": "Memberikan tantangan besar, melindungi ruang kerja tim dari gangguan eksternal, dan menghargai keberanian mengambil inisiatif.",
+        "tantangan_delegasi": "Perlu memberi ruang bagi anggota tim untuk mengeksekusi dengan cara mereka sendiri tanpa langsung mengintervensi saat terjadi kesalahan kecil."
+      },
+      "pengambilan_keputusan_dan_konflik": {
+        "pola_keputusan": "Mengandalkan insting strategis dan gambaran besar dampak; mengambil keputusan cepat lalu menyesuaikan taktik sambil berjalan.",
+        "respons_konflik": "Menghadapi konflik secara langsung dan terbuka (head-on); menghormati lawan bicara yang berani berdiri tegak menyuarakan argumennya."
+      },
+      "lingkungan_kerja": {
+        "ideal": "Organisasi dinamis yang memberikan wewenang otonom penuh, menghargai ketegasan hasil nyata, dan memiliki budaya komunikasi terbuka tanpa politik terselubung.",
+        "red_flag": "Mikro-manajemen ketat oleh atasan yang ragu-ragu, budaya kerja penuh sindiran pasif-agresif, atau birokrasi yang melumpuhkan tindakan."
+      },
+      "user_manual": {
+        "dos": [
+          "Sampaikan pendapat secara jujur, langsung ke inti persoalan, dan berdiri tegak di balik argumen Anda.",
+          "Berikan wewenang otonom yang jelas beserta tanggung jawab hasil akhirnya.",
+          "Tunjukkan integritas dan keberanian menyelesaikan masalah tanpa lempar tanggung jawab."
+        ],
+        "donts": [
+          "Jangan bersikap berbelit-belit, manipulatif, atau membicarakan mereka di belakang layar.",
+          "Hindari melakukan mikro-manajemen atas detail cara kerja mereka.",
+          "Jangan mundur ketakutan saat mereka berbicara dengan nada tegas—mereka justru menghormati ketegasan balik."
+        ],
+        "partner_sinergi": "Tipe 5 (memberikan kedalaman analisis data sebelum eksekusi besar) dan Tipe 9 atau 2 (membantu menjaga harmoni hubungan tim).",
+        "tipe_rawan_friksi": "Tipe 1 (potensi bentrok otoritas standar vs otonomi) serta Tipe 9 (ketidaktegasan dapat memicu ketidaksabaran)."
+      },
+      "pemicu_stres": [
+        "Diatur secara mikro (micromanaged) oleh pimpinan yang lamban atau tidak kompeten.",
+        "Menghadapi politik kantor yang tidak jujur, manipulatif, atau penuh agenda tersembunyi.",
+        "Ketidakberdayaan sistemik ketika melihat ketidakadilan menimpa tim tanpa bisa bertindak.",
+        "Rapat panjang yang penuh keraguan tanpa satu pun pihak berani mengambil keputusan."
+      ],
+      "disintegration": {
+        "target_tipe": 5,
+        "judul": "Arah Tekanan ke Sisi Negatif Tipe 5 (Menarik Diri & Curiga Dingin)",
+        "sinyal_peringatan_dini": [
+          "Tiba-tiba berhenti berdebat dan menarik diri dari interaksi tim secara dingin.",
+          "Mulai mencurigai motif tersembunyi dari orang-orang di sekitar dan menyimpan rencana sendirian.",
+          "Mengisolasi diri untuk menyusun strategi balasan atau perlindungan tanpa berkonsultasi."
+        ],
+        "deskripsi_perilaku": "Ketika menghadapi tekanan berat di luar kendalinya, Tipe 8 menarik seluruh energinya ke dalam—bergeser menjadi sangat tertutup, waspada berlebihan, dingin secara emosional, dan terisolasi.",
+        "protokol_pemulihan_cepat": "Lakukan 'Strategic Pause & Dialogue': beri jeda fisik 15 menit untuk menurunkan intensitas insting, lalu pilih satu penasihat terpercaya untuk menguji perspektif secara objektif."
+      },
+      "integration": {
+        "target_tipe": 2,
+        "judul": "Arah Pertumbuhan Optimal ke Sisi Positif Tipe 2 (Mengayomi & Empatik)",
+        "deskripsi_perilaku": "Pada tingkat kematangan psikologis tinggi, Tipe 8 memadukan kekuatan eksekutifnya dengan kelembutan hati, empati tulus, dan kesediaan mendengarkan Tipe 2—menjadi pemimpin yang sangat dicintai sekaligus disegani.",
+        "indikator_kematangan": [
+          "Mampu mendengarkan masukan emosional tim secara sabar tanpa langsung mengambil alih atau menggurui.",
+          "Berani mengakui keterbatasan atau kesalahan diri secara terbuka dengan tenang.",
+          "Menggunakan kekuasaan dan pengaruhnya untuk memberdayakan orang lain tumbuh mandiri."
+        ]
+      },
+      "karir_dan_peran": {
+        "peran_alami_tim": "The Executive Commander & Turnaround Driver",
+        "alasan_psikologis": "Peran dengan otonomi pengambilan keputusan tinggi, tantangan krisis nyata, dan tanggung jawab kepemimpinan strategis selaras penuh dengan energi instingtif.",
+        "rekomendasi_jabatan": [
+          "Chief Executive Officer (CEO) / General Manager",
+          "Head of Operations & Field Execution",
+          "Corporate Turnaround & Crisis Management Director",
+          "Commercial Negotiation & M&A Lead",
+          "Litigation Advocate / Strategic Policy Director"
+        ]
+      },
+      "roadmap_pengembangan": {
+        "mindset_shift": "Geser pemahaman kekuatan dari 'Mengendalikan seluruh situasi agar tetap aman' menjadi 'Menciptakan ruang aman bagi orang lain untuk tumbuh kuat bersama'.",
+        "daily_micro_habit": "Dalam setiap rapat diskusi, tahan pendapat Anda hingga minimal 3 anggota tim lainnya selesai berbicara lebih dulu.",
+        "behavioral_challenge_30_hari": "Latih bertanya 'Bagaimana pendapat dan usulan solusi dari sudut pandang Anda?' sebelum menyampaikan keputusan Anda sendiri.",
+        "pertanyaan_refleksi": [
+          "Dalam situasi kerja mana intensitas ketegasan saya tanpa sadar membuat rekan tim menahan ide atau masukan terbaik mereka?",
+          "Apa yang akan terjadi jika saya memercayakan kendali penuh pada satu proyek penting kepada anggota tim bulan ini?",
+          "Siapa rekan kerja yang dapat saya ajak berdiskusi secara jujur dan terbuka ketika saya sendiri sedang berada di bawah tekanan?"
+        ]
+      }
     },
     "9": {
       "tipe_id": 9,
       "julukan": "The Organizational Mediator / Peacemaker",
-      "triad": "Gut / Instinctive Center",
-      "ringkasan_perilaku": "Individu yang sabar, tenang, mumpuni menjembatani perselisihan, menyukai keharmonisan, dan menciptakan stabilitas dalam kolaborasi kelompok.",
-      "core_desire": "Keharmonisan iklim kerja, stabilitas alur harian, dan penyelesaian konflik secara damai.",
-      "core_fear": "Konflik terbuka yang memecah persatuan, perselisihan keras, dan kehilangan keterikatan dengan kelompok.",
-      "kekuatan_utama": [
-        "Penengah Konflik (Mediator) Handal",
-        "Pendengar Sabar & Inklusif",
-        "Menciptakan Suasana Kerja Damai",
-        "Mampu Melihat Ragam Sudut Pandang",
-        "Stabil & Konsisten dalam Kolaborasi"
+      "triad": "Gut",
+      "triad_label": "Gut / Instinctive Center",
+      "ringkasan_perilaku": [
+        "Individu dengan profil Tipe 9 adalah jangkar stabilitas, keharmonisan, dan kolaborasi inklusif di dalam organisasi. Anda memiliki kemampuan alami untuk memahami berbagai sudut pandang yang bertentangan secara adil, meredam ketegangan emosional, dan menyatukan beragam karakter tim ke dalam alur kerja yang selaras.",
+        "Di lingkungan kerja, Anda tampil sabar, rendah hati, dapat diandalkan dalam menjaga konsistensi ritme operasional, dan menciptakan rasa aman psikologis bagi rekan kerja untuk menyampaikan pendapat. Kehadiran Anda memastikan organisasi tidak terpecah oleh ego sektoral maupun konflik berkepanjangan."
       ],
-      "kelemahan_utama": [
-        "Kesusahan Menyatakan Ketidaksetujuan",
-        "Menunda Tugas (Procrastination)",
-        "Pasif-Agresif saat Terdesak",
-        "Mengabaikan Prioritas Diri Demi Harmoni"
-      ],
-      "gaya_komunikasi": "Tenang, inklusif, diplomatis, santun, tidak menekan, dan berusaha merangkul semua masukan.",
-      "gaya_kepemimpinan": "Memimpin lewat konsensus kelompok (Consensus Leadership), menciptakan kenyamanan, dan mendengarkan aspirasi.",
-      "lingkungan_ideal": "Lingkungan yang kondusif, kekeluargaan, minim ketegangan emosional, dan menghargai stabilitas ritme.",
-      "pemicu_stres": "Perselisihan terbuka antar-rekan, tekanan mengambil keputusan berpihak secara mendadak, dan suasana serba terburu-buru.",
-      "potensi_karir": [
-        "Corporate Mediator / Arbitrator",
-        "Organizational Ombudsman",
-        "Human Resources Generalist",
-        "Community Outreach Officer",
-        "Pendidik / Training Facilitator"
-      ],
+      "core_desire": {
+        "inti": "Keharmonisan iklim kerja, stabilitas alur kolaborasi, keterhubungan dengan tim, dan penyelesaian perbedaan secara damai.",
+        "manifestasi_kerja": "Dalam praktik harian, dorongan ini membuat Anda menjadi pendengar yang sangat sabar, fasilitator konsensus lintas divisi, dan penjaga kesinambungan operasional tim."
+      },
+      "core_fear": {
+        "inti": "Konflik terbuka yang memecah persatuan tim, ketegangan hubungan berkepanjangan, atau terasing dari keterikatan kelompok.",
+        "manifestasi_kerja": "Ketakutan ini sering membuat Anda mengalah pada preferensi pribadi demi menjaga perdamaian, atau menunda menyuarakan ketidaksetujuan secara langsung."
+      },
       "wings": {
         "9w8": {
           "nama": "9w8 - The Grounded Mediator",
-          "deskripsi": "Lebih tegas, memiliki batas diri yang lebih kuat, tangguh menghadapi tekanan, namun tetap menjaga kedamaian."
+          "deskripsi": "Pengaruh sayap Tipe 8 menambah ketegasan batas diri, ketangguhan menghadapi tekanan, dan keberanian melindungi stabilitas tim saat didesak.",
+          "gaya_kerja_spesifik": "Lebih praktis, santai namun sulit digoyahkan jika prinsipnya dilanggar, serta tegas dalam memediasi konflik yang berlarut."
         },
         "9w1": {
           "nama": "9w1 - The Orderly Peacemaker",
-          "deskripsi": "Lebih terstruktur, sangat memperhatikan moral dan kebaikan etis, serta menyukai ketertiban yang rapi."
+          "deskripsi": "Pengaruh sayap Tipe 1 menambah ketertiban struktur, kepekaan etis, dan kecenderungan menciptakan harmoni melalui prosedur yang rapi.",
+          "gaya_kerja_spesifik": "Lebih terorganisir, memperhatikan ketepatan standar moral, dan unggul dalam menyusun tata kerja bersama yang adil."
         }
       },
-      "disintegration_target": 6,
-      "disintegration_desc": "Saat tertekan berat, menjadi sangat cemas, cemas berlebih pada skenario terburuk, pasif-agresif, dan terobsesi pada keamanan diri (beralih ke sisi negatif Tipe 6).",
-      "integration_target": 3,
-      "integration_desc": "Saat berkembang sehat, menjadi sangat proaktif, tegas menentukan arah, berorientasi hasil riil, dan produktif mengejar target (beralih ke sisi positif Tipe 3).",
-      "saran_pengembangan": "Suarakan pendapat dan posisi Anda secara asertif sejak awal, karena kontribusi Anda sangat berharga bagi tim."
+      "perbandingan_sayap": "Jika sayap Tipe 8 lebih menonjol, Anda memiliki ketegasan praktis dan batas diri yang lebih kuat; jika sayap Tipe 1 lebih menonjol, Anda lebih menyukai ketertiban sistem dan keselarasan etis.",
+      "blindspot_profile": {
+        "judul_titik_buta": "Ketenangan Mediasi & Penerimaan Multi-Perspektif",
+        "dampak_kerja": "Skor rendah pada Tipe 9 menunjukkan Anda memiliki dorongan tinggi untuk bertindak cepat, berdebat secara langsung, atau memaksakan agenda perubahan tanpa terlalu lama menunggu konsensus.",
+        "potensi_friksi": "Bisa memicu ketegangan yang tidak perlu di dalam tim atau melewatkan sudut pandang berharga dari anggota tim yang lebih pendiam.",
+        "saran_kompensasi": "Sebelum mengetuk palu keputusan kontroversial, luangkan waktu mendengarkan sudut pandang pihak yang terdampak untuk membangun dukungan bersama."
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Mediator Konflik & Penjaga Harmoni Lintas Divisi",
+          "deskripsi": "Mampu menjembatani pihak-pihak yang berselisih dengan sikap netral, sabar, dan merangkul seluruh kepentingan secara adil."
+        },
+        {
+          "judul": "Empati Kognitif & Kemampuan Melihat Semua Sisi",
+          "deskripsi": "Memahami alasan di balik tindakan setiap orang tanpa penghakiman terburu-buru sehingga mampu merumuskan solusi inklusif."
+        },
+        {
+          "judul": "Stabilitas Emosional & Ketenangan di Tengah Tekanan",
+          "deskripsi": "Menjadi titik tenang (calm anchor) yang mencegah tim terbawa kepanikan atau reaksi emosional berlebihan."
+        },
+        {
+          "judul": "Konsistensi & Ketekunan Menjaga Alur Kerja",
+          "deskripsi": "Sangat andal dalam merawat sistem operasional yang sudah berjalan agar tetap stabil dan berkelanjutan."
+        },
+        {
+          "judul": "Pendengar Aktif yang Menciptakan Rasa Aman",
+          "deskripsi": "Membuat rekan kerja merasa didengarkan sepenuhnya sehingga membuka keterbukaan komunikasi di dalam tim."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Menunda Prioritas Diri Demi Menyenangkan Semua Pihak",
+          "akar_masalah": "Kesulitan berkata 'tidak' dan kecenderungan menyamakan semua permintaan sebagai sama pentingnya.",
+          "dampak_risiko": "Tugas strategis pribadi sering tertunda (procrastination) karena waktu habis melayani agenda orang lain."
+        },
+        {
+          "judul": "Menahan Ketidaksetujuan Hingga Terlambat",
+          "akar_masalah": "Kekhawatiran bahwa menyatakan pendapat berbeda akan memicu perdebatan atau ketegangan suasana.",
+          "dampak_risiko": "Tim kehilangan masukan kritis Anda pada saat perencanaan, sementara rasa tidak nyaman terpendam di dalam diri."
+        },
+        {
+          "judul": "Resistensi Pasif saat Merasa Terdesak (Stubborn Inertia)",
+          "akar_masalah": "Merasa kehilangan kendali otonomi ketika didorong terlalu keras untuk berubah secara mendadak.",
+          "dampak_risiko": "Tampak mengiyakan di permukaan namun melambatkan eksekusi secara diam-diam sebagai bentuk pertahanan diri."
+        },
+        {
+          "judul": "Kesulitan Menentukan Urgensi & Skala Prioritas",
+          "akar_masalah": "Kenyamanan pada rutinitas yang stabil membuat tugas-tugas mendesak yang menantang sering ditunda.",
+          "dampak_risiko": "Pekerjaan penting baru dikerjakan secara intensif ketika tenggat waktu sudah sangat mepet."
+        }
+      ],
+      "gaya_komunikasi": {
+        "karakteristik": "Tenang, santun, diplomatis, tidak menekan lawan bicara, inklusif, dan selalu mencari titik temu.",
+        "cara_menerima_kritik": "Menerima masukan dengan terbuka apabila disampaikan secara tenang, konstruktif, dan dalam suasana yang saling menghargai.",
+        "kata_kunci_efektif": "Harmoni, konsensus, stabilitas, keseimbangan, kerja sama, dan ritme berkelanjutan."
+      },
+      "gaya_kepemimpinan": {
+        "gaya_utama": "Inclusive & Consensus-Driven Leadership — memimpin dengan merangkul aspirasi seluruh tim, menciptakan iklim kondusif, dan membangun kesepakatan bersama.",
+        "cara_memotivasi_tim": "Menciptakan lingkungan kerja yang bebas intimidasi, menghargai kontribusi setiap anggota secara adil, dan menjaga stabilitas tim.",
+        "tantangan_delegasi": "Perlu lebih tegas menetapkan tenggat waktu dan menindaklanjuti akuntabilitas anggota tim yang kurang disiplin."
+      },
+      "pengambilan_keputusan_dan_konflik": {
+        "pola_keputusan": "Mengumpulkan berbagai perspektif terlebih dahulu agar keputusan meminimalkan gesekan dan dapat diterima oleh mayoritas pemangku kepentingan.",
+        "respons_konflik": "Berupaya menenangkan situasi dan mencari kompromi win-win; cenderung menghindari konfrontasi langsung kecuali batas kesabaran benar-benar dilampaui."
+      },
+      "lingkungan_kerja": {
+        "ideal": "Organisasi yang memiliki budaya kekeluargaan profesional, ritme kerja stabil, komunikasi santun, dan menghargai kolaborasi lintas fungsi.",
+        "red_flag": "Budaya kerja penuh agresi verbal, persaingan internal yang saling menjatuhkan, atau tuntutan perubahan mendadak setiap hari."
+      },
+      "user_manual": {
+        "dos": [
+          "Tanyakan pendapat dan perspektif mereka secara langsung di forum karena mereka sering menunggu giliran.",
+          "Berikan kejelasan prioritas utama (1–3 poin) beserta tenggat waktu yang terstruktur.",
+          "Hargai peran mereka sebagai penjaga stabilitas dan pemersatu tim yang sering bekerja tanpa banyak sorotan."
+        ],
+        "donts": [
+          "Jangan menekan mereka dengan nada agresif atau memaksa keputusan instan di bawah ancaman.",
+          "Hindari menafsirkan diamnya mereka sebagai tanda setuju 100%—konfirmasi posisi asli mereka dengan lembut.",
+          "Jangan membebani mereka dengan terlalu banyak permintaan mendadak sekaligus tanpa urutan prioritas."
+        ],
+        "partner_sinergi": "Tipe 3 atau Tipe 8 (membantu mendorong ketegasan prioritas dan kecepatan eksekusi) serta Tipe 6 (sejalan dalam menjaga keamanan stabilitas tim).",
+        "tipe_rawan_friksi": "Tipe 8 (gaya konfrontatif langsung dapat terasa menekan) serta Tipe 3 (kecepatan gerak yang agresif dapat terasa terburu-buru)."
+      },
+      "pemicu_stres": [
+        "Perselisihan terbuka yang keras antar-rekan kerja di dalam satu tim.",
+        "Dipaksa mengambil keputusan berpihak secara mendadak di tengah konflik kepentingan.",
+        "Lingkungan kerja yang penuh teriakan, agresi, atau tekanan waktu tanpa jeda bernapas.",
+        "Perasaan bahwa keberadaan dan pendapatnya diabaikan oleh kelompok."
+      ],
+      "disintegration": {
+        "target_tipe": 6,
+        "judul": "Arah Tekanan ke Sisi Negatif Tipe 6 (Cemas & Ragu Berlebihan)",
+        "sinyal_peringatan_dini": [
+          "Ketenangan alami menghilang dan digantikan oleh rasa gelisah serta kekhawatiran berlebihan.",
+          "Menjadi ragu-ragu mengambil langkah kecil sekalipun dan terus mencari kepastian luar.",
+          "Menunjukkan sikap pasif-agresif atau keras kepala diam-diam saat merasa terancam."
+        ],
+        "deskripsi_perilaku": "Di bawah tekanan kronis atau konflik yang tak kunjung reda, Tipe 9 kehilangan ketenangan batinnya dan bergeser menjadi cemas, curiga pada skenario buruk, defensif, dan sulit bergerak.",
+        "protokol_pemulihan_cepat": "Lakukan 'Aturan Satu Langkah 10 Menit': pilih satu tugas paling penting yang tertunda, pecah menjadi langkah pertama berdurasi 10 menit, dan selesaikan segera untuk memulihkan momentum."
+      },
+      "integration": {
+        "target_tipe": 3,
+        "judul": "Arah Pertumbuhan Optimal ke Sisi Positif Tipe 3 (Proaktif & Berorientasi Hasil)",
+        "deskripsi_perilaku": "Pada tingkat kematangan psikologis tinggi, Tipe 9 bangkit dari kenyamanan pasif dan memadukan kebijaksanaan inklusifnya dengan ketegasan prioritas, energi proaktif, serta efektivitas eksekusi Tipe 3.",
+        "indikator_kematangan": [
+          "Menyuarakan pendapat, kebutuhan, dan posisi pribadi secara tegas sejak awal diskusi.",
+          "Mampu menentukan prioritas kerja pribadi secara disiplin tanpa mudah terdistraksi permintaan orang lain.",
+          "Menjadi pemimpin pemersatu yang tidak hanya menjaga harmoni, tetapi juga mendorong kinerja tinggi."
+        ]
+      },
+      "karir_dan_peran": {
+        "peran_alami_tim": "The Consensus Facilitator & Stability Anchor",
+        "alasan_psikologis": "Peran yang memadukan mediasi hubungan manusia, pengembangan kolaborasi inklusif, dan pemeliharaan ritme organisasi selaras penuh dengan kekuatan alami.",
+        "rekomendasi_jabatan": [
+          "Organizational Development & HR Generalist",
+          "Corporate Mediator / Industrial Relations Specialist",
+          "Cross-Functional Project Coordinator",
+          "Training, Learning & Facilitation Specialist",
+          "Community & Stakeholder Engagement Manager"
+        ]
+      },
+      "roadmap_pengembangan": {
+        "mindset_shift": "Geser keyakinan dari 'Menyuarakan perbedaan pendapat akan merusak harmoni' menjadi 'Kejujuran posisi saya sejak awal justru menciptakan kerja sama yang lebih sehat dan otentik'.",
+        "daily_micro_habit": "Tentukan '3 Tugas Utama Hari Ini' setiap pagi sebelum membuka pesan masuk, dan selesaikan minimal satu di antaranya sebelum siang.",
+        "behavioral_challenge_30_hari": "Dalam setiap rapat minggu ini, biasakan menyampaikan posisi atau preferensi pribadi Anda di awal diskusi sebelum mendengar seluruh pendapat orang lain.",
+        "pertanyaan_refleksi": [
+          "Pendapat atau kebutuhan penting apa yang selama ini saya tahan agar suasana tetap nyaman, padahal sebenarnya perlu diketahui tim?",
+          "Tugas strategis mana yang terus saya tunda dengan menyibukkan diri pada hal-hal rutin yang kurang mendesak?",
+          "Apa tujuan karier pribadi yang ingin saya perjuangkan secara proaktif dalam 90 hari ke depan?"
+        ]
+      }
     }
   },
   "panduan_interpretasi": {
-    "catatan_penggunaan": "Profil WPCM-Enneagram menggambarkan motivasi kerja mendasar dan dinamika emosional individu. Hasil tes ini digunakan untuk pemetaan motivasi, manajemen stres, dan pengembangan kepemimpinan—bukan sebagai tes gugur atau vonis karakter kaku.",
-    "validitas_profil": "Perhatikan distribusi skor pada 3 Triad untuk melihat fokus pusat energi utama individu (Gut/Heart/Head), serta evaluasi panah Integration dan Disintegration untuk menyusun program bimbingan karier."
+    "metodologi_skoring": "Instrumen KU6 menggunakan desain Ipsative Forced-Choice Pairwise sebanyak 36 blok perbandingan berpasangan antar-9 tipe motivasi kerja. Setiap tipe berhadapan langsung dengan 8 tipe lainnya masing-masing 1 kali, sehingga rentang skor mentah setiap tipe berada pada skala 0 hingga 8 poin, dan total skor tiap pusat energi Triad berada pada skala 0 hingga 21 poin.",
+    "catatan_penggunaan": "Profil WPCM-Enneagram memetakan pola motivasi intrinsik, dinamika stres, dan preferensi gaya kerja individu. Hasil asesmen ini dirancang sebagai peta pengembangan diri, pembinaan kepemimpinan, dan penyelarasan tim—bukan sebagai alat vonis karakter kaku maupun tes penggugur tunggal.",
+    "validitas_profil": "Untuk mendapatkan pemahaman menyeluruh, evaluasi profil tidak hanya berfokus pada satu tipe utama, melainkan memadukan analisis Main Core Type, polaritas Wing, kombinasi Tritype (Gut-Heart-Head), titik buta (Blindspot), serta pergerakan panah Integration dan Disintegration."
   }
 }
