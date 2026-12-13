@@ -1,95 +1,526 @@
 {
   "kode_tes": "KS8",
-  "nama_tes": "APACA Work Critical Thinking & Analytical Logic Test (WCTL) - Corporate Executive Profiler",
+  "nama_tes": "APACA Watson Critical Thinking & Analytical Logic Test (WCTL) - Comprehensive Cognitive Profiler",
   "psikolog_penanggung_jawab": {
-    "nama": "Dra. Fitriani Rahayu, M.Psi., Psikolog",
-    "sipp": "2026-0819-PSI-01"
+    "nama": "Tim Asesmen APACA",
+    "sipp": "-"
   },
-  "informasi_kognitif": "WCTL adalah instrumen pengukur kemampuan kognitif tingkat tinggi (higher-order thinking skills) yang didesain berdasarkan model Watson-Glaser Critical Thinking Appraisal. Tes ini bukan pengukur kepribadian atau EQ, melainkan alat uji ketangkasan kandidat dalam mengurai disinformasi, membedah bias konfirmasi, dan mengeksekusi pemecahan masalah kompleks di lingkungan profesional.",
+  "informasi_kognitif": "WCTL (Work Critical Thinking & Analytical Logic Test) adalah instrumen asesmen kognitif tingkat tinggi (Higher-Order Thinking Skills) yang dibangun di atas kerangka konseptual Watson-Glaser Critical Thinking Appraisal. Instrumen ini tidak mengukur kepribadian, minat, ataupun kecerdasan emosional, melainkan memetakan ketajaman nalar objektif dalam membedah informasi, mendeteksi asumsi terselubung, menimbang kekuatan argumen, serta menarik kesimpulan berbasis bukti. Hasil asesmen ini dirancang agar bernilai praktis bagi pengambilan keputusan rekrutmen/promosi (HRD & Manajemen), pengembangan karier profesional, maupun pemetaan potensi studi dan strategi ujian penalaran bagi pelajar serta mahasiswa.",
+  "catatan_etika_psikometri": "Berpikir kritis adalah kompetensi kognitif yang bersifat dinamis dan dapat dilatih (developable skill), bukan vonis kapasitas permanen. Skor pada laporan ini merepresentasikan performa aktual peserta pada saat sesi asesmen berlangsung. Untuk keputusan berdampak tinggi seperti seleksi jabatan strategis, promosi, maupun penjurusan akademik, hasil laporan ini sangat disarankan untuk dipadukan dengan wawancara berbasis perilaku, portofolio rekam jejak, serta observasi kinerja nyata.",
+  "norma_statistik": {
+    "total_soal_default": 50,
+    "mean_rs": 30,
+    "sd_rs": 7,
+    "cut_off_strategis": 72,
+    "cut_off_operasional": 56
+  },
+  "profil_keseimbangan": {
+    "seimbang": {
+      "label": "Profil Kognitif Seimbang (Generalis Analitis)",
+      "rentang_selisih": "Selisih skor dimensi tertinggi dan terendah ≤ 20%",
+      "narasi": "Sebaran akurasi di kelima sub-kompetensi penalaran tergolong merata tanpa celah ekstrem. Peserta mampu berpindah peran secara mulus dari tahap membaca fakta, menguji asumsi, hingga mengevaluasi argumen tanpa mengalami hambatan signifikan di satu titik proses berpikir."
+    },
+    "moderat": {
+      "label": "Profil Kognitif Adaptif (Dominansi Terarah)",
+      "rentang_selisih": "Selisih skor dimensi tertinggi dan terendah 21% - 39%",
+      "narasi": "Terdapat kecenderungan spesialisasi kognitif yang wajar: peserta memiliki satu hingga dua senjata nalar yang menonjol, sementara area lainnya bekerja pada level fungsional. Peningkatan performa akan terasa paling cepat jika latihan difokuskan pada satu atau dua sub-kompetensi terendah."
+    },
+    "timpang": {
+      "label": "Profil Kognitif Timpang (Spesialis dengan Titik Buta Tajam)",
+      "rentang_selisih": "Selisih skor dimensi tertinggi dan terendah ≥ 40%",
+      "narasi": "Terdapat kesenjangan mencolok antara kekuatan nalar utama dan titik terlemah peserta. Dalam praktik kerja maupun ujian akademik, pola ini kerap memicu fenomena 'brilian di satu tahap, namun terpeleset di tahap lainnya'. Pengawasan diri terhadap titik buta menjadi prioritas utama agar keunggulan dominannya tidak tergerus."
+    }
+  },
+  "model_red_rubrik": {
+    "Recognize_Assumptions": {
+      "judul": "R — Recognize Assumptions (Mendeteksi Asumsi)",
+      "deskripsi": "Kemampuan hulu dalam menyaring informasi: memisahkan fakta terverifikasi dari opini, prasangka, atau prasyarat tersembunyi sebelum informasi diproses lebih jauh.",
+      "level": {
+        "tinggi": "Sangat waspada terhadap celah informasi. Peserta secara reflektif mempertanyakan dasar klaim dan tidak mudah menerima narasi persuasif begitu saja sebelum melihat buktinya.",
+        "sedang": "Cukup mampu mengenali asumsi yang tampak jelas, namun pada skenario yang cepat atau penuh tekanan sosial, peserta sesekali masih menerima premis populer tanpa verifikasi mendalam.",
+        "rendah": "Cenderung menerima informasi awal secara apa adanya. Rentan mengambil keputusan di atas fondasi premis yang keliru karena asumsi tersembunyi terlewat saat tahap awal analisis."
+      }
+    },
+    "Evaluate_Arguments": {
+      "judul": "E — Evaluate Arguments (Mengevaluasi Argumen)",
+      "deskripsi": "Kemampuan inti dalam menjaga objektivitas: menimbang relevansi dan kekuatan rasional suatu argumen tanpa terpengaruh emosi, status pembicara, atau preferensi pribadi.",
+      "level": {
+        "tinggi": "Objektivitas sangat matang. Peserta mampu memisahkan substansi rasional dari retorika emosional dan menilai pro-kontra secara adil bahkan terhadap gagasan yang tidak disukainya.",
+        "sedang": "Mampu menimbang argumen logis pada isu netral, tetapi ketika topik menyentuh keyakinan pribadi atau argumen dibungkus bahasa yang meyakinkan, ketajaman evaluasinya dapat menurun.",
+        "rendah": "Penilaian terhadap argumen masih mudah terdistorsi oleh framing emosional, detail yang tidak relevan, atau preferensi pribadi, sehingga berisiko keliru membedakan alasan kuat dan lemah."
+      }
+    },
+    "Draw_Conclusions": {
+      "judul": "D — Draw Conclusions (Menarik Kesimpulan)",
+      "deskripsi": "Kemampuan hilir dalam mengeksekusi keputusan: mensintesis bukti (Inference, Deduction, Interpretation) untuk menghasilkan konklusi yang akurat dan proporsional dengan data.",
+      "level": {
+        "tinggi": "Sintesis data dan eksekusi logika sangat presisi. Peserta menarik kesimpulan tepat sesuai bobot bukti—tidak melompat terlalu jauh (overclaiming) dan tidak ragu saat premis sudah mutlak.",
+        "sedang": "Penarikan kesimpulan cukup akurat untuk pola masalah standar. Namun pada rangkaian data kompleks atau informasi tidak lengkap, peserta terkadang masih menarik generalisasi yang sedikit melampaui bukti.",
+        "rendah": "Masih sering mengalami bias lompatan kesimpulan (jumping to conclusions) atau ragu-ragu memilah mana simpulan yang pasti benar dan mana yang baru sebatas kemungkinan."
+      }
+    }
+  },
+  "cognitive_archetypes": {
+    "executive_strategist": {
+      "nama": "The Executive Strategist",
+      "julukan_id": "Arsitek Strategi & Keputusan Objektif",
+      "tagline": "Melihat gambaran besar tanpa kehilangan presisi logika di setiap detail krusial.",
+      "pola_berpikir": "Memproses masalah secara menyeluruh dari hulu hingga hilir. Sebelum memutuskan, individu ini secara otomatis memindai asumsi tersembunyi, menguji kualitas argumen dari berbagai sudut pandang, lalu mengunci kesimpulan murni berdasarkan kekuatan bukti.",
+      "keunggulan_alami": "Tahan terhadap manipulasi retorika, tenang dalam situasi penuh ambiguitas (VUCA), dan mampu menerjemahkan data mentah yang berantakan menjadi rekomendasi strategis yang sulit dibantah.",
+      "lingkungan_optimal": "Peran pengambilan keputusan tingkat tinggi, konsultasi manajemen, riset mendalam, negosiasi kompleks, serta proyek lintas fungsi yang menuntut kejernihan analisis.",
+      "tantangan_utama": "Potensi mengalami 'analysis paralysis' jika terlalu perfeksionis menunggu data sempurna, atau tampak terlalu kritis di hadapan rekan tim yang bekerja lebih intuitif."
+    },
+    "strategic_skeptic": {
+      "nama": "The Strategic Skeptic",
+      "julukan_id": "Penguji Asumsi & Penjaga Objektivitas",
+      "tagline": "Tajam membongkar celah proposal dan retorika sebelum organisasi menanggung risiko.",
+      "pola_berpikir": "Kekuatan utamanya berada pada penyaringan input dan kritik argumen (pilar R & E). Individu ini punya radar alami untuk mencium kejanggalan, bias tersembunyi, dan argumen yang terdengar bagus tetapi kosong secara logis.",
+      "keunggulan_alami": "Sangat bernilai sebagai 'benteng pertahanan' dalam rapat strategi, audit kepatuhan, review kontrak, debat akademik, dan validasi kelayakan proyek.",
+      "lingkungan_optimal": "Audit internal, legal & compliance, manajemen risiko, quality assurance, jurnalistik investigatif, serta evaluasi kebijakan atau karya ilmiah.",
+      "tantangan_utama": "Perlu mengimbangi ketajaman kritik dengan kecepatan merumuskan alternatif solusi konkret agar tidak sekadar terlihat menolak gagasan orang lain."
+    },
+    "rigorous_logician": {
+      "nama": "The Rigorous Logician",
+      "julukan_id": "Eksekutor Logika & Struktur Presisi",
+      "tagline": "Mengolah aturan, premis, dan data menjadi kesimpulan yang runtut dan bebas distorsi.",
+      "pola_berpikir": "Berorientasi kuat pada koherensi struktural dan eksekusi kesimpulan (dominan di Deduction & Interpretation). Begitu kerangka premis atau data jelas, individu ini memprosesnya dengan ketepatan tinggi dan konsisten.",
+      "keunggulan_alami": "Sangat andal dalam menerjemahkan regulasi, merancang sistem/algoritma, menganalisis laporan keuangan atau riset kuantitatif, serta menyelesaikan soal logika formal.",
+      "lingkungan_optimal": "Rekayasa perangkat lunak, analisis data, akuntansi & keuangan, hukum positif, operasional terstandar, dan bidang sains eksakta (STEM).",
+      "tantangan_utama": "Apabila premis awal yang diberikan pihak lain ternyata mengandung asumsi keliru, individu ini tetap bisa menghasilkan kesimpulan yang 'secara teknis runtut tetapi salah arah' jika tidak memeriksa asumsi dasarnya terlebih dahulu."
+    },
+    "evidence_integrator": {
+      "nama": "The Evidence Integrator",
+      "julukan_id": "Sintesis Data & Pembaca Pola Probabilitas",
+      "tagline": "Menghubungkan kepingan fakta yang tersebar menjadi proyeksi yang terukur.",
+      "pola_berpikir": "Unggul dalam membaca implikasi tersembunyi dari data dan menakar tingkat probabilitas (dominan di Inference & Interpretation). Mampu menangkap sinyal tren sebelum bukti final tersedia sepenuhnya.",
+      "keunggulan_alami": "Cepat memahami konteks situasi bisnis atau bacaan panjang, cakap membaca tren pasar/riset, dan fleksibel dalam memperbarui hipotesis ketika data baru masuk.",
+      "lingkungan_optimal": "Business intelligence, riset pasar, product management, perencana strategi, kebijakan publik, serta studi ilmu sosial dan ekonomi terapan.",
+      "tantangan_utama": "Perlu disiplin menjaga batas antara 'kemungkinan kuat' dan 'kepastian faktual' agar ekstrapolasi yang dibuat tetap berpijak pada bukti yang bisa dipertanggungjawabkan."
+    },
+    "structured_executor": {
+      "nama": "The Structured Executor",
+      "julukan_id": "Praktisi Operasional & Nalar Terpandu",
+      "tagline": "Stabil mengeksekusi tugas yang terdefinisi jelas dengan alur kerja yang pasti.",
+      "pola_berpikir": "Memiliki kapasitas penalaran logis fungsional yang bekerja optimal saat aturan, prosedur, dan indikator keberhasilan sudah terpetakan. Cenderung memilih jalur yang sudah teruji dibanding berspekulasi di ruang abu-abu.",
+      "keunggulan_alami": "Konsisten dalam menjalankan SOP, mampu menyelesaikan persoalan rutin dengan tingkat keandalan baik, dan sangat responsif ketika dibekali kerangka kerja (framework) yang konkret.",
+      "lingkungan_optimal": "Staf operasional, administrasi terstruktur, layanan pelanggan teknis, eksekusi lapangan, serta pembelajaran akademik terarah dengan silabus yang jelas.",
+      "tantangan_utama": "Rentan ragu atau terkecoh ketika menghadapi masalah yang tidak terstruktur, instruksi yang ambigu, atau argumen persuasif yang saling bertentangan tanpa panduan baku."
+    },
+    "intuitive_decider": {
+      "nama": "The Intuitive Decider",
+      "julukan_id": "Pengambil Keputusan Berbasis Pengalaman & Intuisi",
+      "tagline": "Bergerak cepat mengandalkan impresi awal, namun membutuhkan jangkar verifikasi logis.",
+      "pola_berpikir": "Cenderung memproses persoalan secara cepat menggunakan pintasan mental (heuristik), pengalaman pribadi, atau nuansa emosional ketimbang pembedahan premis secara sistematis.",
+      "keunggulan_alami": "Cepat merespons situasi praktis yang mengandalkan empati, relasi interpersonal, atau rutinitas yang sudah akrab secara langsung.",
+      "lingkungan_optimal": "Peran berbasis relasi langsung, eksekusi praktis dengan supervisi jelas, pekerjaan kreatif-ekspresif yang tidak bertumpu pada audit logika ketat.",
+      "tantangan_utama": "Sangat rentan terhadap disinformasi, bias konfirmasi, dan jebakan argumen emosional. Membutuhkan pembiasaan cek-fakta sistematis sebelum mengambil keputusan penting atau mengerjakan ujian penalaran."
+    }
+  },
   "rubrik_deskripsi_dimensi": {
     "Inference": {
       "judul_dimensi": "Inference (Inferensi Analitis)",
-      "deskripsi_umum": "Kapasitas kognitif untuk menilai probabilitas atau kebenaran mutlak dari suatu kesimpulan yang ditarik secara induktif dari kumpulan data mentah atau laporan naratif.",
-      "dampak_profesional": "Karyawan dengan skor inferensi yang tinggi mampu 'membaca yang tersirat' dari laporan bisnis, membedakan antara fakta operasional dan opini subjektif, serta memiliki proyeksi risiko yang tajam dalam kondisi ketidakpastian pasar.",
-      "rekomendasi_pengembangan": "Gunakan teknik 'Five Whys' saat menganalisis laporan. Selalu bedah perbedaan antara probabilitas statistik dengan kepastian faktual sebelum merilis keputusan strategis."
+      "pilar_red": "Draw_Conclusions",
+      "deskripsi_umum": "Kapasitas kognitif untuk menilai derajat kebenaran atau probabilitas suatu kesimpulan yang ditarik secara induktif dari kumpulan fakta mentah atau laporan naratif.",
+      "dampak_profesional": "Membantu individu 'membaca yang tersirat' dari laporan bisnis atau bacaan kompleks, membedakan antara fakta pasti dan kemungkinan spekulatif, serta memproyeksikan risiko secara terukur.",
+      "rekomendasi_pengembangan": "Gunakan teknik 'Five Whys' dan pisahkan secara tegas kategori 'Fakta Pasti', 'Kemungkinan Kuat', dan 'Belum Cukup Bukti' setiap kali membaca laporan atau kasus.",
+      "aset_kognitif_ringkas": "Cermat menakar probabilitas dan mampu menangkap implikasi tersembunyi di balik data tanpa berspekulasi berlebihan.",
+      "celah_kognitif_ringkas": "Cenderung mudah melompat pada kesimpulan terlalu cepat atau ragu membedakan fakta pasti dengan perkiraan.",
+      "interpretasi_level": {
+        "tinggi": {
+          "label_status": "Aset Kognitif Utama",
+          "kondisi_aktual": "Anda memiliki kalibrasi probabilitas yang sangat akurat. Anda tahu persis kapan sebuah informasi sudah cukup untuk dinyatakan benar, kapan baru sebatas kemungkinan, dan kapan datanya sama sekali belum memadai.",
+          "manifestasi_perilaku": "Di dunia kerja maupun studi, Anda jarang terjebak rumor atau kesimpulan prematur. Saat membaca laporan kinerja, berita ekonomi, atau teks ujian panjang, Anda mampu menangkap implikasi strategis yang sering luput dari orang lain.",
+          "strategi_peningkatan": "Optimalkan keunggulan ini untuk menyusun skenario proyeksi risiko (best-case, base-case, worst-case) dan latih diri untuk menjelaskan alasan probabilitas Anda secara sederhana kepada rekan tim."
+        },
+        "sedang": {
+          "label_status": "Kapasitas Fungsional",
+          "kondisi_aktual": "Anda cukup baik menarik simpulan dari informasi yang lugas, namun akurasi mulai menurun ketika fakta disajikan secara implisit atau dibungkus data yang belum lengkap.",
+          "manifestasi_perilaku": "Sesekali Anda masih mengisi celah informasi yang kosong dengan perkiraan pribadi yang terasa masuk akal, sehingga kesimpulan yang sebenarnya baru 'mungkin benar' terkadang dianggap sudah 'pasti benar'.",
+          "strategi_peningkatan": "Sebelum menyimpulkan sebuah laporan atau soal bacaan, buat kebiasaan bertanya: 'Bukti kalimat mana yang secara langsung mendukung simpulan ini, dan informasi apa yang sebenarnya belum disebutkan?'"
+        },
+        "rendah": {
+          "label_status": "Area Prioritas Pengembangan",
+          "kondisi_aktual": "Anda masih mengalami kesulitan membedakan tingkat kepastian sebuah kesimpulan. Ada kecenderungan kuat untuk menganggap perkiraan pribadi sebagai fakta pasti, atau sebaliknya ragu menyimpulkan fakta yang sudah jelas.",
+          "manifestasi_perilaku": "Dalam rapat kerja, pengambilan keputusan harian, maupun ujian literasi penalaran, pola ini berisiko menimbulkan salah tafsir instruksi, reaksi berlebihan terhadap isu belum terverifikasi, dan kesalahan menjawab soal berbasis konteks.",
+          "strategi_peningkatan": "Latih pemilahan 3 kotak setiap membaca berita atau memo kerja: Kotak 1 (Tertulis Jelas), Kotak 2 (Tersirat/Mungkin), Kotak 3 (Asumsi Pribadi Saya). Jangan pernah mengambil keputusan penting hanya dari Kotak 3."
+        }
+      },
+      "audit_bias_kognitif": {
+        "nama_bias": "Hasty Generalization & Jumping to Conclusions",
+        "penjelasan_risiko": "Skor rendah pada Inferensi memicu otak mengisi ruang kosong informasi terlalu cepat menggunakan imajinasi atau pengalaman masa lalu, sehingga asumsi sepihak dianggap sebagai kesimpulan faktual.",
+        "skenario_blunder_kerja": "Melihat penjualan turun dua minggu berturut-turut lalu langsung menyimpulkan kinerja tim sales memburuk dan mengganti strategi promosi, padahal datanya belum menunjukkan apakah penurunan disebabkan gangguan pasokan atau faktor musiman.",
+        "skenario_blunder_akademik": "Dalam ujian UTBK/TPA atau penyusunan makalah, memilih opsi jawaban yang terasa 'masuk akal secara umum' padahal tidak ada dukungan bukti eksplisit maupun implisit di dalam paragraf soal.",
+        "penangkal_cepat": "Terapkan Aturan Jeda Bukti: sebelum menyimpulkan, ucapkan kalimat 'Berdasarkan data yang ada sekarang, kita baru tahu X; kita belum tahu Y.'"
+      },
+      "latihan_kognitif_30_hari": {
+        "mental_model": "Probabilistic Thinking & Fact-vs-Inference Matrix",
+        "fokus_latihan": "Melatih otak membedakan fakta terverifikasi, kemungkinan terukur, dan spekulasi kosong.",
+        "tugas_mingguan": [
+          "Audit 3 berita atau laporan kerja/kuliah minggu ini: tandai setiap kalimat kesimpulan dengan label [Pasti Benar], [Mungkin], atau [Data Tidak Cukup], lalu tuliskan bukti pendukungnya.",
+          "Saat menghadapi masalah nyata, tulis 3 penjelasan alternatif berbeda atas kejadian yang sama sebelum memilih satu dugaan utama (mencegah kesimpulan tunggal yang prematur)."
+        ]
+      },
+      "panduan_wawancara_hr": {
+        "pertanyaan_probing": "Ceritakan situasi ketika Anda harus mengambil keputusan atau kesimpulan saat data yang tersedia belum lengkap. Bagaimana Anda membedakan mana yang sudah pasti fakta dan mana yang masih asumsi?",
+        "green_flag": "Kandidat secara sadar memisahkan data terverifikasi dengan hipotesis, menyebutkan langkah validasi cepat, dan menyiapkan mitigasi jika hipotesisnya meleset.",
+        "red_flag": "Kandidat mengandalkan feeling semata, mengklaim dirinya langsung tahu akar masalah tanpa bukti, atau menyalahkan pihak lain saat tebakannya keliru."
+      }
     },
     "Recognition of Assumptions": {
       "judul_dimensi": "Recognition of Assumptions (Pengenalan Asumsi Terselubung)",
-      "deskripsi_umum": "Kemampuan vital dalam mendeteksi anggapan tersirat, prasyarat tersembunyi, atau celah logika yang kerap dianggap benar (taken for granted) tanpa adanya pembuktian empiris formal.",
-      "dampak_profesional": "Merupakan perisai utama terhadap bias konfirmasi (confirmation bias) dan groupthink. Sangat krusial bagi auditor, konsultan strategis, dan level manajerial untuk menghindari kerugian finansial akibat premis bisnis yang tidak teruji.",
-      "rekomendasi_pengembangan": "Terapkan prinsip berpikir 'Devil’s Advocate'. Biasakan membongkar proposal bisnis dengan mempertanyakan: 'Apa prasyarat dasar yang harus benar agar strategi ini berhasil, dan apakah kita punya datanya?'"
+      "pilar_red": "Recognize_Assumptions",
+      "deskripsi_umum": "Kemampuan vital dalam mendeteksi anggapan tersirat, prasyarat tersembunyi, atau celah logika yang kerap dianggap benar begitu saja (taken for granted) tanpa pembuktian formal.",
+      "dampak_profesional": "Menjadi perisai utama terhadap bias konfirmasi dan groupthink. Krusial untuk auditor, manajer, peneliti, maupun pelajar agar tidak membangun strategi atau argumen di atas fondasi yang rapuh.",
+      "rekomendasi_pengembangan": "Biasakan peran 'Devil's Advocate' dan tanyakan prasyarat dasar tersembunyi di balik setiap pernyataan, proposal, atau klaim sebelum menyetujuinya.",
+      "aset_kognitif_ringkas": "Peka mendeteksi prasyarat tak tertulis dan celah tersembunyi yang luput dari mayoritas orang.",
+      "celah_kognitif_ringkas": "Mudah menerima premis awal secara apa adanya sehingga rentan terkecoh oleh anggapan tersembunyi.",
+      "interpretasi_level": {
+        "tinggi": {
+          "label_status": "Aset Kognitif Utama",
+          "kondisi_aktual": "Radar deteksi asumsi Anda bekerja sangat tajam. Anda cepat menyadari syarat-syarat tak tertulis yang harus benar agar suatu pernyataan atau rencana bisa berjalan.",
+          "manifestasi_perilaku": "Anda efektif mencegah organisasi atau tim terjebak kesepakatan semu (groupthink). Pertanyaan-pertanyaan Anda dalam diskusi sering kali menyelamatkan proyek dari biaya tak terduga atau celah logika di awal.",
+          "strategi_peningkatan": "Gunakan kepekaan ini secara konstruktif dalam sesi 'Pre-Mortem Analysis'—mengajak tim memetakan asumsi mana yang paling berisiko runtuh sebelum proyek dieksekusi."
+        },
+        "sedang": {
+          "label_status": "Kapasitas Fungsional",
+          "kondisi_aktual": "Anda mampu mengenali asumsi tersembunyi pada pernyataan sederhana, namun masih sering terkecoh ketika asumsi tersebut sejalan dengan kebiasaan umum atau norma yang sudah Anda yakini.",
+          "manifestasi_perilaku": "Dalam diskusi kelompok atau review rencana, Anda cenderung menyetujui alur utama tanpa selalu mengecek prasyarat teknis di baliknya, terutama jika pembicaranya tampak sangat percaya diri.",
+          "strategi_peningkatan": "Setiap kali menerima proposal, janji vendor, atau pernyataan opini, paksa diri menuliskan minimal 2 kalimat: 'Pernyataan ini hanya akan benar JIKA...'"
+        },
+        "rendah": {
+          "label_status": "Area Prioritas Pengembangan",
+          "kondisi_aktual": "Anda cenderung memproses pernyataan di permukaan dan jarang membongkar prasyarat tersembunyi di baliknya. Hal-hal yang sebenarnya baru berupa asumsi sering diperlakukan seolah sudah terbukti.",
+          "manifestasi_perilaku": "Berisiko tinggi terpengaruh narasi marketing, proposal yang terlalu optimistis, tekanan mayoritas dalam tim, atau soal pengecoh yang menyisipkan premis tersembunyi.",
+          "strategi_peningkatan": "Terapkan checklist 3 pertanyaan wajib sebelum menyetujui rencana: (1) Apa yang kita anggap pasti terjadi di sini? (2) Sudahkah itu dibuktikan? (3) Apa dampaknya jika anggapan itu salah?"
+        }
+      },
+      "audit_bias_kognitif": {
+        "nama_bias": "Confirmation Bias, Anchoring & Groupthink",
+        "penjelasan_risiko": "Ketidakpekaan terhadap asumsi tersembunyi membuat individu mudah terpaku pada informasi pertama (anchoring) dan hanya mencari bukti yang mendukung keyakinan awal tanpa menguji keabsahan premis dasarnya.",
+        "skenario_blunder_kerja": "Menyetujui anggaran ekspansi karena asumsi 'jika produk laku di Jakarta pasti laku di daerah lain', tanpa menyadari adanya asumsi tersembunyi soal daya beli, distribusi, dan preferensi lokal.",
+        "skenario_blunder_akademik": "Menyusun rumusan masalah skripsi atau argumen esai berdasarkan anggapan populer yang belum pernah diuji secara literatur, sehingga seluruh kesimpulan dibantah saat sidang atau penilaian.",
+        "penangkal_cepat": "Gunakan pertanyaan kunci First Principles: 'Apakah ini fakta objektif yang tidak bisa diubah, atau sekadar asumsi yang selama ini kita anggap benar?'"
+      },
+      "latihan_kognitif_30_hari": {
+        "mental_model": "First Principles Thinking & Pre-Mortem Check",
+        "fokus_latihan": "Membiasakan diri membongkar prasyarat tak tertulis sebelum mengambil sikap.",
+        "tugas_mingguan": [
+          "Pilih 2 iklan produk, tajuk berita, atau rencana rapat minggu ini, lalu daftar minimal 3 asumsi tersembunyi yang harus benar agar klaim di dalamnya valid.",
+          "Lakukan simulasi 'Pre-Mortem' pada satu rencana pribadi/kerja Anda: bayangkan rencana itu gagal 6 bulan lagi, lalu tulis 3 asumsi awal yang paling mungkin meleset."
+        ]
+      },
+      "panduan_wawancara_hr": {
+        "pertanyaan_probing": "Pernahkah Anda terlibat dalam proyek atau keputusan yang awalnya tampak meyakinkan, namun ternyata gagal karena ada asumsi awal yang keliru? Apa yang Anda lakukan setelah menyadarinya?",
+        "green_flag": "Mampu menunjuk secara spesifik asumsi apa yang salah, mengakui pelajaran yang didapat, dan menjelaskan mekanisme verifikasi baru yang kini diterapkan.",
+        "red_flag": "Tidak mampu membedakan antara faktor eksternal tak terduga dengan asumsi yang sebenarnya bisa dicek sejak awal, atau bersikap defensif."
+      }
     },
     "Deduction": {
       "judul_dimensi": "Deduction (Penalaran Deduktif Mutlak)",
-      "deskripsi_umum": "Kemampuan kognisi murni untuk menentukan apakah suatu kesimpulan secara mutlak menyertai (follows necessarily) kerangka premis logis yang diberikan, tanpa terkontaminasi asumsi pribadi dari luar.",
-      "dampak_profesional": "Menjamin ketepatan eksekusi SOP, kepatuhan hukum (legal compliance), dan desain algoritma. Individu yang unggul di dimensi ini bekerja dengan akurasi mekanis layaknya mesin pemroses logika, tidak mudah terdistraksi oleh informasi emosional.",
-      "rekomendasi_pengembangan": "Berlatih memetakan pernyataan bisnis menggunakan struktur silogisme formal (Premis Mayor, Premis Minor, Konklusi). Pisahkan antara 'apa yang Anda yakini' dengan 'apa yang secara harfiah tertulis di atas kertas'."
+      "pilar_red": "Draw_Conclusions",
+      "deskripsi_umum": "Kemampuan kognisi formal untuk menentukan apakah suatu kesimpulan secara mutlak menyertai (follows necessarily) kerangka premis yang diberikan, tanpa terkontaminasi opini pribadi dari luar.",
+      "dampak_profesional": "Menjamin kepatuhan akurat terhadap SOP, aturan hukum (legal compliance), analisis kontrak, dan perancangan alur logika sistem tanpa mudah terdistraksi oleh emosi.",
+      "rekomendasi_pengembangan": "Latih pemetaan pernyataan menggunakan struktur silogisme formal (Premis Mayor, Premis Minor, Konklusi) dan disiplin memisahkan aturan tertulis dari keyakinan pribadi.",
+      "aset_kognitif_ringkas": "Presisi tinggi dalam mengolah aturan formal dan menurunkan kesimpulan pasti secara runtut tanpa distorsi emosi.",
+      "celah_kognitif_ringkas": "Masih mudah terkontaminasi pengetahuan atau keyakinan pribadi saat menafsirkan aturan tertulis.",
+      "interpretasi_level": {
+        "tinggi": {
+          "label_status": "Aset Kognitif Utama",
+          "kondisi_aktual": "Logika formal Anda bekerja sangat jernih dan disiplin. Anda mampu mematuhi batas premis secara ketat dan melihat konsekuensi mutlak suatu aturan tanpa mencampuradukkannya dengan asumsi luar.",
+          "manifestasi_perilaku": "Sangat andal dalam membaca kontrak, memahami kebijakan perusahaan, menyusun algoritma, menyelesaikan soal silogisme/logika formal, dan mengeksekusi SOP kompleks tanpa celah.",
+          "strategi_peningkatan": "Manfaatkan keunggulan ini untuk menyusun standar kerja, decision tree, atau meninjau konsistensi aturan tim; namun tetap pastikan Anda memverifikasi kebenaran premis awalnya."
+        },
+        "sedang": {
+          "label_status": "Kapasitas Fungsional",
+          "kondisi_aktual": "Penalaran deduktif Anda berjalan baik untuk aturan linear yang langsung, namun akurasi mulai goyah saat menghadapi kalimat negasi ganda, syarat bersarang (jika-maka), atau premis yang bertentangan dengan kebiasaan sehari-hari.",
+          "manifestasi_perilaku": "Terkadang Anda membalik hubungan sebab-akibat (misal: menganggap 'jika A maka B' berarti otomatis 'jika B maka A'), yang dapat menimbulkan kelalaian tafsir pada kebijakan atau soal penalaran.",
+          "strategi_peningkatan": "Biasakan menggambar diagram panah sederhana (A → B) atau diagram Venn saat membaca aturan bertingkat, regulasi panjang, maupun soal logika silogisme."
+        },
+        "rendah": {
+          "label_status": "Area Prioritas Pengembangan",
+          "kondisi_aktual": "Anda kesulitan memisahkan struktur logika murni dari apa yang Anda yakini benar di dunia nyata. Kesimpulan sering ditarik karena terasa 'masuk akal', bukan karena secara mutlak diturunkan dari premis.",
+          "manifestasi_perilaku": "Rawan salah menafsirkan pasal kontrak, keliru menerapkan pengecualian dalam SOP, atau sering terjebak pada soal penalaran deduktif/silogisme pada tes seleksi kerja (CPNS/BUMN) dan UTBK.",
+          "strategi_peningkatan": "Latih diri membaca kalimat aturan secara harfiah kata demi kata—terutama kata kunci pembatas seperti 'semua', 'sebagian', 'hanya jika', dan 'kecuali'—sebelum menarik kesimpulan."
+        }
+      },
+      "audit_bias_kognitif": {
+        "nama_bias": "Belief Bias & Illicit Conversion (Kesalahan Pembalikan Logika)",
+        "penjelasan_risiko": "Ketika kemampuan deduksi lemah, otak menilai kesimpulan berdasarkan apakah kesimpulan itu terasa familiar atau disetujui secara pribadi (Belief Bias), bukan berdasarkan sah tidaknya alur premis.",
+        "skenario_blunder_kerja": "Salah menerapkan kebijakan diskon atau klaim asuransi pelanggan karena mengandalkan 'biasanya boleh kok', padahal klausul pengecualian tertulis secara tegas tidak memenuhinya.",
+        "skenario_blunder_akademik": "Salah menjawab soal penalaran umum/silogisme karena membawa pengetahuan umum dari luar teks untuk membenarkan opsi yang secara logika premis sebenarnya tidak sah.",
+        "penangkal_cepat": "Uji Balik Premis: ganti kata-kata di dalam kalimat dengan simbol X dan Y agar emosi dan opini pribadi hilang, lalu cek apakah alurnya tetap konsisten."
+      },
+      "latihan_kognitif_30_hari": {
+        "mental_model": "Syllogism Mapping & Decision Tree",
+        "fokus_latihan": "Melatih ketaatan pada struktur premis dan ketepatan membaca kata kunci logika.",
+        "tugas_mingguan": [
+          "Kerjakan 10 latihan soal silogisme atau logika kondisional (jika-maka) dengan wajib menggambar diagram Venn/panah tanpa menebak langsung di kepala.",
+          "Ambil satu halaman kebijakan kerja, aturan lomba, atau syarat layanan aplikasi; petakan menjadi alur keputusan 'JIKA kondisi X terpenuhi → MAKA tindakan Y, SELAIN ITU → Z'."
+        ]
+      },
+      "panduan_wawancara_hr": {
+        "pertanyaan_probing": "Bagaimana cara Anda memastikan bahwa keputusan Anda tetap patuh pada prosedur atau regulasi tertulis, terutama ketika isi aturan tersebut terasa berlawanan dengan kebiasaan tim sebelumnya?",
+        "green_flag": "Menunjukkan kebiasaan membaca dokumen sumber secara cermat, mengonfirmasi klausul pengecualian, dan memisahkan interpretasi pribadi dari aturan baku.",
+        "red_flag": "Cenderung menafsirkan aturan secara longgar berdasarkan kebiasaan lama atau mengabaikan detail persyaratan tertulis."
+      }
     },
     "Interpretation": {
       "judul_dimensi": "Interpretation (Interpretasi Berbasis Bukti)",
-      "deskripsi_umum": "Kemampuan analitis untuk menimbang bobot bukti empiris dan menentukan tingkat keterikatan suatu kesimpulan faktual dengan ketersediaan dukungan data tekstual/kuantitatif.",
-      "dampak_profesional": "Kunci utama untuk Data-Driven Decision Making. Mencegah perusahaan melompat pada kesimpulan reaktif yang prematur. Sangat dibutuhkan pada peran Data Analyst dan Financial Controller.",
-      "rekomendasi_pengembangan": "Hindari ekstrapolasi data yang berlebihan (over-generalization). Patuhi batasan kausalitas empiris; jika data hanya menunjukkan korelasi, jangan laporkan hal tersebut sebagai hubungan sebab-akibat."
+      "pilar_red": "Draw_Conclusions",
+      "deskripsi_umum": "Kemampuan analitis untuk menimbang bobot bukti empiris dan menentukan apakah suatu kesimpulan faktual benar-benar ditopang secara proporsional oleh data tekstual atau kuantitatif yang tersedia.",
+      "dampak_profesional": "Fondasi utama bagi Data-Driven Decision Making. Mencegah generalisasi berlebihan dan memastikan klaim bisnis maupun riset tidak melampaui batas bukti yang dimiliki.",
+      "rekomendasi_pengembangan": "Hindari ekstrapolasi data yang berlebihan (over-generalization) dan bedakan secara ketat antara hubungan korelasi dengan hubungan sebab-akibat.",
+      "aset_kognitif_ringkas": "Disiplin menjaga proporsionalitas klaim terhadap bobot bukti empiris dan tidak mudah melakukan over-generalization.",
+      "celah_kognitif_ringkas": "Rentan melebih-lebihkan makna data atau mencampuradukkan korelasi dengan hubungan sebab-akibat.",
+      "interpretasi_level": {
+        "tinggi": {
+          "label_status": "Aset Kognitif Utama",
+          "kondisi_aktual": "Anda sangat cermat menimbang bobot bukti. Anda tahu batas tegas sejauh mana sebuah data boleh digeneralisasikan tanpa mengada-ada atau mengecilkan temuan yang sah.",
+          "manifestasi_perilaku": "Laporan, presentasi, atau analisis akademik yang Anda susun memiliki kredibilitas tinggi karena setiap klaim ditopang bukti proporsional. Anda sulit terkecoh oleh grafik atau statistik yang menyesatkan.",
+          "strategi_peningkatan": "Kembangkan peran sebagai peninjau kualitas data (peer reviewer/quality check) di tim Anda dan bantu menyusun narasi insight eksekutif yang jujur terhadap keterbatasan data."
+        },
+        "sedang": {
+          "label_status": "Kapasitas Fungsional",
+          "kondisi_aktual": "Anda mampu membaca makna utama dari data yang jelas, tetapi sesekali masih menarik kesimpulan terlalu luas (over-generalization) dari sampel yang sempit atau data korelasional.",
+          "manifestasi_perilaku": "Saat menyajikan hasil evaluasi atau menyimpulkan bacaan riset, ada kalanya bahasa kesimpulan yang dipakai terdengar lebih mutlak daripada bukti aktual yang terkumpul.",
+          "strategi_peningkatan": "Biasakan mengecek dua hal sebelum menyimpulkan data: 'Berapa ukuran sampel/cakupannya?' dan 'Apakah ada faktor ketiga yang mungkin menjelaskan angka ini?'"
+        },
+        "rendah": {
+          "label_status": "Area Prioritas Pengembangan",
+          "kondisi_aktual": "Anda masih sering terjebak dalam ekstrapolasi data yang melampaui bukti, seperti menyimpulkan hubungan sebab-akibat hanya dari dua kejadian yang kebetulan berlangsung bersamaan.",
+          "manifestasi_perilaku": "Rentan salah mengambil kesimpulan dari dashboard angka, laporan survei, berita statistik, maupun soal literasi data/numerasi akademik.",
+          "strategi_peningkatan": "Latih disiplin membaca judul, rentang waktu, dan cakupan populasi pada setiap grafik atau teks data sebelum membaca kesimpulannya; hindari kata 'pasti menyebabkan' jika data hanya menunjukkan 'berkaitan dengan'."
+        }
+      },
+      "audit_bias_kognitif": {
+        "nama_bias": "Correlation-Causation Fallacy & Over-Generalization",
+        "penjelasan_risiko": "Otak manusia secara alami mencari pola sebab-akibat. Tanpa rem interpretasi bukti yang kuat, dua data yang bergerak bersamaan langsung dianggap saling menyebabkan, dan satu kasus unik langsung dianggap berlaku untuk semua.",
+        "skenario_blunder_kerja": "Menyimpulkan bahwa desain kemasan baru adalah penyebab utama lonjakan penjualan, padahal di bulan yang sama perusahaan juga menaikkan anggaran iklan dan kompetitor sedang kehabisan stok.",
+        "skenario_blunder_akademik": "Dalam karya ilmiah atau ujian penalaran data, menyimpulkan bahwa 'A menyebabkan B' hanya dari tabel survei korelasi sederhana tanpa kontrol variabel lain.",
+        "penangkal_cepat": "Ajukan Tes Variabel Ketiga: 'Selain faktor yang saya duga ini, adakah faktor luar lain yang ikut berubah pada waktu yang sama?'"
+      },
+      "latihan_kognitif_30_hari": {
+        "mental_model": "Correlation vs. Causation & Base-Rate Check",
+        "fokus_latihan": "Menjaga akurasi kesimpulan agar selalu sebanding dengan cakupan dan kualitas bukti.",
+        "tugas_mingguan": [
+          "Cari 2 infografis atau klaim statistik di media sosial/berita minggu ini; tulis ulang kesimpulannya secara lebih jujur dengan menyertakan batasan sampel dan kemungkinan faktor ketiga.",
+          "Sebelum membagikan atau mempresentasikan sebuah laporan angka, lakukan 'Audit Kata Mutlak': ganti kata 'selalu/pasti/terbukti menyebabkan' dengan kata yang sesuai bobot data aktualnya."
+        ]
+      },
+      "panduan_wawancara_hr": {
+        "pertanyaan_probing": "Ceritakan pengalaman Anda menganalisis data atau laporan yang hasilnya mengejutkan. Bagaimana Anda memastikan interpretasi Anda tidak keliru sebelum menyampaikannya ke atasan atau klien?",
+        "green_flag": "Mengecek sumber data, mempertimbangkan variabel pembanding/faktor luar, dan transparan menyampaikan keterbatasan data.",
+        "red_flag": "Langsung mengklaim sebab-akibat dari data mentah terbatas tanpa cross-check konteks."
+      }
     },
     "Evaluation of Arguments": {
       "judul_dimensi": "Evaluation of Arguments (Evaluasi Argumen Strategis)",
-      "deskripsi_umum": "Kemampuan tingkat tinggi dalam memilah, menimbang, dan membedakan antara argumen yang kuat (relevan & logis) dan argumen yang lemah (irisan isu atau bersifat emosional) terhadap suatu permasalahan organisasi.",
-      "dampak_profesional": "Kompetensi puncak seorang negosiator, pengacara, dan Chief Executive. Individu ini mampu memotong distorsi retorika kompetitor atau vendor, serta memenangkan perdebatan dewan direksi dengan pemaparan yang tidak terbantahkan secara rasional.",
-      "rekomendasi_pengembangan": "Saat berhadapan dengan konflik strategis, pisahkan 'siapa' yang berbicara dari 'apa' yang dibicarakan. Latih diri Anda untuk mendeteksi logical fallacies (kesesatan berpikir) dalam setiap memo bisnis yang Anda evaluasi."
+      "pilar_red": "Evaluate_Arguments",
+      "deskripsi_umum": "Kemampuan tingkat tinggi dalam memilah, menimbang, dan membedakan antara argumen yang kuat (relevan langsung & berbobot logis) dengan argumen yang lemah (menyimpang dari isu, dangkal, atau manipulatif secara emosional).",
+      "dampak_profesional": "Kompetensi kunci dalam negosiasi, kepemimpinan rapat, kebijakan publik, hukum, dan debat ilmiah—memungkinkan individu memotong distorsi retorika dan memenangkan diskusi secara rasional.",
+      "rekomendasi_pengembangan": "Pisahkan 'siapa yang berbicara' dari 'apa substansi argumennya', dan latih kepekaan mendeteksi kesesatan berpikir (logical fallacies) dalam diskusi maupun memo bisnis.",
+      "aset_kognitif_ringkas": "Objektif menimbang relevansi dan bobot rasional argumen serta kebal terhadap retorika emosional.",
+      "celah_kognitif_ringkas": "Mudah terpengaruh kemasan bahasa, emosi, atau detail sampingan saat menimbang pro-kontra suatu isu.",
+      "interpretasi_level": {
+        "tinggi": {
+          "label_status": "Aset Kognitif Utama",
+          "kondisi_aktual": "Objektivitas evaluatif Anda sangat matang. Anda mampu menilai kekuatan sebuah argumen murni dari relevansi dan dampaknya terhadap inti masalah, terlepas dari apakah Anda setuju atau tidak secara pribadi.",
+          "manifestasi_perilaku": "Anda efektif menengahi perdebatan rapat, membedah proposal vendor yang penuh jargon, dan membangun esai atau presentasi persuasif yang kokoh karena sudah mengantisipasi argumen tandingan.",
+          "strategi_peningkatan": "Gunakan kemampuan ini untuk memfasilitasi rapat pengambilan keputusan penting dan terapkan teknik 'Steelmanning' agar kualitas diskusi tim semakin naik."
+        },
+        "sedang": {
+          "label_status": "Kapasitas Fungsional",
+          "kondisi_aktual": "Anda mampu membedakan argumen kuat dan lemah pada persoalan teknis yang netral, namun konsistensi evaluasi dapat menurun pada topik sensitif atau argumen yang disampaikan dengan retorika emosional.",
+          "manifestasi_perilaku": "Sesekali argumen yang sebenarnya hanya membahas hal remeh (kurang relevan dengan inti masalah) tetap terlihat meyakinkan karena dibungkus contoh menyentuh atau suara mayoritas.",
+          "strategi_peningkatan": "Gunakan filter dua langkah untuk setiap argumen: (1) Apakah poin ini benar-benar menjawab inti pertanyaan? (2) Seberapa besar dampak nyatanya?"
+        },
+        "rendah": {
+          "label_status": "Area Prioritas Pengembangan",
+          "kondisi_aktual": "Penilaian Anda terhadap kuat-lemahnya suatu argumen masih banyak dipengaruhi kesesuaian dengan selera pribadi, faktor emosional, atau kesetujuan terhadap siapa yang menyampaikan argumen tersebut.",
+          "manifestasi_perilaku": "Mudah terbawa suasana dalam perdebatan, rawan menerima alasan yang tidak menyentuh akar masalah dalam negosiasi, serta kerap kehilangan poin saat menulis esai argumentatif atau mengevaluasi studi kasus.",
+          "strategi_peningkatan": "Latih diri menuliskan argumen terkuat dari pihak yang berseberangan dengan pendapat Anda sendiri sebelum memutuskan; pastikan Anda menilai isi argumennya, bukan sosok pembicaranya."
+        }
+      },
+      "audit_bias_kognitif": {
+        "nama_bias": "Appeal to Emotion, Ad Hominem & Strawman Fallacy",
+        "penjelasan_risiko": "Ketika filter evaluasi argumen lemah, perhatian mudah dialihkan dari substansi inti ke daya tarik emosional, reputasi pembicara, atau poin pinggiran yang tidak menyelesaikan masalah utama.",
+        "skenario_blunder_kerja": "Memilih vendor atau menolak ide rekan kerja lebih karena gaya presentasinya yang memukau/tidak disukai daripada membandingkan relevansi spesifikasi, biaya, dan risiko implementasinya.",
+        "skenario_blunder_akademik": "Dalam debat atau esai kritis, lebih banyak menyerang niat pihak lawan atau memakai contoh anekdot emosional ketimbang mematahkan argumen utama lawan dengan data relevan.",
+        "penangkal_cepat": "Tes Anonimitas: tanyakan pada diri sendiri, 'Seandainya argumen ini ditulis oleh orang yang sama sekali tidak saya kenal tanpa emosi, apakah isinya tetap relevan dan kuat?'"
+      },
+      "latihan_kognitif_30_hari": {
+        "mental_model": "Steelmanning & Relevance-Impact Filter",
+        "fokus_latihan": "Memisahkan substansi argumen dari emosi dan melatih objektivitas dalam menilai sudut pandang berseberangan.",
+        "tugas_mingguan": [
+          "Pilih satu isu kontroversial di bidang kerja atau pendidikan: tuliskan 2 argumen TERKUAT untuk sisi yang sebenarnya TIDAK Anda setujui (latihan Steelmanning).",
+          "Dalam satu diskusi rapat atau forum debat minggu ini, catat setiap alasan yang muncul lalu kelompokkan menjadi [Langsung Menjawab Inti Masalah] vs [Melebar/Emosional]."
+        ]
+      },
+      "panduan_wawancara_hr": {
+        "pertanyaan_probing": "Ceritakan saat Anda harus mengevaluasi dua usulan yang saling bertentangan—di mana salah satunya datang dari pihak yang dekat dengan Anda atau lebih senior. Bagaimana Anda menentukan argumen mana yang lebih kuat?",
+        "green_flag": "Menggunakan kriteria objektif yang disepakati bersama, mampu mengakui kelemahan usulan favoritnya sendiri, dan tetap menghargai argumen lawan yang relevan.",
+        "red_flag": "Menilai berdasarkan senioritas, kedekatan personal, atau menyingkirkan argumen lawan tanpa mampu menjelaskan celah logisnya."
+      }
     }
+  },
+  "pola_interaksi_khusus": {
+    "Deduction__Recognition of Assumptions": "Anda memiliki presisi tinggi dalam menjalankan logika aturan tertulis (Deduction), tetapi kurang waspada terhadap asumsi tersembunyi di hulu (Assumptions). Risikonya: Anda bisa mengeksekusi sebuah rencana secara sangat rapi dan konsisten, padahal premis awal rencana tersebut sebenarnya keliru sejak hari pertama.",
+    "Recognition of Assumptions__Deduction": "Anda tajam mencium celah dan prasyarat tersembunyi (Assumptions), namun kerap kurang sabar atau kurang presisi saat mengurai aturan formal yang ketat (Deduction). Anda sangat baik sebagai pengkritik awal, tetapi perlu lebih teliti saat menyusun SOP atau mengeksekusi klausul detail.",
+    "Evaluation of Arguments__Inference": "Anda sangat objektif saat menimbang argumen yang sudah tersaji di depan mata (Evaluation), tetapi masih perlu penguatan saat harus membaca pola tersirat dari data mentah yang belum lengkap (Inference). Anda bersinar di forum diskusi/review, namun perlu berhati-hati saat menarik proyeksi dini.",
+    "Inference__Evaluation of Arguments": "Anda cepat menangkap sinyal dan implikasi dari data (Inference), tetapi ketajaman objektif saat menghadapi retorika emosional dalam perdebatan (Evaluation) masih menjadi titik rawan. Pastikan proyeksi tajam Anda tidak terganggu oleh pembingkaian opini pihak lain.",
+    "Interpretation__Recognition of Assumptions": "Anda berhati-hati saat membaca angka dan bobot bukti (Interpretation), tetapi masih berisiko menerima batasan konteks atau pertanyaan awal tanpa mempertanyakan asumsi dasarnya (Assumptions). Sebelum mengolah data, selalu cek apakah indikator yang diukur sudah tepat sejak awal.",
+    "Deduction__Evaluation of Arguments": "Anda unggul pada sistem logika tertutup dan SOP jelas (Deduction), tetapi kurang nyaman saat berhadapan dengan adu argumen terbuka yang penuh nuansa opini dan persuasi (Evaluation). Membekali diri dengan kriteria evaluasi tertulis akan sangat membantu Anda dalam rapat negosiasi.",
+    "Evaluation of Arguments__Deduction": "Anda tangguh dalam debat strategis dan menyaring retorika (Evaluation), namun sesekali kurang cermat mengikuti implikasi teknis dari aturan tertulis yang detail (Deduction). Biasakan melakukan pengecekan ulang terhadap syarat prosedural setelah kesepakatan besar tercapai."
   },
   "norma_kategorisasi_global": [
     {
+      "min_cti": 86,
+      "max_cti": 100,
       "rentang_cti": "86% - 100%",
       "rentang_t_score": "T ≥ 63",
       "kategori_kognitif": "Sangat Tinggi (Superior)",
       "label_status": "EXECUTIVE ELITE FIT",
-      "deskripsi_profil": "Arsitektur kognitif berada pada persentil elit. Individu memiliki ketajaman analitis yang luar biasa, mampu mengurai kompleksitas masalah (unstructured problems), sangat objektif, dan kebal terhadap disinformasi serta bias kognitif.",
-      "rekomendasi_rekrutmen": "SANGAT DIREKOMENDASIKAN (HIGHLY RECOMMENDED). Kandidat sempurna untuk peran C-Level, Konsultan Strategi Senior, Kepala Auditor, atau Lead Data Scientist."
+      "deskripsi_profil": "Arsitektur penalaran kritis berada pada persentil elit. Peserta memiliki ketajaman analitis luar biasa dalam mengurai masalah tidak terstruktur (unstructured problems), sangat objektif terhadap bias, dan konsisten menghasilkan kesimpulan presisi di bawah tekanan informasi kompleks.",
+      "rekomendasi_rekrutmen": "SANGAT DIREKOMENDASIKAN (HIGHLY RECOMMENDED). Memenuhi standar kognitif premium untuk posisi C-Level, Manajemen Strategis Senior, Konsultan Strategi, Kepala Audit, Legal Counsel Senior, atau Lead Data Scientist.",
+      "ringkasan_eksekutif_personal": "Kapasitas nalar Anda berada pada lapis teratas. Untuk pengembangan karier maupun studi lanjut, Anda siap mengambil tantangan strategis berintensitas analisis tinggi, riset independen, serta peran kepemimpinan berbasis data—dengan catatan tetap menjaga kerendahan hati intelektual agar kolaborasi lintas karakter berjalan mulus.",
+      "dinamika_kerja": {
+        "lingkungan_terstruktur_sop": "Menguasai prosedur dengan sangat cepat, bahkan mampu mendeteksi inefisiensi atau celah logis dalam SOP yang sudah berjalan dan mengusulkan perbaikan sistemik.",
+        "lingkungan_ambigu_vuca": "Berada di elemen terbaiknya. Saat data simpang siur dan penuh opini, individu ini mampu membangun struktur berpikir sendiri, memilah sinyal dari kebisingan, dan mengambil keputusan jernih."
+      },
+      "kesesuaian_karier_dan_studi": {
+        "klaster_peran_cocok": [
+          "C-Level / Direktur Strategi & Kebijakan",
+          "Management Consultant & Corporate Strategy",
+          "Lead Data Scientist / Quantitative Analyst",
+          "Head of Internal Audit, Risk & Legal Counsel",
+          "Peneliti Utama & Perancang Arsitektur Sistem"
+        ],
+        "peran_butuh_pendampingan": "Hampir tidak ada hambatan kognitif; potensi kejenuhan hanya muncul pada peran administratif yang sangat repetitif tanpa ruang pemecahan masalah.",
+        "rumpun_studi_akademik": "Hukum, Ilmu Komputer & AI, Ekonomi/Keuangan Kuantitatif, Kedokteran, Teknik Sistem, Filsafat/Kebijakan Publik, dan program Pascasarjana/Riset.",
+        "strategi_ujian_seleksi": "Modal penalaran Anda sangat kuat untuk menghadapi UTBK/SNBT, TPA Pascasarjana, GMAT/GRE, maupun seleksi CPNS/BUMN. Fokus utama cukup pada manajemen waktu agar tidak terjebak terlalu lama menganalisis satu soal pengecoh."
+      },
+      "gaya_supervisi_dan_bimbingan": "Berikan otonomi luas dan tujuan akhir (outcome-based), bukan instruksi mikro. Libatkan sejak tahap perumusan masalah agar kontribusi analitisnya optimal, serta tantang dengan studi kasus lintas disiplin."
     },
     {
+      "min_cti": 72,
+      "max_cti": 85,
       "rentang_cti": "72% - 85%",
       "rentang_t_score": "55 ≤ T < 63",
       "kategori_kognitif": "Tinggi (Advanced)",
       "label_status": "MANAGERIAL & ANALYST FIT",
-      "deskripsi_profil": "Memiliki landasan pemikiran kritis yang solid. Mampu mengevaluasi argumen secara komprehensif, menguji asumsi dasar dengan baik, dan mengeksekusi strategi berbasis data empiris secara konsisten.",
-      "rekomendasi_rekrutmen": "DIREKOMENDASIKAN (RECOMMENDED). Memenuhi ambang batas untuk posisi Manajerial Strategis, Legal Counsel, Financial Analyst, maupun Software Engineer tingkat menengah hingga atas."
+      "deskripsi_profil": "Memiliki landasan pemikiran kritis yang solid dan matang. Peserta mampu mengevaluasi argumen secara komprehensif, menguji sebagian besar asumsi dasar dengan baik, dan mengambil keputusan berbasis bukti secara konsisten pada berbagai skenario profesional maupun akademik.",
+      "rekomendasi_rekrutmen": "DIREKOMENDASIKAN (RECOMMENDED). Memenuhi ambang batas kognitif untuk posisi Manajerial Menengah hingga Strategis, Business/Financial Analyst, Legal Officer, Product Manager, maupun Engineer.",
+      "ringkasan_eksekutif_personal": "Kemampuan berpikir kritis Anda berada di atas rata-rata dan menjadi keunggulan kompetitif yang nyata. Dengan menambal 1–2 dimensi terendah pada peta profil Anda, Anda sangat siap naik ke level pengambilan keputusan strategis yang lebih kompleks.",
+      "dinamika_kerja": {
+        "lingkungan_terstruktur_sop": "Menjalankan aturan dan standar kerja dengan akurasi tinggi, serta memahami alasan rasional di balik setiap prosedur sehingga minim kesalahan interpretasi.",
+        "lingkungan_ambigu_vuca": "Cukup tangguh menavigasi ketidakpastian. Mampu merumuskan langkah rasional dari informasi terbatas, meskipun pada tekanan ekstrem tetap terbantu oleh forum diskusi pembanding (second opinion)."
+      },
+      "kesesuaian_karier_dan_studi": {
+        "klaster_peran_cocok": [
+          "Manajer Operasional / Manajer Proyek Strategis",
+          "Business Analyst, Financial Analyst & Auditor",
+          "Product Manager & UX Researcher",
+          "Software / Systems Engineer & Legal Specialist",
+          "Analis Kebijakan, Dosen Muda & Peneliti Terapan"
+        ],
+        "peran_butuh_pendampingan": "Keputusan berisiko ekstrem tanpa preseden (skala korporat/krisis berat) akan lebih aman bila didampingi sesi review terhadap titik buta dimensinya.",
+        "rumpun_studi_akademik": "Manajemen & Bisnis Analitik, Akuntansi, Teknik, Ilmu Hukum, Psikologi, Sistem Informasi, Statistika, dan Ilmu Sosial Berbasis Riset.",
+        "strategi_ujian_seleksi": "Sudah berada di zona kompetitif untuk lolos ambang batas tes penalaran (SNBT, CPNS TIU, BUMN, TPA). Perkuat kecepatan pada 1–2 tipe soal yang sesuai dimensi terendah Anda agar skor tembus ke persentil elit."
+      },
+      "gaya_supervisi_dan_bimbingan": "Gunakan pendekatan kolaboratif berbasis diskusi logis. Jelaskan konteks strategis dari tugas yang diberikan, beri ruang untuk mengusulkan solusi, dan lakukan kalibrasi berkala pada area titik butanya."
     },
     {
+      "min_cti": 56,
+      "max_cti": 71,
       "rentang_cti": "56% - 71%",
       "rentang_t_score": "47 ≤ T < 55",
       "kategori_kognitif": "Sedang (Average)",
       "label_status": "OPERATIONAL SPECIALIST FIT",
-      "deskripsi_profil": "Mampu melakukan penalaran logis standar dan mengikuti SOP dengan akurat. Namun, pada skenario yang penuh dengan ambiguitas (VUCA), kandidat masih rentan terkecoh oleh anggapan terselubung atau bias konfirmasi ringan.",
-      "rekomendasi_rekrutmen": "DIPERTIMBANGKAN DENGAN CATATAN (CONDITIONAL). Memenuhi ambang batas kelayakan untuk posisi Staf Operasional, Administrator, dan Spesialis Eksekusi lapangan."
+      "deskripsi_profil": "Memiliki kapasitas penalaran logis fungsional yang memadai untuk menyelesaikan persoalan rutin dan mengikuti prosedur kerja dengan baik. Namun pada skenario yang penuh ambiguitas, informasi tumpang tindih, atau debat persuasif, peserta masih rentan terkecoh oleh asumsi terselubung atau bias konfirmasi ringan.",
+      "rekomendasi_rekrutmen": "DIPERTIMBANGKAN DENGAN CATATAN (CONDITIONAL). Memenuhi ambang batas kelayakan untuk posisi Staf Operasional, Spesialis Eksekusi, Koordinator Lapangan, atau Analis Junior dengan supervisi terstruktur.",
+      "ringkasan_eksekutif_personal": "Pondasi logika dasar Anda sudah cukup kuat untuk bekerja dan belajar secara teratur. Kunci lompatan karier atau prestasi akademik Anda berikutnya adalah melatih ketajaman menyaring informasi di situasi yang tidak hitam-putih agar tidak mudah terjebak asumsi atau kesimpulan terburu-buru.",
+      "dinamika_kerja": {
+        "lingkungan_terstruktur_sop": "Bekerja efektif, stabil, dan dapat diandalkan selama alur kerja, standar mutu, dan kriteria keputusannya didefinisikan secara jelas.",
+        "lingkungan_ambigu_vuca": "Cenderung mengalami penurunan akurasi saat informasi saling bertentangan atau tanpa panduan baku; membutuhkan kerangka bantu (checklist analisis) agar tidak mengambil jalan pintas intuitif."
+      },
+      "kesesuaian_karier_dan_studi": {
+        "klaster_peran_cocok": [
+          "Staf Operasional & Administrasi Spesialis",
+          "Koordinator Eksekusi Lapangan & Implementasi",
+          "Account Executive / Customer Operations",
+          "Analis Junior & Quality Control Terpandu",
+          "Teknisi Terampil & Staf Pendukung Proyek"
+        ],
+        "peran_butuh_pendampingan": "Peran perumus kebijakan strategis independen, auditor utama, atau negosiator kontrak bernilai tinggi membutuhkan pelatihan analitis dan pendampingan atasan terlebih dahulu.",
+        "rumpun_studi_akademik": "Ilmu Terapan/Vokasi, Manajemen Operasional, Komunikasi Praktis, Pendidikan, Pariwisata, Desain & Bidang Keahlian Teknis Terstruktur.",
+        "strategi_ujian_seleksi": "Fokus pada latihan intensif membedah soal penalaran berbasis teks panjang dan silogisme selama 30 hari. Dengan menaikkan akurasi di 2 dimensi terlemah saja, skor Anda berpeluang besar menembus kategori Tinggi."
+      },
+      "gaya_supervisi_dan_bimbingan": "Berikan ekspektasi yang konkret, contoh kasus pembanding, dan checklist pengambilan keputusan. Saat mendelegasikan tugas baru yang kompleks, lakukan cek pemahaman di awal agar tidak ada asumsi yang meleset."
     },
     {
+      "min_cti": 40,
+      "max_cti": 55,
       "rentang_cti": "40% - 55%",
       "rentang_t_score": "39 ≤ T < 47",
       "kategori_kognitif": "Rendah (Below Average)",
       "label_status": "HIGH RISK FOR ANALYTICAL ROLE",
-      "deskripsi_profil": "Gaya pemecahan masalah cenderung didikte oleh opini, emosi, atau asumsi pribadi ketimbang fakta empiris. Sering kali mengalami kesulitan membedakan antara informasi yang valid dan data yang cacat logika.",
-      "rekomendasi_rekrutmen": "TIDAK DIREKOMENDASIKAN (NOT RECOMMENDED) untuk peran manajerial atau penentu keputusan. Berisiko tinggi melakukan kesalahan fatal jika diberikan wewenang merancang strategi korporat."
+      "deskripsi_profil": "Pola pemecahan masalah masih banyak dipengaruhi oleh impresi awal, opini pribadi, atau pembingkaian emosional ketimbang pembedahan fakta secara sistematis. Peserta sering kesulitan membedakan antara argumen yang relevan secara logis dengan informasi yang cacat premis.",
+      "rekomendasi_rekrutmen": "TIDAK DIREKOMENDASIKAN (NOT RECOMMENDED) untuk peran manajerial, analis, maupun pemegang wewenang keputusan strategis. Hanya dapat dipertimbangkan untuk posisi eksekusi rutin dengan panduan ketat dan supervisi dekat.",
+      "ringkasan_eksekutif_personal": "Hasil ini adalah sinyal penting bahwa kebiasaan berpikir cepat berbasis intuisi saat ini masih mendominasi proses analisis Anda. Kabar baiknya, penalaran kritis adalah keterampilan yang sangat bisa ditingkatkan melalui latihan metode berpikir terstruktur—mulailah dari program latihan 30 hari di bagian akhir laporan ini.",
+      "dinamika_kerja": {
+        "lingkungan_terstruktur_sop": "Dapat menjalankan tugas harian jika instruksinya dipecah menjadi langkah-langkah konkret yang sederhana dan ada pemeriksaan hasil secara berkala.",
+        "lingkungan_ambigu_vuca": "Berisiko tinggi melakukan kesalahan penilaian atau terpengaruh informasi menyesatkan ketika diminta mengambil keputusan mandiri tanpa petunjuk baku."
+      },
+      "kesesuaian_karier_dan_studi": {
+        "klaster_peran_cocok": [
+          "Staf Eksekusi Rutin & Operasional Terpandu",
+          "Peran Layanan Langsung Berbasis Relasi & Empati",
+          "Pekerjaan Keterampilan Praktis / Lapangan Terstandar"
+        ],
+        "peran_butuh_pendampingan": "Seluruh peran manajerial, audit, analisis data, legal, dan pengambilan keputusan finansial sangat tidak disarankan tanpa program peningkatan kompetensi yang terukur terlebih dahulu.",
+        "rumpun_studi_akademik": "Program Vokasi Praktis, Seni/Keterampilan Terapan, Layanan Jasa, atau bidang studi yang menekankan praktik langsung daripada abstraksi logika berat.",
+        "strategi_ujian_seleksi": "Jika akan menghadapi UTBK/CPNS/tes kerja, jangan terburu-buru menghafal trik cepat. Mulai ulang dari fondasi: berlatih membaca premis secara harfiah, membedakan fakta vs opini, dan rutin membahas alasan salah di setiap soal."
+      },
+      "gaya_supervisi_dan_bimbingan": "Terapkan supervisi terstruktur (step-by-step guidance), hindari instruksi yang multitafsir, dan biasakan memberi umpan balik konkret dengan menanyakan 'dasar datanya apa?' secara suportif."
     },
     {
+      "min_cti": 0,
+      "max_cti": 39,
       "rentang_cti": "0% - 39%",
       "rentang_t_score": "T < 39",
       "kategori_kognitif": "Sangat Rendah (Low)",
       "label_status": "COGNITIVE ALARM",
-      "deskripsi_profil": "Kapasitas penalaran logis deskriptif sangat lemah. Gagal mendeteksi jebakan argumen yang kasatmata dan tidak mampu memisahkan preferensi pribadi dari teks objektif.",
-      "rekomendasi_rekrutmen": "SANGAT TIDAK DIREKOMENDASIKAN (CRITICAL REJECT). Individu ini berisiko sangat tinggi membuat keputusan destruktif yang berlandaskan misinformasi kronis bagi organisasi."
+      "deskripsi_profil": "Kapasitas penalaran logis analitis pada sesi asesmen ini berada pada tingkat sangat rendah. Peserta belum mampu menyaring jebakan argumen dasar, belum konsisten mengikuti premis tertulis, atau mengalami kendala fokus/pemahaman instruksi selama pengerjaan tes.",
+      "rekomendasi_rekrutmen": "SANGAT TIDAK DIREKOMENDASIKAN (CRITICAL REJECT) untuk peran analitis, administratif kompleks, maupun posisi pengambilan keputusan. Risiko tinggi terjadinya kesalahan fatal akibat misinterpretasi informasi.",
+      "ringkasan_eksekutif_personal": "Skor ini menandakan perlunya evaluasi menyeluruh: pertama, pastikan saat mengerjakan tes tidak terjadi kendala kelelahan, terburu-buru, atau salah memahami petunjuk; kedua, bangun ulang kebiasaan membaca teliti dan latihan logika dasar secara bertahap sebelum mengikuti seleksi kompetitif.",
+      "dinamika_kerja": {
+        "lingkungan_terstruktur_sop": "Membutuhkan panduan visual/langkah sangat sederhana, pembiasaan berulang, dan pengawasan langsung agar eksekusi tidak menyimpang dari prosedur.",
+        "lingkungan_ambigu_vuca": "Sangat tidak disarankan ditempatkan pada kondisi kerja ambigu, target berubah-ubah, atau tugas yang menuntut penilaian mandiri tanpa panduan."
+      },
+      "kesesuaian_karier_dan_studi": {
+        "klaster_peran_cocok": [
+          "Tugas Operasional Sederhana dengan Panduan Langsung",
+          "Pekerjaan Fisik/Praktis Berpola Tetap di Bawah Supervisi"
+        ],
+        "peran_butuh_pendampingan": "Seluruh peran yang menuntut analisis dokumen, pengolahan data, evaluasi proposal, atau wewenang mengambil keputusan independen.",
+        "rumpun_studi_akademik": "Pelatihan Keterampilan Vokasi/Teknis Praktis; bagi siswa/mahasiswa yang wajib menempuh ujian akademik, sangat disarankan mengikuti bimbingan literasi bacaan dan logika dasar intensif.",
+        "strategi_ujian_seleksi": "Fokus memperbaiki ketelitian membaca soal terlebih dahulu sebelum mengejar kecepatan. Latih soal level dasar secara konsisten 20–30 menit per hari dan evaluasi apakah ada faktor kelelahan atau tergesa-gesa saat sesi tes ini."
+      },
+      "gaya_supervisi_dan_bimbingan": "Berikan instruksi pendek, konkret, satu per satu, dan lakukan verifikasi pemahaman secara langsung. Pertimbangkan pula apakah skor rendah dipicu faktor non-kognitif (kelelahan, kecemasan, atau pengerjaan asal-asalan)."
     }
   ],
   "protokol_aplikasi_organisasional": {
     "cut_off_strategis": {
-      "posisi": "Manajerial Strategis / Analis Senior / C-Level Executive",
+      "posisi": "Manajerial Strategis / Analis Senior / C-Level / Riset Lanjut",
       "ambang_batas_cti": "≥ 72%",
-      "tindakan": "Passthrough: Kandidat memenuhi kualitas kognitif premium untuk merancang kebijakan bisnis yang kompleks."
+      "tindakan_lulus": "Memenuhi ambang batas kognitif strategis untuk merancang kebijakan, menganalisis masalah kompleks, dan memimpin keputusan berbasis data.",
+      "tindakan_belum": "Belum menembus ambang batas strategis. Disarankan fokus penguatan pada dimensi terendah sebelum memikul wewenang keputusan kompleks."
     },
     "cut_off_operasional": {
-      "posisi": "Staf Operasional / Analis Junior / Spesialis Lapangan",
+      "posisi": "Staf Operasional / Spesialis Eksekusi / Analis Junior / Kesiapan Akademik Dasar",
       "ambang_batas_cti": "≥ 56%",
-      "tindakan": "Passthrough: Kandidat memiliki penalaran logika dasar yang cukup aman untuk mengeksekusi operasional sesuai SOP."
+      "tindakan_lulus": "Memenuhi ambang batas nalar dasar yang aman untuk mengeksekusi SOP, mengelola operasional harian, dan mengikuti pembelajaran terstruktur.",
+      "tindakan_belum": "Masih di bawah ambang batas aman operasional. Memerlukan supervisi ketat serta program penguatan literasi logika dasar."
     }
   }
 }
