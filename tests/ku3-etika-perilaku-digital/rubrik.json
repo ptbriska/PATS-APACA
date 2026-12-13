@@ -1,43 +1,43 @@
 {
   "kode_tes": "KU3",
-  "nama_tes": "APACA Youth Digital Behavior & Literacy Inventory (ADLIT-Y)",
+  "nama_tes": "APACA Digital Behavior & Literacy Inventory (ADLIT)",
   "psikolog_penanggung_jawab": {
-    "nama": "Dra. Fitriani Rahayu, M.Psi., Psikolog",
-    "sipp": "2026-0819-PSI-01"
+    "nama": "Tim Asesmen APACA",
+    "sipp": "-"
   },
-  "informasi_umum": "APACA Youth Digital Behavior & Literacy Inventory (ADLIT-Y) mengukur kecakapan literasi digital sekaligus mendeteksi dini risiko kecanduan gawai pada anak dan remaja. Instrumen ini mengintegrasikan Kerangka Kerja Literasi Digital (Digital Citizenship) dan kriteria adiksi layar untuk memetakan perilaku berinternet siswa secara obyektif.",
+  "informasi_umum": "APACA Digital Behavior & Literacy Inventory (ADLIT) merupakan instrumen diagnostik dua sumbu yang dirancang untuk mengukur kecakapan literasi digital (Digital Citizenship) sekaligus mendeteksi dini pola keterikatan dan risiko adiksi gawai pada individu lintas usia. Asesmen ini memetakan kesiapan kognitif-etis serta regulasi diri perilaku berinternet secara obyektif sebagai dasar penyusunan strategi pengembangan diri, pengasuhan, maupun pembinaan SDM di lingkungan pendidikan dan kerja.",
   "norma_ild": [
     {
       "rentang_skor_persen": "81% - 100%",
       "kategori": "Sangat Cerdas Digital",
       "label_status": "SANGAT CERDAS DIGITAL",
-      "deskripsi": "Anak memiliki pemahaman etika siber yang sangat matang, kritis dalam memilah berita bohong (hoaks), serta disiplin dalam menjaga privasi dan keamanan data pribadi.",
-      "dampak": "Sangat aman dan bijak berinternet, mampu memanfaatkan gawai secara produktif untuk belajar, serta terhindar dari kejahatan siber.",
-      "tindakan_lanjutan": "Dapat dijadikan role model atau Duta Etika Digital bagi teman-teman sebayanya di sekolah."
+      "deskripsi": "Individu memiliki kematangan etika siber yang sangat baik, daya pikir kritis tajam dalam menyaring disinformasi (hoaks), serta disiplin tinggi dalam melindungi privasi, keamanan akun, dan jejak digitalnya.",
+      "dampak": "Mampu menavigasi ekosistem digital secara mandiri, aman, dan produktif untuk pengembangan akademik, karier, maupun kehidupan sosial, serta memiliki imunitas kuat terhadap manipulasi siber.",
+      "tindakan_lanjutan": "Optimalkan kecakapan digital untuk produksi karya bernilai tinggi dan jadilah teladan maupun rujukan literasi digital bagi keluarga, lingkungan akademik, atau rekan kerja."
     },
     {
       "rentang_skor_persen": "61% - 80%",
       "kategori": "Cukup Cerdas",
       "label_status": "CUKUP CERDAS DIGITAL",
-      "deskripsi": "Anak memahami norma dasar etika berinternet dan keamanan privasi, namun sesekali masih dapat terkecoh oleh berita bohong atau kurang waspada pada tautan asing.",
-      "dampak": "Cukup aman dalam penggunaan harian, namun tetap membutuhkan pengawasan berkala saat mengeksplorasi platform digital baru.",
-      "tindakan_lanjutan": "Berikan penguatan pada pemahaman verifikasi informasi dan literasi anti-hoaks."
+      "deskripsi": "Individu telah memahami prinsip dasar etika berkomunikasi dan perlindungan privasi di internet, namun dalam situasi emosional, terburu-buru, atau saat menggunakan platform baru masih sesekali kurang teliti memverifikasi informasi maupun tautan asing.",
+      "dampak": "Relatif aman dalam aktivitas digital harian yang rutin, tetapi tetap memerlukan kewaspadaan ekstra saat bertransaksi daring, merespons isu viral, atau menjajal aplikasi baru.",
+      "tindakan_lanjutan": "Perkuat kebiasaan verifikasi silang informasi (fact-checking) sebelum membagikan konten dan tingkatkan kewaspadaan terhadap rekayasa sosial (social engineering) maupun phishing."
     },
     {
       "rentang_skor_persen": "41% - 60%",
       "kategori": "Literasi Low-Moderate",
       "label_status": "LITERASI LOW-MODERATE",
-      "deskripsi": "Kesadaran anak terhadap etika berinternet dan perlindungan privasi masih terbatas. Anak rentan secara tidak sengaja membagikan data pribadi atau terbawa emosi di media sosial.",
-      "dampak": "Rentan menjadi korban perundungan siber (cyberbullying) atau tanpa sadar melakukan pelanggaran etika di dunia maya.",
-      "tindakan_lanjutan": "Wajib diikutsertakan dalam pelatihan etika siber dan keamanan data pribadi dasar."
+      "deskripsi": "Pemahaman individu mengenai batasan privasi, manajemen jejak digital, dan etika berinteraksi daring masih parsial. Cenderung bertindak impulsif saat merespons konten provokatif atau kurang selektif dalam membagikan informasi personal.",
+      "dampak": "Rentan mengalami konflik interpersonal di media sosial, terjebak penyebaran hoaks, mengalami kebocoran data ringan, atau meninggalkan jejak digital yang merugikan reputasi personal dan profesional.",
+      "tindakan_lanjutan": "Perlu melakukan penataan ulang pengaturan privasi akun, melatih jeda emosi sebelum berkomentar, serta memperdalam literasi perlindungan data pribadi dasar."
     },
     {
       "rentang_skor_persen": "0% - 40%",
       "kategori": "Rentan Digital",
       "label_status": "RENTAN DIGITAL / RISIKO TINGGI",
-      "deskripsi": "Anak tidak memahami etika berinternet, sangat ceroboh dalam menjaga data diri, mudah mempercayai berita bohong, dan asal mengeklik tautan berbahaya.",
-      "dampak": "Sangat berisiko tinggi terkena penipuan online, kebocoran akun pribadi, perundungan siber, dan paparan konten tidak pantas.",
-      "tindakan_lanjutan": "Memerlukan pendampingan dan pembatasan akses internet secara ketat oleh orang tua dan sekolah."
+      "deskripsi": "Individu belum memiliki benteng literasi digital yang memadai; cenderung mudah mempercayai informasi tanpa memeriksa sumber, mengabaikan kerahasiaan data sensitif, dan kurang menyadari konsekuensi hukum maupun sosial dari aktivitas siber.",
+      "dampak": "Berisiko tinggi menjadi korban penipuan daring, peretasan akun, pencurian identitas, eksploitasi finansial/data, maupun konflik terbuka di ruang digital.",
+      "tindakan_lanjutan": "Memerlukan pembekalan terstruktur mengenai keamanan siber dasar, penerapan verifikasi dua langkah pada seluruh akun penting, serta pendampingan dari keluarga atau mentor tepercaya."
     }
   ],
   "norma_irad": [
@@ -45,87 +45,421 @@
       "rentang_skor_mentah": "15 - 26",
       "kategori": "Risiko Rendah (Normal)",
       "label_status": "RISIKO RENDAH / TERKONTROL",
-      "deskripsi": "Penggunaan gawai sangat terkontrol dengan baik dan tidak mengganggu jadwal tidur, kewajiban belajar, maupun hubungan sosial keluarga.",
-      "dampak": "Kesehatan fisik, emosi, dan pola belajar anak terjaga dengan stabil.",
-      "tindakan_lanjutan": "Pertahankan kebiasaan penggunaan gawai yang sehat ini."
+      "deskripsi": "Relasi individu dengan gawai berada pada batas yang sehat dan proporsional. Mampu menghentikan aktivitas layar tanpa gejolak emosi berarti ketika waktu istirahat, pekerjaan, studi, atau interaksi tatap muka tiba.",
+      "dampak": "Kualitas tidur, rentang konsentrasi kerja/belajar, kebugaran fisik, dan kelekatan relasi sosial di dunia nyata tetap terjaga secara stabil.",
+      "tindakan_lanjutan": "Pertahankan ritme harian yang sudah seimbang dan jaga konsistensi batasan waktu layar pada hari kerja maupun akhir pekan.",
+      "indikator_perilaku_harian": [
+        "Mampu meletakkan gawai dan beralih ke aktivitas luring dalam 5–10 menit tanpa rasa gelisah atau terganggu.",
+        "Tidak membawa atau membuka layar gawai hingga melewati jam tidur malam secara berulang.",
+        "Tetap menikmati interaksi tatap muka, olahraga, atau hobi fisik tanpa dorongan terus-menerus mengecek notifikasi."
+      ]
     },
     {
       "rentang_skor_mentah": "27 - 39",
       "kategori": "Risiko Sedang (Waspada)",
       "label_status": "RISIKO SEDANG / WASPADA",
-      "deskripsi": "Anak mulai menunjukkan keterikatan berlebih pada gawai, sering lupa waktu, dan kadang merasa cemas atau jengkel saat durasi penggunaan dibatasi.",
-      "dampak": "Jam belajar dan jadwal tidur mulai terganggu secara berkala; berpotensi menurunkan konsentrasi di sekolah.",
-      "tindakan_lanjutan": "Terapkan kesepakatan pembatasan durasi gawai (Screen-Time Boundary) secara konsisten di rumah."
+      "deskripsi": "Individu mulai menunjukkan tanda keterikatan psikologis terhadap stimulasi layar. Sering terjadi distorsi waktu (lupa durasi saat scrolling/bermain) serta muncul rasa gelisah, bosan ekstrem, atau kesal ringan ketika akses gawai terputus.",
+      "dampak": "Fokus kerja atau studi mulai terpecah oleh dorongan mengecek ponsel, jam tidur bergeser mundur secara bertahap, dan kualitas kehadiran penuh (presence) saat bersama orang terdekat berkurang.",
+      "tindakan_lanjutan": "Segera terapkan batasan durasi layar harian (Screen-Time Boundary) dan ciptakan rutinitas bebas gawai menjelang tidur sebelum pola ini berkembang menjadi ketergantungan berat.",
+      "indikator_perilaku_harian": [
+        "Sering menunda pekerjaan, tugas, atau waktu istirahat akibat terlarut dalam konten video pendek, media sosial, atau gim.",
+        "Merasa gelisah, hampa, atau mudah tersinggung saat koneksi internet terganggu atau baterai ponsel habis.",
+        "Secara refleks membuka gawai setiap beberapa menit meski tidak ada notifikasi penting."
+      ]
     },
     {
       "rentang_skor_mentah": "40 - 60",
       "kategori": "Risiko Tinggi (Adiksi)",
       "label_status": "RISIKO TINGGI / ADIKSI SCREEN-TIME",
-      "deskripsi": "Anak mengalami kecanduan gawai berat. Menunjukkan dorongan kompulsif, marah berlebihan saat gawai diambil, gangguan tidur parah, serta pengabaian tugas sekolah.",
-      "dampak": "Performa akademik menurun drastis, emosi tidak stabil, isolasi sosial dari keluarga, dan potensi gangguan emosional.",
-      "tindakan_lanjutan": "Diperlukan intervensi segera: detoks gawai harian, pembuatan zona bebas gawai, dan konseling bimbingan dengan Psikolog/Guru BK."
+      "deskripsi": "Individu mengalami pola penggunaan gawai kompulsif yang mengarah pada adiksi perilaku. Terlihat hilangnya kendali diri atas durasi layar, reaksi emosional intens (iritabilitas/gelisah) saat akses dibatasi, serta terabaikannya tanggung jawab utama.",
+      "dampak": "Penurunan produktivitas akademik maupun kinerja profesional secara signifikan, gangguan kualitas tidur kronis, regulasi emosi yang labil, serta penarikan diri dari kehidupan sosial nyata.",
+      "tindakan_lanjutan": "Diperlukan intervensi terstruktur yang konsisten: penetapan zona dan jam bebas gawai, detoks digital bertahap, pengalihan ke aktivitas luring bermakna, serta konsultasi dengan profesional psikologi/konselor.",
+      "indikator_perilaku_harian": [
+        "Mengalami perubahan suasana hati drastis (marah, defensif, atau cemas) ketika waktu penggunaan layar dibatasi atau ditegur.",
+        "Sering begadang hingga dini hari demi layar sehingga mengalami kelelahan fisik dan penurunan fokus keesokan harinya.",
+        "Mengabaikan kewajiban kerja, studi, ibadah, atau relasi keluarga/pasangan demi aktivitas digital."
+      ]
     }
   ],
+  "peringatan_dini_waspada": {
+    "aktif_jika": "IRAD berada pada rentang 27 - 39 (Fase Waspada / Zona Kuning)",
+    "judul": "PERINGATAN DINI (ZONA KUNING): DETEKSI AWAL KETERIKATAN GAWAI",
+    "pesan": "Meskipun posisi matriks belum masuk kategori adiksi berat (≥40), skor IRAD saat ini sudah berada pada ambang waspada (27–39). Pada fase ini, sistem reward otak mulai terbiasa dengan stimulasi instan dari layar. Tanpa penataan ulang kebiasaan dalam 2–4 minggu ke depan, pola ini sangat mudah bergeser ke kategori Risiko Tinggi."
+  },
   "matriks_zona_profil": {
     "Zone_A": {
       "kode_zona": "Zone A",
       "nama_zona": "ZONE A: BAHAYA (Literasi Rendah & Adiksi Tinggi)",
       "kriteria": "ILD ≤ 60% DAN IRAD ≥ 40",
-      "deskripsi_klinis": "Anak mengalami adiksi berat sekaligus tidak memiliki pemahaman etika dan privasi digital. Kondisi ini sangat berbahaya karena anak menghabiskan banyak waktu di internet tanpa benteng perlindungan diri.",
-      "risiko_utama": "Sangat rentan menjadi korban penipuan online, kejahatan siber, perundungan berat, atau terpengaruh perilaku destruktif di internet.",
-      "rekomendasi_penanganan": "Detoks gawai ketat dari orang tua, penerapan zona bebas gawai di rumah, serta pendampingan edukasi etika dasar oleh Guru BK."
+      "deskripsi_klinis": "Kombinasi kerentanan ganda: intensitas paparan layar sangat tinggi sementara filter etika, nalar kritis, dan proteksi privasi masih lemah. Individu berada sangat lama di ruang digital tanpa perlengkapan perlindungan diri yang memadai.",
+      "risiko_utama": "Risiko tinggi mengalami peretasan akun, penipuan daring/finansial, rekayasa sosial oleh pihak asing, konflik siber, serta penurunan drastis produktivitas, kualitas tidur, dan kestabilan emosi.",
+      "rekomendasi_penanganan": "Lakukan intervensi dua jalur secara simultan: penataan ulang batas waktu layar harian (detoks digital bertahap) dibarengi penguatan segera aspek keamanan akun dan verifikasi informasi.",
+      "template_sintesis_psikolog": "Berdasarkan profil asesmen ADLIT, {nama} saat ini berada pada Zona A (Perhatian Prioritas), di mana tingkat keterikatan terhadap gawai tergolong tinggi (IRAD {irad}/60) sementara bekal literasi digitalnya masih perlu diperkuat (ILD {ild}%). Di satu sisi, {nama} menunjukkan modal positif pada aspek {kekuatan_utama}, namun kerentanan paling mendesak terlihat pada aspek {titik_rawan}. Fokus utama dalam satu bulan ke depan adalah menurunkan intensitas layar secara bertahap sekaligus menutup celah keamanan digitalnya.",
+      "pesan_personal": {
+        "judul": "Catatan Refleksi Personal",
+        "isi": "Teknologi memang menawarkan kemudahan dan hiburan tanpa batas, tetapi layar yang menyita terlalu banyak ruang hidup dapat menguras energi mental dan mengaburkan kewaspadaan Anda. Anda memiliki modal baik pada aspek {kekuatan_utama}—jadikan kekuatan tersebut sebagai pijakan untuk mengambil kembali kendali penuh atas waktu dan keamanan digital Anda.",
+        "tantangan_mingguan": "Tantangan 7 Hari: Aktifkan mode 'Jangan Ganggu' (Do Not Disturb) 60 menit sebelum tidur dan lakukan audit keamanan (ganti kata sandi lemah & aktifkan 2FA) pada 3 akun utama Anda."
+      },
+      "panduan_komunikasi_mandiri": {
+        "situasi": "Langkah refleksi diri atau kalimat pembuka dialog suportif bersama anggota keluarga/pasangan tanpa memicu sikap defensif",
+        "kalimat_pembuka": "\"Akhir-akhir ini durasi layar rasanya mulai menyita waktu istirahat dan fokus harian. Ini bukan soal melarang pakai gawai, tapi bagaimana kita/saya bisa mengatur ulang ritme layar supaya tubuh lebih segar dan data pribadi tetap aman.\"",
+        "hindari_kalimat": "\"Kamu/saya memang sudah kecanduan HP parah dan ceroboh banget di internet!\""
+      },
+      "rencana_aksi_7_hari": [
+        {
+          "hari": "Hari 1 - 2",
+          "fokus": "Audit Keamanan Akun & Batas Waktu Awal",
+          "langkah_konkret": "Periksa pengaturan privasi media sosial, aktifkan verifikasi 2 langkah (2FA), matikan notifikasi non-esensial, dan tetapkan target batas waktu layar hiburan harian."
+        },
+        {
+          "hari": "Hari 3 - 4",
+          "fokus": "Penerapan Zona & Jam Bebas Layar",
+          "langkah_konkret": "Terapkan aturan 'No-Device Zone' di meja makan dan kamar tidur. Letakkan gawai di luar jangkauan tempat tidur minimal 60 menit sebelum jam istirahat malam."
+        },
+        {
+          "hari": "Hari 5 - 6",
+          "fokus": "Substitusi Aktivitas Dopamin Sehat",
+          "langkah_konkret": "Alihkan waktu luang yang biasanya terserap layar ke aktivitas fisik, olahraga ringan, membaca buku fisik, atau interaksi tatap muka yang bermakna."
+        },
+        {
+          "hari": "Hari 7",
+          "fokus": "Evaluasi Mingguan Tanpa Menghakimi",
+          "langkah_konkret": "Tinjau statistik Screen Time mingguan, catat pemicu utama saat dorongan membuka ponsel muncul, dan sesuaikan strategi untuk minggu kedua."
+        }
+      ],
+      "panduan_spesifik": {
+        "individu_keluarga": {
+          "penanganan_adiksi": "Hindari perubahan ekstrem yang memicu stres; gunakan pendekatan bertahap dengan menetapkan durasi maksimal hiburan layar (1,5–2 jam di luar kebutuhan kerja/studi) serta biasakan mengisi daya gawai di luar kamar tidur pada malam hari.",
+          "penanganan_literasi": "Terapkan prinsip verifikasi ganda sebelum mengeklik tautan, mengunduh file, atau membagikan data pribadi (NIK, alamat, lokasi real-time, maupun kode OTP) kepada pihak mana pun."
+        },
+        "institusi_komunitas": {
+          "penanganan_adiksi": "Fasilitasi program kesejahteraan digital (digital wellbeing), manajemen stres, serta dorong keterlibatan aktif dalam aktivitas kolaboratif luring di lingkungan sekolah, kampus, maupun tempat kerja.",
+          "penanganan_literasi": "Selenggarakan pelatihan praktis mengenai keamanan siber dasar, perlindungan data pribadi, serta simulasi identifikasi rekayasa sosial (phishing) dan disinformasi."
+        }
+      }
     },
     "Zone_B": {
       "kode_zona": "Zone B",
       "nama_zona": "ZONE B: KERENTANAN (Literasi Tinggi & Adiksi Tinggi)",
       "kriteria": "ILD ≥ 61% DAN IRAD ≥ 40",
-      "deskripsi_klinis": "Anak sangat paham aturan dan etika berinternet, namun memiliki kontrol diri yang lemah terhadap durasi penggunaan gawai (screen-time).",
-      "risiko_utama": "Penurunan prestasi akademik, kelelahan fisik, dan gangguan pola tidur akibat waktu habis di depan layar.",
-      "rekomendasi_penanganan": "Fokus pada regulasi diri dan manajemen waktu: atur jadwal otomatis mati gawai dan alihkan ke aktivitas fisik atau olahraga."
+      "deskripsi_klinis": "Individu memiliki pemahaman kognitif dan etika digital yang matang, namun mengalami hambatan pada fungsi regulasi diri (self-regulation) terhadap durasi paparan layar. Pengetahuan tentang bahaya internet sudah baik, tetapi daya tarik algoritma dan hiburan digital mengalahkan kontrol waktunya.",
+      "risiko_utama": "Kelelahan mata dan kognitif, utang tidur kronis (sleep debt), penundaan pekerjaan/studi (prokrastinasi), serta penurunan produktivitas meskipun individu sebenarnya cakap secara digital.",
+      "rekomendasi_penanganan": "Fokus intervensi bukan pada edukasi dasar (karena individu sudah paham), melainkan pada manajemen waktu, desain lingkungan kerja/belajar bebas distraksi, dan disiplin transisi keluar dari layar.",
+      "template_sintesis_psikolog": "Profil {nama} menunjukkan dinamika khas pada Zona B: secara wawasan dan kesadaran etika digital, {nama} tergolong cakap (ILD {ild}%), dengan kekuatan paling menonjol pada {kekuatan_utama}. Namun, kecerdasan tersebut belum diimbangi oleh rem kontrol waktu yang memadai (IRAD {irad}/60), terutama berkaitan dengan aspek {titik_rawan}. Artinya, tantangan {nama} bukan pada ketidaktahuan aturan digital, melainkan pada manajemen kebiasaan dan disiplin durasi layar.",
+      "pesan_personal": {
+        "judul": "Catatan Refleksi Personal",
+        "isi": "Secara wawasan digital, Anda sebenarnya sudah cerdas dan memahami etika bermain di ruang siber—terutama dalam hal {kekuatan_utama}. Tantangan utama Anda saat ini adalah menjaga agar waktu dan energi mental tidak habis tersedot algoritma hiburan hingga mengorbankan kualitas tidur serta target produktivitas Anda.",
+        "tantangan_mingguan": "Tantangan 7 Hari: Pasang pembatas waktu aplikasi (App Timer) pada 2 aplikasi yang paling menyita durasi harian Anda dan patuhi batasannya tanpa menekan tombol 'Abaikan Batas'."
+      },
+      "panduan_komunikasi_mandiri": {
+        "situasi": "Refleksi evaluasi diri atau diskusi setara dengan rekan/keluarga tanpa kesan menggurui",
+        "kalimat_pembuka": "\"Pemahaman soal keamanan dan etika digital sebenarnya sudah bagus. Yang perlu dibenahi cuma satu: cara membatasi distraksi notifikasi dan scrolling malam hari supaya jam tidur dan fokus kerja/belajar tidak terus terpotong.\"",
+        "hindari_kalimat": "\"Percuma paham teknologi kalau kerjaannya cuma habis waktu di depan layar sampai larut malam!\""
+      },
+      "rencana_aksi_7_hari": [
+        {
+          "hari": "Hari 1 - 2",
+          "fokus": "Audit Screen-Time & Pemangkasan Notifikasi",
+          "langkah_konkret": "Buka fitur Digital Wellbeing / Screen Time di ponsel untuk melihat data objektif durasi tiap aplikasi, lalu matikan seluruh notifikasi aplikasi hiburan dan media sosial."
+        },
+        {
+          "hari": "Hari 3 - 4",
+          "fokus": "Blok Fokus Kerja/Belajar Bebas Distraksi",
+          "langkah_konkret": "Jauhkan ponsel dari meja kerja/belajar selama sesi fokus 45–60 menit, dan gunakan gawai hanya sebagai jeda terukur selama 10 menit setelah satu blok tugas selesai."
+        },
+        {
+          "hari": "Hari 5 - 6",
+          "fokus": "Jam Malam Digital (Digital Sunset)",
+          "langkah_konkret": "Aktifkan fitur Bedtime Mode atau layar hitam-putih (grayscale) otomatis pada pukul 21.30 untuk menurunkan daya tarik visual layar menjelang tidur."
+        },
+        {
+          "hari": "Hari 7",
+          "fokus": "Evaluasi Kualitas Tidur & Output Produktivitas",
+          "langkah_konkret": "Bandingkan tingkat kesegaran fisik dan penyelesaian target harian selama seminggu terakhir sebagai penguat motivasi internal."
+        }
+      ],
+      "panduan_spesifik": {
+        "individu_keluarga": {
+          "penanganan_adiksi": "Gunakan strategi rekayasa lingkungan (environment design): aktifkan pengatur batas aplikasi bawaan ponsel, hapus pintasan aplikasi hiburan dari layar utama, dan tetapkan jam malam pengisian daya di luar area tidur.",
+          "penanganan_literasi": "Alihkan energi keterlibatan digital dari konsumsi pasif (doomscrolling/gaming berkepanjangan) ke aktivitas produktif seperti pengembangan keterampilan profesional, riset, atau pembuatan karya digital."
+        },
+        "institusi_komunitas": {
+          "penanganan_adiksi": "Dorong budaya kerja/belajar yang menghargai batas waktu komunikasi daring (misalnya tidak mewajibkan respons pesan non-darurat di luar jam kerja/sekolah).",
+          "penanganan_literasi": "Salurkan kecakapan literasi digital individu melalui peran kolaboratif, proyek inovatif berbasis teknologi, atau tim literasi informasi di institusi."
+        }
+      }
     },
     "Zone_C": {
       "kode_zona": "Zone C",
       "nama_zona": "ZONE C: POLOS (Literasi Rendah & Adiksi Rendah)",
       "kriteria": "ILD ≤ 60% DAN IRAD ≤ 39",
-      "deskripsi_klinis": "Anak tidak kecanduan gawai, tetapi sangat polos dan belum memahami bahaya atau etika di dunia digital.",
-      "risiko_utama": "Berisiko tinggi terbawa arus atau dimanfaatkan oleh pihak tidak bertanggung jawab saat mulai aktif berinternet.",
-      "rekomendasi_penanganan": "Diberikan pembekalan materi literasi digital, edukasi anti-hoaks, dan pelatihan keamanan privasi akun sejak dini."
+      "deskripsi_klinis": "Individu memiliki kontrol waktu yang baik dan tidak menunjukkan ketergantungan pada gawai, namun pemahaman mengenai etika siber, verifikasi informasi, dan perlindungan privasi masih terbatas atau tergolong polos.",
+      "risiko_utama": "Rentan termakan berita hoaks, mudah percaya pada pesan/tautan penipuan yang tampak meyakinkan, atau secara tidak sengaja membagikan data pribadi karena kurangnya kewaspadaan siber.",
+      "rekomendasi_penanganan": "Pertahankan kebiasaan waktu layar yang sudah sehat sambil membangun kebiasaan berpikir kritis terhadap informasi dan memperketat perlindungan privasi digital.",
+      "template_sintesis_psikolog": "Hasil asesmen menunjukkan bahwa {nama} berada pada Zona C: dari sisi durasi dan kendali penggunaan gawai, {nama} tergolong terkendali (IRAD {irad}/60) dengan kekuatan positif pada aspek {kekuatan_utama}. Namun, kecakapan literasi digitalnya masih berada di angka {ild}%, terutama pada aspek {titik_rawan}. Kondisi ini menandakan {nama} tidak mengalami ketergantungan layar, melainkan membutuhkan penguatan wawasan agar lebih terlindungi dari disinformasi maupun celah privasi di internet.",
+      "pesan_personal": {
+        "judul": "Catatan Refleksi Personal",
+        "isi": "Kabar baiknya, Anda sudah memiliki kendali waktu yang sehat dan tidak mudah terjebak ketergantungan layar—apalagi Anda punya modal kuat pada aspek {kekuatan_utama}. Langkah berikutnya adalah mempertajam 'radar kewaspadaan' terhadap berita bohong dan memperketat perlindungan data pribadi agar niat baik Anda tidak dimanfaatkan pihak yang tidak bertanggung jawab.",
+        "tantangan_mingguan": "Tantangan 7 Hari: Sebelum meneruskan berita atau mengeklik tautan apa pun, terapkan rumus 'Jeda 10 Detik: Cek Sumbernya, Cek Tujuannya'."
+      },
+      "panduan_komunikasi_mandiri": {
+        "situasi": "Pendekatan edukatif yang memberdayakan tanpa menimbulkan rasa cemas berlebihan terhadap teknologi",
+        "kalimat_pembuka": "\"Pola pemakaian gawai sebenarnya sudah sangat sehat dan terkendali. Supaya makin aman bertransaksi dan berinteraksi di internet, yuk kita perkuat kebiasaan cek fakta dan keamanan akun dari modus penipuan baru.\"",
+        "hindari_kalimat": "\"Makanya jangan polos banget kalau pakai internet, gampang banget tertipu berita atau link palsu!\""
+      },
+      "rencana_aksi_7_hari": [
+        {
+          "hari": "Hari 1 - 2",
+          "fokus": "Audit Jejak Digital & Privasi Akun",
+          "langkah_konkret": "Periksa profil media sosial, foto yang diunggah, serta izin akses aplikasi untuk memastikan tidak ada informasi sensitif yang terbuka bagi publik."
+        },
+        {
+          "hari": "Hari 3 - 4",
+          "fokus": "Latihan Verifikasi Fakta & Anti-Clickbait",
+          "langkah_konkret": "Setiap menemukan kabar viral di grup percakapan atau media sosial, biasakan memeriksa kebenarannya melalui minimal dua portal berita kredibel sebelum mempercayainya."
+        },
+        {
+          "hari": "Hari 5 - 6",
+          "fokus": "Mengenali Pola Jebakan Siber",
+          "langkah_konkret": "Pelajari ciri umum modus penipuan daring seperti tautan undian/bantuan palsu, akun tiruan (cloning), atau permintaan data sensitif berkedok layanan resmi."
+        },
+        {
+          "hari": "Hari 7",
+          "fokus": "Membangun Jaring Konfirmasi",
+          "langkah_konkret": "Tetapkan kebiasaan untuk selalu berdiskusi atau mengonfirmasi kepada anggota keluarga/rekan yang lebih paham teknis sebelum menginstal aplikasi baru atau melakukan transaksi daring."
+        }
+      ],
+      "panduan_spesifik": {
+        "individu_keluarga": {
+          "penanganan_adiksi": "Pertahankan pola penggunaan gawai yang sudah proporsional. Lakukan evaluasi ringan apabila skor IRAD berada di rentang 27–39 agar tetap berada pada zona aman.",
+          "penanganan_literasi": "Biasakan budaya saling mengonfirmasi di lingkungan keluarga/terdekat sebelum mempercayai pesan berantai maupun mengeklik tautan dari pengirim tak dikenal."
+        },
+        "institusi_komunitas": {
+          "penanganan_adiksi": "Apresiasi kedisiplinan individu dalam menjaga keseimbangan antara aktivitas luring dan pemanfaatan teknologi.",
+          "penanganan_literasi": "Berikan panduan praktis berupa infografis atau lokakarya singkat mengenai keamanan transaksi digital, verifikasi hoaks, dan etika komunikasi daring."
+        }
+      }
     },
     "Zone_D": {
       "kode_zona": "Zone D",
       "nama_zona": "ZONE D: AMAN (Literasi Tinggi & Adiksi Rendah)",
       "kriteria": "ILD ≥ 61% DAN IRAD ≤ 39",
-      "deskripsi_klinis": "Profil ideal Warga Digital Sejati (Digital Citizen). Anak memiliki pemahaman literasi yang cerdas serta kontrol penggunaan gawai yang sangat seimbang.",
-      "risiko_utama": "Risiko minimal.",
-      "rekomendasi_penanganan": "Pertahankan pola pendampingan yang ada dan fasilitasi pengembangan bakat digital yang positif."
+      "deskripsi_klinis": "Profil Warga Digital Sejati (Balanced Digital Citizen). Individu memadukan pemahaman etika, nalar kritis, dan proteksi privasi yang matang dengan kemampuan mengendalikan durasi penggunaan gawai secara proporsional.",
+      "risiko_utama": "Risiko minimal dalam keseharian; tetap perlu memperbarui kewaspadaan seiring berkembangnya modus kejahatan siber berbasis kecerdasan buatan (AI).",
+      "rekomendasi_penanganan": "Pertahankan keseimbangan kebiasaan digital yang sudah terbentuk dan manfaatkan kecakapan teknologi untuk pengembangan karya, karier/studi, maupun edukasi lingkungan sekitar.",
+      "template_sintesis_psikolog": "Secara keseluruhan, {nama} menampilkan profil ideal pada Zona D dengan perpaduan literasi digital yang matang (ILD {ild}%) dan kontrol penggunaan gawai yang terkendali (IRAD {irad}/60). Kekuatan utamanya menonjol pada aspek {kekuatan_utama}, sementara area yang tetap layak diasah agar makin paripurna adalah {titik_rawan}. Kematangan regulasi diri dan kesadaran siber yang sudah terbentuk saat ini merupakan modal berharga untuk menghadapi dinamika ekosistem digital modern.",
+      "pesan_personal": {
+        "judul": "Catatan Refleksi Personal",
+        "isi": "Selamat! Anda berhasil menunjukkan profil Warga Digital yang cerdas sekaligus memiliki kendali diri yang matang—terutama pada aspek {kekuatan_utama}. Pertahankan keseimbangan ini, dan jangan ragu berbagi wawasan atau menjadi penengah yang jernih ketika lingkungan sekitar Anda mulai terpengaruh disinformasi maupun drama di ruang digital.",
+        "tantangan_mingguan": "Tantangan 7 Hari: Alokasikan 30 menit waktu produktif Anda minggu ini untuk mengeksplorasi satu keterampilan digital baru atau membantu orang terdekat mengamankan privasi akun mereka."
+      },
+      "panduan_komunikasi_mandiri": {
+        "situasi": "Penguatan komitmen berkelanjutan dan berbagi praktik baik dengan lingkungan sekitar",
+        "kalimat_pembuka": "\"Keseimbangan antara kecerdasan digital dan manajemen waktu layar saat ini sudah sangat baik. Tantangan ke depan adalah tetap adaptif terhadap tren teknologi baru seperti konten manipulatif berbasis AI tanpa kehilangan ruang hening di dunia nyata.\"",
+        "hindari_kalimat": "Merasa sepenuhnya kebal terhadap serangan siber sehingga mengabaikan pembaruan keamanan akun secara berkala."
+      },
+      "rencana_aksi_7_hari": [
+        {
+          "hari": "Hari 1 - 2",
+          "fokus": "Pembaruan Kebersihan Keamanan Digital",
+          "langkah_konkret": "Lakukan pengecekan rutin terhadap aplikasi pihak ketiga yang terhubung ke akun utama dan perbarui kata sandi penting secara berkala."
+        },
+        {
+          "hari": "Hari 3 - 4",
+          "fokus": "Eksplorasi Pemanfaatan Teknologi Produktif",
+          "langkah_konkret": "Manfaatkan perangkat digital untuk memperdalam keahlian baru yang relevan dengan studi, karier, atau pengembangan diri."
+        },
+        {
+          "hari": "Hari 5 - 6",
+          "fokus": "Berbagi Wawasan Literasi Digital",
+          "langkah_konkret": "Bantu anggota keluarga atau rekan di sekitar Anda yang masih awam untuk memahami cara mengenali hoaks dan mengamankan akun mereka."
+        },
+        {
+          "hari": "Hari 7",
+          "fokus": "Detoks Mikro Akhir Pekan",
+          "langkah_konkret": "Pertahankan tradisi menyediakan jeda waktu bebas gawai di akhir pekan untuk menjaga kualitas istirahat mental dan interaksi tatap muka."
+        }
+      ],
+      "panduan_spesifik": {
+        "individu_keluarga": {
+          "penanganan_adiksi": "Pertahankan ritme keseimbangan yang sudah berjalan efektif. Jika skor IRAD berada pada rentang 27–39 (Waspada), lakukan penyesuaian ringan pada batas waktu layar malam hari.",
+          "penanganan_literasi": "Terus perbarui pengetahuan mengenai tren keamanan digital mutakhir (seperti penipuan berbasis AI/deepfake) dan jadilah rujukan positif bagi keluarga."
+        },
+        "institusi_komunitas": {
+          "penanganan_adiksi": "Jadikan individu sebagai teladan budaya kerja/belajar yang sehat dan seimbang dalam pemanfaatan teknologi.",
+          "penanganan_literasi": "Libatkan individu sebagai agen perubahan, mentor sebaya, atau kontributor dalam program peningkatan literasi digital di institusi maupun komunitas."
+        }
+      }
     }
   },
   "rubrik_dimensi": {
     "Etika & Etiket Digital": {
       "judul": "Etika & Etiket Digital",
-      "deskripsi": "Mengukur kesantunan berbahasa saat berkomentar/bermain game online, sikap anti-cyberbullying, serta kebiasaan meminta izin sebelum berbagi konten karya orang lain."
+      "label_grafik": "Etika Digital",
+      "polaritas": "positif",
+      "deskripsi": "Mengukur kesantunan berbahasa saat berkomentar di media sosial, forum, maupun gim daring; sikap empati dan anti-cyberbullying; serta penghormatan terhadap hak cipta dan privasi orang lain.",
+      "level_interpretasi": {
+        "tinggi": {
+          "label_status": "MATANG / SANGAT BAIK",
+          "evaluasi_perilaku": "Menunjukkan kontrol emosi dan empati yang tinggi saat berinteraksi di ruang digital; konsisten menjaga kesantunan bahasa serta menghormati batas privasi dan karya orang lain.",
+          "fokus_perbaikan": "Pertahankan integritas komunikasi daring dan jadilah penengah yang konstruktif ketika melihat konflik atau perundungan siber di ruang publik.",
+          "indikator_harian": "Tidak mudah terpancing emosi atau melontarkan komentar kasar saat menghadapi perbedaan pendapat maupun situasi kompetitif daring."
+        },
+        "sedang": {
+          "label_status": "CUKUP / BERKEMBANG",
+          "evaluasi_perilaku": "Memahami norma dasar kesopanan daring, namun pada situasi emosional, perdebatan panas, atau tekanan kelompok masih sesekali terbawa suasana impulsif.",
+          "fokus_perbaikan": "Latih jeda emosi sebelum mengetik komentar dan biasakan meminta izin sebelum mengunggah foto, video, atau tangkapan layar yang memuat identitas orang lain.",
+          "indikator_harian": "Sesekali masih bereaksi emosional di kolom komentar atau grup percakapan, namun mampu menyadari dan mengendalikan diri kembali."
+        },
+        "rendah": {
+          "label_status": "PERLU PEMBINAAN INTENSIF",
+          "evaluasi_perilaku": "Cenderung impulsif dalam berkomentar, kurang mempertimbangkan dampak psikologis maupun hukum dari ucapan di dunia maya, serta belum terbiasa menghormati batas privasi orang lain.",
+          "fokus_perbaikan": "Bangun kesadaran empati digital ('Perlakukan orang di balik layar sebagaimana di dunia nyata') serta pahami risiko jejak digital dan regulasi UU ITE.",
+          "indikator_harian": "Sering terlibat perdebatan sengit di ruang publik digital atau menyebarkan konten/percakapan pribadi pihak lain tanpa persetujuan."
+        }
+      },
+      "profil_kekuatan": "Individu memiliki kompas moral dan empati sosial yang kuat di ruang digital; mampu menjaga martabat komunikasi dan tidak mudah ikut-ikutan dalam perundungan massal di media sosial.",
+      "profil_blind_spot": {
+        "judul_kerentanan": "Impulsivitas Emosi & Konflik Interaksi Daring",
+        "dinamika_psikologis": "Efek jarak dan anonimitas layar (online disinhibition effect) membuat individu kurang merasakan dampak langsung ucapannya terhadap lawan bicara.",
+        "simulasi_skenario_nyata": "Saat membaca opini yang memicu amarah atau berada dalam situasi kompetitif daring, individu berisiko spontan menulis komentar sarkastik/menyerang yang memicu perundungan balasan maupun konflik berkepanjangan.",
+        "langkah_mitigasi": "Terapkan aturan 'Jeda 15 Detik Sebelum Kirim' pada setiap komentar emosional dan evaluasi kembali apakah pesan tersebut layak dibaca di ruang publik."
+      }
     },
     "Berpikir Kritis Informasi": {
       "judul": "Berpikir Kritis Informasi",
-      "deskripsi": "Mengukur kemampuan menganalisis kebenaran informasi, mengenali berita bohong (hoaks), dan ketelitian memeriksa sumber sebelum menyebarkan kabar."
+      "label_grafik": "Berpikir Kritis",
+      "polaritas": "positif",
+      "deskripsi": "Mengukur kemampuan menganalisis kredibilitas informasi, mendeteksi berita bohong (hoaks) maupun judul sensasional (clickbait), serta kebiasaan memverifikasi sumber sebelum menyebarkan kabar.",
+      "level_interpretasi": {
+        "tinggi": {
+          "label_status": "KRITIS & ANALITIS",
+          "evaluasi_perilaku": "Memiliki daya saring informasi yang tajam; tidak mudah terprovokasi judul sensasional dan terbiasa memverifikasi kebenaran kabar melalui sumber kredibel sebelum membagikan ulang.",
+          "fokus_perbaikan": "Perluas kewaspadaan terhadap bias algoritma media sosial serta konten manipulatif berbasis kecerdasan buatan (deepfake/AI-generated content).",
+          "indikator_harian": "Selalu mengecek tanggal, sumber asli, dan konteks berita viral sebelum mempercayai atau meneruskannya ke grup percakapan."
+        },
+        "sedang": {
+          "label_status": "CUKUP KRITIS",
+          "evaluasi_perilaku": "Sudah mampu mengenali hoaks yang mencolok, namun masih dapat terkecoh oleh informasi setengah benar (misinformasi) atau narasi emosional yang dibagikan oleh orang terdekat.",
+          "fokus_perbaikan": "Biasakan melakukan pengecekan silang minimal ke dua sumber tepercaya sebelum mempercayai klaim kesehatan, keuangan, maupun isu sosial yang viral.",
+          "indikator_harian": "Kadang masih ragu terhadap kebenaran pesan berantai yang tampak meyakinkan, namun terbuka untuk memverifikasi faktanya."
+        },
+        "rendah": {
+          "label_status": "RENTAN DISINFORMASI",
+          "evaluasi_perilaku": "Cenderung menerima informasi di internet secara mentah tanpa memeriksa tanggal, penulis, maupun kredibilitas sumber rujukannya, sehingga mudah terpengaruh opini menyesatkan.",
+          "fokus_perbaikan": "Latih kebiasaan dasar verifikasi informasi: periksa siapa pembuatnya, apa buktinya, dan apakah media resmi memberitakan hal serupa.",
+          "indikator_harian": "Mudah mempercayai klaim instan di media sosial atau langsung meneruskan pesan berantai tanpa membaca isi secara utuh."
+        }
+      },
+      "profil_kekuatan": "Individu memiliki nalar skeptis yang sehat; tidak mudah hanyut oleh arus tren viral atau berita bohong karena terbiasa memeriksa logika dan sumber rujukan informasi.",
+      "profil_blind_spot": {
+        "judul_kerentanan": "Kerentanan Terhadap Manipulasi Emosi & Clickbait",
+        "dinamika_psikologis": "Konten yang memicu rasa takut, marah, atau penasaran ekstrem memintas pemrosesan analitis sehingga individu langsung mempercayai atau menyebarkannya.",
+        "simulasi_skenario_nyata": "Ketika muncul kabar sensasional mengenai kesehatan, bantuan dana, atau isu sosial yang memicu emosi di grup percakapan, individu berisiko langsung mempercayai dan meneruskannya tanpa mengecek fakta.",
+        "langkah_mitigasi": "Biasakan mengajukan pertanyaan kritis seperti 'Siapa sumber resmi informasi ini dan apa motif penyebarannya?' sebelum menekan tombol bagikan."
+      }
     },
     "Keamanan & Privasi": {
       "judul": "Keamanan & Privasi Digital",
-      "deskripsi": "Mengukur kesadaran menjaga data pribadi (password, alamat, foto), pengelolaan privat akun, serta kewaspadaan pada interaksi dengan orang asing di internet."
+      "label_grafik": "Keamanan & Privasi",
+      "polaritas": "positif",
+      "deskripsi": "Mengukur kesadaran melindungi data sensitif (kata sandi, identitas kependudukan, alamat, lokasi real-time, foto pribadi), pengelolaan visibilitas akun, serta kewaspadaan terhadap akun asing dan tautan berbahaya.",
+      "level_interpretasi": {
+        "tinggi": {
+          "label_status": "TERPROTEKSI DENGAN BAIK",
+          "evaluasi_perilaku": "Sangat disiplin menjaga kerahasiaan data personal, memahami batas informasi yang layak dipublikasikan, dan waspada terhadap tautan maupun permintaan dari pihak tak dikenal.",
+          "fokus_perbaikan": "Lakukan rotasi kata sandi secara berkala menggunakan pengelola sandi (password manager) dan pastikan seluruh akun krusial menggunakan autentikasi dua faktor (2FA).",
+          "indikator_harian": "Tidak mengunggah dokumen identitas, tiket perjalanan, atau lokasi real-time secara terbuka dan selalu memeriksa alamat tautan sebelum login."
+        },
+        "sedang": {
+          "label_status": "CUKUP WASPADA",
+          "evaluasi_perilaku": "Memahami bahaya berbagi kata sandi secara umum, namun masih kurang teliti dalam membatasi jejak lokasi (geotagging), data rutinitas harian, atau izin akses aplikasi pihak ketiga.",
+          "fokus_perbaikan": "Perketat pengaturan privasi akun ke mode privat dan hindari membagikan informasi tempat tinggal, instansi, maupun jadwal perjalanan secara real-time.",
+          "indikator_harian": "Masih sesekali mengunggah foto aktivitas atau lokasi secara langsung (real-time story) atau memakai pola kata sandi yang serupa di beberapa akun."
+        },
+        "rendah": {
+          "label_status": "SANGAT RENTAN / EXPOSED",
+          "evaluasi_perilaku": "Kurang memiliki batasan tegas antara ranah privat dan publik; berisiko membagikan data sensitif secara bebas serta mudah terpancing mengeklik tautan phishing atau penawaran palsu.",
+          "fokus_perbaikan": "Segera lakukan audit keamanan seluruh akun utama, aktifkan mode privat, dan terapkan aturan mutlak untuk tidak pernah membagikan kode OTP maupun data pribadi kepada siapa pun.",
+          "indikator_harian": "Menggunakan tanggal lahir sebagai kata sandi, membuka profil media sosial untuk umum, atau mudah percaya pada pesan/tautan dari pengirim asing."
+        }
+      },
+      "profil_kekuatan": "Individu memiliki kesadaran proteksi diri yang kuat; mampu menjaga batas privasi data personal dan tidak mudah dipancing oleh pihak asing maupun tautan mencurigakan di ruang siber.",
+      "profil_blind_spot": {
+        "judul_kerentanan": "Kebocoran Data Personal & Jebakan Rekayasa Sosial (Phishing)",
+        "dinamika_psikologis": "Rasa percaya tinggi atau ketidaktahuan teknis membuat individu tidak menyadari bahwa potongan informasi kecil (tanggal lahir, lokasi, nama instansi) dapat dirangkai pelaku kejahatan siber.",
+        "simulasi_skenario_nyata": "Saat menerima pesan berisi tautan 'verifikasi akun/hadiah/paket' atau sapaan ramah dari akun asing, individu berisiko mengeklik halaman login palsu atau membocorkan data sensitif.",
+        "langkah_mitigasi": "Lakukan audit privasi akun segera, aktifkan 2FA, dan terapkan prinsip bahwa kode OTP, PIN, serta kata sandi bersifat rahasia mutlak bagi siapa pun."
+      }
     },
     "Screening Adiksi Screen-Time": {
       "judul": "Screening Adiksi Screen-Time",
-      "deskripsi": "Mengukur indikator dorongan kompulsif memegang gawai, emosi saat gawai diambil, hilangnya kontrol waktu, serta hambatan pada jam tidur dan belajar."
+      "label_grafik": "Kontrol Diri Layar",
+      "polaritas": "negatif_adiksi",
+      "deskripsi": "Mengukur tingkat dorongan kompulsif menggunakan gawai, ketegangan emosional saat penggunaan dibatasi, hilangnya kontrol durasi, serta dampaknya terhadap kualitas tidur dan tanggung jawab harian.",
+      "level_interpretasi": {
+        "rendah": {
+          "label_status": "TERKONTROL / SEHAT",
+          "evaluasi_perilaku": "Tingkat risiko adiksi rendah. Individu memiliki kendali diri yang sehat terhadap durasi layar dan mampu memprioritaskan pekerjaan, studi, istirahat, serta relasi nyata di atas gawai.",
+          "fokus_perbaikan": "Pertahankan rutinitas waktu layar yang seimbang dan terus jaga porsi aktivitas fisik serta interaksi sosial luring.",
+          "indikator_harian": "Mudah menghentikan penggunaan gawai saat waktu istirahat atau jadwal aktivitas tiba tanpa memicu ketegangan emosional."
+        },
+        "sedang": {
+          "label_status": "WASPADA / KETERIKATAN MENINGKAT",
+          "evaluasi_perilaku": "Mulai terlihat pola keterikatan berlebih pada gawai; durasi pemakaian kerap melampaui rencana awal dan muncul rasa gelisah atau kesal ringan saat akses layar dihentikan.",
+          "fokus_perbaikan": "Tetapkan batasan waktu yang terukur sebelum membuka aplikasi hiburan serta terapkan jeda bebas layar minimal 45–60 menit sebelum tidur.",
+          "indikator_harian": "Sering menunda pekerjaan atau jam tidur karena terlarut menonton konten/bermain gim dan refleks mengecek ponsel saat bosan."
+        },
+        "tinggi": {
+          "label_status": "RISIKO ADIKSI BERAT",
+          "evaluasi_perilaku": "Menunjukkan gejala adiksi perilaku yang kuat: dorongan kompulsif mengecek layar, hilangnya kendali waktu, reaksi marah/gelisah saat akses terhambat, serta terganggunya tidur dan produktivitas.",
+          "fokus_perbaikan": "Wajib menerapkan pembatasan struktural (zona bebas gawai, pengatur batas aplikasi otomatis, dan penataan ulang rutinitas harian) secara konsisten.",
+          "indikator_harian": "Begadang hingga dini hari demi layar, mudah tersinggung saat diingatkan soal durasi gawai, dan menurunnya minat pada aktivitas non-digital."
+        }
+      },
+      "profil_kekuatan": "Individu memiliki regulasi diri dan disiplin waktu yang sangat baik; gawai berfungsi sebagai alat bantu produktivitas yang terkendali, bukan pengendali suasana hati maupun jadwal hariannya.",
+      "profil_blind_spot": {
+        "judul_kerentanan": "Hilangnya Kontrol Durasi & Kelelahan Kognitif Akibat Layar",
+        "dinamika_psikologis": "Desain infinite-scroll dan sistem reward instan pada media sosial maupun gim memicu pelepasan dopamin berulang sehingga otak terus menuntut stimulasi layar.",
+        "simulasi_skenario_nyata": "Niat awal membuka gawai hanya 10 menit untuk jeda istirahat berubah menjadi 2–3 jam tanpa terasa, membuat pekerjaan tertunda dan waktu tidur terpangkas drastis.",
+        "langkah_mitigasi": "Gunakan pembatas waktu otomatis (App Timer), matikan fitur putar otomatis (autoplay), dan ciptakan ritual transisi tanpa layar sebelum tidur."
+      }
+    }
+  },
+  "pola_silang_dimensi": {
+    "etika_tinggi_privasi_rendah": {
+      "judul": "Santun Berinteraksi, Namun Terbuka pada Risiko Privasi",
+      "narasi": "Individu menunjukkan sikap sopan dan tidak agresif saat berinteraksi daring, tetapi kurang membentengi informasi pribadinya. Keramahan dan keterbukaannya berpotensi dimanfaatkan pihak asing melalui rekayasa sosial atau tautan jebakan."
+    },
+    "kritis_tinggi_adiksi_tinggi": {
+      "judul": "Cerdas Menyaring Konten, Namun Terjebak Durasi Layar",
+      "narasi": "Secara kognitif individu mampu membedakan informasi valid dan hoaks, tetapi daya tarik hiburan atau gim digital membuat rem kontrol waktunya lemah. Fokus utama adalah memperbaiki manajemen waktu dan higienitas tidur."
+    },
+    "privasi_tinggi_etika_rendah": {
+      "judul": "Cermat Menjaga Data Diri, Namun Mudah Terpancing Emosi",
+      "narasi": "Individu cukup protektif terhadap keamanan akunnya sendiri, tetapi masih perlu melatih pengendalian diri dan empati saat berdebat di ruang publik daring atau menghadapi situasi kompetitif."
+    },
+    "adiksi_tinggi_literasi_rendah": {
+      "judul": "Paparan Layar Tinggi Tanpa Benteng Perlindungan Memadai",
+      "narasi": "Tingginya durasi penggunaan gawai yang tidak diimbangi kewaspadaan privasi dan nalar kritis membuat individu terpapar risiko siber berlipat. Penataan jam layar dan penguatan keamanan akun harus berjalan beriringan."
+    },
+    "seimbang_optimal": {
+      "judul": "Sinergi Sehat Antara Kecakapan Literasi & Kendali Diri",
+      "narasi": "Seluruh dimensi literasi dan kontrol waktu berada pada rentang yang harmonis. Individu mampu memanfaatkan teknologi secara aman, santun, dan proporsional tanpa mengorbankan kesehatan maupun tanggung jawab utama."
+    },
+    "default_variatif": {
+      "judul": "Profil Perkembangan Digital yang Dinamis",
+      "narasi": "Terdapat variasi kematangan antar-aspek digital: dimensi yang sudah kuat dapat dijadikan fondasi rasa percaya diri, sementara aspek yang lebih rendah menjadi sasaran latihan kebiasaan bertahap sehari-hari."
     }
   },
   "panduan_edukasi": {
-    "orang_tua": {
-      "penanganan_adiksi": "Buat kesepakatan tertulis batas waktu gawai (maksimal 2 jam sehari di luar sekolah). Tetapkan 'No-Device Zone' di kamar tidur dan meja makan. Berikan sanksi konsisten jika melanggar.",
-      "penanganan_literasi": "Dampingi anak saat mengeksplorasi internet. Diskusikan contoh kasus bahaya membagikan lokasi atau foto pribadi secara publik."
+    "individu_keluarga": {
+      "penanganan_adiksi": "Tetapkan batasan waktu layar hiburan harian yang realistis (maksimal 2 jam di luar kebutuhan kerja/belajar). Terapkan 'No-Device Zone' di kamar tidur dan meja makan, serta biasakan mengisi daya gawai di luar area tempat tidur pada malam hari.",
+      "penanganan_literasi": "Bangun kebiasaan verifikasi informasi sebelum membagikan kabar viral, aktifkan perlindungan 2FA pada seluruh akun penting, dan jaga kerahasiaan data personal maupun lokasi real-time."
     },
-    "sekolah": {
-      "penanganan_adiksi": "Guru BK memberikan pemantauan harian pada siswa Zone A & B. Libatkan siswa dalam kegiatan ekstrakurikuler fisik/olahraga kelompok.",
-      "penanganan_literasi": "Integrasikan kurikulum Literasi Digital (Edukasi Anti-Hoaks, Anti-Cyberbullying, dan Privasi Data) pada sesi jam BK atau TIK."
+    "institusi_komunitas": {
+      "penanganan_adiksi": "Dorong penerapan budaya keseimbangan digital (digital wellbeing) di lingkungan pendidikan maupun tempat kerja melalui pengaturan batas jam komunikasi daring dan penguatan aktivitas kolaboratif tatap muka.",
+      "penanganan_literasi": "Integrasikan edukasi praktis literasi informasi, keamanan siber, dan etika komunikasi digital ke dalam program pembinaan rutin bagi pelajar, mahasiswa, maupun karyawan."
     }
   }
 }
