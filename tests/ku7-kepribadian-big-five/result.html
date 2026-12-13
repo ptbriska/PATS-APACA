@@ -3,84 +3,854 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Laporan Hasil Asesmen - KU7 Work Personality Trait Inventory (WPTI-OCEAN)</title>
+  <title>Executive Psychometric Dossier — KU7 WPTI-OCEAN</title>
   <link rel="stylesheet" href="../../assets/css/style.css">
   <link rel="stylesheet" href="../../assets/css/print-pdf.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
   <style>
-    .score-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.9rem; }
-    .score-table th, .score-table td { border: 1px solid #cbd5e1; padding: 8px 12px; text-align: center; }
-    .score-table th { background-color: #f8fafc; }
-    
-    .badge-dominan {
-      background-color: #dbeafe;
-      color: #1e40af;
-      font-weight: bold;
-      padding: 2px 8px;
-      border-radius: 4px;
-      font-size: 0.8rem;
+    :root {
+      --exec-obsidian: #0b1120;
+      --exec-navy: #0f172a;
+      --exec-slate: #1e293b;
+      --exec-muted: #64748b;
+      --exec-border: #e2e8f0;
+      --exec-surface: #f8fafc;
+      --exec-gold: #b45309;
+      --exec-gold-light: #fef3c7;
+      --exec-gold-accent: #d97706;
+      --exec-cyan: #0284c7;
+      --exec-cyan-light: #e0f2fe;
+      --exec-indigo: #3730a3;
+      --exec-indigo-light: #eef2ff;
+      --exec-emerald: #065f46;
+      --exec-emerald-light: #d1fae5;
+      --exec-rose: #9f1239;
+      --exec-rose-light: #ffe4e6;
     }
 
-    .box-point {
-      background-color: #f8fafc;
-      border-left: 4px solid #2563eb;
-      padding: 12px 16px;
-      margin-bottom: 12px;
-      border-radius: 0 6px 6px 0;
+    * {
+      box-sizing: border-box;
     }
-    
-    .box-point h4 {
-      font-size: 0.95rem;
-      margin-bottom: 6px;
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #090d16;
       color: #1e293b;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .list-custom {
-      margin-left: 20px;
-      font-size: 0.9rem;
+    /* Futuristic Top Control Bar (Hidden on Print & PDF) */
+    .exec-toolbar {
+      background: linear-gradient(90deg, #070b14 0%, #0f172a 50%, #070b14 100%);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 14px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
     }
 
-    .list-custom li {
+    .toolbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar-status {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #e2e8f0;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #38bdf8;
+      box-shadow: 0 0 8px #38bdf8;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-exec {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .btn-exec-ghost {
+      background-color: rgba(255, 255, 255, 0.06);
+      color: #cbd5e1;
+      border-color: rgba(148, 163, 184, 0.25);
+    }
+
+    .btn-exec-ghost:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+
+    .btn-exec-gold {
+      background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(217, 119, 6, 0.35);
+    }
+
+    .btn-exec-gold:hover {
+      filter: brightness(1.08);
+    }
+
+    /* Main Paper Container (Optimized for A4 PDF) */
+    .report-wrapper {
+      padding: 32px 16px 60px;
+    }
+
+    .report-paper {
+      max-width: 860px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 40px 44px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+      border-top: 6px solid var(--exec-obsidian);
+      position: relative;
+    }
+
+    /* Kop Laporan Resmi */
+    .report-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--exec-obsidian);
+      margin-bottom: 22px;
+    }
+
+    .header-brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .instansi-logo {
+      width: 62px;
+      height: 62px;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .instansi-info h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--exec-obsidian);
+      letter-spacing: 0.02em;
+    }
+
+    .instansi-info .sub-title {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--exec-gold);
+      margin-top: 2px;
+    }
+
+    .instansi-info .address {
+      font-size: 0.75rem;
+      color: var(--exec-muted);
+      margin-top: 2px;
+    }
+
+    .doc-classification {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .doc-pill {
+      display: inline-block;
+      background-color: var(--exec-obsidian);
+      color: #f8fafc;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 4px;
+      border-left: 3px solid var(--exec-gold-accent);
+    }
+
+    .doc-meta-code {
+      font-size: 0.72rem;
+      color: var(--exec-muted);
+      margin-top: 5px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Judul Laporan */
+    .report-title-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      padding: 18px 22px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      border-left: 5px solid var(--exec-gold-accent);
+    }
+
+    .report-title-banner .eyebrow {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #38bdf8;
+      font-weight: 700;
       margin-bottom: 4px;
     }
 
-    .trait-grid {
+    .report-title-banner h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1.35;
+    }
+
+    /* Biodata Peserta */
+    .report-biodata {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 26px;
+      font-size: 0.82rem;
+      background-color: var(--exec-surface);
+      border: 1px solid var(--exec-border);
+      border-radius: 6px;
+    }
+
+    .report-biodata td {
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--exec-border);
+      color: #1e293b;
+    }
+
+    .report-biodata tr:last-child td {
+      border-bottom: none;
+    }
+
+    .report-biodata td.label {
+      font-weight: 700;
+      color: #475569;
+      width: 18%;
+      background-color: #f1f5f9;
+    }
+
+    .report-biodata td.val {
+      width: 32%;
+      font-weight: 500;
+    }
+
+    /* Section / Bab Heading */
+    .bab-section {
+      margin-top: 28px;
+    }
+
+    .bab-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid var(--exec-obsidian);
+      padding-bottom: 7px;
+      margin-bottom: 14px;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .bab-number {
+      background-color: var(--exec-obsidian);
+      color: #fbbf24;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 4px;
+      letter-spacing: 0.06em;
+    }
+
+    .bab-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--exec-obsidian);
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    /* Validity Box */
+    .validity-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 14px 16px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background-color: #f8fafc;
+      margin-bottom: 16px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .validity-card.success {
+      border-left: 4px solid #10b981;
+      background-color: #f0fdf4;
+    }
+
+    .validity-card.warning {
+      border-left: 4px solid #f59e0b;
+      background-color: #fffbeb;
+    }
+
+    .validity-card.info {
+      border-left: 4px solid #0284c7;
+      background-color: #f0f9ff;
+    }
+
+    .validity-metrics {
+      display: flex;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .metric-chip {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 6px 10px;
+      text-align: center;
+      min-width: 84px;
+    }
+
+    .metric-chip .m-val {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--exec-obsidian);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .metric-chip .m-lbl {
+      font-size: 0.65rem;
+      color: var(--exec-muted);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    /* Executive Archetype Hero Card */
+    .archetype-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
+      color: #f8fafc;
+      border-radius: 10px;
+      padding: 22px 24px;
+      border: 1px solid #1e3a8a;
+      border-left: 5px solid #f59e0b;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .archetype-eyebrow {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      margin-bottom: 4px;
+    }
+
+    .archetype-title {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0 0 4px 0;
+    }
+
+    .archetype-tagline {
+      font-size: 0.85rem;
+      color: #93c5fd;
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+
+    .keyword-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .keyword-pill {
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+    }
+
+    .archetype-summary {
+      font-size: 0.86rem;
+      line-height: 1.6;
+      color: #e2e8f0;
+      margin: 0;
+      text-align: justify;
+    }
+
+    /* Score Table */
+    .score-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 0.82rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .score-table th {
+      background-color: var(--exec-obsidian);
+      color: #ffffff;
+      font-weight: 700;
+      padding: 10px 10px;
+      text-align: center;
+      border: 1px solid var(--exec-obsidian);
+      font-size: 0.76rem;
+      letter-spacing: 0.03em;
+    }
+
+    .score-table td {
+      border: 1px solid #cbd5e1;
+      padding: 9px 10px;
+      text-align: center;
+      color: #1e293b;
+    }
+
+    .score-table tr:nth-child(even) td {
+      background-color: #f8fafc;
+    }
+
+    .role-badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+
+    .role-badge.primary { background-color: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; }
+    .role-badge.secondary { background-color: #e0e7ff; color: #3730a3; border: 1px solid #a5b4fc; }
+    .role-badge.success { background-color: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; }
+    .role-badge.warning { background-color: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+    .role-badge.muted { background-color: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+    .role-badge.neutral { background-color: #f8fafc; color: #64748b; border: 1px solid #e2e8f0; }
+
+    /* Pure CSS Horizontal Spectrum Chart */
+    .spectrum-box {
+      background-color: var(--exec-surface);
+      border: 1px solid var(--exec-border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .spectrum-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 0.78rem;
+      color: var(--exec-muted);
+    }
+
+    .spectrum-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .spectrum-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .spectrum-label {
+      width: 145px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--exec-obsidian);
+      flex-shrink: 0;
+    }
+
+    .spectrum-track {
+      flex: 1;
+      height: 18px;
+      background-color: #e2e8f0;
+      border-radius: 999px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Reference Line T-50 (50% of 20..80 scale) */
+    .spectrum-midline {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background-color: #0f172a;
+      opacity: 0.45;
+      z-index: 2;
+    }
+
+    .spectrum-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #0284c7 0%, #1d4ed8 100%);
+      position: relative;
+      z-index: 1;
+    }
+
+    .spectrum-fill.is-top {
+      background: linear-gradient(90deg, #d97706 0%, #b45309 100%);
+    }
+
+    .spectrum-fill.is-warn {
+      background: linear-gradient(90deg, #e11d48 0%, #be123c 100%);
+    }
+
+    .spectrum-val {
+      width: 82px;
+      text-align: right;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--exec-obsidian);
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    /* Dimension 360 Cards (Bab III) */
+    .dim-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      background-color: #ffffff;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .dim-card.rank-1 {
+      border-left: 5px solid #d97706;
+      background-color: #fffdf9;
+    }
+
+    .dim-card.rank-2 {
+      border-left: 5px solid #1d4ed8;
+    }
+
+    .dim-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+    }
+
+    .dim-rank-tag {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--exec-gold);
+      margin-bottom: 2px;
+    }
+
+    .dim-card-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--exec-obsidian);
+      margin: 0;
+    }
+
+    .dim-card-sub {
+      font-size: 0.74rem;
+      color: var(--exec-muted);
+      margin-top: 2px;
+    }
+
+    .dim-score-pill {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .dim-tscore-big {
+      display: inline-block;
+      background-color: var(--exec-obsidian);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .dim-level-caption {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #0369a1;
+      margin-bottom: 6px;
+    }
+
+    .dim-desc {
+      font-size: 0.82rem;
+      line-height: 1.55;
+      color: #334155;
+      margin: 0 0 12px 0;
+      text-align: justify;
+    }
+
+    /* Two-Column Grid Helpers */
+    .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
-      margin-top: 12px;
+      margin-bottom: 10px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 10px;
+    }
+
+    .sub-panel {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 10px 12px;
+      font-size: 0.78rem;
+      line-height: 1.45;
+    }
+
+    .sub-panel.staff { border-top: 3px solid #0284c7; }
+    .sub-panel.leader { border-top: 3px solid #6366f1; }
+    .sub-panel.strength { border-top: 3px solid #10b981; background-color: #f0fdf4; border-color: #bbf7d0; }
+    .sub-panel.risk { border-top: 3px solid #f59e0b; background-color: #fffbeb; border-color: #fde68a; }
+
+    .sub-panel h5 {
+      margin: 0 0 6px 0;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--exec-obsidian);
+    }
+
+    .sub-panel p {
+      margin: 0 0 5px 0;
+      color: #334155;
+    }
+
+    .sub-panel p:last-child {
+      margin-bottom: 0;
+    }
+
+    .compact-list {
+      margin: 0;
+      padding-left: 16px;
+      color: #334155;
+    }
+
+    .compact-list li {
+      margin-bottom: 4px;
+    }
+
+    /* Consultation & Dynamics Cards (Bab IV & V) */
+    .consult-card {
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--exec-obsidian);
+      border-radius: 6px;
+      padding: 13px 16px;
+      margin-bottom: 12px;
+      font-size: 0.82rem;
+      line-height: 1.55;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .consult-card.gold { border-left-color: #d97706; }
+    .consult-card.cyan { border-left-color: #0284c7; }
+    .consult-card.rose { border-left-color: #e11d48; background-color: #fff1f2; border-color: #fecdd3; }
+    .consult-card.emerald { border-left-color: #059669; background-color: #ecfdf5; border-color: #a7f3d0; }
+
+    .consult-card h4 {
+      margin: 0 0 6px 0;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--exec-obsidian);
+    }
+
+    .consult-card p {
+      margin: 0;
+      color: #334155;
+      text-align: justify;
+    }
+
+    /* Roadmap 30-60-90 Cards */
+    .roadmap-card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 4px solid var(--exec-obsidian);
+      border-radius: 6px;
+      padding: 12px 13px;
+      font-size: 0.78rem;
+      line-height: 1.48;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .roadmap-card.phase-1 { border-top-color: #0284c7; }
+    .roadmap-card.phase-2 { border-top-color: #d97706; }
+    .roadmap-card.phase-3 { border-top-color: #059669; }
+
+    .roadmap-phase {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--exec-muted);
+      margin-bottom: 4px;
+    }
+
+    .roadmap-card h5 {
+      margin: 0 0 6px 0;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--exec-obsidian);
+    }
+
+    /* Footer Sign-off */
+    .disclaimer-box {
+      background-color: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 12px 15px;
+      font-size: 0.76rem;
+      line-height: 1.5;
+      color: #475569;
+      margin-bottom: 24px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .report-footer-sign {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 18px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .sign-box {
+      text-align: center;
+      min-width: 240px;
+      font-size: 0.82rem;
+      color: var(--exec-obsidian);
+    }
+
+    .sign-space {
+      height: 58px;
+      border-bottom: 1px dashed #cbd5e1;
+      margin: 8px 0;
+    }
+
+    @media (max-width: 720px) {
+      .report-paper { padding: 24px 18px; }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .report-header, .validity-card, .dim-card-top { flex-direction: column; }
+      .doc-classification, .dim-score-pill { text-align: left; }
     }
 
     @media print {
-      .trait-grid { grid-template-columns: 1fr 1fr; }
+      body { background-color: #ffffff !important; }
+      .no-print { display: none !important; }
+      .report-wrapper { padding: 0 !important; }
+      .report-paper {
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        padding: 12mm 14mm !important;
+        max-width: 100% !important;
+      }
     }
   </style>
 </head>
 <body>
 
-  <!-- Navigation Bar (Hidden on Print/PDF Export) -->
-  <div class="no-print" style="background-color: #0a0304; border-bottom: 1px solid rgba(255,30,67,0.3); padding: 16px 0;">
-    <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
-      <a href="../../index.html" class="btn-primary" style="width: auto; background-color: #475569; text-decoration: none;">&larr; Kembali ke Portal</a>
-      <button onclick="PATS_PDF.exportToPDF('report-paper', 'Laporan_KU7_WPTI_OCEAN.pdf')" class="btn-primary" style="width: auto; background-color: #10b981;">Cetak / Unduh PDF Laporan</button>
+  <!-- Navigation & Export Toolbar (Hidden on Print/PDF) -->
+  <div class="exec-toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="toolbar-status">
+        <span class="pulse-dot"></span>
+        <span><strong>APACA PSYCHOMETRIC ENGINE</strong> &bull; WPTI-OCEAN EXECUTIVE DOSSIER</span>
+      </div>
+      <div class="toolbar-actions">
+        <a href="../../index.html" class="btn-exec btn-exec-ghost">&larr; Portal Asesmen</a>
+        <button onclick="window.print()" class="btn-exec btn-exec-ghost">Cetak Browser</button>
+        <button onclick="exportExecutivePDF()" class="btn-exec btn-exec-gold">Unduh Laporan PDF Lengkap</button>
+      </div>
     </div>
   </div>
 
-  <main class="container" style="padding: 40px 0;">
+  <main class="report-wrapper">
     <div id="report-paper" class="report-paper">
-      
+
       <!-- Kop Laporan Resmi -->
       <div class="report-header">
-        <img id="kop-logo" class="instansi-logo" alt="Logo Instansi">
-        <div class="instansi-info">
-          <h2 id="kop-instansi-nama">-</h2>
-          <div id="kop-instansi-sub" class="sub-title">-</div>
-          <div id="kop-instansi-alamat" class="address">-</div>
+        <div class="header-brand">
+          <img id="kop-logo" class="instansi-logo" alt="Logo Instansi">
+          <div class="instansi-info">
+            <h2 id="kop-instansi-nama">APACA CONSULTING</h2>
+            <div id="kop-instansi-sub" class="sub-title">Psychometric &amp; Assessment Center</div>
+            <div id="kop-instansi-alamat" class="address">Makassar, Sulawesi Selatan</div>
+          </div>
+        </div>
+        <div class="doc-classification">
+          <span class="doc-pill">CONFIDENTIAL DOSSIER</span>
+          <div class="doc-meta-code">Kode Instrumen: <strong>KU7-OCEAN v2.0</strong></div>
+          <div class="doc-meta-code">Tanggal Cetak: <span id="r-tanggal">-</span></div>
         </div>
       </div>
 
       <!-- Judul Laporan -->
-      <div class="report-title">
+      <div class="report-title-banner">
+        <div class="eyebrow">Comprehensive Work Personality &amp; Behavioral Analytics</div>
         <h3 id="r-judul-tes">LAPORAN HASIL ASESMEN WORK PERSONALITY TRAIT INVENTORY (WPTI-OCEAN)</h3>
       </div>
 
@@ -88,111 +858,279 @@
       <table class="report-biodata">
         <tr>
           <td class="label">Nama Peserta</td>
-          <td>: <span id="r-nama">-</span></td>
-          <td class="label">Kode Akses / Kegiatan</td>
-          <td>: <span id="r-kode">-</span></td>
+          <td class="val">: <strong id="r-nama">-</strong></td>
+          <td class="label">Kode Akses</td>
+          <td class="val">: <span id="r-kode">-</span></td>
         </tr>
         <tr>
           <td class="label">Jenis Kelamin</td>
-          <td>: <span id="r-jk">-</span></td>
+          <td class="val">: <span id="r-jk">-</span></td>
           <td class="label">Asal Instansi</td>
-          <td>: <span id="r-instansi">-</span></td>
+          <td class="val">: <span id="r-instansi">-</span></td>
         </tr>
         <tr>
-          <td class="label">Daerah Domisili</td>
-          <td>: <span id="r-daerah">-</span></td>
-          <td class="label">Instrumen Asesmen</td>
-          <td>: <span id="r-instrumen">KU7 — WPTI Big Five OCEAN Model</span></td>
+          <td class="label">Domisili</td>
+          <td class="val">: <span id="r-daerah">-</span></td>
+          <td class="label">Norma Acuan</td>
+          <td class="val">: Populasi Kerja Dewasa (T-Score, M=50, SD=10)</td>
         </tr>
       </table>
 
-      <!-- Section I: Tabulasi Profil Kepribadian (5 Dimensi) -->
-      <div class="report-section">
-        <div class="report-section-title">I. TABULASI SKOR PROFIL KEPRIBADIAN (BIG FIVE OCEAN)</div>
+      <!-- ===================================================================
+           BAB I: VALIDITAS PENGERJAAN & RINGKASAN EKSEKUTIF ARKETIPE
+           =================================================================== -->
+      <div class="bab-section">
+        <div class="bab-header">
+          <span class="bab-number">BAB I</span>
+          <span class="bab-title">Validitas Pengerjaan &amp; Ringkasan Eksekutif Arketipe</span>
+        </div>
+
+        <!-- 1.1 Indeks Validitas Respon -->
+        <div id="validity-box" class="validity-card success">
+          <div>
+            <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #475569; margin-bottom: 3px;">
+              Audit Kualitas &amp; Konsistensi Respon (50 Item)
+            </div>
+            <div id="r-validity-status" style="font-size: 0.9rem; font-weight: 800; color: #0f172a; margin-bottom: 4px;">
+              Valid &amp; Konsisten
+            </div>
+            <p id="r-validity-desc" style="margin: 0; font-size: 0.78rem; line-height: 1.48; color: #334155;">
+              Memuat hasil audit konsistensi...
+            </p>
+          </div>
+          <div class="validity-metrics">
+            <div class="metric-chip">
+              <div id="r-consistency-idx" class="m-val">-%</div>
+              <div class="m-lbl">Konsistensi</div>
+            </div>
+            <div class="metric-chip">
+              <div id="r-extreme-ratio" class="m-val">-%</div>
+              <div class="m-lbl">Polarisasi</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1.2 Kartu Arketipe Utama -->
+        <div class="archetype-hero">
+          <div class="archetype-eyebrow">Arketipe Kepribadian Kerja Utama (<span id="r-archetype-pair">-</span>)</div>
+          <h4 id="r-archetype-julukan" class="archetype-title">-</h4>
+          <div id="r-archetype-tagline" class="archetype-tagline">-</div>
+          <div id="r-archetype-keywords" class="keyword-row"></div>
+          <p id="r-archetype-summary" class="archetype-summary">-</p>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           BAB II: PEMETAAN SKOR & PROFIL SPEKTRUM OCEAN
+           =================================================================== -->
+      <div class="bab-section">
+        <div class="bab-header">
+          <span class="bab-number">BAB II</span>
+          <span class="bab-title">Pemetaan Skor Psikometri &amp; Spektrum Profil OCEAN</span>
+        </div>
+
         <table class="score-table">
           <thead>
             <tr>
-              <th>Dimensi Kepribadian</th>
-              <th>Skor Mentah (RS)</th>
-              <th>Skor Standar (T-Score)</th>
+              <th style="text-align: left;">Dimensi Kepribadian (OCEAN)</th>
+              <th>Skor Mentah</th>
+              <th>T-Score</th>
+              <th>Persentil</th>
               <th>Kategori Norma</th>
-              <th>Status Profile</th>
+              <th>Status Profil</th>
             </tr>
           </thead>
           <tbody id="score-table-body">
-            <!-- Render via JavaScript -->
+            <!-- Diisi otomatis oleh JavaScript -->
           </tbody>
         </table>
-      </div>
 
-      <!-- Section II: Analisis Dinamika Kepribadian Dominan -->
-      <div class="report-section">
-        <div class="report-section-title">II. GAMBARAN DINAMIKA TRAIT DOMINAN</div>
-        <p class="report-paragraph">
-          Berdasarkan hasil pengolahan data psikometri, dimensi kepribadian yang paling menonjol pada profil Anda adalah: <strong id="r-judul-dominan" style="color: #2563eb;">-</strong>.
-        </p>
-        <p id="r-deskripsi-narasi" class="report-paragraph" style="text-align: justify;">
-          Memuat deskripsi naratif kepribadian...
-        </p>
-
-        <!-- Dynamic Grid: Sifat Pekerja & Atasan -->
-        <div class="trait-grid">
-          <div class="box-point" style="border-left-color: #3b82f6;">
-            <h4 style="color: #1d4ed8;">Karakteristik sebagai Pekerja/Staf:</h4>
-            <p id="r-sifat-pekerja" style="font-size: 0.85rem; line-height: 1.4; color: #334155;">-</p>
+        <!-- Grafik Visual Spektrum CSS Murni -->
+        <div class="spectrum-box">
+          <div class="spectrum-header">
+            <span><strong>Visualisasi Posisi Spektrum T-Score</strong> (Rentang T-20 s.d. T-80)</span>
+            <span>Garis Tengah = <strong>T-50</strong> (Rata-rata Populasi Kerja)</span>
           </div>
-          <div class="box-point" style="border-left-color: #8b5cf6;">
-            <h4 style="color: #6d28d9;">Karakteristik sebagai Atasan/Pemimpin:</h4>
-            <p id="r-sifat-atasan" style="font-size: 0.85rem; line-height: 1.4; color: #334155;">-</p>
+          <div id="spectrum-bars-container">
+            <!-- Diisi otomatis oleh JavaScript -->
           </div>
         </div>
+      </div>
 
-        <!-- Box Kekuatan Utama -->
-        <div class="box-point" style="border-left-color: #10b981; margin-top: 8px;">
-          <h4 style="color: #065f46;">Keunggulan & Kekuatan Utama:</h4>
-          <ul id="r-list-kelebihan" class="list-custom">
-            <!-- Render via JavaScript -->
-          </ul>
+      <!-- ===================================================================
+           BAB III: BEDAH MENDALAM KELIMA DIMENSI KEPRIBADIAN (360° ANALYSIS)
+           =================================================================== -->
+      <div class="bab-section">
+        <div class="bab-header">
+          <span class="bab-number">BAB III</span>
+          <span class="bab-title">Bedah Mendalam Kelima Dimensi Kepribadian (360&deg; Trait Analysis)</span>
         </div>
+        <p style="font-size: 0.8rem; color: #475569; margin: 0 0 14px 0; line-height: 1.5;">
+          Seluruh kelima dimensi di bawah ini diurutkan dari skor paling dominan hingga dimensi penyeimbang, lengkap dengan interpretasi spesifik sesuai level T-Score aktual Anda.
+        </p>
 
-        <!-- Box Potensi Risiko -->
-        <div class="box-point" style="border-left-color: #f59e0b;">
-          <h4 style="color: #92400e;">Area Kerentanan & Potensi Risiko Kerja:</h4>
-          <ul id="r-list-risiko" class="list-custom">
-            <!-- Render via JavaScript -->
-          </ul>
+        <div id="dimensions-360-container">
+          <!-- 5 Kartu Dimensi Lengkap dirender oleh JavaScript -->
         </div>
       </div>
 
-      <!-- Section III: Rekomendasi Aplikasi Organisasi & Karir -->
-      <div class="report-section">
-        <div class="report-section-title">III. REKOMENDASI PENGEMBANGAN & KESESUAIAN PERAN</div>
-        
-        <p style="font-weight: 600; margin-bottom: 4px; font-size: 0.9rem;">Saran Strategi Pengembangan Diri:</p>
-        <p id="r-rekomendasi" class="report-paragraph" style="margin-bottom: 12px; text-align: justify;">
-          -
-        </p>
+      <!-- ===================================================================
+           BAB IV: ANALISIS DINAMIKA LINTAS DIMENSI & PSIKOLOGI KERJA
+           =================================================================== -->
+      <div class="bab-section">
+        <div class="bab-header">
+          <span class="bab-number">BAB IV</span>
+          <span class="bab-title">Analisis Dinamika Lintas Dimensi &amp; Psikologi Kerja</span>
+        </div>
 
-        <p style="font-weight: 600; margin-bottom: 4px; font-size: 0.9rem;">Gaya Komunikasi & Lingkungan Kerja Ideal:</p>
-        <p id="r-gaya-komunikasi" class="report-paragraph" style="margin-bottom: 12px; text-align: justify;">
-          -
-        </p>
+        <!-- 4.1 Sinergi Kekuatan & Titik Penyeimbang -->
+        <div class="grid-2">
+          <div class="consult-card gold" style="margin-bottom: 0;">
+            <h4>1. Sinergi Kekuatan Utama (Power Combo)</h4>
+            <p id="r-sinergi-kekuatan">-</p>
+          </div>
+          <div class="consult-card cyan" style="margin-bottom: 0;">
+            <h4>2. Dinamika Kontras &amp; Penyeimbang (<span id="r-gap-info">-</span>)</h4>
+            <p id="r-penyeimbang-narasi">-</p>
+          </div>
+        </div>
 
-        <div class="box-point" style="border-left-color: #6366f1;">
-          <h4 style="color: #3730a3;">Rekomendasi Posisi / Peran Karir yang Sesuai:</h4>
-          <ul id="r-list-karir" class="list-custom">
-            <!-- Render via JavaScript -->
-          </ul>
+        <!-- 4.2 Pengambilan Keputusan & Bias Kognitif -->
+        <div class="grid-2" style="margin-top: 12px;">
+          <div class="consult-card" style="margin-bottom: 0;">
+            <h4>3. Pola Pengambilan Keputusan</h4>
+            <p id="r-gaya-keputusan">-</p>
+          </div>
+          <div class="consult-card rose" style="margin-bottom: 0;">
+            <h4>4. Jebakan Bias Kognitif yang Perlu Diwaspadai</h4>
+            <p id="r-jebakan-bias">-</p>
+          </div>
+        </div>
+
+        <!-- 4.3 Peran Tim & Manajemen Konflik -->
+        <div class="grid-2" style="margin-top: 12px;">
+          <div class="consult-card emerald" style="margin-bottom: 0;">
+            <h4>5. Peran Alami dalam Ekosistem Tim</h4>
+            <p id="r-peran-tim">-</p>
+          </div>
+          <div class="consult-card" style="margin-bottom: 0;">
+            <h4>6. Gaya Menghadapi Konflik Interpersonal</h4>
+            <p id="r-gaya-konflik">-</p>
+          </div>
+        </div>
+
+        <!-- 4.4 Peta Manajemen Energi, Stresor & Protokol Anti-Burnout -->
+        <div class="consult-card" style="margin-top: 12px; border-left-color: #6366f1;">
+          <h4>7. Peta Manajemen Energi, Pemicu Stres &amp; Protokol Anti-Burnout</h4>
+          <div class="grid-3" style="margin-top: 8px;">
+            <div class="sub-panel">
+              <h5 style="color: #9f1239;">Pemicu Stres Utama</h5>
+              <p id="r-pemicu-stres">-</p>
+            </div>
+            <div class="sub-panel">
+              <h5 style="color: #b45309;">Sinyal Peringatan Burnout</h5>
+              <p id="r-sinyal-burnout">-</p>
+            </div>
+            <div class="sub-panel">
+              <h5 style="color: #065f46;">Protokol Pemulihan Energi</h5>
+              <p id="r-strategi-pemulihan">-</p>
+            </div>
+          </div>
         </div>
       </div>
 
-      <!-- Tanda Tangan Psikolog Penanggung Jawab -->
-      <div class="report-footer-sign">
-        <div class="sign-box">
-          <p>Psikolog Penanggung Jawab,</p>
-          <div class="sign-space"></div>
-          <p id="r-psikolog-nama" style="font-weight: 700; text-decoration: underline;">Dra. Fitriani Rahayu, M.Psi., Psikolog</p>
-          <p id="r-psikolog-sipp" style="font-size: 0.75rem; color: #64748b;">SIPP: 2026-0819-PSI-01</p>
+      <!-- ===================================================================
+           BAB V: PANDUAN KOMUNIKASI, KARIR & ROADMAP PENGEMBANGAN 90 HARI
+           =================================================================== -->
+      <div class="bab-section">
+        <div class="bab-header">
+          <span class="bab-number">BAB V</span>
+          <span class="bab-title">Panduan Komunikasi, Kesesuaian Karir &amp; Roadmap 90 Hari</span>
+        </div>
+
+        <!-- 5.1 User Manual Komunikasi -->
+        <div class="consult-card cyan">
+          <h4>A. &ldquo;User Manual&rdquo; Bekerja &amp; Berkomunikasi Bersama Anda</h4>
+          <div class="grid-3" style="margin-top: 8px;">
+            <div class="sub-panel">
+              <h5>Gaya Komunikasi Alami</h5>
+              <p id="r-kom-alami">-</p>
+            </div>
+            <div class="sub-panel">
+              <h5 style="color: #065f46;">Cara Terbaik Berinteraksi</h5>
+              <p id="r-kom-terbaik">-</p>
+            </div>
+            <div class="sub-panel">
+              <h5 style="color: #9f1239;">Hal yang Sebaiknya Dihindari</h5>
+              <p id="r-kom-hindari">-</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5.2 Lingkungan Kerja & Rekomendasi Peran Karir -->
+        <div class="grid-2">
+          <div class="consult-card emerald" style="margin-bottom: 0;">
+            <h4>B. Budaya &amp; Lingkungan Kerja Ideal</h4>
+            <p id="r-budaya-ideal">-</p>
+          </div>
+          <div class="consult-card rose" style="margin-bottom: 0;">
+            <h4>C. Red Flags Lingkungan Kerja (Berisiko Menghambat Potensi)</h4>
+            <p id="r-red-flags">-</p>
+          </div>
+        </div>
+
+        <div class="consult-card gold" style="margin-top: 12px;">
+          <h4>D. Rekomendasi Posisi &amp; Jalur Peran Karir Strategis</h4>
+          <ul id="r-list-karir" class="compact-list" style="margin-top: 6px; font-size: 0.81rem;">
+            <!-- Diisi oleh JavaScript -->
+          </ul>
+        </div>
+
+        <!-- 5.3 Actionable Roadmap 30-60-90 Hari -->
+        <div style="margin-top: 14px; page-break-inside: avoid; break-inside: avoid;">
+          <div style="font-size: 0.84rem; font-weight: 800; color: #0f172a; margin-bottom: 6px;">
+            E. Rencana Aksi Pengembangan Diri Terukur (Fokus Prioritas: <span id="r-dev-focus-label" style="color: #b45309;">-</span>)
+          </div>
+          <div class="grid-3">
+            <div class="roadmap-card phase-1">
+              <div class="roadmap-phase">Fase 1 &bull; Hari 1–30</div>
+              <h5>Kalibrasi Kebiasaan Awal</h5>
+              <div id="r-road-30">-</div>
+            </div>
+            <div class="roadmap-card phase-2">
+              <div class="roadmap-phase">Fase 2 &bull; Hari 31–60</div>
+              <h5>Implementasi Kolaboratif</h5>
+              <div id="r-road-60">-</div>
+            </div>
+            <div class="roadmap-card phase-3">
+              <div class="roadmap-phase">Fase 3 &bull; Hari 61–90</div>
+              <h5>Konsolidasi &amp; Evaluasi Dampak</h5>
+              <div id="r-road-90">-</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           BAB VI: CATATAN PSIKOMETRI & PENGESAHAN RESMI
+           =================================================================== -->
+      <div class="bab-section">
+        <div class="bab-header">
+          <span class="bab-number">BAB VI</span>
+          <span class="bab-title">Catatan Interpretasi &amp; Pengesahan Laporan</span>
+        </div>
+
+        <div id="r-catatan-psikometri" class="disclaimer-box">
+          Laporan ini disusun berdasarkan pengolahan skor standar (T-Score, Mean = 50, SD = 10) terhadap norma populasi kerja dewasa.
+        </div>
+
+        <div class="report-footer-sign">
+          <div class="sign-box">
+            <p style="margin: 0; color: #475569;">Penanggung Jawab Asesmen,</p>
+            <div class="sign-space"></div>
+            <p id="r-psikolog-nama" style="font-weight: 800; text-decoration: underline; margin: 0 0 3px 0;">Tim Asesmen APACA</p>
+            <p id="r-psikolog-sipp" style="font-size: 0.75rem; color: #64748b; margin: 0;">SIPP: -</p>
+          </div>
         </div>
       </div>
 
@@ -204,37 +1142,82 @@
   <script src="../../assets/js/pdf-exporter.js"></script>
   <script src="scoring.js"></script>
   <script>
+    function escapeHtml(str) {
+      if (str === null || str === undefined) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function exportExecutivePDF() {
+      const namaElem = document.getElementById("r-nama");
+      const rawName = (namaElem && namaElem.innerText !== "-") ? namaElem.innerText.trim() : "Peserta";
+      const safeName = rawName.replace(/[^a-zA-Z0-9_-]/g, "_");
+      const filename = `Laporan_Eksekutif_KU7_OCEAN_${safeName}.pdf`;
+
+      if (typeof PATS_PDF !== "undefined" && typeof PATS_PDF.exportToPDF === "function") {
+        PATS_PDF.exportToPDF("report-paper", filename);
+      } else if (typeof html2pdf !== "undefined") {
+        const element = document.getElementById("report-paper");
+        html2pdf().set({
+          margin: [8, 8, 8, 8],
+          filename: filename,
+          image: { type: "jpeg", quality: 0.98 },
+          html2canvas: { scale: 2, useCORS: true },
+          jsPDF: { unit: "mm", format: "a4", orientation: "portrait" }
+        }).from(element).save();
+      } else {
+        window.print();
+      }
+    }
+
     document.addEventListener("DOMContentLoaded", async () => {
-      // 1. Render Kop Laporan dari config.js
+      // 1. Tanggal Cetak Resmi
+      const now = new Date();
+      const dateStr = now.toLocaleDateString("id-ID", {
+        day: "2-digit",
+        month: "long",
+        year: "numeric"
+      });
+      document.getElementById("r-tanggal").innerText = dateStr;
+
+      // 2. Render Kop Laporan dari config.js
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
         document.getElementById("kop-instansi-nama").innerText = org.name || "APACA CONSULTING";
         document.getElementById("kop-instansi-sub").innerText = org.subTitle || "Psychometric & Assessment Center";
         document.getElementById("kop-instansi-alamat").innerText = org.address || "Makassar, Sulawesi Selatan";
-        
+
         const logoElem = document.getElementById("kop-logo");
         logoElem.src = org.logoUrl || "../../logo.png";
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 2. Load Sesi Peserta
-      const user = PATS_AUTH.getSession();
+      // 3. Load Sesi Peserta
+      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+        ? PATS_AUTH.getSession()
+        : null;
+
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
         document.getElementById("r-kode").innerText = user.kode_akses || user.kode_kegiatan || "-";
         document.getElementById("r-jk").innerText = user.jenis_kelamin || "-";
         document.getElementById("r-instansi").innerText = user.asal_instansi || "Umum";
-        
+
         let daerahText = "Umum";
         if (user.asal_kabupaten || user.asal_provinsi) {
-          daerahText = `${user.asal_kabupaten || ''}, ${user.asal_provinsi || ''}`.replace(/^,\s*|\s*,\s*$/g, '');
+          daerahText = `${user.asal_kabupaten || ""}, ${user.asal_provinsi || ""}`
+            .replace(/^,\s*|\s*,\s*$/g, "");
         } else if (user.asal_daerah) {
           daerahText = user.asal_daerah;
         }
         document.getElementById("r-daerah").innerText = daerahText;
       }
 
-      // 3. Load Jawaban KU7 & JSON Files
+      // 4. Load Jawaban KU7 & Master JSON
       const rawAnswers = sessionStorage.getItem("pats_answers_KU7");
       const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
@@ -248,13 +1231,12 @@
         const rubrikData = await resRubrik.json();
         const testInfo = soalData.test_info || {};
 
-        if (testInfo.nama_resmi) {
-          document.getElementById("r-judul-tes").innerText = `LAPORAN HASIL ASESMEN ${testInfo.nama_resmi.toUpperCase()}`;
+        if (rubrikData.nama_resmi || testInfo.nama_resmi) {
+          const officialTitle = rubrikData.nama_resmi || testInfo.nama_resmi;
+          document.getElementById("r-judul-tes").innerText = `LAPORAN HASIL ASESMEN ${officialTitle.toUpperCase()}`;
         }
-        document.getElementById("r-psikolog-nama").innerText = testInfo.psikolog_pj || "Dra. Fitriani Rahayu, M.Psi., Psikolog";
-        document.getElementById("r-psikolog-sipp").innerText = `SIPP: ${testInfo.SIPP || testInfo.sipp || '2026-0819-PSI-01'}`;
 
-        // 4. Hitung Skor Psikometri via KU7_Scoring
+        // 5. Kalkulasi & Ekstraksi Diagnostik Lengkap via KU7_Scoring v2.0
         const result = KU7_Scoring.evaluate(answers, soalData, rubrikData);
 
         if (result.isInvalid) {
@@ -262,87 +1244,215 @@
           return;
         }
 
-        // 5. Send Rekap to Spreadsheet
+        // 6. Kirim Rekap Otomatis ke Google Sheets
         if (user && typeof KU7_Scoring.sendRekapToGAS === "function") {
           KU7_Scoring.sendRekapToGAS(answers, user, result);
         }
 
-        // 6. Render Tabel Hasil Psikometri
+        // 7. Render Bab I: Validitas Respon & Arketipe Utama
+        if (result.validityReport) {
+          const vBox = document.getElementById("validity-box");
+          vBox.className = `validity-card ${result.validityReport.badgeType || "success"}`;
+          document.getElementById("r-validity-status").innerText = result.validityReport.status;
+          document.getElementById("r-validity-desc").innerText = result.validityReport.deskripsi;
+          document.getElementById("r-consistency-idx").innerText = `${result.validityReport.consistencyIndex}%`;
+          document.getElementById("r-extreme-ratio").innerText = `${result.validityReport.extremeRatio}%`;
+        }
+
+        if (result.archetype) {
+          const arch = result.archetype;
+          document.getElementById("r-archetype-pair").innerText =
+            `${arch.primaryTrait} + ${arch.secondaryTrait}`;
+          document.getElementById("r-archetype-julukan").innerText = arch.julukan;
+          document.getElementById("r-archetype-tagline").innerText = `"${arch.tagline}"`;
+          document.getElementById("r-archetype-summary").innerText = arch.ringkasanEksekutif;
+
+          const kwContainer = document.getElementById("r-archetype-keywords");
+          kwContainer.innerHTML = "";
+          (arch.kataKunci || []).forEach(kw => {
+            const span = document.createElement("span");
+            span.className = "keyword-pill";
+            span.innerText = kw;
+            kwContainer.appendChild(span);
+          });
+        }
+
+        // 8. Render Bab II: Tabulasi Skor & Grafik Spektrum CSS
         const tbody = document.getElementById("score-table-body");
+        const spectrumContainer = document.getElementById("spectrum-bars-container");
         tbody.innerHTML = "";
+        spectrumContainer.innerHTML = "";
 
-        if (result.tableRows && Array.isArray(result.tableRows)) {
-          result.tableRows.forEach(row => {
-            const tr = document.createElement("tr");
-            const isDominant = row.categoryKey === result.dominantKey;
-            
-            tr.innerHTML = `
-              <td style="text-align: left; font-weight: 600;">${row.label}</td>
-              <td>${row.rs} / 40</td>
-              <td>T-${row.ts}</td>
-              <td>${row.category}</td>
-              <td>${isDominant ? '<span class="badge-dominan">DOMINAN</span>' : '-'}</td>
-            `;
-            tbody.appendChild(tr);
-          });
-        }
+        (result.tableRows || []).forEach(row => {
+          // Baris Tabel
+          const tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td style="text-align: left; font-weight: 700; color: #0f172a;">${escapeHtml(row.label)}</td>
+            <td>${row.rs} / 40</td>
+            <td><strong>T-${row.ts}</strong></td>
+            <td>Persentil ke-${row.percentile}</td>
+            <td>${escapeHtml(row.category)}</td>
+            <td><span class="role-badge ${escapeHtml(row.roleBadgeType)}">${escapeHtml(row.roleBadge)}</span></td>
+          `;
+          tbody.appendChild(tr);
 
-        // 7. Render Detail Narasi & Karakteristik
-        if (result.narrative) {
-          const narasi = result.narrative;
-          document.getElementById("r-judul-dominan").innerText = narasi.judul || result.dominantKey;
-          document.getElementById("r-deskripsi-narasi").innerText = narasi.deskripsi || "-";
-          document.getElementById("r-rekomendasi").innerText = narasi.rekomendasi || "-";
-
-          // Sifat Pekerja & Atasan
-          if (narasi.sifat_sebagai_pekerja) {
-            document.getElementById("r-sifat-pekerja").innerText = typeof narasi.sifat_sebagai_pekerja === 'object' 
-              ? `${narasi.sifat_sebagai_pekerja.gaya_eksekusi} ${narasi.sifat_sebagai_pekerja.orientasi_tugas}`
-              : narasi.sifat_sebagai_pekerja;
-          }
-          if (narasi.sifat_sebagai_atasan) {
-            document.getElementById("r-sifat-atasan").innerText = typeof narasi.sifat_sebagai_atasan === 'object' 
-              ? `Gaya: ${narasi.sifat_sebagai_atasan.gaya_kepemimpinan}. Pendekatan: ${narasi.sifat_sebagai_atasan.pendekatan_tim}`
-              : narasi.sifat_sebagai_atasan;
+          // Baris Grafik Spektrum (Skala T-20 = 0% hingga T-80 = 100%)
+          const barPct = Math.max(4, Math.min(100, Math.round(((row.ts - 20) / 60) * 100)));
+          let fillModifier = "";
+          if (row.categoryKey === "Neuroticism" && row.ts >= 55) {
+            fillModifier = "is-warn";
+          } else if (row.categoryKey === result.dominantKey || row.categoryKey === result.secondaryKey) {
+            fillModifier = "is-top";
           }
 
-          // Gaya Komunikasi & Lingkungan Kerja
-          let komText = [];
-          if (narasi.gaya_komunikasi) komText.push(`Gaya Komunikasi: ${narasi.gaya_komunikasi}`);
-          if (narasi.lingkungan_kerja_ideal) komText.push(`Lingkungan Kerja Ideal: ${narasi.lingkungan_kerja_ideal}`);
-          document.getElementById("r-gaya-komunikasi").innerText = komText.join(" | ") || "-";
+          const barRow = document.createElement("div");
+          barRow.className = "spectrum-row";
+          barRow.innerHTML = `
+            <div class="spectrum-label">${escapeHtml(row.label)}</div>
+            <div class="spectrum-track">
+              <div class="spectrum-midline" title="Rata-rata Populasi (T-50)"></div>
+              <div class="spectrum-fill ${fillModifier}" style="width: ${barPct}%;"></div>
+            </div>
+            <div class="spectrum-val">T-${row.ts} (${row.percentage}%)</div>
+          `;
+          spectrumContainer.appendChild(barRow);
+        });
 
-          // Render List Kelebihan
-          const ulKelebihan = document.getElementById("r-list-kelebihan");
-          ulKelebihan.innerHTML = "";
-          (narasi.kelebihan || []).forEach(item => {
-            const li = document.createElement("li");
-            li.innerText = item;
-            ulKelebihan.appendChild(li);
-          });
+        // 9. Render Bab III: Bedah Lengkap Kelima Dimensi (Urut dari Rank #1 ke #5)
+        const dimContainer = document.getElementById("dimensions-360-container");
+        dimContainer.innerHTML = "";
 
-          // Render List Potensi Risiko
-          const ulRisiko = document.getElementById("r-list-risiko");
-          ulRisiko.innerHTML = "";
-          (narasi.potensi_risiko || []).forEach(item => {
-            const li = document.createElement("li");
-            li.innerText = item;
-            ulRisiko.appendChild(li);
-          });
+        (result.rankedInsights || []).forEach(dim => {
+          const rankClass = dim.rank === 1 ? "rank-1" : (dim.rank === 2 ? "rank-2" : "");
+          const kelebihanHtml = (dim.kelebihan || [])
+            .map(item => `<li>${escapeHtml(item)}</li>`)
+            .join("");
+          const risikoHtml = (dim.potensiRisiko || [])
+            .map(item => `<li>${escapeHtml(item)}</li>`)
+            .join("");
 
-          // Render List Posisi Karir Disarankan
-          const ulKarir = document.getElementById("r-list-karir");
-          ulKarir.innerHTML = "";
-          (narasi.posisi_karir_disarankan || []).forEach(item => {
-            const li = document.createElement("li");
-            li.innerText = item;
-            ulKarir.appendChild(li);
-          });
+          const card = document.createElement("div");
+          card.className = `dim-card ${rankClass}`;
+          card.innerHTML = `
+            <div class="dim-card-top">
+              <div>
+                <div class="dim-rank-tag">Peringkat #${dim.rank} &bull; ${escapeHtml(dim.roleBadge)}</div>
+                <h4 class="dim-card-title">${escapeHtml(dim.judul)}</h4>
+                <div class="dim-card-sub">${escapeHtml(dim.subjudulSpektrum)}</div>
+              </div>
+              <div class="dim-score-pill">
+                <span class="dim-tscore-big">T-${dim.ts} (RS: ${dim.rs}/40)</span>
+                <div style="font-size: 0.7rem; color: #64748b; margin-top: 3px;">Kategori: <strong>${escapeHtml(dim.category)}</strong></div>
+              </div>
+            </div>
+
+            <div class="dim-level-caption">${escapeHtml(dim.labelLevel)}</div>
+            <p class="dim-desc">${escapeHtml(dim.deskripsiPerilaku)}</p>
+
+            <div class="grid-2">
+              <div class="sub-panel staff">
+                <h5>Peran sebagai Pekerja / Staf</h5>
+                <p><strong>Gaya Eksekusi:</strong> ${escapeHtml(dim.sifatPekerja.gaya_eksekusi)}</p>
+                <p><strong>Orientasi Tugas:</strong> ${escapeHtml(dim.sifatPekerja.orientasi_tugas)}</p>
+                <p><strong>Pemicu Motivasi:</strong> ${escapeHtml(dim.sifatPekerja.pemicu_motivasi)}</p>
+              </div>
+              <div class="sub-panel leader">
+                <h5>Peran sebagai Atasan / Pemimpin</h5>
+                <p><strong>Gaya Kepemimpinan:</strong> ${escapeHtml(dim.sifatAtasan.gaya_kepemimpinan)}</p>
+                <p><strong>Pendekatan Tim:</strong> ${escapeHtml(dim.sifatAtasan.pendekatan_tim)}</p>
+                <p><strong>Risiko Pemimpin:</strong> ${escapeHtml(dim.sifatAtasan.potensi_risiko_pemimpin)}</p>
+              </div>
+            </div>
+
+            <div class="grid-2" style="margin-bottom: 0;">
+              <div class="sub-panel strength">
+                <h5 style="color: #065f46;">Keunggulan &amp; Kekuatan Utama</h5>
+                <ul class="compact-list">${kelebihanHtml}</ul>
+              </div>
+              <div class="sub-panel risk">
+                <h5 style="color: #92400e;">Area Kerentanan &amp; Risiko Kerja</h5>
+                <ul class="compact-list">${risikoHtml}</ul>
+              </div>
+            </div>
+          `;
+          dimContainer.appendChild(card);
+        });
+
+        // 10. Render Bab IV: Analisis Dinamika Lintas Dimensi & Psikologi Kerja
+        const arch = result.archetype || {};
+        const dyn = result.crossTraitDynamics || {};
+        const primaryDim = dyn.primary || (result.rankedInsights && result.rankedInsights[0]) || {};
+        const secondaryDim = dyn.secondary || (result.rankedInsights && result.rankedInsights[1]) || {};
+
+        document.getElementById("r-sinergi-kekuatan").innerText = arch.sinergiKekuatan || "-";
+        document.getElementById("r-gap-info").innerText =
+          `Rentang T-${primaryDim.ts || 50} vs T-${(dyn.lowest && dyn.lowest.ts) || 50}`;
+        document.getElementById("r-penyeimbang-narasi").innerText = dyn.penyeimbangNarasi || "-";
+        document.getElementById("r-gaya-keputusan").innerText = arch.gayaKeputusan || "-";
+        document.getElementById("r-jebakan-bias").innerText = arch.jebakanBias || "-";
+        document.getElementById("r-peran-tim").innerText = arch.peranTim || "-";
+        document.getElementById("r-gaya-konflik").innerText = arch.gayaKonflik || "-";
+
+        // Manajemen Energi & Burnout (prioritaskan dimensi stres/emosi jika Neuroticism tinggi, selain itu trait utama)
+        const energySource = (result.tScores && result.tScores.Neuroticism >= 55)
+          ? (result.dimensionInsights.find(d => d.key === "Neuroticism") || primaryDim)
+          : primaryDim;
+
+        if (energySource && energySource.manajemenEnergi) {
+          document.getElementById("r-pemicu-stres").innerText = energySource.manajemenEnergi.pemicu_stres || "-";
+          document.getElementById("r-sinyal-burnout").innerText = energySource.manajemenEnergi.sinyal_burnout || "-";
+          document.getElementById("r-strategi-pemulihan").innerText = energySource.manajemenEnergi.strategi_pemulihan || "-";
         }
+
+        // 11. Render Bab V: User Manual Komunikasi, Karir & Roadmap 30-60-90 Hari
+        if (primaryDim && primaryDim.panduanKomunikasi) {
+          document.getElementById("r-kom-alami").innerText = primaryDim.panduanKomunikasi.gaya_alami || "-";
+          document.getElementById("r-kom-terbaik").innerText = primaryDim.panduanKomunikasi.cara_terbaik_berkomunikasi || "-";
+          document.getElementById("r-kom-hindari").innerText = primaryDim.panduanKomunikasi.hindari_saat_interaksi || "-";
+        }
+
+        if (primaryDim && primaryDim.lingkunganKerja) {
+          document.getElementById("r-budaya-ideal").innerText = primaryDim.lingkunganKerja.budaya_ideal || "-";
+          document.getElementById("r-red-flags").innerText = primaryDim.lingkunganKerja.red_flags_lingkungan || "-";
+        }
+
+        // Gabungkan rekomendasi karir dari Trait Utama #1 dan Trait Pendukung #2 (maksimal 5 poin unik)
+        const combinedCareers = [
+          ...(primaryDim.posisiKarir || []),
+          ...(secondaryDim.posisiKarir || []).slice(0, 2)
+        ];
+        const ulKarir = document.getElementById("r-list-karir");
+        ulKarir.innerHTML = "";
+        combinedCareers.forEach(item => {
+          const li = document.createElement("li");
+          li.innerText = item;
+          ulKarir.appendChild(li);
+        });
+
+        // Roadmap 30-60-90 Hari diarahkan ke titik fokus pengembangan utama (Neuroticism tinggi atau dimensi terendah)
+        const devFocus = dyn.developmentFocus || primaryDim;
+        document.getElementById("r-dev-focus-label").innerText =
+          `${devFocus.key} (${devFocus.category} • T-${devFocus.ts})`;
+
+        if (devFocus && devFocus.roadmapPengembangan) {
+          document.getElementById("r-road-30").innerText = devFocus.roadmapPengembangan.hari_1_30 || "-";
+          document.getElementById("r-road-60").innerText = devFocus.roadmapPengembangan.hari_31_60 || "-";
+          document.getElementById("r-road-90").innerText = devFocus.roadmapPengembangan.hari_61_90 || "-";
+        }
+
+        // 12. Render Bab VI: Catatan Psikometri & Pengesahan (Tim Asesmen APACA, SIPP: -)
+        const pengesahan = result.pengesahan || {};
+        if (pengesahan.catatan_psikometri) {
+          document.getElementById("r-catatan-psikometri").innerText = pengesahan.catatan_psikometri;
+        }
+        document.getElementById("r-psikolog-nama").innerText =
+          pengesahan.penanggung_jawab || "Tim Asesmen APACA";
+        document.getElementById("r-psikolog-sipp").innerText =
+          `SIPP: ${pengesahan.nomor_sipp || "-"}`;
 
       } catch (err) {
-        console.error("Gagal memuat laporan KU7:", err);
-        alert("Terjadi kesalahan saat memproses data laporan hasil tes.");
+        console.error("Gagal memuat laporan KU7 v2.0:", err);
+        alert("Terjadi kesalahan saat memproses data laporan hasil tes. Pastikan file rubrik.json dan scoring.js sudah diperbarui.");
       }
     });
   </script>
