@@ -5,283 +5,2248 @@
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
-  "informasi_umum": "APACA Personality Preference Indicator (PPI) mengukur preferensi psikologis alami individu dalam memproses informasi, membuat keputusan, memfokuskan energi, serta mengorganisasi alur kehidupan sehari-hari berdasarkan teori tipe kepribadian Carl Jung dan Myers-Briggs.",
+  "informasi_umum": "APACA Personality Preference Indicator (PPI) adalah instrumen pemetaan psikometri yang mengukur preferensi alami individu dalam memfokuskan energi psikis, menyerap informasi, mengambil keputusan, serta mengorganisasi ritme kerja dan kehidupan berdasarkan kerangka psikologi analitik Carl Gustav Jung dan indikator tipe Myers-Briggs.",
   "pci_kategorisasi": [
     {
       "rentang_pci": "76% - 100%",
       "kategori": "Very Clear",
-      "label": "Preferensi Sangat Jelas",
-      "deskripsi": "Individu memiliki kecenderungan preferensi yang sangat kuat, konsisten, dan berakar mendalam pada kutub dimensi ini di berbagai situasi."
+      "label": "Preferensi Sangat Jelas (Dominan Kuat)",
+      "deskripsi": "Kecenderungan preferensi pada kutub ini sangat konsisten, otomatis, dan berakar kuat di berbagai situasi kehidupan maupun tekanan kerja.",
+      "implikasi_perilaku": "Individu hampir selalu menggunakan gaya ini sebagai respons bawaan dan membutuhkan energi ekstra jika dipaksa beroperasi di kutub yang berlawanan."
     },
     {
       "rentang_pci": "51% - 75%",
       "kategori": "Clear",
-      "label": "Preferensi Jelas",
-      "deskripsi": "Individu secara dominan menunjukkan pola perilaku sesuai dengan kutub dimensi ini dalam sebagian besar kondisi kehidupan sehari-hari."
+      "label": "Preferensi Jelas (Konsisten)",
+      "deskripsi": "Individu secara nyata lebih nyaman dan efektif beroperasi di kutub dimensi ini dalam sebagian besar situasi sehari-hari.",
+      "implikasi_perilaku": "Pola perilaku terlihat jelas oleh orang sekitar, meski individu tetap mampu menyesuaikan diri sesekali bila situasi menuntut."
     },
     {
       "rentang_pci": "26% - 50%",
       "kategori": "Moderate",
-      "label": "Preferensi Moderat",
-      "deskripsi": "Individu cukup fleksibel dalam menerapkan preferensi ini, namun tetap memiliki kecenderungan alami ke salah satu kutub saat membuat keputusan."
+      "label": "Preferensi Moderat (Cukup Lentur)",
+      "deskripsi": "Individu memiliki kecenderungan alami ke kutub pemenang, namun menyimpan kapasitas yang cukup matang pada kutub pasangannya.",
+      "implikasi_perilaku": "Mampu menjembatani dua gaya yang berbeda dengan relatif mulus, tergantung pada kebutuhan konteks profesional maupun personal."
     },
     {
       "rentang_pci": "0% - 25%",
       "kategori": "Slight",
-      "label": "Preferensi Tipis (Adaptif)",
-      "deskripsi": "Individu berada di titik seimbang dan mudah menyesuaikan gaya perilakunya tergantung pada tuntutan lingkungan sekitar."
+      "label": "Preferensi Tipis (Zona Adaptif / Situasional)",
+      "deskripsi": "Individu berada pada titik keseimbangan dinamis (ambivert/situasional) antara kedua kutub dimensi ini.",
+      "implikasi_perilaku": "Perilaku tidak kaku pada satu kutub; individu sangat luwes menyesuaikan pendekatan berdasarkan tuntutan lingkungan dan lawan bicara."
     }
   ],
   "dikotomi_info": {
     "E_vs_I": {
       "nama": "Orientasi Energi (Extraversion vs. Introversion)",
-      "E": "Mengarahkan energi ke luar, menyukai interaksi sosial dinamis, dan terdorong oleh tindakan nyata.",
-      "I": "Mengarahkan energi ke dalam, fokus pada refleksi ide, pemikiran internal, dan ruang pribadi yang tenang."
+      "E": {
+        "label": "Extraversion (E)",
+        "inti": "Mengarahkan energi psikis ke dunia luar—berpikir sambil berdiskusi, terdorong oleh aksi nyata, dan mengisi ulang energi melalui interaksi sosial.",
+        "perilaku_tinggi": "Sangat ekspresif, proaktif membuka percakapan, cepat bergerak mengeksekusi ide bersama orang lain, dan mudah merasa jenuh jika bekerja terisolasi terlalu lama.",
+        "perilaku_adaptif": "Menikmati kolaborasi dan diskusi aktif, namun tetap menghargai jeda tenang untuk merapikan pikiran sebelum mengambil langkah besar."
+      },
+      "I": {
+        "label": "Introversion (I)",
+        "inti": "Mengarahkan energi psikis ke dunia internal—memproses gagasan secara mendalam di kepala sebelum berbicara, dan memulihkan tenaga melalui ruang pribadi.",
+        "perilaku_tinggi": "Sangat reflektif, selektif dalam lingkaran sosial, lebih menyukai percakapan mendalam satu-lawan-satu, dan membutuhkan waktu hening setelah interaksi intens.",
+        "perilaku_adaptif": "Cenderung mengolah ide secara mandiri terlebih dahulu, tetapi mampu tampil komunikatif dan terbuka saat berada di forum yang relevan."
+      }
     },
     "S_vs_N": {
       "nama": "Pemrosesan Informasi (Sensing vs. Intuition)",
-      "S": "Berfokus pada fakta nyata, pengalaman praktis, data riil, dan hal-hal konkret saat ini.",
-      "N": "Berfokus pada gambaran besar (big picture), pola hubungan, potensi masa depan, dan gagasan inovatif."
+      "S": {
+        "label": "Sensing (S)",
+        "inti": "Menyerap realitas melalui data konkret, fakta terukur, pengalaman praktis, dan detail teknis yang terjadi saat ini.",
+        "perilaku_tinggi": "Sangat membumi, teliti terhadap prosedur dan bukti nyata, serta lebih mempercayai metode yang sudah teruji keberhasilannya dibanding spekulasi.",
+        "perilaku_adaptif": "Berpijak kuat pada fakta lapangan dan detail operasional, namun tetap terbuka mempertimbangkan konsep baru apabila bukti logisnya jelas."
+      },
+      "N": {
+        "label": "Intuition (N)",
+        "inti": "Menyerap realitas melalui pola tersembunyi, keterkaitan antar-konsep, makna abstrak, dan proyeksi kemungkinan di masa depan.",
+        "perilaku_tinggi": "Sangat konseptual, cepat menangkap gambaran besar (big picture), gemar berinovasi, dan sering kali langsung melompat ke visi jangka panjang tanpa terpaku detail rutin.",
+        "perilaku_adaptif": "Mampu melihat peluang masa depan dan pola strategis, sekaligus tetap memperhatikan realitas praktis agar gagasan dapat dieksekusi."
+      }
     },
     "T_vs_F": {
       "nama": "Pengambilan Keputusan (Thinking vs. Feeling)",
-      "T": "Membuat keputusan berdasarkan logika objektif, analisis sebab-akibat, dan prinsip keadilan rasional.",
-      "F": "Membuat keputusan berdasarkan nilai-nilai kemanusiaan, empati, keharmonisan relasi, dan dampak emosional."
+      "T": {
+        "label": "Thinking (T)",
+        "inti": "Menimbang keputusan berdasarkan analisis sebab-akibat objektif, konsistensi prinsip logis, efisiensi sistem, dan standar keadilan universal.",
+        "perilaku_tinggi": "Sangat rasional, lugas saat memberi evaluasi, mampu memisahkan fakta masalah dari sentimen pribadi, dan memprioritaskan kebenaran sistem di atas kenyamanan emosional.",
+        "perilaku_adaptif": "Mengutamakan objektivitas dan logika dalam mengambil keputusan, namun tetap mempertimbangkan dampak psikologis terhadap orang-orang di sekitarnya."
+      },
+      "F": {
+        "label": "Feeling (F)",
+        "inti": "Menimbang keputusan berdasarkan nilai-nilai kemanusiaan, empati mendalam, keselarasan relasi, dan dampak moral bagi individu yang terlibat.",
+        "perilaku_tinggi": "Sangat peka terhadap suasana batin orang lain, mengutamakan harmoni dan dukungan personal, serta menilai keberhasilan dari sejauh mana keputusan memanusiakan sesama.",
+        "perilaku_adaptif": "Memprioritaskan empati dan nilai kemanusiaan, tetapi tetap sanggup bersikap tegas dan objektif ketika situasi membutuhkan batasan yang jelas."
+      }
     },
     "J_vs_P": {
       "nama": "Gaya Hidup & Alur Kerja (Judging vs. Perceiving)",
-      "J": "Menyukai ketertiban, perencanaan terstruktur, jadwal teratur, dan kepastian penyelesaian target.",
-      "P": "Menyukai fleksibilitas, adaptabilitas tinggi, kesenangan spontan, dan keterbukaan pada berbagai opsi."
+      "J": {
+        "label": "Judging (J)",
+        "inti": "Mengelola dunia luar dengan struktur yang terencana, kepastian jadwal, keputusan yang tuntas, dan penyelesaian target sebelum tenggat waktu.",
+        "perilaku_tinggi": "Sangat terorganisasi, disiplin pada rencana kerja, merasa tenang ketika segala sesuatu sudah diputuskan rapi, dan tidak nyaman dengan perubahan mendadak.",
+        "perilaku_adaptif": "Menyukai perencanaan dan kejelasan arah kerja, namun tetap cukup lentur melakukan penyesuaian taktis bila kondisi lapangan berubah."
+      },
+      "P": {
+        "label": "Perceiving (P)",
+        "inti": "Mengelola dunia luar dengan fleksibilitas tinggi, keterbukaan terhadap informasi baru, spontanitas, dan kemampuan beradaptasi di tengah perubahan.",
+        "perilaku_tinggi": "Sangat tangkas merespons peluang mendadak, tidak suka dikekang jadwal kaku, dan sering membiarkan opsi tetap terbuka hingga detik terakhir demi hasil paling relevan.",
+        "perilaku_adaptif": "Mengandalkan keluwesan dan respons cepat terhadap situasi baru, tetapi mampu membangun struktur disiplin saat menghadapi target krusial."
+      }
     }
   },
   "tipe_kepribadian": {
     "ISTJ": {
       "kode": "ISTJ",
-      "julukan": "The Inspector / Penjaga Seta",
+      "julukan": "The Inspector / Penjaga Setia",
       "kluster": "Sentinel",
-      "ringkasan_karakter": "Pribadi yang sangat bertanggung jawab, teliti, realistis, dan taat pada prinsip ketertiban. ISTJ selalu menghormati fakta konkret, menghargai tradisi, dan berpegang teguh pada komitmen yang telah dibuat.",
-      "kekuatan_utama": ["Teliti & Akurat", "Sangat Mandiri", "Pegang Teguh Janji", "Terstruktur & Sistematis", "Tenang saat Krisis"],
-      "kelemahan_utama": ["Cenderung Kaku pada Aturan", "Sulit Memahami Emosi Orang Lain", "Resisten terhadap Perubahan Mendadak", "Suka Menyalahkan Diri jika Gagal"],
-      "gaya_komunikasi": "Lugas, faktual, langsung pada poin utama, dan tidak menyukai obrolan gosip atau basa-basi abstrak.",
-      "gaya_relasi": "Setia, dapat diandalkan, menunjukkan kasih sayang lewat tindakan nyata dan komitmen ketimbang kata-kata manis.",
-      "gaya_belajar_kerja": "Belajar secara berurutan lewat panduan langkah demi langkah yang jelas dan contoh nyata.",
-      "lingkungan_ideal": "Lingkungan yang tenang, teratur, memiliki prosedur operasional baku, dan menghargai kepastian.",
-      "potensi_karir": ["Akuntan / Auditor", "Analis Keuangan", "Manajer Operasional", "Hakim / Ahli Hukum", "Administrator Sistem"],
-      "saran_pengembangan": "Cobalah untuk lebih terbuka pada metode baru yang tidak biasa dan latih keluwesan emosional saat menghadapi ketidakpastian."
+      "motto_inti": "Integritas adalah melakukan hal yang benar secara konsisten, bahkan ketika tidak ada satu pun yang mengawasi.",
+      "ringkasan_karakter": "ISTJ adalah tulang punggung keandalan dalam setiap keluarga, organisasi, maupun sistem kerja. Mereka memandang dunia melalui lensa fakta nyata, tanggung jawab moral, dan ketertiban yang teruji. Bagi ISTJ, kata-kata bukan sekadar janji manis melainkan kontrak kehormatan yang wajib ditepati hingga tuntas.\n\nSecara internal, ISTJ memiliki bank memori yang sangat tajam terhadap pengalaman masa lalu dan detail prosedural. Mereka tidak mudah terbuai oleh tren sesaat atau janji muluk tanpa bukti data; ketenangan batin mereka lahir dari kepastian bahwa setiap elemen pekerjaan berada pada tempatnya dan berjalan sesuai standar kualitas tertinggi.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Si",
+          "nama": "Introverted Sensing (Memori & Standar Presisi)",
+          "penjelasan": "Menyimpan arsip detail fakta dan pengalaman masa lalu secara akurat sebagai tolok ukur untuk memastikan stabilitas dan mencegah terulangnya kesalahan."
+        },
+        "pendukung": {
+          "kode": "Te",
+          "nama": "Extraverted Thinking (Eksekusi Logis & Terstruktur)",
+          "penjelasan": "Mengorganisasi sumber daya, jadwal, dan prosedur kerja secara sistematis agar target tercapai dengan efisiensi tinggi tanpa drama."
+        },
+        "tersier": {
+          "kode": "Fi",
+          "nama": "Introverted Feeling (Kompas Moral Internal)",
+          "penjelasan": "Menjaga prinsip integritas pribadi dan rasa tanggung jawab mendalam yang jarang diumbar secara verbal namun dipegang teguh."
+        },
+        "inferior": {
+          "kode": "Ne",
+          "nama": "Extraverted Intuition (Spekulasi & Ketidakpastian)",
+          "penjelasan": "Titik rawan yang memicu kecemasan ketika dihadapkan pada situasi serba abu-abu, perubahan mendadak tanpa rencana, atau terlalu banyak kemungkinan abstrak."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Akurasi & Ketelitian Tingkat Tinggi",
+          "deskripsi": "Mampu menangkap celah kesalahan kecil dalam data, dokumen, maupun proses operasional yang sering terlewat oleh orang lain.",
+          "momen_bersinar": "Audit sistem, penyusunan SOP, pengelolaan keuangan, dan penjaminan mutu proyek kritis."
+        },
+        {
+          "judul": "Komitmen & Daya Tahan Eksekusi",
+          "deskripsi": "Tidak mudah menyerah di tengah jalan; sekali menerima amanah, mereka akan menuntaskannya dengan disiplin baja.",
+          "momen_bersinar": "Proyek jangka panjang yang menuntut konsistensi harian tanpa perlu diawasi atasan."
+        },
+        {
+          "judul": "Ketenangan Rasional saat Krisis",
+          "deskripsi": "Tidak mudah panik secara emosional; langsung memetakan fakta apa yang rusak dan langkah prosedural untuk memperbaikinya.",
+          "momen_bersinar": "Situasi darurat operasional ketika tim membutuhkan figur yang stabil dan berpijak pada fakta."
+        },
+        {
+          "judul": "Kemandirian & Tanggung Jawab Penuh",
+          "deskripsi": "Tidak suka melempar kesalahan ke pihak lain dan selalu siap mempertanggungjawabkan setiap keputusan yang diambil.",
+          "momen_bersinar": "Peran kepemimpinan operasional atau posisi spesialis dengan akuntabilitas individu tinggi."
+        },
+        {
+          "judul": "Kejujuran Lugas Tanpa Agenda Tersembunyi",
+          "deskripsi": "Menyampaikan informasi apa adanya sesuai kenyataan lapangan tanpa manipulasi politik kantor.",
+          "momen_bersinar": "Evaluasi kinerja, pelaporan kepatuhan (compliance), dan pengambilan keputusan berbasis fakta."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Kekakuan terhadap Metode Baru",
+          "jebakan_bawah_sadar": "Terlalu mengandalkan cara lama yang sudah terbukti aman sehingga menolak inovasi yang sebenarnya jauh lebih efisien.",
+          "cara_menetralkan": "Terapkan uji coba skala kecil (pilot project) sebelum menolak ide baru agar tetap ada bukti nyata tanpa mengorbankan stabilitas."
+        },
+        {
+          "judul": "Kurang Peka terhadap Nuansa Emosional",
+          "jebakan_bawah_sadar": "Fokus berlebihan pada penyelesaian tugas membuat ISTJ terkesan dingin, kaku, atau kurang mengapresiasi usaha emosional rekan kerja.",
+          "cara_menetralkan": "Biasakan memberi pengakuan verbal atas kerja keras tim sebelum langsung masuk ke daftar koreksi kesalahan."
+        },
+        {
+          "judul": "Beban Perfeksionisme & Menyalahkan Diri",
+          "jebakan_bawah_sadar": "Memikul tanggung jawab orang lain yang lalai demi menjaga standar, lalu menyalahkan diri sendiri secara diam-diam jika hasil meleset.",
+          "cara_menetralkan": "Tetapkan batas delegasi yang jelas dan bedakan antara tanggung jawab pribadi dengan kelalaian sistemik."
+        },
+        {
+          "judul": "Resistensi terhadap Perubahan Mendadak",
+          "jebakan_bawah_sadar": "Perubahan rencana tanpa pemberitahuan awal langsung memicu frustrasi dan sikap defensif.",
+          "cara_menetralkan": "Sisihkan waktu penyangga (buffer time) dalam jadwal harian untuk mengantisipasi dinamika tak terduga."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Lingkungan kerja yang kacau, tidak terstruktur, dan sering mengubah aturan di tengah jalan.",
+          "Rekan kerja yang tidak menepati janji, bekerja serampangan, atau mengabaikan fakta detail.",
+          "Dipaksa mengambil keputusan besar secara terburu-buru tanpa data pendukung yang memadai."
+        ],
+        "reaksi_grip_mode": "Saat stres berat berkepanjangan (Inferior Ne Grip), ISTJ yang biasanya tenang dan realistis dapat berubah menjadi pesimis ekstrem—membayangkan berbagai skenario bencana masa depan yang tidak berdasar, menjadi sangat sinis, dan mengisolasi diri dari lingkungan.",
+        "protokol_pemulihan": [
+          "Tarik diri sejenak ke ruang yang tenang dan rapi untuk memulihkan kendali atas lingkungan fisik terdekat.",
+          "Tuliskan seluruh masalah di atas kertas, pisahkan fakta nyata dari asumsi skenario terburuk, lalu susun daftar langkah kecil yang bisa dikendalikan hari ini.",
+          "Lakukan aktivitas terstruktur yang menenangkan seperti merapikan arsip, berjalan kaki dengan rute rutin, atau membaca materi faktual."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Menyerap materi paling optimal melalui panduan langkah demi langkah yang sistematis, studi kasus nyata, dan contoh aplikasi konkret. Cenderung menunda tugas apabila instruksi awal terasa kabur, abstrak, atau tidak memiliki standar penilaian yang jelas.",
+        "sebagai_pemimpin": "Memimpin melalui keteladanan disiplin, kejelasan SOP, pembagian tugas yang adil, dan konsistensi aturan. Sangat melindungi tim yang bekerja jujur, namun tegas tanpa kompromi terhadap ketidakdisiplinan.",
+        "sebagai_anggota_tim": "Eksekutor paling dapat diandalkan dalam tim. Berkembang pesat di bawah atasan yang menghargai data faktual, memberi ekspektasi terukur, dan tidak melakukan intervensi mendadak.",
+        "lingkungan_ideal": "Organisasi yang terstruktur, menjunjung integritas, memiliki alur kerja jelas, tenang, serta menghargai ketepatan waktu dan kualitas hasil.",
+        "lingkungan_toxic": "Budaya kerja serba dadakan tanpa perencanaan, penuh intrik politik, aturan yang berubah mengikuti suasana hati pimpinan, serta toleransi tinggi terhadap kelalaian.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Keuangan, Audit, & Manajemen Risiko",
+            "contoh_peran": ["Auditor Internal/Eksternal", "Akuntan Senior", "Analis Keuangan & Anggaran", "Compliance & Risk Officer"],
+            "alasan_kecocokan": "Memanfaatkan ketajaman detail, kepatuhan regulasi, dan objektivitas angka untuk menjaga keamanan finansial institusi."
+          },
+          {
+            "kluster_bidang": "Operasional, Logistik, & Tata Kelola",
+            "contoh_peran": ["Manajer Operasional", "Supply Chain & Logistics Planner", "Quality Assurance (QA) Lead", "Administrator Database/Sistem"],
+            "alasan_kecocokan": "Unggul dalam membangun sistem kerja berulang yang presisi, minim kesalahan, dan efisien."
+          },
+          {
+            "kluster_bidang": "Hukum, Regulasi, & Keteknikan",
+            "contoh_peran": ["Ahli Hukum / Notaris", "Hakim / Panitera", "Insinyur Sipil / Konstruksi", "Analis Kebijakan Publik"],
+            "alasan_kecocokan": "Selaras dengan kebutuhan akan preseden hukum, standar keselamatan teknis, dan ketegasan prinsip."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Lugas, hemat kata, terstruktur dari fakta ke kesimpulan, serta menghindari basa-basi berlebihan atau spekulasi yang belum terbukti.",
+        "cara_meyakinkan_tipe_ini": "Sajikan argumen dengan data konkret, rekam jejak keberhasilan masa lalu, rincian biaya-manfaat yang realistis, dan rencana eksekusi langkah demi langkah.",
+        "gaya_relasi_emosional": "Menunjukkan rasa sayang bukan lewat puisi atau dramatisasi emosi, melainkan melalui kehadiran yang konsisten, pemenuhan tanggung jawab, dan tindakan nyata membantu kesulitan pasangan.",
+        "pola_konflik_dan_solusi": "Saat konflik, ISTJ cenderung berfokus pada siapa yang melanggar kesepakatan fakta dan bisa terkesan defensif. Kunci penyelesaiannya adalah memvalidasi perasaan lawan bicara terlebih dahulu sebelum membahas kronologi kejadian."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Mengembangkan keluwesan kognitif untuk menerima bahwa tidak semua hal bernilai dapat diukur dengan angka atau prosedur, serta melatih empati ekspresif.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Terapkan aturan 'Apresiasi Sebelum Koreksi'—sebutkan minimal satu hal yang sudah berjalan baik sebelum menyampaikan revisi kepada rekan atau keluarga.",
+          "Minggu 3: Latih fleksibilitas dengan sengaja mencoba satu cara kerja atau rutinitas baru yang disarankan orang lain tanpa langsung mengkritiknya.",
+          "Minggu 4: Jadwalkan 30 menit percakapan santai tanpa agenda tugas bersama orang terdekat untuk melatih kepekaan terhadap dinamika perasaan mereka."
+        ],
+        "pertanyaan_refleksi": [
+          "Aturan atau kebiasaan lama mana yang masih aku pertahankan hanya karena rasa aman, padahal sudah menghambat pertumbuhanku?",
+          "Kapan terakhir kali aku mendengarkan keluhan orang terdekat murni untuk memahami perasaannya tanpa langsung memberi solusi teknis?",
+          "Tanggung jawab apa yang sebenarnya bukan porsiku namun terus kupikul hingga menguras energi mentalku?"
+        ]
+      }
     },
     "ISFJ": {
       "kode": "ISFJ",
       "julukan": "The Protector / Pelindung Hangat",
       "kluster": "Sentinel",
-      "ringkasan_karakter": "Pribadi yang penuh perhatian, hangat, setia, dan berdedikasi tinggi menjaga keharmonisan di sekitarnya. ISFJ memiliki ingatan luar biasa terhadap detail kebutuhan orang lain dan selalu siap membantu di balik layar.",
-      "kekuatan_utama": ["Empati Praktis Tinggi", "Sangat Setia & Tekun", "Penyabar & Pendengar Baik", "Detail-Oriented", "Dapat Diandalkan"],
-      "kelemahan_utama": ["Memendam Perasaan Sendiri", "Cenderung Menghindari Konflik", "Kesusahan Berkata 'Tidak'", "Terlalu Beban Memikirkan Orang Lain"],
-      "gaya_komunikasi": "Ramah, santun, suportif, dan senantiasa menjaga keharmonisan perasaan orang yang diajak bicara.",
-      "gaya_relasi": "Sangat protektif, berdedikasi penuh untuk kebahagiaan pasangan/keluarga, dan menciptakan kenyamanan rumah.",
-      "gaya_belajar_kerja": "Belajar paling efektif ketika materi memiliki manfaat langsung bagi kehidupan dan membantu orang lain.",
-      "lingkungan_ideal": "Lingkungan kolaboratif yang hangat, saling menghargai, bebas dari kompetisi saling menjatuhkan.",
-      "potensi_karir": ["Tenaga Kesehatan / Perawat", "HR / Talent Welfare", "Pendidik / Guru", "Pekerja Sosial", "Customer Success Specialist"],
-      "saran_pengembangan": "Belajarlah mengekspresikan kebutuhan pribadimu secara asertif dan jangan ragu menolak tuntutan berlebih demi kesehatan mentalmu."
+      "motto_inti": "Perhatian tulus pada detail kecil dalam kehidupan seseorang mampu menciptakan rasa aman yang mengubah segalanya.",
+      "ringkasan_karakter": "ISFJ adalah kombinasi langka antara ketelitian praktis yang kuat dan kehangatan empati yang mendalam. Mereka memiliki kepekaan luar biasa dalam menangkap kebutuhan emosional maupun fisik orang di sekitarnya, bahkan sebelum orang tersebut menyadarinya. Di balik pembawaan yang tenang dan rendah hati, tersimpan dedikasi baja untuk menjaga keharmonisan dan kesejahteraan orang-orang yang mereka sayangi.\n\nBagi ISFJ, kebahagiaan sejati bukan tentang sorotan panggung, melainkan melihat sistem, keluarga, atau tim berjalan damai berkat dukungan nyata yang mereka berikan di balik layar. Mereka mengingat setiap detail preferensi pribadi orang lain dan menjadikannya jembatan untuk membangun kepercayaan jangka panjang.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Si",
+          "nama": "Introverted Sensing (Memori Detail & Kestabilan)",
+          "penjelasan": "Merekam pengalaman nyata dan detail personal orang lain secara mendalam untuk menciptakan lingkungan yang aman, nyaman, dan terprediksi."
+        },
+        "pendukung": {
+          "kode": "Fe",
+          "nama": "Extraverted Feeling (Harmoni & Pelayanan Empatik)",
+          "penjelasan": "Menyelaraskan tindakan dengan kebutuhan emosional lingkungan sekitar serta menjaga suasana tetap hangat dan suportif."
+        },
+        "tersier": {
+          "kode": "Ti",
+          "nama": "Introverted Thinking (Analisis Kerapian Internal)",
+          "penjelasan": "Membantu menyusun struktur logis di balik layar agar niat baik dapat diwujudkan menjadi bantuan praktis yang rapi dan efektif."
+        },
+        "inferior": {
+          "kode": "Ne",
+          "nama": "Extraverted Intuition (Ketidakpastian & Perubahan Radikal)",
+          "penjelasan": "Titik rawan yang memunculkan kekhawatiran berlebihan ketika menghadapi perubahan mendadak tanpa jaminan keamanan masa depan."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Empati Praktis Berbasis Tindakan",
+          "deskripsi": "Tidak hanya pandai bersimpati secara kata-kata, tetapi langsung menghadirkan bantuan konkret yang tepat sasaran sesuai kebutuhan orang lain.",
+          "momen_bersinar": "Pendampingan klien, layanan kesehatan, pengembangan SDM, dan krisis personal anggota tim."
+        },
+        {
+          "judul": "Ingatan Tajam terhadap Detail Personal",
+          "deskripsi": "Mengingat kebiasaan, tanggal penting, preferensi kerja, hingga riwayat masalah sehingga orang lain merasa benar-benar dihargai.",
+          "momen_bersinar": "Manajemen relasi pelanggan, koordinasi tim, dan administrasi berstandar pelayanan tinggi."
+        },
+        {
+          "judul": "Kesetiaan & Etos Kerja Tanpa Pamrih",
+          "deskripsi": "Bekerja dengan ketekunan luar biasa di balik layar demi memastikan keberhasilan tim tanpa menuntut pengakuan berlebihan.",
+          "momen_bersinar": "Peran operasional kunci yang menuntut kepercayaan jangka panjang dan kerahasiaan tinggi."
+        },
+        {
+          "judul": "Pencipta Stabilitas & Keharmonisan Tim",
+          "deskripsi": "Mampu meredakan ketegangan interpersonal secara halus dan menjaga moral kelompok tetap positif.",
+          "momen_bersinar": "Lingkungan kerja kolaboratif yang membutuhkan perekat sosial yang sabar."
+        },
+        {
+          "judul": "Ketelitian Administratif & Prosedural",
+          "deskripsi": "Memastikan setiap detail teknis dan dokumentasi tersusun rapi sehingga meminimalkan risiko kelalaian.",
+          "momen_bersinar": "Pengelolaan proyek, tata kelola dokumen, dan dukungan eksekutif."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Kesulitan Berkata 'Tidak' (Over-Accommodation)",
+          "jebakan_bawah_sadar": "Terus menerima beban tambahan demi menjaga perasaan orang lain hingga mengorbankan kesehatan fisik dan batas waktu pribadi.",
+          "cara_menetralkan": "Gunakan jeda 24 jam sebelum menyanggupi permintaan baru untuk mengevaluasi kapasitas energi secara objektif."
+        },
+        {
+          "judul": "Memendam Kekecewaan demi Menghindari Konflik",
+          "jebakan_bawah_sadar": "Menahan rasa tidak nyaman terlalu lama karena takut merusak keharmonisan, yang berujung pada ledakan emosi atau kelelahan batin.",
+          "cara_menetralkan": "Latih komunikasi asertif dengan menyampaikan batas kebutuhan sejak dini menggunakan kalimat yang tenang dan spesifik."
+        },
+        {
+          "judul": "Terlalu Sensitif terhadap Kritik",
+          "jebakan_bawah_sadar": "Menganggap masukan teknis atas pekerjaan sebagai penolakan terhadap ketulusan dan nilai diri pribadi.",
+          "cara_menetralkan": "Pisahkan antara evaluasi terhadap hasil kerja dengan penilaian terhadap karakter pribadi."
+        },
+        {
+          "judul": "Cemas Menghadapi Perubahan Tanpa Kepastian",
+          "jebakan_bawah_sadar": "Merasa kehilangan pijakan saat metode atau arah organisasi berubah drastis tanpa sosialisasi bertahap.",
+          "cara_menetralkan": "Fokus memetakan hal-hal konkret yang masih berada dalam kendali langsung selama masa transisi."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Konflik terbuka yang kasar, penuh teriakan, atau saling menyalahkan di lingkungan terdekat.",
+          "Merasa usaha dan pengorbanan tulusnya dimanfaatkan tanpa rasa terima kasih atau penghargaan.",
+          "Tuntutan perubahan mendadak dengan tenggat waktu sempit tanpa panduan yang jelas."
+        ],
+        "reaksi_grip_mode": "Di bawah tekanan ekstrem (Inferior Ne Grip), ISFJ yang biasanya sabar dan suportif bisa berubah menjadi sangat cemas, terjebak dalam pikiran negatif tentang segala kemungkinan buruk di masa depan, menjadi kaku, dan menarik diri secara emosional dengan rasa kecewa yang dalam.",
+        "protokol_pemulihan": [
+          "Ambil jarak sementara dari tuntutan orang lain dan matikan notifikasi komunikasi untuk memulihkan batas energi pribadi.",
+          "Curahkan beban pikiran kepada satu sosok tepercaya yang mau mendengarkan tanpa menghakimi, atau tulis jurnal perasaan secara jujur.",
+          "Lakukan ritual perawatan diri yang menenangkan indra seperti istirahat cukup, merapikan ruang pribadi, atau menikmati suasana alam yang tenang."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling efektif ketika materi disajikan secara terstruktur, memiliki manfaat nyata bagi kehidupan manusia, dan didampingi contoh praktik yang jelas. Cenderung menunda tugas apabila merasa hasil akhirnya berpotensi mengecewakan orang lain atau minim arahan teknis.",
+        "sebagai_pemimpin": "Memimpin dengan pendekatan mengayomi (servant leadership), peka terhadap kesejahteraan tiap anggota tim, memastikan distribusi tugas adil, serta menjaga standar kualitas melalui teladan kerja keras.",
+        "sebagai_anggota_tim": "Rekan kerja paling suportif dan teliti. Bekerja optimal di bawah pimpinan yang hangat, menghargai kontribusi di balik layar, dan memberikan arahan yang konsisten.",
+        "lingkungan_ideal": "Budaya kerja kekeluargaan yang profesional, saling menghormati, memiliki peran yang terdefinisi jelas, dan berorientasi pada pelayanan maupun dampak positif bagi sesama.",
+        "lingkungan_toxic": "Lingkungan hiper-kompetitif yang saling sikut, penuh kritik sinis tanpa apresiasi, serta mengabaikan etika kemanusiaan demi target semata.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Kesehatan, Konseling, & Kesejahteraan",
+            "contoh_peran": ["Perawat / Tenaga Medis", "Konselor Pendidikan / Keluarga", "Terapis Okupasi", "Spesialis Kesejahteraan Karyawan"],
+            "alasan_kecocokan": "Menggabungkan ketelitian prosedur klinis dengan empati tulus untuk merawat dan memulihkan kondisi manusia."
+          },
+          {
+            "kluster_bidang": "Pendidikan & Pengembangan Sumber Daya Manusia",
+            "contoh_peran": ["Guru / Pendidik", "HR People Operations", "Training & Onboarding Specialist", "Koordinator Akademik"],
+            "alasan_kecocokan": "Unggul dalam membimbing proses belajar secara sabar, terstruktur, dan penuh perhatian pada perkembangan individu."
+          },
+          {
+            "kluster_bidang": "Layanan Klien & Tata Kelola Organisasi",
+            "contoh_peran": ["Customer Success Manager", "Executive Assistant", "Office & Operations Coordinator", "Administrator Layanan Publik"],
+            "alasan_kecocokan": "Memastikan setiap kebutuhan klien dan alur operasional tertangani dengan rapi, hangat, dan dapat diandalkan."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Santun, suportif, penuh pertimbangan terhadap perasaan lawan bicara, dan berfokus pada solusi praktis yang menjaga keharmonisan.",
+        "cara_meyakinkan_tipe_ini": "Sampaikan ide dengan nada menghargai, tunjukkan dampak positifnya bagi kesejahteraan orang banyak, dan sertakan langkah penerapan yang aman serta teruji.",
+        "gaya_relasi_emosional": "Sangat setia, protektif, dan ekspresif melalui tindakan pelayanan harian; mendambakan pasangan yang menghargai ketulusannya dan mampu memberikan rasa aman emosional.",
+        "pola_konflik_dan_solusi": "Cenderung mengalah di awal namun menyimpan luka batin jika masalah tidak selesai. Solusi terbaik adalah menciptakan ruang diskusi yang lembut di mana ISFJ merasa aman menyuarakan kebutuhannya tanpa takut dianggap egois."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Menyadari bahwa merawat dan membela batas diri sendiri bukanlah bentuk keegoisan, melainkan fondasi agar mampu terus memberi secara sehat.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1: Latih mengucapkan kalimat penolakan halus namun tegas (misal: 'Saat ini jadwalku sudah penuh agar kualitas tetap terjaga') minimal dua kali dalam seminggu.",
+          "Minggu 2: Buat daftar prioritas pribadi setiap pagi sebelum merespons pesan atau permintaan bantuan orang lain.",
+          "Minggu 3-4: Sampaikan satu ketidaknyamanan atau masukan secara langsung dan konstruktif pada hari yang sama tanpa menundanya."
+        ],
+        "pertanyaan_refleksi": [
+          "Di area hidup mana aku terlalu sering berkata 'ya' kepada orang lain sambil berkata 'tidak' pada kesehatanku sendiri?",
+          "Apa ketakutan terbesarku jika aku menyampaikan batasanku secara jujur kepada orang terdekat?",
+          "Kontribusi besarku apa yang selama ini kuanggap remeh, padahal sangat berharga bagi orang-orang di sekitarku?"
+        ]
+      }
     },
     "INFJ": {
       "kode": "INFJ",
       "julukan": "The Advocate / Konselor Visioner",
       "kluster": "Diplomat",
-      "ringkasan_karakter": "Pribadi visioner yang intuitif, idealis, dan memiliki kedalaman empati mendalam. INFJ bertekad menciptakan perubahan bermakna bagi dunia serta memiliki ketajaman memahami motivasi terselubung manusia.",
-      "kekuatan_utama": ["Intuisi Kemanusiaan Tajam", "Berprinsip & Berintegritas", "Penyusun Visi Masa Depan", "Pikirannya Mendalam", "Kreatif & Inspiratif"],
-      "kelemahan_utama": ["Rentan Perfeksionis Ekstrem", "Mudah Mengalami Burnout Emosional", "Sangat Tertutup tentang Diri Sendiri", "Sensitif terhadap Kritik"],
-      "gaya_komunikasi": "Inspiratif, penuh simbol dan kiasan bermakna, fokus pada topik gagasan hidup yang mendalam.",
-      "gaya_relasi": "Mencari koneksi jiwa yang otentik dan mendalam, sangat suportif pada pertumbuhan pribadi pasangan.",
-      "gaya_belajar_kerja": "Menyerap materi dengan menghubungkan konsep-konsep abstrak pada dampak kemanusiaan jangka panjang.",
-      "lingkungan_ideal": "Lingkungan yang tenang, memfasilitasi kreativitas independen, dan berorientasi pada misi sosial/kemanusiaan.",
-      "potensi_karir": ["Psikolog / Konselor", "Penulis / Editor", "Organizational Developer", "Manajer LSM / CSR", "Peneliti Sosial"],
-      "saran_pengembangan": "Seimbangkan idealisme tinggi dengan realitas praktis di lapangan, serta luapkan emosimu secara berkala agar tidak mengendap menjadi beban."
+      "motto_inti": "Memahami kedalaman jiwa manusia adalah langkah pertama untuk menghadirkan perubahan yang bermakna bagi dunia.",
+      "ringkasan_karakter": "INFJ adalah salah satu tipe kepribadian paling unik yang memadukan ketajaman intuisi visioner dengan empati kemanusiaan yang mendalam. Mereka memiliki kemampuan alami untuk membaca pola di balik perilaku manusia, menangkap motif yang tak terucap, serta melihat potensi terbaik yang tersembunyi dalam diri seseorang.\n\nDi balik pembawaannya yang tenang, ramah, dan reflektif, INFJ menyimpan api idealisme yang kuat. Mereka tidak puas dengan rutinitas dangkal; setiap langkah karier maupun relasi harus memiliki makna autentik dan selaras dengan kompas nilai moral yang mereka junjung tinggi.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Ni",
+          "nama": "Introverted Intuition (Sintesis Visi & Pola Makna)",
+          "penjelasan": "Menghubungkan berbagai isyarat abstrak secara bawah sadar untuk menghasilkan pemahaman mendalam tentang arah masa depan dan hakikat suatu persoalan."
+        },
+        "pendukung": {
+          "kode": "Fe",
+          "nama": "Extraverted Feeling (Empati & Resonansi Emosional)",
+          "penjelasan": "Menyerap kondisi emosi orang lain secara akurat dan menyalurkan visi idealis melalui komunikasi yang hangat serta menggerakkan hati."
+        },
+        "tersier": {
+          "kode": "Ti",
+          "nama": "Introverted Thinking (Kejernihan Analisis Internal)",
+          "penjelasan": "Menguji konsistensi logis dari setiap gagasan dan nilai moral agar tidak terjebak pada idealisme yang naif."
+        },
+        "inferior": {
+          "kode": "Se",
+          "nama": "Extraverted Sensing (Realitas Fisik & Stimulasi Spontan)",
+          "penjelasan": "Titik rawan yang membuat INFJ mudah kewalahan oleh kebisingan fisik, detail administratif berulang, atau lupa memperhatikan sinyal kelelahan tubuh."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Ketajaman Membaca Karakter & Motivasi Manusia",
+          "deskripsi": "Mampu memahami dinamika psikologis di balik ucapan seseorang dan mengantisipasi dampak emosional suatu keputusan.",
+          "momen_bersinar": "Konseling, mediasi konflik, pengembangan kepemimpinan, dan strategi komunikasi publik."
+        },
+        {
+          "judul": "Pemikiran Visioner Berorientasi Makna",
+          "deskripsi": "Mampu merancang visi jangka panjang yang tidak hanya strategis secara konsep, tetapi juga mengangkat martabat manusia.",
+          "momen_bersinar": "Perumusan visi organisasi, inovasi sosial, penulisan gagasan, dan transformasi budaya."
+        },
+        {
+          "judul": "Komunikasi Inspiratif & Penuh Empati",
+          "deskripsi": "Pandai merangkai kata dan metafora yang menyentuh kesadaran orang lain tanpa terkesan menggurui.",
+          "momen_bersinar": "Mentoring satu-lawan-satu, penulisan kreatif, dan pidato yang membangun kesadaran."
+        },
+        {
+          "judul": "Integritas Nilai yang Konsisten",
+          "deskripsi": "Berpegang teguh pada prinsip kebenaran dan keadilan meskipun berada di bawah tekanan mayoritas.",
+          "momen_bersinar": "Pengambilan keputusan etis, tata kelola organisasi berintegritas, dan advokasi."
+        },
+        {
+          "judul": "Kreativitas Konseptual Mendalam",
+          "deskripsi": "Menghasilkan gagasan orisinal dengan memadukan perspektif psikologis, filosofis, dan estetika.",
+          "momen_bersinar": "Perancangan program edukasi, strategi brand bermakna, dan riset kualitatif."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Perfeksionisme Idealis & Overthinking",
+          "jebakan_bawah_sadar": "Menunda eksekusi karena terus mengejar standar ideal di kepala yang sulit dicapai dalam realitas lapangan.",
+          "cara_menetralkan": "Terapkan prinsip 'Iterasi Bertahap'—rilis versi awal yang baik lalu sempurnakan berdasarkan umpan balik nyata."
+        },
+        {
+          "judul": "Kelelahan Emosional (Empathy Burnout)",
+          "jebakan_bawah_sadar": "Terlalu dalam menyerap beban masalah orang lain hingga lupa memisahkan emosi pribadi dari emosi lingkungan.",
+          "cara_menetralkan": "Jadwalkan waktu isolasi positif setiap hari tanpa interaksi sosial untuk mengosongkan kembali tangki mental."
+        },
+        {
+          "judul": "Sangat Tertutup tentang Kerentanan Diri",
+          "jebakan_bawah_sadar": "Selalu menjadi tempat curhat orang lain tetapi enggan membuka beban batinnya sendiri karena merasa sulit dipahami.",
+          "cara_menetralkan": "Pilih satu atau dua sahabat tepercaya dan berlatihlah berbagi kebutuhan pribadi secara terbuka tanpa menyaring berlebihan."
+        },
+        {
+          "judul": "Fenomena 'Door Slam' saat Batas Dilanggar Berulang",
+          "jebakan_bawah_sadar": "Memendam kekecewaan diam-diam berkali-kali, lalu tiba-tiba memutus hubungan secara permanen ketika batas toleransi habis.",
+          "cara_menetralkan": "Sampaikan peringatan batas secara tegas pada pelanggaran pertama atau kedua sebelum rasa kecewa mengeras."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Lingkungan yang penuh kepalsuan, manipulasi, atau ketidakadilan terhadap pihak yang lemah.",
+          "Terlalu banyak stimulasi sensorik (keramaian bising, jadwal rapat tanpa jeda, tuntutan multitasking cepat).",
+          "Dipaksa mengerjakan rutinitas mekanis berulang yang terasa hampa tanpa makna."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Se Grip), INFJ yang biasanya visioner dan terkendali bisa kehilangan fokus jangka panjang, menjadi terobsesi pada detail fisik sepele, atau melampiaskan tekanan melalui perilaku impulsif sensorik seperti makan berlebihan, belanja tanpa rencana, atau menonton tanpa henti.",
+        "protokol_pemulihan": [
+          "Putus sementara seluruh paparan informasi digital dan interaksi sosial selama beberapa jam di ruang yang tenang.",
+          "Kembali terhubung dengan tubuh melalui aktivitas fisik ringan yang membumi seperti berjalan di alam, peregangan, atau mandi air hangat.",
+          "Tuangkan seluruh pikiran abstrak ke dalam tulisan bebas untuk mengembalikan kejernihan visi."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Menyerap informasi dengan mencari benang merah konseptual, makna filosofis, dan implikasinya bagi manusia. Cenderung menunda tugas apabila merasa proyek tersebut bertentangan dengan nilai pribadinya atau terlalu terpecah dalam detail administratif kecil.",
+        "sebagai_pemimpin": "Memimpin dengan visi yang menginspirasi, memberdayakan potensi unik tiap anggota tim, dan membangun budaya kerja yang manusiawi namun berstandar kualitas tinggi.",
+        "sebagai_anggota_tim": "Pemikir strategis di balik layar yang sering memberikan sudut pandang tak terduga. Tumbuh maksimal di bawah pimpinan yang autentik, menghargai otonomi intelektual, dan terbuka pada ide baru.",
+        "lingkungan_ideal": "Lingkungan yang tenang, mendukung pemikiran mendalam, berorientasi pada misi kemanusiaan atau pengembangan manusia, dan bebas dari kompetisi kasar.",
+        "lingkungan_toxic": "Lingkungan yang sinis, materialistis semata, penuh konflik terbuka, dan menuntut kecepatan tanpa kedalaman kualitas.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Psikologi, Konseling, & Pengembangan Manusia",
+            "contoh_peran": ["Psikolog / Konselor", "Executive & Life Coach", "Organizational Development Specialist", "Talent & Culture Lead"],
+            "alasan_kecocokan": "Memanfaatkan intuisi tajam terhadap dinamika batin manusia untuk membantu individu dan organisasi bertumbuh."
+          },
+          {
+            "kluster_bidang": "Komunikasi Bermakna, Penulisan, & Edukasi",
+            "contoh_peran": ["Penulis / Editor Senior", "Content Strategist / Brand Storyteller", "Dosen / Peneliti Humaniora", "Perancang Kurikulum"],
+            "alasan_kecocokan": "Menyalurkan kedalaman gagasan dan metafora menjadi karya yang mencerahkan publik."
+          },
+          {
+            "kluster_bidang": "Dampak Sosial, Strategi, & Advokasi",
+            "contoh_peran": ["Manajer Program CSR / Filantropi", "Direktur Lembaga Nirlaba", "UX Researcher", "Konsultan Strategi Berkelanjutan"],
+            "alasan_kecocokan": "Menghubungkan analisis pola masa depan dengan solusi nyata bagi kebutuhan masyarakat."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Hangat, reflektif, kaya makna tersirat, dan lebih menyukai percakapan mendalam tentang nilai hidup dibanding obrolan ringan.",
+        "cara_meyakinkan_tipe_ini": "Tunjukkan ketulusan niat, jelaskan visi besar dan makna jangka panjang di balik usulan, serta hargai ruang berpikir mereka tanpa mendesak jawaban instan.",
+        "gaya_relasi_emosional": "Mendambakan koneksi jiwa yang autentik, kesetiaan mendalam, dan pasangan yang bersedia bertumbuh secara intelektual maupun emosional bersama.",
+        "pola_konflik_dan_solusi": "Sangat tidak menyukai pertengkaran emosional yang kasar dan sering menarik diri untuk merenung. Konflik terselesaikan paling efektif melalui dialog tenang satu-lawan-satu yang berfokus pada saling memahami akar perasaan."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Menyeimbangkan idealisme tinggi dengan penerimaan atas ketidaksempurnaan realitas, serta berani menyuarakan kebutuhan diri secara terbuka.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1: Tetapkan blok waktu 'Tanpa Interaksi' minimal 45 menit setiap hari untuk menjaga kejernihan energi mental.",
+          "Minggu 2: Pilih satu ide atau proyek yang tertunda karena perfeksionisme, lalu selesaikan draf pertamanya dalam 3 hari tanpa mengedit di tengah jalan.",
+          "Minggu 3-4: Latih menyampaikan satu kebutuhan atau ketidaksetujuan pribadi secara langsung dan lugas tanpa membungkusnya terlalu halus."
+        ],
+        "pertanyaan_refleksi": [
+          "Ide besar mana yang terus kusimpan di kepala karena takut hasil nyatanya tidak sesempurna bayanganku?",
+          "Apakah aku sedang membantu seseorang karena panggilan tulus, atau karena merasa bersalah jika menolak?",
+          "Kapan terakhir kali aku merawat kebutuhan fisik dan emosional diriku sendiri dengan ketulusan yang sama seperti saat aku merawat orang lain?"
+        ]
+      }
     },
     "INTJ": {
       "kode": "INTJ",
       "julukan": "The Mastermind / Arsitek Strategis",
       "kluster": "Analyst",
-      "ringkasan_karakter": "Pemikir konseptual yang sangat analitis, independen, dan berorientasi pada strategi jangka panjang. INTJ memiliki standar kompetensi tinggi dan haus akan efisiensi serta pemecahan masalah kompleks.",
-      "kekuatan_utama": ["Pikiran Strategis & Analitis", "Sangat Mandiri", "Objektif & Rasional", "Haus Pengetahuan", "Kemampuan Perencanaan Makro"],
-      "kelemahan_utama": ["Terlalu Kritis & Sinis", "Abaikan Sisi Emosional Relasi", "Cenderung Mengabaikan Prosedur Kecil", "Kurang Sabar pada Ketidakefisienan"],
-      "gaya_komunikasi": "Langsung ke inti (direct), teoritis, berbasis fakta logis, dan menyukai diskusi konsep yang tajam.",
-      "gaya_relasi": "Menghargai kemandirian dan kesetaraan intelektual pasangan, menunjukkan dukungan lewat ide dan solusi strategis.",
-      "gaya_belajar_kerja": "Suka belajar secara mandiri lewat analisis teori, sintesis pola data, dan pengujian konsep.",
-      "lingkungan_ideal": "Lingkungan kerja/belajar yang profesional, berfokus pada inovasi cerdas, tanpa birokrasi berbelit.",
-      "potensi_karir": ["Konsultan Strategi Bisnis", "System Architect / Software Engineer", "Data Scientist", "R&D Specialist", "Ekonom / Analis Investasi"],
-      "saran_pengembangan": "Hargai keanekaragaman emosi manusia dan berlatilahlah menyampaikan kritik secara halus agar tidak terkesan mengintimidasi."
+      "motto_inti": "Setiap sistem yang rumit memiliki pola tersembunyi—dan selalu ada cara yang lebih cerdas untuk merancangnya ulang.",
+      "ringkasan_karakter": "INTJ adalah pemikir strategis yang memadukan imajinasi konseptual tajam dengan ketegasan logika eksekusi. Mereka memiliki kemampuan alami untuk membedah sistem kompleks, mendeteksi inefisiensi sejak dini, dan merancang arsitektur solusi jangka panjang yang melampaui cara pandang konvensional.\n\nSangat mandiri secara intelektual, INTJ tidak mudah tunduk pada otoritas atau tradisi semata kecuali aturan tersebut terbukti masuk akal dan efektif. Mereka menetapkan standar kompetensi yang sangat tinggi—pertama-tama kepada diri sendiri, lalu kepada lingkungan yang bekerja bersama mereka.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Ni",
+          "nama": "Introverted Intuition (Pemodelan Pola & Visi Strategis)",
+          "penjelasan": "Mensintesis data dan tren kompleks menjadi peta jalan masa depan yang terintegrasi untuk mengantisipasi peluang maupun risiko jangka panjang."
+        },
+        "pendukung": {
+          "kode": "Te",
+          "nama": "Extraverted Thinking (Arsitektur Sistem & Efisiensi)",
+          "penjelasan": "Menerjemahkan visi strategis menjadi kerangka kerja logis, metrik terukur, dan eksekusi sistematis."
+        },
+        "tersier": {
+          "kode": "Fi",
+          "nama": "Introverted Feeling (Kompas Integritas Otonom)",
+          "penjelasan": "Menjaga keyakinan prinsip pribadi yang kuat dan tidak tergoyahkan oleh tekanan konformitas sosial."
+        },
+        "inferior": {
+          "kode": "Se",
+          "nama": "Extraverted Sensing (Detail Fisik & Spontanitas Lingkungan)",
+          "penjelasan": "Titik rawan yang menyebabkan INTJ mudah abai terhadap kebutuhan fisik tubuh atau kewalahan oleh gangguan lingkungan yang kacau."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Perencanaan Strategis Jangka Panjang",
+          "deskripsi": "Mampu melihat beberapa langkah ke depan dan merancang sistem yang tahan terhadap perubahan skenario.",
+          "momen_bersinar": "Perumusan strategi bisnis, arsitektur teknologi, dan transformasi organisasi."
+        },
+        {
+          "judul": "Objektivitas & Ketajaman Analisis Masalah",
+          "deskripsi": "Mampu membedah akar persoalan secara rasional tanpa terdistorsi bias emosional atau opini populer.",
+          "momen_bersinar": "Pemecahan masalah pelik, evaluasi investasi, dan audit efisiensi sistem."
+        },
+        {
+          "judul": "Kemandirian Intelektual Tinggi",
+          "deskripsi": "Sanggup menguasai bidang ilmu baru secara otodidak dan bekerja optimal tanpa memerlukan pengawasan ketat.",
+          "momen_bersinar": "Riset mendalam, pengembangan produk baru, dan peran konsultan spesialis."
+        },
+        {
+          "judul": "Orientasi pada Peningkatan Berkelanjutan",
+          "deskripsi": "Selalu mencari celah optimasi agar sebuah proses berjalan lebih cepat, hemat sumber daya, dan berdampak besar.",
+          "momen_bersinar": "Rekayasa ulang proses bisnis (business process reengineering) dan inovasi."
+        },
+        {
+          "judul": "Ketegasan Mengambil Keputusan Sulit",
+          "deskripsi": "Berani mengambil keputusan strategis yang tidak populer demi menyelamatkan kesehatan sistem secara keseluruhan.",
+          "momen_bersinar": "Restrukturisasi organisasi dan manajemen krisis strategis."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Terlalu Kritis & Terkesan Arogan",
+          "jebakan_bawah_sadar": "Langsung menunjuk celah logika orang lain dengan bahasa terlalu tajam sehingga mematikan motivasi rekan kerja.",
+          "cara_menetralkan": "Gunakan pendekatan pertanyaan terbuka ('Bagaimana jika kita uji skenario ini?') dibanding langsung memvonis salah."
+        },
+        {
+          "judul": "Mengabaikan Dimensi Emosional & Politik Manusia",
+          "jebakan_bawah_sadar": "Menganggap ide terbaik pasti otomatis diterima, lupa bahwa implementasi membutuhkan dukungan emosional manusia.",
+          "cara_menetralkan": "Luangkan waktu membangun kesepahaman personal dengan pemangku kepentingan kunci sebelum meluncurkan perubahan."
+        },
+        {
+          "judul": "Kurang Sabar terhadap Detail Rutin",
+          "jebakan_bawah_sadar": "Setelah kerangka strategis selesai dirancang, minat menurun drastis untuk mengawal pekerjaan administratif harian.",
+          "cara_menetralkan": "Bermitra dengan rekan bertipe eksekutor detail (seperti ISTJ/ESTJ) atau gunakan sistem otomasi tugas."
+        },
+        {
+          "judul": "Isolasi Diri & Sulit Mempercayai Kompetensi Orang Lain",
+          "jebakan_bawah_sadar": "Cenderung mengambil alih semua pekerjaan penting karena merasa standar orang lain kurang memadai.",
+          "cara_menetralkan": "Delegasikan hasil akhir (outcome) beserta kriteria kualitasnya, lalu beri ruang bagi tim untuk berkembang."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Dipaksa mengikuti birokrasi berbelit yang tidak efisien dan tidak memiliki dasar logis.",
+          "Lingkungan penuh drama emosional yang menghambat pengambilan keputusan objektif.",
+          "Interupsi terus-menerus yang memutus konsentrasi berpikir mendalam."
+        ],
+        "reaksi_grip_mode": "Saat tertekan berat (Inferior Se Grip), INTJ yang biasanya sangat terkendali dan strategis bisa menjadi sangat impulsif terhadap hal-hal fisik—seperti makan atau berbelanja berlebihan, terobsesi membersihkan atau memperbaiki detail lingkungan fisik secara kompulsif, atau menarik diri sepenuhnya dengan sikap dingin yang ekstrem.",
+        "protokol_pemulihan": [
+          "Blokir jadwal rapat dan notifikasi untuk mendapatkan waktu sunyi guna menyusun ulang peta strategi secara mandiri.",
+          "Lakukan olahraga terukur atau aktivitas fisik terfokus untuk melepaskan ketegangan mental dari kepala ke tubuh.",
+          "Fokus kembali pada satu masalah intelektual yang menantang namun terkendali untuk memulihkan rasa kompetensi."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling cepat dengan membedah kerangka teori besar terlebih dahulu, menguji konsistensi logikanya, lalu menyusun model pemahaman sendiri. Cenderung menunda tugas yang dianggap repetitif, dangkal, atau tidak memiliki tujuan strategis yang jelas.",
+        "sebagai_pemimpin": "Memimpin melalui kejelasan visi strategis, standar kualitas tinggi, dan pemberian otonomi penuh kepada anggota tim yang kompeten.",
+        "sebagai_anggota_tim": "Arsitek solusi yang brilian ketika diberi kepercayaan penuh atas proyek strategis dan bebas dari mikro-manajemen.",
+        "lingkungan_ideal": "Budaya kerja meritokrasi yang menghargai kecerdasan analitis, inovasi sistem, efisiensi, dan otonomi profesional.",
+        "lingkungan_toxic": "Lingkungan birokratis yang kaku, anti-kritik, penuh basa-basi politik, dan menghargai senioritas di atas kompetensi nyata.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Strategi Bisnis, Manajemen, & Investasi",
+            "contoh_peran": ["Konsultan Strategi Manajemen", "Corporate Strategist / Business Architect", "Analis Investasi / Venture Capital", "Ekonom"],
+            "alasan_kecocokan": "Memadukan kemampuan membaca pola makro dengan analisis risiko rasional untuk membangun keunggulan kompetitif."
+          },
+          {
+            "kluster_bidang": "Teknologi, Data, & Rekayasa Sistem",
+            "contoh_peran": ["Enterprise / Software Architect", "Data Scientist / AI Strategist", "Cybersecurity Architect", "R&D Lead"],
+            "alasan_kecocokan": "Unggul dalam merancang sistem kompleks yang terintegrasi, skalabel, dan berorientasi masa depan."
+          },
+          {
+            "kluster_bidang": "Hukum Korporasi & Akademik Spesialis",
+            "contoh_peran": ["Pengacara Korporasi / M&A", "Peneliti Kebijakan Strategis", "Arsitek / Perencana Kota"],
+            "alasan_kecocokan": "Menyalurkan ketajaman berpikir konseptual dalam kerangka analisis yang terstruktur."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Langsung ke inti persoalan (direct), terstruktur secara logis, presisi dalam diksi, dan tidak menyukai percakapan basa-basi tanpa substansi.",
+        "cara_meyakinkan_tipe_ini": "Sampaikan argumen secara ringkas, objektif, didukung data logis, dan tunjukkan bahwa Anda sudah memikirkan konsekuensi jangka panjangnya.",
+        "gaya_relasi_emosional": "Sangat setia dan serius dalam komitmen; menghargai pasangan yang mandiri secara intelektual dan mengekspresikan cinta melalui solusi praktis serta dukungan pertumbuhan.",
+        "pola_konflik_dan_solusi": "Cenderung membedah konflik seperti perdebatan logika sehingga pasangan merasa tidak dipahami secara emosional. Solusinya adalah mengakui validitas perasaan pasangan terlebih dahulu sebelum mencari jalan keluar."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Mengintegrasikan kecerdasan emosional (EQ) ke dalam kecerdasan strategis agar visi besar dapat diterima dan dijalankan bersama manusia lain.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Terapkan 'Jeda Validasi 10 Detik' dalam diskusi—dengarkan perspektif rekan hingga tuntas dan rangkum poin positifnya sebelum menyampaikan kritik.",
+          "Minggu 3: Jadwalkan makan siang atau obrolan informal bersama rekan kerja tanpa membahas target proyek untuk membangun modal kepercayaan interpersonal.",
+          "Minggu 4: Evaluasi satu proyek berjalan dan pastikan Anda telah mengomunikasikan alasan 'mengapa' secara manusiawi, bukan hanya instruksi teknis."
+        ],
+        "pertanyaan_refleksi": [
+          "Visi atau ide hebat mana yang gagal berjalan bukan karena konsepnya salah, melainkan karena caraku menyampaikannya terlalu tajam?",
+          "Di area mana aku terlalu cepat menghakimi ketidakmampuan orang lain tanpa memberi ruang belajar yang memadai?",
+          "Kapan terakhir kali aku benar-benar hadir menikmati momen saat ini tanpa menganalisis skenario masa depan?"
+        ]
+      }
     },
     "ISTP": {
       "kode": "ISTP",
       "julukan": "The Crafter / Ahli Solusi Teknis",
       "kluster": "Explorer",
-      "ringkasan_karakter": "Pengamat yang tenang, pragmatis, dan sangat adaptif. ISTP ahli dalam membedah bagaimana suatu sistem atau mekanisme bekerja secara konkret serta selalu siap mengambil tindakan dalam krisis.",
-      "kekuatan_utama": ["Tenang di Bawah Tekanan", "Ahli Pemecahan Masalah Praktis", "Adaptif & Otodidak", "Realistis & Efisien", "Logika Pengamatan Tajam"],
-      "kelemahan_utama": ["Cepat Cemas dengan Aturan Kaku", "Sulit Menyatakan Perasaan", "Cenderung Mengambil Risiko Tanpa Perhitungan", "Suka Menutup Diri"],
-      "gaya_komunikasi": "Singkat, hemat kata, fokus pada cara kerja teknis dan langkah eksekusi yang praktis.",
-      "gaya_relasi": "Memberikan ruang bebas bagi pasangan, menunjukkan kepedulian lewat perbaikan masalah nyata harian.",
-      "gaya_belajar_kerja": "Belajar paling cepat melalui praktik langsung (hands-on experience) dan eksperimen coba-ralat.",
-      "lingkungan_ideal": "Lingkungan yang memberikan kebebasan bergerak, tanpa микро-manajemen, dan penuh tantangan praktis.",
-      "potensi_karir": ["Insinyur / Engineer", "Risk Analyst", "Pilot / Mekanik Profesional", "Analis Forensik Digital", "Spesialis Operasional TIK"],
-      "saran_pengembangan": "Cobalah membuat perencanaan jangka panjang dan latih komunikasi emosional agar tidak terkesan acuh tak acuh."
+      "motto_inti": "Jangan terlalu lama berdebat tentang teori—bongkar, pahami cara kerjanya, dan perbaiki langsung di lapangan.",
+      "ringkasan_karakter": "ISTP adalah pengamat realistis yang sangat tenang, pragmatis, dan ahli dalam membedah mekanisme kerja suatu sistem secara konkret. Mereka memiliki rasa ingin tahu mekanis maupun logis yang tajam: begitu melihat sebuah masalah, otak mereka langsung mencari celah paling efisien untuk menyelesaikannya dengan sumber daya yang ada.\n\nSangat menghargai kebebasan ruang gerak, ISTP tidak menyukai aturan birokratis yang membatasi kreativitas praktis. Di saat orang lain panik menghadapi krisis mendadak, ISTP justru tampil paling jernih, dingin, dan sigap mengambil tindakan tepat sasaran.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Ti",
+          "nama": "Introverted Thinking (Bedah Logika & Prinsip Kerja)",
+          "penjelasan": "Menganalisis struktur internal suatu masalah secara presisi untuk menemukan inti penyebab dan solusi paling hemat energi."
+        },
+        "pendukung": {
+          "kode": "Se",
+          "nama": "Extraverted Sensing (Ketajaman Observasi & Respons Real-Time)",
+          "penjelasan": "Menangkap perubahan fakta fisik di lingkungan secara instan dan meresponsnya dengan keterampilan tangan maupun tindakan taktis."
+        },
+        "tersier": {
+          "kode": "Ni",
+          "nama": "Introverted Intuition (Firasat Pola & Antisipasi Taktis)",
+          "penjelasan": "Membantu menyatukan potongan fakta lapangan menjadi kilasan intuisi tentang ke mana situasi akan bergerak."
+        },
+        "inferior": {
+          "kode": "Fe",
+          "nama": "Extraverted Feeling (Ekspresi Emosi & Dinamika Sosial)",
+          "penjelasan": "Titik rawan yang membuat ISTP canggung menghadapi tuntutan emosional intens atau merasa terbebani oleh ekspektasi sosial yang rumit."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Ketenangan Luar Biasa di Bawah Tekanan",
+          "deskripsi": "Mampu menjaga kepala tetap dingin dan fokus penuh pada solusi saat terjadi situasi darurat.",
+          "momen_bersinar": "Penanganan krisis teknis, kegagalan sistem mendadak, dan operasi lapangan berisiko tinggi."
+        },
+        {
+          "judul": "Pemecahan Masalah Praktis & Efisien",
+          "deskripsi": "Cepat menemukan jalan pintas cerdas yang legal dan efektif tanpa terjebak prosedur bertele-tele.",
+          "momen_bersinar": "Troubleshooting operasional, rekayasa teknik, dan optimasi alat kerja."
+        },
+        {
+          "judul": "Adaptabilitas & Kemampuan Otodidak Tinggi",
+          "deskripsi": "Sangat cepat menguasai peralatan, perangkat lunak, maupun keterampilan baru melalui praktik langsung.",
+          "momen_bersinar": "Proyek rintisan lapangan yang membutuhkan eksekutor serba bisa."
+        },
+        {
+          "judul": "Objektivitas Realistis Tanpa Drama",
+          "deskripsi": "Menilai situasi berdasarkan fakta nyata apa adanya tanpa terpengaruh rumor atau politik kantor.",
+          "momen_bersinar": "Investigasi akar masalah (root cause analysis) dan evaluasi kelayakan teknis."
+        },
+        {
+          "judul": "Ketangkasan Membaca Peluang Lapangan",
+          "deskripsi": "Peka terhadap perubahan situasi detik demi detik dan sigap menyesuaikan taktik di tempat.",
+          "momen_bersinar": "Negosiasi taktis, manajemen krisis, dan pekerjaan berbasis proyek dinamis."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Cepat Jenuh dengan Rutinitas & Aturan Kaku",
+          "jebakan_bawah_sadar": "Kehilangan motivasi drastis ketika masalah utama sudah terpecahkan dan pekerjaan berubah menjadi administrasi berulang.",
+          "cara_menetralkan": "Pecah tugas rutin menjadi tantangan efisiensi berbatas waktu (gamification) atau delegasikan administrasi."
+        },
+        {
+          "judul": "Minim Komunikasi Emosional & Terkesan Acuh",
+          "jebakan_bawah_sadar": "Menyimpan pikiran dan kepedulian di dalam hati sehingga pasangan atau rekan kerja merasa diabaikan.",
+          "cara_menetralkan": "Biasakan memberi pembaruan singkat tentang progres kerja dan ungkapkan apresiasi secara verbal meski singkat."
+        },
+        {
+          "judul": "Kurang Perencanaan Jangka Panjang",
+          "jebakan_bawah_sadar": "Terlalu fokus menyelesaikan tantangan hari ini sehingga menunda perencanaan karier atau keuangan jangka panjang.",
+          "cara_menetralkan": "Gunakan sistem otomatis (auto-debit tabungan, pengingat kalender triwulanan) agar perencanaan berjalan tanpa terasa mengekang."
+        },
+        {
+          "judul": "Kecenderungan Mengambil Risiko Impulsif",
+          "jebakan_bawah_sadar": "Terdorong adrenalin untuk menguji batas sistem tanpa memperhitungkan dampak sosial atau keselamatan jangka panjang.",
+          "cara_menetralkan": "Terapkan daftar periksa risiko 3 menit sebelum mengeksekusi langkah berisiko tinggi."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Mikro-manajemen yang mengatur setiap langkah kecil dan membatasi kebebasan bergerak.",
+          "Tuntutan untuk terus-menerus menjelaskan perasaan atau terlibat dalam rapat teoritis tanpa aksi.",
+          "Lingkungan sosial yang penuh drama emosional dan ekspektasi tidak masuk akal."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres ekstrem (Inferior Fe Grip), ISTP yang biasanya tenang dan rasional bisa tiba-tiba mengalami ledakan emosi yang tidak terkendali, merasa sangat kesepian atau tidak dihargai, serta menjadi sangat sensitif terhadap penolakan sosial.",
+        "protokol_pemulihan": [
+          "Ambil ruang pribadi segera tanpa harus menjelaskan panjang lebar untuk menurunkan kelebihan beban sosial.",
+          "Lakukan aktivitas fisik atau proyek tangan nyata (olahraga, memperbaiki barang, berkendara) untuk menyalurkan energi mental.",
+          "Sederhanakan kembali daftar masalah menjadi satu hal teknis paling mendesak yang bisa diselesaikan langsung."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling cepat melalui praktik langsung (hands-on), eksperimen coba-ralat, dan membedah cara kerja alat atau sistem nyata. Cenderung menunda tugas yang penuh teori abstrak atau birokrasi dokumen panjang tanpa praktik.",
+        "sebagai_pemimpin": "Memimpin secara egaliter dan praktis; memberi kebebasan penuh pada tim selama target selesai, serta langsung turun tangan membantu saat ada hambatan teknis.",
+        "sebagai_anggota_tim": "Pemecah masalah andalan yang bekerja paling baik saat diberi target jelas lalu dibiarkan menentukan caranya sendiri.",
+        "lingkungan_ideal": "Lingkungan kerja fleksibel, otonom, berbasis hasil nyata, minim birokrasi rapat, dan kaya tantangan teknis.",
+        "lingkungan_toxic": "Lingkungan penuh aturan seremonial, pengawasan ketat tiap jam, dan diskusi panjang tanpa eksekusi lapangan.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Teknik, Sistem, & Teknologi Terapan",
+            "contoh_peran": ["Software / DevOps Engineer", "Insinyur Mesin / Elektro", "Cybersecurity & Digital Forensics", "System Troubleshooter"],
+            "alasan_kecocokan": "Memanfaatkan ketajaman logika analisis sistem untuk membangun dan memperbaiki infrastruktur teknis."
+          },
+          {
+            "kluster_bidang": "Operasional Kritis, Penerbangan, & Tanggap Darurat",
+            "contoh_peran": ["Pilot / Spesialis Penerbangan", "Manajer Tanggap Darurat / K3", "Dokter Bedah / Spesialis Gawat Darurat"],
+            "alasan_kecocokan": "Unggul dalam ketenangan tinggi, presisi motorik, dan pengambilan keputusan cepat di situasi kritis."
+          },
+          {
+            "kluster_bidang": "Analisis Risiko & Investigasi Lapangan",
+            "contoh_peran": ["Risk & Fraud Analyst", "Investigator Lapangan", "Technical Product Specialist"],
+            "alasan_kecocokan": "Selaras dengan kemampuan mendeteksi kejanggalan fakta nyata secara objektif."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Singkat, padat, lugas, praktis, dan langsung pada cara penyelesaian masalah.",
+        "cara_meyakinkan_tipe_ini": "Jangan bertele-tele; tunjukkan fakta nyata, demonstrasikan cara kerjanya secara langsung, dan hormati kebebasan mereka mengambil keputusan.",
+        "gaya_relasi_emosional": "Menghormati kemandirian pasangan, tidak suka mengekang, dan menunjukkan cinta lewat tindakan nyata memperbaiki masalah sehari-hari.",
+        "pola_konflik_dan_solusi": "Cenderung menarik diri saat konflik memanas secara emosional. Solusinya adalah memberi jeda waktu untuk mendinginkan kepala, lalu berdiskusi dengan bahasa yang tenang dan fokus pada solusi praktis."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Mengembangkan jembatan komunikasi emosional dan disiplin perencanaan jangka panjang tanpa kehilangan kebebasan jiwa.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Biasakan menyampaikan apresiasi verbal atau kabar singkat kepada orang terdekat minimal sekali sehari.",
+          "Minggu 3: Tetapkan satu target jangka menengah (3-6 bulan) beserta 3 tonggak capaian konkret di kalender.",
+          "Minggu 4: Dalam diskusi tim, latih mendengarkan dampak emosional suatu keputusan sebelum langsung menawarkan perbaikan teknis."
+        ],
+        "pertanyaan_refleksi": [
+          "Masalah penting apa yang terus kutunda hanya karena terasa membosankan secara administratif?",
+          "Bagaimana cara orang-orang terdekatku mengetahui bahwa aku peduli kepada mereka jika aku jarang mengatakannya?",
+          "Di area mana kebebasan pribadiku justru membuatku kehilangan komitmen jangka panjang yang berharga?"
+        ]
+      }
     },
     "ISFP": {
       "kode": "ISFP",
       "julukan": "The Artist / Seniman Harmonis",
       "kluster": "Explorer",
-      "ringkasan_karakter": "Pribadi yang artistik, hangat, fleksibel, dan sangat peka terhadap keindahan. ISFP menikmati momen saat ini dengan hati terbuka dan mengekspresikan nilai-nilai internalnya lewat tindakan nyata.",
-      "kekuatan_utama": ["Sensitivitas Estetika Tinggi", "Adaptif & Toleran", "Kehangatan Emosional", "Setia pada Nilai Diri", "Kreatif & Otentik"],
-      "kelemahan_utama": ["Sensitif terhadap Penolakan", "Kesulitan Membuat Rencana Jangka Panjang", "Rentang Konsentrasi Mudah Dialihkan", "Suka Menunda Konflik"],
-      "gaya_komunikasi": "Lembut, santai, megarahkan obrolan pada hal-hal personal yang menyenangkan tanpa pemaksaan.",
-      "gaya_relasi": "Setia, menghormati privasi pasangan, serta suka memberikan kejutan-kejutan manis dan pengalaman estetis.",
-      "gaya_belajar_kerja": "Belajar lewat keterlibatan sensorik langsung, visualisasi menarik, dan kebebasan mengekspresikan karya.",
-      "lingkungan_ideal": "Lingkungan yang fleksibel, mengapresiasi ekspresi estetis, serta jauh dari suasana tegang kompetitif.",
-      "potensi_karir": ["Desainer Grafis / UI-UX", "Arsitek / Interior Designer", "Fotografer / Videografer", "Spesialis Konservasi Lingkungan", "Praktisi Seni Kreatif"],
-      "saran_pengembangan": "Latihlah ketegasan dalam menghadapi konflik dan bangun struktur perencanaan jadwal agar target hidupmu tercapai."
+      "motto_inti": "Keaslian hidup lahir ketika setiap tindakan selaras dengan suara hati dan keindahan momen saat ini.",
+      "ringkasan_karakter": "ISFP adalah pribadi yang lembut, artistik, hangat, dan sangat setia pada nilai-nilai keaslian diri. Mereka menghayati dunia melalui kepekaan indra dan kedalaman rasa, mampu menangkap keindahan maupun nuansa emosional halus yang sering terlewat oleh orang lain di tengah kesibukan sehari-hari.\n\nTidak suka memaksakan kehendak maupun dikekang aturan kaku, ISFP mengekspresikan prinsip hidup mereka bukan melalui ceramah panjang, melainkan lewat karya nyata, kebaikan hati yang tulus, dan kehadiran penuh di saat ini.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Fi",
+          "nama": "Introverted Feeling (Keaslian Nilai & Kedalaman Rasa)",
+          "penjelasan": "Menilai setiap pilihan berdasarkan keselarasan dengan kompas moral pribadi, ketulusan hati, dan integritas diri."
+        },
+        "pendukung": {
+          "kode": "Se",
+          "nama": "Extraverted Sensing (Kepekaan Estetika & Momen Kini)",
+          "penjelasan": "Menyerap detail visual, suara, tekstur, dan dinamika lingkungan secara langsung untuk diolah menjadi ekspresi nyata."
+        },
+        "tersier": {
+          "kode": "Ni",
+          "nama": "Introverted Intuition (Makna Simbolik & Arah Batin)",
+          "penjelasan": "Memberi kedalaman makna dan arah intuitif di balik karya maupun pilihan hidup yang mereka tekuni."
+        },
+        "inferior": {
+          "kode": "Te",
+          "nama": "Extraverted Thinking (Struktur Jadwal & Ketegasan Sistem)",
+          "penjelasan": "Titik rawan yang memicu stres ketika dituntut menyusun perencanaan administratif kaku atau melakukan konfrontasi logis yang keras."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Sensitivitas Estetika & Kreativitas Visual",
+          "deskripsi": "Memiliki insting alami terhadap harmoni warna, komposisi, pengalaman pengguna, dan ekspresi kreatif.",
+          "momen_bersinar": "Desain kreatif, pengalaman pelanggan, branding visual, dan seni terapan."
+        },
+        {
+          "judul": "Empati Hangat Tanpa Menghakimi",
+          "deskripsi": "Menerima keunikan orang lain apa adanya sehingga menciptakan ruang aman yang nyaman bagi siapa pun.",
+          "momen_bersinar": "Pendampingan personal, kerja kolaboratif kreatif, dan layanan berbasis hubungan manusia."
+        },
+        {
+          "judul": "Adaptabilitas & Respons Cepat di Lapangan",
+          "deskripsi": "Luwes menyesuaikan diri dengan perubahan situasi tanpa kehilangan ketenangan batin.",
+          "momen_bersinar": "Proyek dinamis yang membutuhkan improvisasi estetis maupun solusi praktis."
+        },
+        {
+          "judul": "Ketulusan & Integritas Personal",
+          "deskripsi": "Tidak berpura-pura menyukai sesuatu demi validasi sosial; setiap dukungan yang diberikan selalu autentik.",
+          "momen_bersinar": "Membangun kepercayaan jangka panjang dengan klien maupun rekan kerja."
+        },
+        {
+          "judul": "Kepekaan terhadap Kualitas Pengalaman Nyata",
+          "deskripsi": "Mampu merasakan langsung apakah sebuah produk atau layanan benar-benar nyaman digunakan manusia.",
+          "momen_bersinar": "Uji pengalaman pengguna (UX/CX), kurasi produk, dan hospitality."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Menghindari Konflik hingga Masalah Membesar",
+          "jebakan_bawah_sadar": "Memilih diam atau mundur saat terjadi perbedaan pendapat demi menjaga kedamaian sesaat.",
+          "cara_menetralkan": "Latih menyampaikan ketidaksetujuan secara lembut namun jelas sebelum rasa tidak nyaman menumpuk."
+        },
+        {
+          "judul": "Kesulitan Menyusun Perencanaan Jangka Panjang",
+          "jebakan_bawah_sadar": "Terlalu menikmati kebebasan momen saat ini sehingga menunda penyusunan peta jalan karier maupun finansial.",
+          "cara_menetralkan": "Gunakan perencanaan visual sederhana (vision board atau jadwal mingguan ringkas) agar tetap terasa menyenangkan."
+        },
+        {
+          "judul": "Sangat Sensitif terhadap Kritik Keras",
+          "jebakan_bawah_sadar": "Merasakan kritik tajam terhadap karya sebagai serangan terhadap jati diri pribadinya.",
+          "cara_menetralkan": "Minta masukan secara spesifik pada aspek teknis karya agar tidak terasa sebagai penilaian personal."
+        },
+        {
+          "judul": "Mudah Terdistraksi oleh Stimulasi Baru",
+          "jebakan_bawah_sadar": "Berpindah mengejar inspirasi segar sebelum menyelesaikan detail akhir proyek sebelumnya.",
+          "cara_menetralkan": "Tetapkan satu ritual penuntasan proyek berdurasi 45 menit setiap hari sebelum membuka eksplorasi baru."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Lingkungan kerja otoriter yang penuh aturan kaku dan mematikan kebebasan berekspresi.",
+          "Kritik tajam yang disampaikan dengan nada merendahkan atau konfrontatif.",
+          "Tekanan tenggat waktu administratif yang padat tanpa ruang jeda kreatif."
+        ],
+        "reaksi_grip_mode": "Saat tertekan ekstrem (Inferior Te Grip), ISFP yang biasanya lembut dan toleran dapat berubah menjadi sangat keras kepala, kritis berlebihan terhadap kesalahan orang lain, terobsesi membuktikan kompetensi secara kaku, atau menarik diri sepenuhnya dalam diam.",
+        "protokol_pemulihan": [
+          "Keluar sejenak dari lingkungan yang menekan dan nikmati pengalaman sensorik yang menenangkan seperti musik, alam, atau aktivitas seni.",
+          "Sederhanakan beban tugas menjadi satu langkah kecil yang paling selaras dengan nilai diri saat ini.",
+          "Berbagi cerita dengan orang terdekat yang suportif tanpa tekanan harus langsung mencari solusi kaku."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling efektif melalui keterlibatan langsung, visualisasi menarik, demonstrasi praktik, dan kebebasan bereksperimen. Cenderung menunda tugas apabila merasa materinya kering, terlalu birokratis, atau bertentangan dengan nilai hati.",
+        "sebagai_pemimpin": "Memimpin dengan pendekatan hangat, memberi kebebasan berkreasi pada tim, dan menghargai kontribusi unik setiap individu.",
+        "sebagai_anggota_tim": "Rekan kerja yang kooperatif, penuh ide segar praktis, dan tumbuh pesat di bawah pimpinan yang suportif serta menghargai otonomi.",
+        "lingkungan_ideal": "Budaya kerja fleksibel, estetik, manusiawi, kolaboratif tanpa tekanan agresif, dan memberi ruang ekspresi personal.",
+        "lingkungan_toxic": "Lingkungan yang kaku, birokratis, sarat kritik kasar, dan mengabaikan sisi kemanusiaan.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Desain, Seni Visual, & Industri Kreatif",
+            "contoh_peran": ["Desainer Grafis / UI-UX", "Arsitek Interior", "Fotografer / Videografer", "Art Director"],
+            "alasan_kecocokan": "Menyalurkan kepekaan estetika dan ketajaman observasi detail sensorik menjadi karya visual bernilai tinggi."
+          },
+          {
+            "kluster_bidang": "Kesehatan, Terapi, & Alam",
+            "contoh_peran": ["Fisioterapis / Terapis Seni", "Spesialis Konservasi Lingkungan", "Praktisi Kuliner / Pastry Chef"],
+            "alasan_kecocokan": "Memadukan perhatian tulus pada kenyamanan manusia dan lingkungan dengan keterampilan tangan nyata."
+          },
+          {
+            "kluster_bidang": "Pengalaman Pelanggan & Pengembangan Budaya",
+            "contoh_peran": ["Brand Experience Specialist", "Hospitality & Event Curator", "Konselor Kreatif"],
+            "alasan_kecocokan": "Menciptakan suasana hangat dan pengalaman berkesan yang menyentuh hati orang lain."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Lembut, santai, personal, dan menghindari pemaksaan kehendak terhadap lawan bicara.",
+        "cara_meyakinkan_tipe_ini": "Sampaikan ide secara hangat, hubungkan dengan nilai kemanusiaan atau pengalaman nyata, dan beri ruang bagi mereka untuk merasakannya tanpa tekanan.",
+        "gaya_relasi_emosional": "Sangat setia, penuh perhatian halus, dan menunjukkan kasih sayang lewat kejutan kecil serta kehadiran yang tulus.",
+        "pola_konflik_dan_solusi": "Cenderung menghindar saat tensi memanas. Solusinya adalah berdialog dalam suasana santai dengan bahasa yang menghargai perasaan sebelum membahas langkah perbaikan."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Menguatkan ketegasan struktur eksekusi dan keberanian menyuarakan batas diri tanpa kehilangan kelembutan hati.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Gunakan daftar prioritas maksimal 3 tugas harian agar kebebasan kreatif tetap menghasilkan proyek yang tuntas.",
+          "Minggu 3: Latih menyampaikan satu pendapat berbeda secara tenang dalam diskusi tanpa mengalah demi menghindari gesekan.",
+          "Minggu 4: Sisihkan 1 jam untuk merancang target 6 bulan ke depan yang paling bermakna bagi kebahagiaan pribadimu."
+        ],
+        "pertanyaan_refleksi": [
+          "Karya atau impian penting mana yang tertunda karena aku terlalu takut menghadapi kritik orang lain?",
+          "Di situasi apa aku sering mengalah demi kedamaian luar tetapi mengorbankan kejujuran hatiku sendiri?",
+          "Struktur kebiasaan kecil apa yang bisa membantuku menuntaskan ide-ide kreatif secara konsisten?"
+        ]
+      }
     },
     "INFP": {
       "kode": "INFP",
       "julukan": "The Idealist / Pemimpi Otentik",
       "kluster": "Diplomat",
-      "ringkasan_karakter": "Pribadi yang idealis, puitis, dan dipandu oleh nilai-nilai moral yang sangat kuat. INFP selalu mencari makna mendalam dalam kehidupan dan berdedikasi membantu sesama menemukan potensi sejati mereka.",
-      "kekuatan_utama": ["Nilai Integritas Moral Tinggi", "Sangat Empatis & Inklusif", "Kreativitas Penulisan/Gagasan", "Berpikiran Terbuka", "Dedikasi Otentik"],
-      "kelemahan_utama": ["Terlalu Mengidealkan Realitas", "Mudah Terpukul oleh Kritik", "Sering Prokrastinasi / Menunda Tugas", "Sulit Mengelola Detail Administrasi"],
-      "gaya_komunikasi": "Penuh kehangatan, reflektif, menyukai obrolan mendalam mengenai makna hidup, imajinasi, dan empati.",
-      "gaya_relasi": "Mencari belahan jiwa (soulmate), sangat romantis, suportif, dan menghargai keunikan jati diri pasangan.",
-      "gaya_belajar_kerja": "Belajar paling efektif ketika materi menyentuh imajinasi dan selaras dengan prinsip moral pribadinya.",
-      "lingkungan_ideal": "Lingkungan kerja fleksibel, suportif, tanpa batasan aturan kaku, yang berfokus pada pengembangan manusia.",
-      "potensi_karir": ["Penulis Buku / Skenario", "Content Creator / Copywriter", "Psikolog Anak / Remaja", "Aktivis Kemanusiaan", "Konsultan Pengembang Talenta"],
-      "saran_pengembangan": "Disiplinkan diri untuk mengeksekusi ide-ide indahmatmu menjadi aksi nyata dan jangan mengambil setiap kritik secara personal."
+      "motto_inti": "Hidup yang paling layak dijalani adalah hidup yang setia pada suara nurani dan meninggalkan kebaikan mendalam bagi sesama.",
+      "ringkasan_karakter": "INFP adalah pribadi idealis, imajinatif, dan dipandu oleh kompas nilai moral internal yang sangat dalam. Mereka memandang kehidupan bukan sekadar rangkaian tugas teknis, melainkan perjalanan pencarian makna, keaslian diri, dan potensi terbaik yang ada di dalam setiap manusia.\n\nMeski tampak tenang dan lembut dari luar, dunia batin INFP sangat kaya dengan gagasan kreatif, empati mendalam, dan refleksi filosofis. Mereka memiliki bakat alami untuk memahami luka maupun harapan orang lain serta menuangkannya ke dalam kata-kata atau karya yang menggerakkan jiwa.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Fi",
+          "nama": "Introverted Feeling (Kompas Nilai & Kedalaman Nurani)",
+          "penjelasan": "Menyaring setiap pengalaman melalui nilai keaslian moral, ketulusan empati, dan keselarasan dengan jati diri terdalam."
+        },
+        "pendukung": {
+          "kode": "Ne",
+          "nama": "Extraverted Intuition (Eksplorasi Kemungkinan & Imajinasi)",
+          "penjelasan": "Menghubungkan berbagai gagasan kreatif, metafora, dan sudut pandang baru untuk menemukan potensi tersembunyi."
+        },
+        "tersier": {
+          "kode": "Si",
+          "nama": "Introverted Sensing (Refleksi Memori & Kenyamanan Personal)",
+          "penjelasan": "Menyimpan kesan emosional dari masa lalu sebagai sumber inspirasi kreatif dan jangkar ketenangan."
+        },
+        "inferior": {
+          "kode": "Te",
+          "nama": "Extraverted Thinking (Eksekusi Objektif & Disiplin Administratif)",
+          "penjelasan": "Titik rawan yang memicu kewalahan ketika berhadapan dengan tuntutan birokrasi kaku, metrik dingin, atau tenggat waktu yang rapat."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Empati Mendalam & Penerimaan Inklusif",
+          "deskripsi": "Mampu memahami perspektif orang lain tanpa menghakimi sehingga membuat orang merasa didengar seutuhnya.",
+          "momen_bersinar": "Konseling, pendampingan komunitas, mediasi, dan pengembangan potensi individu."
+        },
+        {
+          "judul": "Kreativitas Gagasan & Kekuatan Narasi",
+          "deskripsi": "Pandai merangkai ide abstrak menjadi cerita, tulisan, atau konsep yang menyentuh kesadaran manusia.",
+          "momen_bersinar": "Penulisan kreatif, strategi konten bermakna, perancangan kampanye sosial, dan seni."
+        },
+        {
+          "judul": "Integritas Moral yang Tidak Mudah Dibeli",
+          "deskripsi": "Tetap setia pada prinsip kebenaran dan kemanusiaan meskipun harus berjalan melawan arus.",
+          "momen_bersinar": "Advokasi nilai, pengambilan keputusan etis, dan peran penjaga budaya organisasi."
+        },
+        {
+          "judul": "Pikiran Terbuka terhadap Potensi Baru",
+          "deskripsi": "Selalu melihat peluang pertumbuhan di balik keterbatasan dan terbuka terhadap berbagai sudut pandang.",
+          "momen_bersinar": "Brainstorming inovasi, pengembangan kurikulum, dan riset kualitatif."
+        },
+        {
+          "judul": "Dedikasi Total pada Misi Bermakna",
+          "deskripsi": "Ketika menemukan tujuan yang selaras dengan hati, INFP mampu bekerja dengan ketekunan dan passion luar biasa.",
+          "momen_bersinar": "Proyek sosial, pendidikan, dan karya kreatif independen."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Prokrastinasi akibat Idealisme & Kewalahan Detail",
+          "jebakan_bawah_sadar": "Menunda memulai tugas karena terbebani bayangan hasil sempurna atau bingung menghadapi langkah administratif kecil.",
+          "cara_menetralkan": "Gunakan aturan '15 Menit Pertama Tanpa Edit' untuk memecah hambatan awal eksekusi."
+        },
+        {
+          "judul": "Mengambil Kritik Secara Terlalu Personal",
+          "jebakan_bawah_sadar": "Menyimpan masukan teknis di hati berhari-hari dan meragukan kapasitas diri sendiri.",
+          "cara_menetralkan": "Latih menyaring kritik menjadi dua kolom: fakta teknis yang berguna vs. nada penyampaian yang bisa dilepaskan."
+        },
+        {
+          "judul": "Terlalu Mengidealkan Realitas & Relasi",
+          "jebakan_bawah_sadar": "Kecewa mendalam ketika kenyataan lapangan atau perilaku manusia tidak seindah ekspektasi ideal.",
+          "cara_menetralkan": "Bangun kesepakatan ekspektasi yang realistis dan terukur sejak awal kerja sama."
+        },
+        {
+          "judul": "Kesulitan Menjaga Batas Energi Sosial",
+          "jebakan_bawah_sadar": "Terlalu larut membantu masalah orang lain hingga lupa menuntaskan prioritas pribadi.",
+          "cara_menetralkan": "Tetapkan jam khusus untuk proyek pribadi sebelum membuka ruang bantuan bagi orang lain."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Dipaksa melakukan pekerjaan yang bertentangan dengan prinsip moral pribadi.",
+          "Lingkungan penuh konflik agresif, kritik sinis, dan tekanan administratif beruntun.",
+          "Merasa tidak dipahami atau kehilangan arah makna dalam kesibukan rutin."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Te Grip), INFP yang biasanya lembut dan terbuka dapat berubah menjadi sangat kritis, sinis terhadap kemampuan diri maupun orang lain, terobsesi memperbaiki ketidak efisienan kecil dengan nada tajam, atau menarik diri total dalam kelelahan batin.",
+        "protokol_pemulihan": [
+          "Tarik diri ke ruang tenang untuk menulis jurnal bebas tanpa menyensor emosi maupun pikiran.",
+          "Kembali terhubung dengan sumber inspirasi bermakna (buku, musik, alam, atau percakapan mendalam dengan sahabat sejati).",
+          "Pecah masalah yang terasa besar menjadi satu langkah nyata berdurasi singkat untuk memulihkan rasa kendali."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling bergairah ketika materi menyentuh imajinasi, nilai kemanusiaan, dan kebebasan eksplorasi ide. Cenderung menunda tugas apabila instruksinya terasa mekanis, kering tanpa makna, atau terlalu ketat pada detail administratif.",
+        "sebagai_pemimpin": "Memimpin dengan empati, menginspirasi lewat nilai dan visi bersama, serta memberi ruang luas bagi anggota tim untuk menjadi diri sendiri.",
+        "sebagai_anggota_tim": "Sumber ide kreatif dan penyemangat emosional tim yang bersinar di bawah pimpinan yang suportif, demokratis, dan menghargai keunikan individu.",
+        "lingkungan_ideal": "Budaya kerja fleksibel, suportif, berorientasi pada pengembangan manusia atau kreativitas, dan menghargai otonomi waktu.",
+        "lingkungan_toxic": "Budaya kerja hiper-korporat yang dingin, penuh birokrasi kaku, agresif, dan mengabaikan nilai kemanusiaan.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Penulisan, Konten Kreatif, & Komunikasi",
+            "contoh_peran": ["Penulis Buku / Skenario", "Copywriter / Creative Storyteller", "Editor & Kurator Konten"],
+            "alasan_kecocokan": "Menyalurkan kekayaan imajinasi dan kedalaman empati ke dalam narasi yang menggerakkan pembaca."
+          },
+          {
+            "kluster_bidang": "Psikologi, Edukasi, & Pengembangan Bakat",
+            "contoh_peran": ["Psikolog Anak / Remaja", "Konselor Karir & Pengembangan Diri", "Pendidik Kreatif"],
+            "alasan_kecocokan": "Memanfaatkan kemampuan melihat potensi unik setiap individu tanpa menghakimi."
+          },
+          {
+            "kluster_bidang": "Kemanusiaan, Budaya, & Desain Berpusat Manusia",
+            "contoh_peran": ["Aktivis / Program Manager LSM", "UX Researcher / Designer", "Spesialis Pengembangan Komunitas"],
+            "alasan_kecocokan": "Menghubungkan idealisme nilai dengan solusi nyata bagi kesejahteraan sesama."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Hangat, reflektif, penuh metafora, dan fokus pada makna serta perasaan di balik peristiwa.",
+        "cara_meyakinkan_tipe_ini": "Hargai ketulusan nilai mereka, jelaskan manfaat kemanusiaan di balik gagasan, dan beri ruang waktu bagi mereka untuk merenungkannya.",
+        "gaya_relasi_emosional": "Sangat romantis, setia, suportif terhadap mimpi pasangan, dan mendambakan hubungan yang penuh kejujuran jiwa.",
+        "pola_konflik_dan_solusi": "Cenderung menghindar dari konfrontasi kasar dan memendam luka. Solusinya adalah berdialog secara lembut dengan fokus saling mendengarkan kebutuhan batin masing-masing."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Membangun jembatan disiplin eksekusi nyata agar gagasan indah di kepala terwujud menjadi karya yang berdampak luas.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Gunakan teknik Pomodoro 25 menit setiap pagi untuk menyelesaikan satu bagian kecil dari proyek utama sebelum membuka ide baru.",
+          "Minggu 3: Latih menyampaikan satu kebutuhan atau batasan pribadi secara jelas kepada rekan atau keluarga tanpa rasa bersalah.",
+          "Minggu 4: Evaluasi proyek berjalan dengan fokus pada kemajuan nyata (done is better than perfect)."
+        ],
+        "pertanyaan_refleksi": [
+          "Gagasan bermakna apa yang paling ingin kuwujudkan tahun ini jika aku berhenti menunggu kondisi yang sempurna?",
+          "Di mana batas antara empati yang menyembuhkan dengan memikul beban emosional yang bukan tanggung jawabku?",
+          "Kebiasaan kecil harian apa yang paling membantuku menjaga fokus di tengah banyaknya ide menarik?"
+        ]
+      }
     },
     "INTP": {
       "kode": "INTP",
       "julukan": "The Thinker / Konseptor Inovatif",
       "kluster": "Analyst",
-      "ringkasan_karakter": "Pemikir konseptual yang cerdas, sangat ingin tahu, dan selalu mencari pola kebenaran di balik segala fenomena. INTP unggul dalam menganalisis teori dan merancang kerangka pikir baru.",
-      "kekuatan_utama": ["Analisis Logika Murni", "Inovatif & Kreatif", "Pikiran Sangat Terbuka", "Penyelesai Masalah Rumit", "Objektif & Jujur"],
-      "kelemahan_utama": ["Sering Terjebak 'Paralysis by Analysis'", "Cenderung Mengabaikan NormaSosial", "Kurang Peka pada Emosi", "Cepat Bosan setelah Tahap Konsep Selesai"],
-      "gaya_komunikasi": "Presisi dalam pemilihan kata, teoritis, menyukai debat ide abstrak, namun bisa terkesan memutar.",
-      "gaya_relasi": "Jujur, memberikan kebebasan penuh pada pasangan, menyukai diskusi intelektual yang menantang pikiran.",
-      "gaya_belajar_kerja": "Belajar dengan membedah teori hingga ke akar-akarnya dan menyusun ulang logika sistem tersebut secara mandiri.",
-      "lingkungan_ideal": "Lingkungan akademis/riset yang tenang, mandiri, dan memberikan ruang eksplorasi ide tanpa batas.",
-      "potensi_karir": ["Data Scientist / AI Researcher", "System / Network Analyst", "Fisikawan / Peneliti Murni", "Dosen / Akademisi", "Financial Quant Analyst"],
-      "saran_pengembangan": "Dorong dirimu untuk memprioritaskan tindakan eksekusi akhir ketimbang terus-menerus menyempurnakan teori di dalam kepala."
+      "motto_inti": "Kebenaran sejati selalu tahan uji ketika dibedah hingga ke akar logikanya yang paling mendasar.",
+      "ringkasan_karakter": "INTP adalah arsitek gagasan konseptual yang didorong oleh rasa ingin tahu intelektual tanpa batas. Mereka tidak puas sekadar mengetahui cara menggunakan suatu alat atau aturan; otak mereka terus bertanya 'mengapa sistem ini bekerja demikian' hingga menemukan prinsip dasar di baliknya.\n\nObjektif, orisinal, dan sangat terbuka terhadap kemungkinan baru, INTP unggul dalam merancang kerangka teori inovatif serta memecahkan teka-teki logika yang membuat orang lain menyerah. Mereka menghargai kebebasan berpikir di atas konvensi sosial maupun birokrasi.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Ti",
+          "nama": "Introverted Thinking (Presisi Logika & Arsitektur Konsep)",
+          "penjelasan": "Membedah setiap premis hingga ke akar konsistensi logisnya untuk membangun kerangka pemahaman yang jernih dan bebas kontradiksi."
+        },
+        "pendukung": {
+          "kode": "Ne",
+          "nama": "Extraverted Intuition (Eksplorasi Pola & Terobosan Ide)",
+          "penjelasan": "Menghasilkan beragam hipotesis, koneksi lintas disiplin, dan terobosan konseptual yang tidak terpikirkan sebelumnya."
+        },
+        "tersier": {
+          "kode": "Si",
+          "nama": "Introverted Sensing (Arsip Pengetahuan & Preseden)",
+          "penjelasan": "Menyimpan basis data fakta dan konsep terdahulu untuk membandingkan pola dan memvalidasi teori baru."
+        },
+        "inferior": {
+          "kode": "Fe",
+          "nama": "Extraverted Feeling (Harmoni Sosial & Ekspresi Emosional)",
+          "penjelasan": "Titik rawan yang membuat INTP canggung dalam basa-basi sosial atau terkejut ketika argumen logisnya memicu reaksi emosional orang lain."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Analisis Logika Murni & Deteksi Celah Sistem",
+          "deskripsi": "Sangat tajam menemukan inkonsistensi argumen maupun kelemahan desain sistem sebelum masalah terjadi.",
+          "momen_bersinar": "Riset ilmiah, perancangan algoritma, audit logika bisnis, dan pemecahan masalah kompleks."
+        },
+        {
+          "judul": "Inovasi Konseptual Lintas Disiplin",
+          "deskripsi": "Mampu menggabungkan ide dari bidang yang tampaknya tidak berhubungan menjadi solusi terobosan baru.",
+          "momen_bersinar": "Pengembangan produk inovatif, strategi R&D, dan pemodelan sistem."
+        },
+        {
+          "judul": "Objektivitas & Keterbukaan Pikiran Tinggi",
+          "deskripsi": "Siap mengubah pendapat seketika apabila ditemukan bukti logis yang lebih kuat tanpa mempertahankan ego.",
+          "momen_bersinar": "Diskusi ilmiah, evaluasi strategi, dan pengambilan keputusan berbasis data."
+        },
+        {
+          "judul": "Kemandirian Belajar & Eksplorasi Mendalam",
+          "deskripsi": "Mampu menguasai topik rumit secara mandiri dalam waktu singkat ketika rasa ingin tahunya terpancing.",
+          "momen_bersinar": "Proyek eksplorasi teknologi baru dan spesialisasi keahlian tingkat lanjut."
+        },
+        {
+          "judul": "Ketenangan Menghadapi Masalah Rumit",
+          "deskripsi": "Melihat kekacauan kompleks sebagai teka-teki menarik untuk dipecahkan daripada ancaman emosional.",
+          "momen_bersinar": "Debugging krisis sistem dan restrukturisasi kerangka kerja."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Jebakan 'Paralysis by Analysis'",
+          "jebakan_bawah_sadar": "Terus menyempurnakan konsep dan mengeksplorasi skenario tambahan sehingga menunda eksekusi nyata.",
+          "cara_menetralkan": "Tetapkan batas waktu riset yang tegas dan rilis purwarupa (prototype) untuk diuji di dunia nyata."
+        },
+        {
+          "judul": "Cepat Kehilangan Minat pada Eksekusi Rutin",
+          "jebakan_bawah_sadar": "Begitu teka-teki konseptual selesai dipecahkan, energi menurun drastis untuk menyelesaikan detail administratif akhir.",
+          "cara_menetralkan": "Berkolaborasi dengan eksekutor terstruktur atau otomatisasi bagian pekerjaan yang berulang."
+        },
+        {
+          "judul": "Kurang Peka terhadap Dampak Emosional Ucapan",
+          "jebakan_bawah_sadar": "Mengoreksi logika orang lain secara blak-blakan tanpa menyadari bahwa nada bicaranya terasa dingin atau merendahkan.",
+          "cara_menetralkan": "Awali masukan dengan mengapresiasi maksud baik lawan bicara sebelum membedah logikanya."
+        },
+        {
+          "judul": "Mengabaikan Norma Sosial & Detail Praktis Harian",
+          "jebakan_bawah_sadar": "Terlalu larut dalam dunia pikiran hingga lupa membalas pesan penting, merapikan jadwal, atau menjaga ritme istirahat.",
+          "cara_menetralkan": "Gunakan pengingat kalender digital sederhana untuk menjaga komitmen sosial dan kesehatan fisik."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Dipaksa mengikuti aturan tidak logis tanpa ruang bertanya atau memperbaiki sistem.",
+          "Lingkungan sosial yang penuh drama emosional dan menuntut basa-basi terus-menerus.",
+          "Jadwal yang terlalu padat dengan pekerjaan rutin mekanis tanpa waktu berpikir mandiri."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Fe Grip), INTP yang biasanya dingin dan rasional bisa tiba-tiba meledak secara emosional, merasa sangat cemas tentang bagaimana orang lain menilai dirinya, atau bersikap sangat defensif dan sensitif terhadap kritik.",
+        "protokol_pemulihan": [
+          "Tarik diri ke ruang sunyi yang bebas dari tuntutan interaksi sosial untuk menenangkan kembali sistem saraf.",
+          "Alihkan fokus ke aktivitas intelektual ringan yang menyenangkan tanpa tekanan tenggat waktu.",
+          "Rapikan satu area kecil di lingkungan fisik atau jadwal untuk memulihkan kejelasan mental."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar dengan membedah prinsip dasar teori, mempertanyakan asumsi, dan menyusun ulang peta konsep secara mandiri. Cenderung menunda tugas yang bersifat hafalan mekanis, birokratis, atau repetitif tanpa tantangan logika.",
+        "sebagai_pemimpin": "Memimpin melalui kekuatan ide, memberi kebebasan intelektual tinggi pada tim, dan mendorong diskusi terbuka berbasis argumen terbaik.",
+        "sebagai_anggota_tim": "Inovator konseptual yang bersinar ketika diberi masalah rumit dan otonomi penuh tanpa pengawasan birokratis.",
+        "lingkungan_ideal": "Lingkungan riset, teknologi, atau akademis yang tenang, menghargai orisinalitas ide, fleksibel, dan minim hierarki kaku.",
+        "lingkungan_toxic": "Lingkungan birokratis yang menuntut kepatuhan buta, penuh rapat seremonial, dan menghambat pemikiran kritis.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Riset, Data, & Kecerdasan Buatan",
+            "contoh_peran": ["AI / Machine Learning Researcher", "Data Scientist", "Peneliti Ilmiah / Akademisi", "Quantitative Analyst"],
+            "alasan_kecocokan": "Menyalurkan ketajaman pemodelan logika dan eksplorasi pola kompleks ke dalam penemuan baru."
+          },
+          {
+            "kluster_bidang": "Arsitektur Teknologi & Rekayasa Sistem",
+            "contoh_peran": ["Systems / Solutions Architect", "Backend & Algorithm Engineer", "Information Security Analyst"],
+            "alasan_kecocokan": "Unggul dalam merancang kerangka teknis yang presisi, efisien, dan bebas celah logika."
+          },
+          {
+            "kluster_bidang": "Strategi Konseptual & Analisis Kebijakan",
+            "contoh_peran": ["Strategic Think Tank Analyst", "Game Systems Designer", "Konsultan Inovasi"],
+            "alasan_kecocokan": "Memadukan imajinasi sistemik dengan evaluasi objektif jangka panjang."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Presisi dalam memilih istilah, analitis, gemar mengeksplorasi berbagai sudut pandang ide, namun bisa terkesan berputar saat menjelaskan nuansa konsep.",
+        "cara_meyakinkan_tipe_ini": "Gunakan argumen yang konsisten secara logis, terbuka terhadap pertanyaan kritis mereka, dan hindari pendekatan emosional yang memaksa.",
+        "gaya_relasi_emosional": "Jujur, menghormati kebebasan ruang pribadi pasangan, dan mengekspresikan kedekatan melalui diskusi ide serta kesetiaan yang tenang.",
+        "pola_konflik_dan_solusi": "Cenderung membedah masalah secara intelektual sementara pasangan membutuhkan empati. Solusinya adalah mendengarkan perasaan pasangan tanpa langsung memperdebatkan ketepatan katanya."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Mengubah potensi gagasan cemerlang menjadi karya selesai yang nyata, serta membangun jembatan kehangatan sosial.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Pilih satu ide terbaik yang sedang mengendap dan tetapkan tenggat 14 hari untuk menyelesaikan versi rilis pertamanya.",
+          "Minggu 3: Terapkan aturan 'Apresiasi Dulu, Koreksi Kemudian' saat memberi masukan kepada rekan kerja atau keluarga.",
+          "Minggu 4: Gunakan kalender pengingat untuk merespons pesan penting dan menjaga jadwal istirahat teratur."
+        ],
+        "pertanyaan_refleksi": [
+          "Konsep brilian mana yang masih tersimpan di kepalaku karena aku terus menunggu teori yang lebih sempurna?",
+          "Kapan kejujuran logisku tanpa sengaja melukai perasaan orang yang sebenarnya ingin kubantu?",
+          "Sistem pengingat sederhana apa yang bisa membebaskanku dari kelalaian administratif harian?"
+        ]
+      }
     },
     "ESTP": {
       "kode": "ESTP",
       "julukan": "The Entrepreneur / Eksekutor Dinamis",
       "kluster": "Explorer",
-      "ringkasan_karakter": "Pribadi yang energik, spontan, dan berorientasi pada tindakan cepat. ESTP menikmati kehidupan yang penuh tantangan, pandai memanfaatkan peluang di depan mata, serta mahir bernegosiasi.",
-      "kekuatan_utama": ["Berani Mengambil Risiko Terukur", "Cepat Bertindak di Masa Krisis", "Komunikator Persuasif", "Pengamatan Lapangan Cermat", "Sangat Praktis"],
-      "kelemahan_utama": ["Mudah Bosan pada Teori Abstrak", "Impulsif dalam Keputusan", "Sering Mengabaikan Aturan Panjang", "Kurang Peka Perasaan Long-term"],
-      "gaya_komunikasi": "Lugas, penuh humor, energik, berfokus pada fakta tindakan nyata dan hasil instan.",
-      "gaya_relasi": "Menyenangkan, membawa energi petualangan baru, spontan memberi kejutan aktif bagi pasangan.",
-      "gaya_belajar_kerja": "Belajar paling cepat lewat simulasi aksi nyata, permainan tantangan, dan interaksi sosial langsung.",
-      "lingkungan_ideal": "Lingkungan yang serba cepat, kompetitif, dinamis, dan berorientasi pada pencapaian target langsung.",
-      "potensi_karir": ["Sales & Business Development", "Manajer Krisis / Emergency Response", "Broker / Trader Saham", "Event Organizer", "Negotiator Bisnis"],
-      "saran_pengembangan": "Latihlah kesabaran untuk memikirkan dampak jangka panjang dari tindakan impulsifmu sebelum melangkah."
+      "motto_inti": "Peluang terbaik tidak menunggu rencana sempurna—eksekusi cepat, baca respons lapangan, dan menangkan momentum.",
+      "ringkasan_karakter": "ESTP adalah pribadi yang energik, pragmatis, dan sangat tangkas membaca dinamika situasi nyata di depan mata. Mereka memiliki insting tajam dalam menangkap peluang praktis, bernegosiasi secara persuasif, dan mengambil keputusan cepat ketika orang lain masih ragu-ragu.\n\nBerorientasi pada hasil konkret, ESTP menikmati tantangan dinamis dan lingkungan yang bergerak cepat. Mereka membawa energi keberanian, humor segar, dan solusi taktis langsung ke tengah masalah yang sedang terjadi.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Se",
+          "nama": "Extraverted Sensing (Ketajaman Fakta Real-Time & Aksi Cepat)",
+          "penjelasan": "Menyerap sinyal lingkungan, bahasa tubuh lawan bicara, dan peluang taktis secara instan untuk langsung dieksekusi."
+        },
+        "pendukung": {
+          "kode": "Ti",
+          "nama": "Introverted Thinking (Kalkulasi Taktis & Logika Praktis)",
+          "penjelasan": "Menganalisis untung-rugi dan mekanisme kerja situasi secara cepat agar setiap langkah menghasilkan dampak maksimal."
+        },
+        "tersier": {
+          "kode": "Fe",
+          "nama": "Extraverted Feeling (Karisma Sosial & Persuasi)",
+          "penjelasan": "Membaca suasana hati audiens atau mitra negosiasi dengan lihai untuk membangun koneksi dan mempengaruhi keputusan."
+        },
+        "inferior": {
+          "kode": "Ni",
+          "nama": "Introverted Intuition (Proyeksi Dampak Jangka Panjang)",
+          "penjelasan": "Titik rawan yang membuat ESTP rentan mengabaikan konsekuensi jangka panjang atau merasa cemas saat terjebak dalam perencanaan abstrak."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Kecepatan Eksekusi & Keberanian Mengambil Peluang",
+          "deskripsi": "Mampu mengubah ide menjadi tindakan nyata dalam hitungan menit tanpa terjebak keraguan berkepanjangan.",
+          "momen_bersinar": "Peluncuran bisnis baru, penetrasi pasar, dan eksekusi target lapangan."
+        },
+        {
+          "judul": "Keterampilan Negosiasi & Persuasi Taktis",
+          "deskripsi": "Membaca bahasa tubuh lawan bicara secara akurat dan menyesuaikan penawaran secara real-time.",
+          "momen_bersinar": "Penjualan strategis, kemitraan bisnis, dan mediasi kesepakatan cepat."
+        },
+        {
+          "judul": "Ketangguhan Tinggi di Tengah Krisis",
+          "deskripsi": "Justru semakin fokus dan bersemangat saat menghadapi tekanan tinggi yang membutuhkan solusi instan.",
+          "momen_bersinar": "Manajemen krisis operasional, penyelamatan proyek darurat, dan respons lapangan."
+        },
+        {
+          "judul": "Observasi Lapangan yang Cermat",
+          "deskripsi": "Menangkap detail perubahan perilaku konsumen maupun kompetitor lebih cepat daripada laporan statistik.",
+          "momen_bersinar": "Intelijen pasar, operasional ritel/lapangan, dan pengembangan bisnis."
+        },
+        {
+          "judul": "Energi Sosial yang Menghidupkan Tim",
+          "deskripsi": "Mampu mencairkan kebuntuan dengan humor dan optimisme praktis yang mendorong tim segera bergerak.",
+          "momen_bersinar": "Memimpin tim penjualan, acara berskala besar, dan proyek kolaborasi dinamis."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Impulsif & Kurang Memperhitungkan Dampak Jangka Panjang",
+          "jebakan_bawah_sadar": "Tergoda keuntungan atau adrenalin instan tanpa memetakan risiko sistemik beberapa bulan ke depan.",
+          "cara_menetralkan": "Konsultasikan keputusan besar dengan rekan bertipe strategis (INTJ/ISTJ) untuk menguji skenario jangka panjang."
+        },
+        {
+          "judul": "Cepat Bosan pada Teori & Administrasi Rutin",
+          "jebakan_bawah_sadar": "Mengabaikan dokumentasi, SOP, atau tindak lanjut administratif setelah kesepakatan awal berhasil diraih.",
+          "cara_menetralkan": "Gunakan sistem CRM/checklist otomatis dan delegasikan pencatatan rutin kepada tim pendukung."
+        },
+        {
+          "judul": "Terkesan Terlalu Lugas hingga Melukai Perasaan",
+          "jebakan_bawah_sadar": "Menyampaikan fakta tajam secara langsung tanpa mempertimbangkan sensitivitas emosional lawan bicara.",
+          "cara_menetralkan": "Latih jeda singkat untuk menyesuaikan nada bicara saat berhadapan dengan rekan yang lebih sensitif."
+        },
+        {
+          "judul": "Sulit Bertahan dalam Komitmen Monoton",
+          "jebakan_bawah_sadar": "Mencari tantangan baru sebelum proyek lama benar-benar stabil secara operasional.",
+          "cara_menetralkan": "Tetapkan indikator keberhasilan jangka panjang yang menantang agar fase konsolidasi tetap terasa kompetitif."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Terkekang dalam birokrasi lambat dan rapat diskusi teoritis tanpa keputusan aksi.",
+          "Kebosanan ekstrem akibat rutinitas monoton tanpa tantangan nyata.",
+          "Dipaksa merencanakan detail masa depan yang penuh ketidakpastian tanpa data lapangan."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Ni Grip), ESTP yang biasanya percaya diri dan optimistis bisa tiba-tiba terjebak dalam kecemasan gelap tentang masa depan, merasa semua situasi mengarah pada kegagalan, dan menjadi sangat curiga terhadap motif orang lain.",
+        "protokol_pemulihan": [
+          "Lakukan aktivitas fisik intensitas tinggi (olahraga, lari, atau latihan kekuatan) untuk melepaskan ketegangan adrenalin.",
+          "Ambil satu masalah nyata yang bisa langsung diselesaikan hari ini untuk mengembalikan momentum percaya diri.",
+          "Berdiskusi dengan mentor realistis yang mampu memisahkan fakta lapangan dari ketakutan imajiner."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling cepat melalui simulasi langsung, studi kasus praktis, kompetisi sehat, dan praktik lapangan. Cenderung menunda tugas yang berupa bacaan teori panjang atau laporan administratif tanpa dampak langsung.",
+        "sebagai_pemimpin": "Memimpin dari garis depan dengan energi tinggi, cepat mengambil keputusan taktis, dan memberi penghargaan langsung pada hasil nyata tim.",
+        "sebagai_anggota_tim": "Eksekutor lapangan paling tangkas yang bersinar di bawah pimpinan yang memberi target menantang serta kebebasan taktis.",
+        "lingkungan_ideal": "Lingkungan yang serba cepat, kompetitif sehat, berorientasi hasil nyata, dinamis, dan memberi ruang gerak luas.",
+        "lingkungan_toxic": "Lingkungan birokratis yang lamban, penuh aturan mikro, dan menghukum inisiatif cepat.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Penjualan, Negosiasi, & Pengembangan Bisnis",
+            "contoh_peran": ["Business Development Lead", "Enterprise Sales & Negotiator", "Entrepreneur / Founder", "Broker / Trader"],
+            "alasan_kecocokan": "Memanfaatkan ketajaman membaca peluang pasar dan karisma persuasi untuk menutup kesepakatan."
+          },
+          {
+            "kluster_bidang": "Manajemen Krisis, Olahraga, & Operasional Dinamis",
+            "contoh_peran": ["Crisis & Emergency Manager", "Event & Production Director", "Manajer Operasional Lapangan"],
+            "alasan_kecocokan": "Unggul dalam kecepatan respons, ketangguhan fisik-mental, dan koordinasi real-time."
+          },
+          {
+            "kluster_bidang": "Pemasaran Aktivasi & Konsultasi Taktis",
+            "contoh_peran": ["Brand Activation Specialist", "Turnaround Consultant", "Investigator"],
+            "alasan_kecocokan": "Selaras dengan kebutuhan akan variasi tantangan nyata dan hasil yang langsung terlihat."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Energik, lugas, penuh humor segar, persuasif, dan berfokus pada tindakan nyata.",
+        "cara_meyakinkan_tipe_ini": "Langsung ke inti manfaat praktis, tunjukkan peluang kemenangan atau efisiensi nyata, dan hindari ceramah panjang.",
+        "gaya_relasi_emosional": "Menyenangkan, spontan memberi pengalaman petualangan baru, dan menunjukkan perhatian melalui aksi nyata yang seru.",
+        "pola_konflik_dan_solusi": "Cenderung menghadapi konflik secara langsung tanpa memendam, namun bisa terkesan kurang sabar mendengarkan emosi mendalam. Solusinya adalah memberi ruang bagi pasangan menuntaskan perasaannya sebelum masuk ke solusi praktis."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Menyeimbangkan kecepatan eksekusi hari ini dengan visi kehati-hatian jangka panjang serta kepekaan emosional.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Terapkan aturan 'Jeda 24 Jam' sebelum mengambil keputusan finansial atau komitmen besar yang bersifat impulsif.",
+          "Minggu 3: Tuntaskan satu tunggakan administratif atau dokumentasi penting yang selama ini tertunda.",
+          "Minggu 4: Luangkan waktu mendengarkan cerita orang terdekat tanpa menyela atau langsung memberi saran."
+        ],
+        "pertanyaan_refleksi": [
+          "Keputusan cepat mana yang baru-baru ini kuambil karena adrenalin sesaat tanpa memikirkan dampaknya 6 bulan ke depan?",
+          "Di area mana ketidaksabaranku membuat orang-orang di sekitarku merasa terburu-buru atau kurang didengar?",
+          "Bagaimana aku bisa membangun sistem pendukung administratif agar kecepatanku di lapangan tidak bocor di belakang?"
+        ]
+      }
     },
     "ESFP": {
       "kode": "ESFP",
       "julukan": "The Entertainer / Pembangun Suasana",
       "kluster": "Explorer",
-      "ringkasan_karakter": "Pribadi yang ramah, antusias, penuh kegembiraan, dan spontan. ESFP adalah pusat keceriaan di lingkungan sosial yang pandai membuat orang lain merasa nyaman dan menikmati momen saat ini.",
-      "kekuatan_utama": ["Antusiasme Tinggi & Menular", "Keterampilan Interpersonal Apik", "Sangat Praktis & Adaptif", "Suka Membantu Orang Lain", "Spontan & Menyenangkan"],
-      "kelemahan_utama": ["Mudah Terdistraksi dari Tugas", "Kesusahan Menghadapi Kritik", "Menghindari Perencanaan Masa Depan", "Impulsif dalam Pengeluaran"],
-      "gaya_komunikasi": "Ekspresif, hangat, bercerita dengan gaya visual yang hidup, dan selalu membawa tawa.",
-      "gaya_relasi": "Sangat perhatian, penuh kasih sayang terbuka, membawa keceriaan dan kehangatan harian dalam hubungan.",
-      "gaya_belajar_kerja": "Belajar paling efektif dalam kelompok interaktif, aktivitas fisik, dan media pembelajaran visual.",
-      "lingkungan_ideal": "Lingkungan yang ramai, kolaboratif, menyenangkan, serta memberikan ruang sosial yang bebas.",
-      "potensi_karir": ["Public Relations (PR)", "Talent & Event Specialist", "Customer Experience Lead", "Host / Presenter Media", "Praktisi Pariwisata / Hospitality"],
-      "saran_pengembangan": "Belajarlah fokus pada kewajiban jangka panjang dan rutin menyisihkan waktu untuk perencanaan masa depan."
+      "motto_inti": "Hidup adalah panggung pengalaman nyata—hadir sepenuhnya, sebarkan kegembiraan, dan buat setiap momen bermakna.",
+      "ringkasan_karakter": "ESFP adalah pribadi yang hangat, antusias, spontan, dan memiliki kemampuan alami untuk menghidupkan suasana di mana pun mereka berada. Sangat terhubung dengan dunia nyata dan dinamika manusia di saat ini, mereka cepat menangkap suasana hati orang lain serta menghadirkan energi positif yang menular.\n\nBagi ESFP, teori kering tidak semenarik interaksi langsung dan pengalaman nyata. Mereka adalah komunikator ekspresif yang pandai membuat orang lain merasa diterima, dihargai, dan bersemangat menjalani tantangan bersama.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Se",
+          "nama": "Extraverted Sensing (Keterlibatan Penuh & Kepekaan Real-Time)",
+          "penjelasan": "Menyerap energi lingkungan, ekspresi wajah, dan peluang interaksi saat ini secara langsung dan penuh antusiasme."
+        },
+        "pendukung": {
+          "kode": "Fi",
+          "nama": "Introverted Feeling (Kehangatan Nilai & Empati Autentik)",
+          "penjelasan": "Menjaga ketulusan niat dan kepedulian mendalam terhadap kesejahteraan emosional orang-orang di sekitar."
+        },
+        "tersier": {
+          "kode": "Te",
+          "nama": "Extraverted Thinking (Eksekusi Praktis & Koordinasi Nyata)",
+          "penjelasan": "Membantu menggerakkan sumber daya dan orang lain secara praktis agar acara atau proyek berjalan lancar."
+        },
+        "inferior": {
+          "kode": "Ni",
+          "nama": "Introverted Intuition (Perencanaan Abstrak Jangka Panjang)",
+          "penjelasan": "Titik rawan yang memicu rasa kewalahan atau cemas ketika dipaksa memikirkan skenario jangka panjang yang abstrak dan terisolasi."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Antusiasme & Kemampuan Membangun Moral Tim",
+          "deskripsi": "Menyuntikkan energi positif yang mampu mengangkat semangat tim di tengah kejenuhan kerja.",
+          "momen_bersinar": "Peluncuran program, kolaborasi lintas divisi, dan budaya pelayanan pelanggan."
+        },
+        {
+          "judul": "Keterampilan Interpersonal & Empati Hangat",
+          "deskripsi": "Sangat mudah mencairkan suasana dengan berbagai karakter orang dan membuat klien merasa nyaman.",
+          "momen_bersinar": "Public relations, manajemen komunitas, hospitality, dan negosiasi berbasis relasi."
+        },
+        {
+          "judul": "Adaptabilitas Praktis di Lapangan",
+          "deskripsi": "Luwes merespons perubahan mendadak di lapangan dengan solusi kreatif yang langsung berjalan.",
+          "momen_bersinar": "Manajemen acara langsung (live event), operasional ritel, dan pelayanan publik."
+        },
+        {
+          "judul": "Komunikasi Ekspresif & Persuasif",
+          "deskripsi": "Mampu menyampaikan pesan dengan gaya bercerita yang hidup, visual, dan mudah dicerna audiens.",
+          "momen_bersinar": "Presentasi produk, pembawa acara, pelatihan interaktif, dan konten media."
+        },
+        {
+          "judul": "Kepedulian Nyata terhadap Sesama",
+          "deskripsi": "Cepat tanggap memberikan bantuan praktis dan dukungan moral saat melihat rekan mengalami kesulitan.",
+          "momen_bersinar": "Tim dukungan pelanggan, sumber daya manusia, dan kerja sosial."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Mudah Terdistraksi oleh Hal Baru yang Menyenangkan",
+          "jebakan_bawah_sadar": "Kesulitan mempertahankan fokus pada tugas rutin jangka panjang ketika muncul stimulasi sosial yang lebih menarik.",
+          "cara_menetralkan": "Gunakan partner akuntabilitas dan bagi tugas panjang menjadi sesi pendek berdurasi 30 menit dengan jeda interaksi."
+        },
+        {
+          "judul": "Menghindari Perencanaan Masa Depan & Keuangan",
+          "jebakan_bawah_sadar": "Terlalu fokus menikmati kebahagiaan hari ini sehingga menunda anggaran, tabungan, atau peta jalan karier.",
+          "cara_menetralkan": "Otomatiskan tabungan dan gunakan aplikasi pencatatan visual sederhana agar pengelolaan masa depan terasa ringan."
+        },
+        {
+          "judul": "Rentan Terpukul oleh Kritik Tajam atau Penolakan",
+          "jebakan_bawah_sadar": "Merasa kehilangan semangat drastis ketika mendapatkan kritik dingin tanpa empati.",
+          "cara_menetralkan": "Ingatkan diri bahwa masukan kerja bertujuan meningkatkan hasil, bukan menolak kepribadian hangatmu."
+        },
+        {
+          "judul": "Menunda Konfrontasi Masalah yang Tidak Menyenangkan",
+          "jebakan_bawah_sadar": "Berharap masalah selesai sendiri demi menjaga suasana tetap ceria.",
+          "cara_menetralkan": "Jadwalkan percakapan penyelesaian masalah secara langsung dengan nada ramah namun jelas."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Isolasi sosial berkepanjangan dalam pekerjaan administratif yang sepi dan kaku.",
+          "Kritik keras yang disampaikan di depan umum atau atmosfer kerja yang dingin dan penuh permusuhan.",
+          "Tuntutan analisis teori abstrak jangka panjang tanpa interaksi nyata."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres ekstrem (Inferior Ni Grip), ESFP yang biasanya ceria dan spontan bisa tiba-tiba menjadi sangat murung, terjebak memikirkan berbagai kemungkinan buruk di masa depan, merasa terjebak tanpa jalan keluar, dan menarik diri dari pergaulan.",
+        "protokol_pemulihan": [
+          "Terhubung kembali dengan sahabat positif yang suportif dan mau mendengarkan tanpa menghakimi.",
+          "Lakukan aktivitas fisik yang menyenangkan (menari, berjalan di luar ruangan, olahraga kelompok) untuk mengembalikan energi tubuh.",
+          "Fokus pada satu tindakan kecil yang membawa manfaat langsung bagi orang lain hari ini."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling efektif melalui diskusi kelompok interaktif, praktik langsung, simulasi peran, dan media visual menarik. Cenderung menunda tugas apabila harus membaca teori panjang sendirian atau mengerjakan laporan angka rutin.",
+        "sebagai_pemimpin": "Memimpin dengan kehangatan, memberi motivasi personal, merayakan setiap pencapaian tim, dan membangun lingkungan kerja yang kolaboratif serta penuh semangat.",
+        "sebagai_anggota_tim": "Pembangun suasana dan penghubung relasi yang bersinar di bawah pimpinan yang apresiatif, komunikatif, dan memberi variasi tugas nyata.",
+        "lingkungan_ideal": "Lingkungan yang dinamis, kolaboratif, ramah, berorientasi pada pelayanan manusia, dan memberi ruang interaksi sosial luas.",
+        "lingkungan_toxic": "Lingkungan yang terisolasi, kaku, dingin secara emosional, dan penuh birokrasi membosankan.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Komunikasi Publik, Media, & Hiburan",
+            "contoh_peran": ["Public Relations (PR) Specialist", "Host / Presenter / Content Creator", "Event & Experience Manager"],
+            "alasan_kecocokan": "Memanfaatkan karisma ekspresif dan kemampuan menghidupkan interaksi dengan audiens."
+          },
+          {
+            "kluster_bidang": "Hospitality, Pariwisata, & Pengalaman Pelanggan",
+            "contoh_peran": ["Customer Experience Lead", "Hospitality & Brand Ambassador", "Konsultan Gaya Hidup / Ritel"],
+            "alasan_kecocokan": "Unggul dalam menciptakan kenyamanan dan kebahagiaan langsung bagi pelanggan."
+          },
+          {
+            "kluster_bidang": "Pelatihan, SDM, & Pelayanan Sosial",
+            "contoh_peran": ["Corporate Trainer Interaktif", "Talent Acquisition / Recruiter", "Koordinator Komunitas"],
+            "alasan_kecocokan": "Selaras dengan kemampuan membangun kedekatan cepat dan memotivasi orang lain."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Ekspresif, hangat, bercerita dengan contoh visual hidup, dan fokus menciptakan kenyamanan bersama.",
+        "cara_meyakinkan_tipe_ini": "Sampaikan ide dengan energi positif, tunjukkan dampak nyatanya bagi manusia saat ini, dan ajak berdiskusi secara interaktif.",
+        "gaya_relasi_emosional": "Sangat perhatian, penuh kasih sayang terbuka, dan membawa keceriaan serta kehangatan harian dalam hubungan.",
+        "pola_konflik_dan_solusi": "Cenderung menghindari ketegangan emosional yang berat. Solusinya adalah membahas masalah dengan nada tenang, saling menghargai, dan segera ditutup dengan langkah perbaikan bersama."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Menguatkan disiplin fokus jangka panjang dan ketangguhan menghadapi kritik tanpa meredupkan energi hangat alami.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Gunakan aturan 'Selesaikan Satu Tugas Sebelum Pindah' dengan pengatur waktu 30 menit setiap pagi.",
+          "Minggu 3: Siapkan pos tabungan otomatis dan tinjau rencana keuangan maupun target 3 bulan ke depan.",
+          "Minggu 4: Hadapi satu percakapan sulit yang sempat tertunda dengan pendekatan ramah, jujur, dan berorientasi solusi."
+        ],
+        "pertanyaan_refleksi": [
+          "Tanggung jawab jangka panjang mana yang sering kutunda karena teralihkan oleh aktivitas sosial yang lebih seru?",
+          "Bagaimana aku bisa tetap menjaga semangatku ketika bekerja di lingkungan yang kurang memberikan apresiasi verbal?",
+          "Keterampilan disiplin apa yang jika kukuasai sekarang akan membuat bakat komunikasiku melesat jauh lebih tinggi?"
+        ]
+      }
     },
     "ENFP": {
       "kode": "ENFP",
       "julukan": "The Campaigner / Visioner Inspiratif",
       "kluster": "Diplomat",
-      "ringkasan_karakter": "Pribadi yang kreatif, penuh semangat, dan berjiwa bebas. ENFP selalu melihat potensi tanpa batas dalam diri manusia dan lingkungan sekitarnya, serta pandai menginspirasi orang lain.",
-      "kekuatan_utama": ["Penuh Gagasan Inovatif", "Sangat Pandai Berkomunikasi", "Empati Sosio-Emosional Tinggi", "Fleksibel & Cerdas", "Mampu Menginspirasi Orang"],
-      "kelemahan_utama": ["Sulit Menuntaskan Detail Tugas", "Terlalu Banyak Ide hingga Kewalahan", "Sangat Sensitif pada Penolakan", "Cepat Merasa Terkekang"],
-      "gaya_komunikasi": "Antusias, hangat, Penuh gagasan kreatif, terbiasa menghubungkan berbagai topik inspiratif secara cepat.",
-      "gaya_relasi": "Penuh kejutan romantis, mendorong pasangan mencapai potensi terbaik, serta membutuhkan koneksi emosional mendalam.",
-      "gaya_belajar_kerja": "Belajar paling bergairah lewat curah pendapat (brainstorming), diskusi terbuka, dan eksplorasi konsep baru.",
-      "lingkungan_ideal": "Lingkungan kerja/belajar yang kreatif, demokratis, fleksibel, dan kaya akan ruang gagasan baru.",
-      "potensi_karir": ["Marketing Strategist", "Innovation / Product Manager", "Pelatih Kepemimpinan (Executive Coach)", "Kreator Konten / Creative Director", "HR Talent Developer"],
-      "saran_pengembangan": "Fokuslah menuntaskan satu proyek prioritas hingga tuntas sebelum berpindah mengejar ide menarik yang baru."
+      "motto_inti": "Setiap orang dan setiap ide menyimpan potensi luar biasa yang menunggu untuk dinyalakan.",
+      "ringkasan_karakter": "ENFP adalah katalisator energi kreatif yang memadukan antusiasme sosial dengan imajinasi konseptual tanpa batas. Mereka melihat dunia sebagai jaringan kemungkinan menarik yang saling terhubung, serta memiliki bakat alami untuk menginspirasi orang lain agar berani melampaui batasan diri.\n\nHangat, ekspresif, dan sangat menghargai keaslian nilai, ENFP tidak menyukai rutinitas mekanis yang membatasi kebebasan berpikir. Mereka paling hidup ketika memelopori gagasan baru, membangun koneksi bermakna lintas latar belakang, dan memperjuangkan misi yang mengangkat potensi manusia.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Ne",
+          "nama": "Extraverted Intuition (Eksplorasi Kemungkinan & Katalis Ide)",
+          "penjelasan": "Menangkap berbagai peluang inovatif, keterkaitan konsep baru, dan potensi tersembunyi di setiap situasi dengan cepat."
+        },
+        "pendukung": {
+          "kode": "Fi",
+          "nama": "Introverted Feeling (Keaslian Nilai & Empati Mendalam)",
+          "penjelasan": "Menyaring setiap ide kreatif agar tetap selaras dengan integritas moral, ketulusan hati, dan nilai kemanusiaan."
+        },
+        "tersier": {
+          "kode": "Te",
+          "nama": "Extraverted Thinking (Eksekusi Gagasan & Mobilisasi)",
+          "penjelasan": "Membantu mengorganisasi sumber daya dan membangun struktur praktis ketika ENFP bertekad mewujudkan visi besarnya."
+        },
+        "inferior": {
+          "kode": "Si",
+          "nama": "Introverted Sensing (Detail Administratif & Rutinitas Berulang)",
+          "penjelasan": "Titik rawan yang memicu kejenuhan berat atau kelalaian terhadap prosedur kecil, jadwal rutin, dan arsip detail."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Kreativitas Terobosan & Ideasi Cepat",
+          "deskripsi": "Mampu menghasilkan puluhan gagasan segar dan sudut pandang out-of-the-box dalam waktu singkat.",
+          "momen_bersinar": "Inovasi produk, strategi kampanye kreatif, dan pemecahan kebuntuan ide."
+        },
+        {
+          "judul": "Kemampuan Menginspirasi & Menggerakkan Orang",
+          "deskripsi": "Menyampaikan visi dengan ketulusan dan energi antusias sehingga orang lain terdorong ikut berkontribusi.",
+          "momen_bersinar": "Kepemimpinan transformasional, coaching tim, dan presentasi publik."
+        },
+        {
+          "judul": "Empati Sosio-Emosional Tinggi",
+          "deskripsi": "Cepat menangkap dinamika perasaan individu maupun kelompok serta membangun jembatan kepercayaan.",
+          "momen_bersinar": "Pengembangan talenta, mediasi tim, dan manajemen kemitraan strategis."
+        },
+        {
+          "judul": "Keluwesan & Keberanian Merintis Hal Baru",
+          "deskripsi": "Tidak takut menghadapi ketidakpastian di fase awal proyek dan tangkas beradaptasi dengan perubahan.",
+          "momen_bersinar": "Startup tahap awal, ekspansi pasar baru, dan program perubahan budaya."
+        },
+        {
+          "judul": "Wawasan Lintas Perspektif yang Luas",
+          "deskripsi": "Mampu menghubungkan tren budaya, psikologi manusia, dan peluang bisnis menjadi solusi yang relevan.",
+          "momen_bersinar": "Perencanaan strategi merek, riset tren, dan desain pengalaman."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Terlalu Banyak Ide hingga Sulit Menuntaskan Satu Proyek",
+          "jebakan_bawah_sadar": "Tergoda mengejar ide baru yang berkilau sebelum menyelesaikan 20% tahap akhir proyek sebelumnya.",
+          "cara_menetralkan": "Terapkan aturan 'Parkir Ide'—catat ide baru di buku khusus dan selesaikan proyek aktif hingga tuntas sebelum membuka yang baru."
+        },
+        {
+          "judul": "Kewalahan oleh Detail Administratif & Jadwal Ketat",
+          "jebakan_bawah_sadar": "Menunda pelaporan rutin, pengarsipan, atau tindak lanjut teknis yang terasa membosankan.",
+          "cara_menetralkan": "Bermitra dengan rekan bertipe detail-oriented (ISTJ/ISFJ) atau gunakan sistem pengingat otomatis."
+        },
+        {
+          "judul": "Sangat Sensitif terhadap Penolakan & Mikro-Manajemen",
+          "jebakan_bawah_sadar": "Merasa terkekang dan kehilangan kreativitas ketika diatur terlalu ketat atau dikritik secara dingin.",
+          "cara_menetralkan": "Negosiasikan ruang otonomi kerja berdasarkan kesepakatan target akhir bersama atasan."
+        },
+        {
+          "judul": "Over-Commitment terhadap Permintaan Orang Lain",
+          "jebakan_bawah_sadar": "Antusias menyanggupi banyak kolaborasi sekaligus hingga kehabisan energi di tengah jalan.",
+          "cara_menetralkan": "Batasi komitmen proyek aktif maksimal 2-3 prioritas utama dalam satu periode."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Lingkungan birokratis yang mengekang kebebasan ide dan penuh pekerjaan rutin berulang.",
+          "Konflik interpersonal dengan orang-orang terdekat atau merasa tidak dihargai ketulusannya.",
+          "Tumpukan detail administratif dan tenggat waktu yang terbengkalai akibat terlalu banyak komitmen."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Si Grip), ENFP yang biasanya optimistis dan penuh ide bisa berubah menjadi sangat cemas pada detail fisik atau gejala kesehatan kecil, terjebak dalam nostalgia masa lalu yang menyakitkan, serta merasa kewalahan oleh hal-hal administratif sepele.",
+        "protokol_pemulihan": [
+          "Pangkas sementara daftar komitmen menjadi maksimal 2 prioritas utama untuk mengurangi kebisingan mental.",
+          "Ambil waktu menyendiri yang tenang (tanpa stimulasi ide baru) untuk beristirahat dan memulihkan ritme tubuh.",
+          "Curahkan pikiran kepada mentor atau sahabat yang mampu membantu menyusun urutan langkah praktis."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling bersemangat melalui curah pendapat (brainstorming), diskusi terbuka, studi kasus inspiratif, dan kebebasan mengeksplorasi koneksi konsep. Cenderung menunda tugas yang bersifat repetitif, administratif, atau penuh aturan kaku tanpa ruang kreativitas.",
+        "sebagai_pemimpin": "Memimpin dengan antusiasme visi, memberdayakan kreativitas anggota tim, menghargai keunikan individu, dan menciptakan budaya kerja yang hangat serta dinamis.",
+        "sebagai_anggota_tim": "Katalisator inovasi yang bersinar di bawah pimpinan yang memberi kebebasan eksplorasi, menghargai ide segar, dan menyediakan dukungan struktur eksekusi.",
+        "lingkungan_ideal": "Budaya kerja kreatif, demokratis, fleksibel, berorientasi pada misi kemanusiaan atau inovasi, dan minim birokrasi kaku.",
+        "lingkungan_toxic": "Lingkungan yang otoriter, kaku, repetitif tanpa variasi, dan mematikan inisiatif baru.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Strategi Kreatif, Pemasaran, & Inovasi Produk",
+            "contoh_peran": ["Creative Director / Brand Strategist", "Product Innovation Manager", "Content Creator / Storyteller"],
+            "alasan_kecocokan": "Menyalurkan kemampuan ideasi cepat dan pemahaman psikologi audiens menjadi kampanye yang menggugah."
+          },
+          {
+            "kluster_bidang": "Pengembangan Kepemimpinan, Coaching, & SDM",
+            "contoh_peran": ["Executive / Career Coach", "Talent & Culture Developer", "Organizational Change Facilitator"],
+            "alasan_kecocokan": "Memanfaatkan empati tinggi dan bakat melihat potensi terbaik dalam diri orang lain."
+          },
+          {
+            "kluster_bidang": "Kewirausahaan Sosial & Komunikasi Strategis",
+            "contoh_peran": ["Social Entrepreneur", "Public Relations & Partnership Lead", "UX Strategist"],
+            "alasan_kecocokan": "Selaras dengan jiwa perintis yang menghubungkan visi bermakna dengan jaringan kolaborasi luas."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Antusias, hangat, kaya asosiasi ide kreatif, dan pandai membangun kedekatan emosional dengan lawan bicara.",
+        "cara_meyakinkan_tipe_ini": "Tunjukkan semangat dan makna besar di balik ide, ajak berkolaborasi secara terbuka, dan hindari nada otoriter yang membatasi kebebasan mereka.",
+        "gaya_relasi_emosional": "Penuh kehangatan, suportif terhadap pertumbuhan pasangan, romantis, dan mendambakan koneksi emosional serta intelektual yang mendalam.",
+        "pola_konflik_dan_solusi": "Cenderung ingin segera menyelesaikan konflik agar keharmonisan kembali pulih, namun bisa merasa sangat terluka jika kritik disampaikan dengan dingin. Solusinya adalah memastikan validasi kasih sayang tetap terjaga selama membahas masalah."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Mengembangkan disiplin penuntasan proyek (finishing power) agar setiap gagasan inspiratif melahirkan dampak nyata yang berkelanjutan.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Buat 'Buku Parkir Ide'—setiap muncul ide baru di tengah kerja, tulis di buku tersebut dan tetap fokus menuntaskan tugas aktif.",
+          "Minggu 3: Terapkan aturan 'Maksimal 3 Prioritas Harian' setiap pagi sebelum membuka pesan masuk.",
+          "Minggu 4: Evaluasi seluruh komitmen yang sedang berjalan dan lepaskan atau delegasikan 1-2 aktivitas yang menguras energi tanpa hasil strategis."
+        ],
+        "pertanyaan_refleksi": [
+          "Proyek penting mana yang sudah berjalan 80% namun tertunda selesai karena aku tergoda mengejar ide baru?",
+          "Bagaimana aku bisa membangun sistem pendukung administratif agar kreativitasku tidak terhambat oleh detail teknis?",
+          "Apakah aku menyanggupi komitmen baru karena panggilan nilai yang tulus atau karena takut mengecewakan orang lain?"
+        ]
+      }
     },
     "ENTP": {
       "kode": "ENTP",
       "julukan": "The Debater / Inovator Penguji Konsep",
       "kluster": "Analyst",
-      "ringkasan_karakter": "Pribadi yang cerdas, cepat berpikir, dan tidak ragu menantang status quo. ENTP menikmati debat intelektual, pandai menemukan celah logika, dan menciptakan terobosan gagasan baru.",
-      "kekuatan_utama": ["Pemikir Cepat & Cerdas", "Sangat Inovatif & Inisiator", "Pandai Berargumen Logis", "Pencari Peluang Baru", "Berani Beda (Out-of-the-box)"],
-      "kelemahan_utama": ["Suka Memperdebatkan Hal Kecil", "Cepat Bosan pada Eksekusi Rutin", "Terkesan Tidak Peka Perasaan", "Kurang Disiplin pada Struktur"],
-      "gaya_komunikasi": "Cepat, tajam, penuh humor satir, menyukai adu argumen intelektual untuk menguji kualitas sebuah gagasan.",
-      "gaya_relasi": "Menantang pasangan untuk berpikir lebih maju, membawa dinamika diskusi yang seru dan tidak monoton.",
-      "gaya_belajar_kerja": "Belajar paling bergairah melalui perdebatan gagasan, pemecahan teka-teki logika, dan analisis strategi.",
-      "lingkungan_ideal": "Lingkungan yang kompetitif secara intelektual, menghargai inovasi radikal, dan bebas dari aturan kaku.",
-      "potensi_karir": ["Venture Capitalist / Investor", "Konsultan Manajemen", "Entrepreneur / Startup Founder", "Pengacara / Advokat", "Product Strategist"],
-      "saran_pengembangan": "Kembangkan empati saat berdiskusi dan latih ketekunan untuk menyelesaikan detail operasional ide-idemu."
+      "motto_inti": "Tidak ada ide yang kebal dari pengujian—tantang asumsi lama untuk melahirkan terobosan yang jauh lebih cerdas.",
+      "ringkasan_karakter": "ENTP adalah inovator intelektual yang cepat berpikir, cerdik membaca celah sistem, dan gemar menantang status quo demi menemukan cara kerja yang lebih unggul. Mereka memiliki ketangkasan mental luar biasa dalam menghubungkan berbagai konsep, membalikkan sudut pandang konvensional, dan menciptakan solusi kreatif di tengah masalah pelik.\n\nBagi ENTP, perdebatan ide yang sehat bukanlah permusuhan personal, melainkan olahraga mental untuk menguji kekuatan sebuah gagasan. Mereka membawa energi keberanian intelektual, humor tajam, dan semangat kewirausahaan ke dalam setiap proyek yang mereka sentuh.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Ne",
+          "nama": "Extraverted Intuition (Eksplorasi Kemungkinan & Disrupsi Ide)",
+          "penjelasan": "Menangkap berbagai peluang terobosan, pola tersembunyi, dan alternatif solusi kreatif dengan kecepatan tinggi."
+        },
+        "pendukung": {
+          "kode": "Ti",
+          "nama": "Introverted Thinking (Bedah Logika & Pengujian Konsep)",
+          "penjelasan": "Menganalisis konsistensi argumen dan struktur sistem secara tajam untuk membongkar kelemahan asumsi lama."
+        },
+        "tersier": {
+          "kode": "Fe",
+          "nama": "Extraverted Feeling (Karisma Sosial & Membaca Audiens)",
+          "penjelasan": "Membantu ENTP tampil persuasif, jenaka, dan lihai membaca dinamika kelompok saat mempresentasikan gagasan."
+        },
+        "inferior": {
+          "kode": "Si",
+          "nama": "Introverted Sensing (Detail Prosedural & Konsistensi Rutin)",
+          "penjelasan": "Titik rawan yang membuat ENTP cepat bosan pada pelaksanaan detail administratif, kepatuhan prosedur rutin, dan pemeliharaan sistem harian."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Ketangkasan Berpikir & Pemecahan Masalah Inovatif",
+          "deskripsi": "Mampu menghasilkan solusi kreatif tak terduga saat metode standar menemui jalan buntu.",
+          "momen_bersinar": "Transformasi model bisnis, krisis strategis, dan pengembangan produk baru."
+        },
+        {
+          "judul": "Kemampuan Berargumen & Persuasi Logis",
+          "deskripsi": "Sangat lihai menyusun argumen tajam, memetakan sudut pandang lawan, dan meyakinkan pemangku kepentingan.",
+          "momen_bersinar": "Pitching investor, negosiasi kompleks, advokasi hukum, dan konsultasi strategis."
+        },
+        {
+          "judul": "Keberanian Menantang Status Quo",
+          "deskripsi": "Tidak takut mempertanyakan kebiasaan lama yang tidak efisien meski sudah dianggap mapan.",
+          "momen_bersinar": "Audit inovasi organisasi dan perancangan ulang proses kerja."
+        },
+        {
+          "judul": "Wawasan Luas & Kemampuan Adaptasi Cepat",
+          "deskripsi": "Cepat menyerap konsep dari berbagai industri dan mengaplikasikannya ke tantangan baru.",
+          "momen_bersinar": "Peran generalis strategis, venture building, dan proyek lintas fungsi."
+        },
+        {
+          "judul": "Energi Intelektual yang Menantang Tim Bertumbuh",
+          "deskripsi": "Mendorong rekan kerja untuk berpikir lebih kritis, tajam, dan tidak puas dengan jawaban dangkal.",
+          "momen_bersinar": "Sesi brainstorming strategis dan pengembangan talenta kritis."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Cepat Bosan Setelah Tahap Konsep Selesai",
+          "jebakan_bawah_sadar": "Antusias merancang strategi awal namun menunda eksekusi rutin dan detail operasional akhir.",
+          "cara_menetralkan": "Bermitra dengan co-founder atau manajer operasional bertipe eksekutor (ISTJ/ESTJ) untuk mengawal implementasi."
+        },
+        {
+          "judul": "Memperdebatkan Hal Kecil demi Olahraga Mental",
+          "jebakan_bawah_sadar": "Menguji argumen orang lain di saat mereka sebenarnya hanya membutuhkan empati atau dukungan praktis.",
+          "cara_menetralkan": "Tanyakan pada diri sendiri sebelum berargumen: 'Apakah perdebatan ini memperbaiki keputusan penting, atau hanya memuaskan rasa ingin tahuku?'"
+        },
+        {
+          "judul": "Terkesan Kurang Peka terhadap Perasaan Orang Lain",
+          "jebakan_bawah_sadar": "Menyampaikan kritik tajam atau humor satir yang dianggap menyerang secara personal oleh tipe yang lebih sensitif.",
+          "cara_menetralkan": "Bedakan forum debat intelektual dengan percakapan personal yang membutuhkan kehangatan emosional."
+        },
+        {
+          "judul": "Kurang Disiplin terhadap Jadwal & Prosedur Rutin",
+          "jebakan_bawah_sadar": "Mengabaikan tenggat administratif atau komitmen kecil karena terlalu asyik mengejar gagasan baru.",
+          "cara_menetralkan": "Gunakan sistem otomasi jadwal dan batasi jumlah proyek aktif dalam satu waktu."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Lingkungan kerja birokratis yang mengekang kebebasan berpikir dan memaksa kepatuhan buta pada rutinitas.",
+          "Mikro-manajemen ketat atau tugas administratif detail berulang tanpa ruang inovasi.",
+          "Rekan kerja yang menolak diskusi logis dan bersikap defensif secara emosional."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Si Grip), ENTP yang biasanya lincah dan optimistis bisa tiba-tiba menjadi sangat pesimis, terobsesi pada detail teknis atau keluhan fisik kecil, merasa terhambat oleh kegagalan masa lalu, dan menarik diri dari lingkungan.",
+        "protokol_pemulihan": [
+          "Lepaskan diri sementara dari pekerjaan detail rutin dan lakukan diskusi intelektual bebas dengan mentor atau rekan cerdas.",
+          "Pangkas daftar proyek yang terbengkalai hingga tersisa satu tantangan utama yang paling menarik untuk diselesaikan.",
+          "Pulihkan ritme fisik dasar (tidur teratur dan olahraga) yang sering terabaikan saat terlalu asyik berpikir."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling cepat melalui perdebatan gagasan, pemecahan teka-teki logika, studi kasus disrupsi, dan eksperimen strategis. Cenderung menunda tugas yang bersifat hafalan rutin, pelaporan birokratis, atau detail administratif.",
+        "sebagai_pemimpin": "Memimpin dengan tantangan intelektual, mendorong inovasi radikal, menghargai otonomi tim, dan terbuka terhadap kritik dari bawahan.",
+        "sebagai_anggota_tim": "Inovator strategis yang bersinar di bawah pimpinan yang visioner, menghargai kecerdasan analitis, dan tidak mengekang dengan aturan kaku.",
+        "lingkungan_ideal": "Lingkungan yang dinamis, kompetitif secara intelektual, menghargai inovasi berani, fleksibel, dan minim birokrasi.",
+        "lingkungan_toxic": "Lingkungan hierarkis yang kaku, anti-perubahan, penuh pekerjaan rutin monoton, dan menghukum pemikiran kritis.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Kewirausahaan, Modal Ventura, & Strategi Bisnis",
+            "contoh_peran": ["Startup Founder / Serial Entrepreneur", "Venture Capital Analyst", "Management & Strategy Consultant"],
+            "alasan_kecocokan": "Memanfaatkan ketajaman melihat celah pasar baru dan keberanian membangun terobosan bisnis."
+          },
+          {
+            "kluster_bidang": "Hukum, Negosiasi, & Kebijakan Publik",
+            "contoh_peran": ["Pengacara Litigasi / Advokat", "Corporate Negotiator", "Analis Kebijakan & Reformasi Sistem"],
+            "alasan_kecocokan": "Unggul dalam ketangkasan berargumen logis dan membedah celah regulasi."
+          },
+          {
+            "kluster_bidang": "Strategi Produk, Teknologi, & Kreatif",
+            "contoh_peran": ["Product Strategist / Growth Lead", "Creative & Innovation Director", "Systems Thinker"],
+            "alasan_kecocokan": "Selaras dengan kemampuan menghubungkan tren teknologi dengan kebutuhan pengguna baru."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Cepat, tajam, jenaka, penuh tantangan intelektual, dan gemar menguji ide dari berbagai sisi.",
+        "cara_meyakinkan_tipe_ini": "Sajikan argumen logis yang segar, ajak berdiskusi secara setara tanpa nada menggurui, dan tunjukkan tantangan intelektual di dalamnya.",
+        "gaya_relasi_emosional": "Menantang pasangan untuk bertumbuh secara intelektual, membawa dinamika diskusi yang seru, dan menghargai kebebasan satu sama lain.",
+        "pola_konflik_dan_solusi": "Cenderung memperlakukan konflik sebagai debat logika untuk mencari siapa yang paling masuk akal. Solusinya adalah menurunkan mode debat dan fokus mendengarkan validasi perasaan pasangan terlebih dahulu."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Menggabungkan kejeniusan ideasi dengan disiplin eksekusi tuntas serta kepekaan empati dalam komunikasi sehari-hari.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Pilih satu proyek strategis dan bangun kolaborasi dengan partner eksekutor untuk mengawal penyelesaian detailnya hingga tuntas.",
+          "Minggu 3: Terapkan 'Mode Mendengar Empatik' saat orang terdekat bercerita—tahan dorongan untuk mengoreksi atau memberi debat tandingan.",
+          "Minggu 4: Audit seluruh proyek yang terbuka dan tutup atau delegasikan proyek yang tidak lagi memberikan dampak utama."
+        ],
+        "pertanyaan_refleksi": [
+          "Peluang besar mana yang gagal kukuasai secara maksimal karena aku berpindah ke ide baru sebelum tahap eksekusi matang?",
+          "Kapan kebiasaan menguji argumen orang lain justru menjauhkan sekutu yang sebenarnya mendukung visiku?",
+          "Siapa sosok eksekutor terstruktur yang perlu kuajak bermitra agar gagasan-gagasanku terwujud nyata?"
+        ]
+      }
     },
     "ESTJ": {
       "kode": "ESTJ",
       "julukan": "The Executive / Administrator Tegas",
       "kluster": "Sentinel",
-      "ringkasan_karakter": "Pengorganisasi alami yang tegas, efisien, dan berorientasi pada hasil nyata. ESTJ unggul dalam mengelola proyek, menegakkan aturan, serta memastikan seluruh anggota tim bekerja teratur.",
-      "kekuatan_utama": ["Kepemimpinan Tegas & Jelas", "Sangat Terstruktur & Disiplin", "Efisien dalam Mengelola Sumber Daya", "Setia & Bertanggung Jawab", "Hasil Kerja Terukur"],
-      "kelemahan_utama": ["Cenderung Otoriter / Kaku", "Kesusahan Beradaptasi pada Perubahan", "Kurang Peka pada Perasaan Orang", "Menilai Orang Lain Terlalu Cepat"],
-      "gaya_komunikasi": "Lugas, instruktif, terstruktur, berbasis data kinerja faktual, dan menuntut kepastian.",
-      "gaya_relasi": "Dapat diandalkan sebagai pelindung dan penyedia utama, konsisten, serta menghargai keteraturan keluarga.",
-      "gaya_belajar_kerja": "Belajar paling efektif lewat kerangka sistem terencana, contoh nyata keberhasilan, dan target terukur.",
-      "lingkungan_ideal": "Lingkungan hirarkis yang jelas, profesional, berfokus pada kedisiplinan dan pencapaian efisiensi target.",
-      "potensi_karir": ["General Manager / Operations Director", "Project Manager", "Kepala Sekolah / Rektor", "Manajer Keuangan", "Perwira / Manajer Logistik"],
-      "saran_pengembangan": "Dengarkan masukan dari orang lain dengan rendah hati dan luangkan waktu memahami emosi anggota timmu."
+      "motto_inti": "Ketertiban, kejelasan peran, dan akuntabilitas eksekusi adalah fondasi utama tercapainya hasil besar.",
+      "ringkasan_karakter": "ESTJ adalah pengorganisasi alami yang tegas, efisien, dan berorientasi penuh pada hasil nyata yang terukur. Mereka memiliki kemampuan luar biasa untuk mengambil situasi yang kacau, memetakannya ke dalam struktur tugas yang jelas, menetapkan standar kinerja, serta menggerakkan tim menuju target tepat waktu.\n\nMenjunjung tinggi integritas, tradisi kerja keras, dan tanggung jawab, ESTJ tidak menyukai alasan yang bertele-tele atau ketidakkonsistenan. Mereka adalah pemimpin operasional yang dapat diandalkan untuk menjaga stabilitas dan produktivitas organisasi dalam skala besar.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Te",
+          "nama": "Extraverted Thinking (Komando Sistem & Efisiensi Eksekusi)",
+          "penjelasan": "Mengatur sumber daya, alur kerja, dan metrik kinerja secara objektif agar target tercapai dengan standar tertinggi."
+        },
+        "pendukung": {
+          "kode": "Si",
+          "nama": "Introverted Sensing (Preseden Faktual & Disiplin Prosedur)",
+          "penjelasan": "Menggunakan pengalaman teruji dan detail fakta lapangan untuk memastikan ketertiban dan konsistensi operasional."
+        },
+        "tersier": {
+          "kode": "Ne",
+          "nama": "Extraverted Intuition (Adaptasi Taktis & Peluang Perbaikan)",
+          "penjelasan": "Membantu melihat alternatif perbaikan metode kerja ketika data menunjukkan prosedur lama mulai melambat."
+        },
+        "inferior": {
+          "kode": "Fi",
+          "nama": "Introverted Feeling (Kepekaan Emosi Personal & Kerentanan)",
+          "penjelasan": "Titik rawan yang membuat ESTJ kesulitan mengekspresikan sisi lembut diri atau merasa terganggu ketika nilai pribadinya dipertanyakan."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Kepemimpinan Tegas & Kejelasan Arah Kerja",
+          "deskripsi": "Mampu menetapkan ekspektasi, pembagian peran, dan tenggat waktu yang jernih sehingga tim tidak bingung.",
+          "momen_bersinar": "Manajemen proyek skala besar, operasi bisnis, dan turn-around divisi."
+        },
+        {
+          "judul": "Efisiensi Tinggi dalam Pengelolaan Sumber Daya",
+          "deskripsi": "Cepat mengidentifikasi pemborosan waktu, anggaran, maupun tenaga serta langsung menertibkannya.",
+          "momen_bersinar": "Optimasi anggaran, manajemen rantai pasok, dan tata kelola operasional."
+        },
+        {
+          "judul": "Komitmen Baja terhadap Tanggung Jawab",
+          "deskripsi": "Selalu berdiri di garis depan memikul akuntabilitas tim dan menuntaskan janji kerja hingga selesai.",
+          "momen_bersinar": "Posisi manajerial kunci yang menuntut keandalan tinggi."
+        },
+        {
+          "judul": "Objektivitas Evaluasi Berbasis Kinerja",
+          "deskripsi": "Menilai keberhasilan secara adil berdasarkan fakta kontribusi nyata, bukan kedekatan personal.",
+          "momen_bersinar": "Penilaian kinerja tim, audit operasional, dan penegakan standar mutu."
+        },
+        {
+          "judul": "Keberanian Mengambil Keputusan Cepat",
+          "deskripsi": "Tidak ragu mengambil langkah tegas di saat situasi membutuhkan kepastian komando.",
+          "momen_bersinar": "Penanganan hambatan operasional dan pengambilan keputusan manajerial."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Cenderung Otoriter & Terlalu Mengontrol",
+          "jebakan_bawah_sadar": "Memaksakan cara kerja standar sendiri sehingga anggota tim yang kreatif merasa tidak diberi ruang otonomi.",
+          "cara_menetralkan": "Tetapkan standar hasil akhir (KPI) yang jelas, lalu beri kebebasan tim memilih metode eksekusinya."
+        },
+        {
+          "judul": "Kurang Peka terhadap Dinamika Emosional Tim",
+          "jebakan_bawah_sadar": "Menyampaikan koreksi secara langsung dan keras sehingga bawahan merasa terintimidasi atau tidak dihargai.",
+          "cara_menetralkan": "Sampaikan kritik kinerja secara empat mata dengan bahasa objektif yang fokus pada perbaikan perilaku, bukan serangan karakter."
+        },
+        {
+          "judul": "Menilai Terlalu Cepat Berdasarkan Standar Lama",
+          "jebakan_bawah_sadar": "Menolak pendekatan baru yang tidak biasa sebelum memberi kesempatan pembuktian data.",
+          "cara_menetralkan": "Adakan sesi evaluasi terbuka berkala untuk menguji ide-ide baru dari anggota tim."
+        },
+        {
+          "judul": "Workaholism & Sulit Melepas Kendali",
+          "jebakan_bawah_sadar": "Terus bekerja keras memantau semua lini hingga mengabaikan pemulihan energi pribadi dan keluarga.",
+          "cara_menetralkan": "Bangun lapisan pemimpin kedua (delegation ladder) dan patuhi batas jam istirahat secara disiplin."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Ketidakdisiplinan, pelanggaran komitmen, dan sikap tidak profesional dari rekan maupun bawahan.",
+          "Kekacauan sistem tanpa kejelasan wewenang atau pimpinan yang ragu-ragu mengambil keputusan.",
+          "Merasa kehilangan kendali atas target penting akibat faktor eksternal yang tidak terduga."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Fi Grip), ESTJ yang biasanya tegas dan rasional bisa tiba-tiba merasa sangat kesepian, tidak dihargai atas segala kerja kerasnya, menjadi sangat sensitif terhadap kritik kecil, atau meledak dalam kemarahan yang defensif.",
+        "protokol_pemulihan": [
+          "Tarik diri sejenak dari peran komando untuk beristirahat secara fisik tanpa memeriksa laporan kerja.",
+          "Berbagi cerita dengan pasangan atau sahabat tepercaya di luar lingkungan kerja agar bisa melepas baju 'pemimpin kuat'.",
+          "Lakukan olahraga fisik terukur atau aktivitas luar ruangan untuk melepaskan ketegangan."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling efektif melalui kerangka sistem terencana, panduan praktis yang jelas, studi kasus keberhasilan nyata, dan target terukur. Cenderung menunda tugas yang bersifat spekulatif abstrak tanpa kejelasan manfaat praktis.",
+        "sebagai_pemimpin": "Memimpin dengan ketegasan, struktur organisasi jelas, pembagian target terukur, dan konsistensi penegakan aturan.",
+        "sebagai_anggota_tim": "Eksekutor senior yang sangat dapat diandalkan; berkembang pesat di bawah pimpinan yang kompeten, tegas, dan menghargai pencapaian nyata.",
+        "lingkungan_ideal": "Organisasi yang terstruktur profesional, memiliki hirarki wewenang jelas, berorientasi pada pencapaian target, dan menjunjung disiplin.",
+        "lingkungan_toxic": "Lingkungan yang permisif terhadap kelalaian, tidak memiliki aturan jelas, lamban mengambil keputusan, dan penuh drama emosional.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Manajemen Eksekutif, Operasional, & Proyek",
+            "contoh_peran": ["Chief Operating Officer (COO) / General Manager", "Senior Project Manager", "Operations & Logistics Director"],
+            "alasan_kecocokan": "Memanfaatkan bakat alami dalam mengoordinasi tim besar dan memastikan target tercapai tepat waktu."
+          },
+          {
+            "kluster_bidang": "Keuangan, Perbankan, & Tata Kelola Institusi",
+            "contoh_peran": ["Manajer Keuangan / Kontroler", "Branch Manager Perbankan", "Kepala Administrasi / Rektorat"],
+            "alasan_kecocokan": "Unggul dalam menjaga kepatuhan anggaran, efisiensi sumber daya, dan stabilitas institusi."
+          },
+          {
+            "kluster_bidang": "Hukum, Regulasi, & Ketertiban Publik",
+            "contoh_peran": ["Jaksa / Hakim", "Manajer Kepatuhan & Regulasi", "Perwira / Manajer Keamanan Operasional"],
+            "alasan_kecocokan": "Selaras dengan ketegasan prinsip, akuntabilitas publik, dan penegakan aturan."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Lugas, instruktif, terstruktur berbasis fakta kinerja, dan menuntut kejelasan komitmen.",
+        "cara_meyakinkan_tipe_ini": "Sampaikan usulan secara terstruktur, didukung data hasil nyata, jadwal eksekusi jelas, dan hormati waktu mereka.",
+        "gaya_relasi_emosional": "Pelindung dan penyedia yang sangat dapat diandalkan, setia pada komitmen keluarga, serta menunjukkan kasih sayang lewat tanggung jawab nyata.",
+        "pola_konflik_dan_solusi": "Cenderung ingin segera menuntaskan konflik dengan menetapkan aturan perbaikan. Solusinya adalah meluangkan waktu mendengarkan perasaan pasangan secara lembut sebelum menawarkan solusi."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Mengembangkan kepemimpinan yang tidak hanya tegas dalam sistem, tetapi juga hangat dalam mendengarkan aspirasi serta emosi manusia.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Dalam rapat evaluasi tim, ajukan pertanyaan 'Apa hambatan yang kalian rasakan dan ide perbaikan apa yang kalian miliki?' sebelum memberi instruksi.",
+          "Minggu 3: Sampaikan apresiasi personal yang spesifik atas usaha anggota tim atau anggota keluarga minimal 3 kali dalam seminggu.",
+          "Minggu 4: Delegasikan satu tanggung jawab operasional penuh kepada anggota tim tanpa melakukan intervensi di tengah jalan."
+        ],
+        "pertanyaan_refleksi": [
+          "Apakah ketegasanku akhir-akhir ini mendorong tim bertumbuh mandiri, atau justru membuat mereka takut berinisiatif?",
+          "Bagaimana aku bisa menyampaikan standar tinggi tanpa membuat orang terdekat merasa kurang dihargai secara emosional?",
+          "Bagian pekerjaan mana yang sebenarnya bisa kudelegasikan agar aku memiliki ruang istirahat yang sehat?"
+        ]
+      }
     },
     "ESFJ": {
       "kode": "ESFJ",
       "julukan": "The Provider / Pengayom Komunitas",
       "kluster": "Sentinel",
-      "ringkasan_karakter": "Pribadi yang ramah, kolaboratif, dan sangat peduli pada kesejahteraan lingkungan sosialnya. ESFJ menyukai keteraturan, pandai membangun hubungan dekat, serta berdedikasi melayani sesama.",
-      "kekuatan_utama": ["Membangun Keharmonisan Komunitas", "Sangat Perhatian & Suportif", "Teratur & Pandai Mengatur Acara", "Setia & Bertanggung Jawab", "Komunikator Sosial Baik"],
-      "kelemahan_utama": ["Sangat Rentan terhadap Kritik", "Terlalu Cemas tentang Pandangan Orang", "Kesusahan Menerima Perubahan Aturan", "Sering Mengorbankan Diri Sendiri"],
-      "gaya_komunikasi": "Hangat, inklusif, fokus pada nilai kebersamaan, dan rajin menanyakan kabar emosional orang lain.",
-      "gaya_relasi": "Sangat perhatian, mengingat setiap detail momen spesial, serta mendedikasikan waktu penuh untuk keluarga.",
-      "gaya_belajar_kerja": "Belajar paling bergairah melalui kerja kelompok interaktif, panduan praktis, dan dukungan positif pengajar.",
-      "lingkungan_ideal": "Lingkungan yang hangat, kolaboratif, menjunjung tinggi kekeluargaan, serta saling menghargai.",
-      "potensi_karir": ["HR Manager / Employee Relations", "Office Manager", "Koordinator Komunitas / Event", "Pendidik / Guru SD-SMP", "Manajer Layanan Pelanggan"],
-      "saran_pengembangan": "Jangan mendasarkan harga dirimu pada penilaian orang lain dan belajarlah menerima kritik sebagai sarana tumbuh."
+      "motto_inti": "Kekuatan sebuah komunitas lahir ketika setiap anggotanya merasa diperhatikan, dihargai, dan terhubung satu sama lain.",
+      "ringkasan_karakter": "ESFJ adalah penggerak harmoni sosial yang hangat, terorganisasi, dan sangat peduli pada kesejahteraan lingkungan di sekitarnya. Mereka memiliki kemampuan alami untuk menyatukan orang-orang, mengingat detail kebutuhan personal setiap individu, serta memastikan seluruh kebutuhan praktis kelompok terpenuhi dengan rapi.\n\nMenjunjung tinggi nilai kebersamaan, kesetiaan, dan tanggung jawab sosial, ESFJ paling bahagia ketika melihat orang-orang di sekitarnya rukun dan berkembang. Mereka adalah tuan rumah maupun koordinator tim yang sigap memastikan tidak ada satu pun yang merasa terabaikan.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Fe",
+          "nama": "Extraverted Feeling (Harmoni Sosial & Kepedulian Aktif)",
+          "penjelasan": "Membaca kebutuhan emosional kelompok secara cepat dan menggerakkan tindakan nyata untuk menjaga kedekatan serta moral bersama."
+        },
+        "pendukung": {
+          "kode": "Si",
+          "nama": "Introverted Sensing (Ketertiban Praktis & Memori Detail)",
+          "penjelasan": "Mengorganisasi jadwal, tradisi, dan detail kebutuhan nyata orang lain secara rapi agar lingkungan berjalan stabil."
+        },
+        "tersier": {
+          "kode": "Ne",
+          "nama": "Extraverted Intuition (Kreativitas Kolaboratif & Peluang Sosial)",
+          "penjelasan": "Membantu menciptakan variasi kegiatan dan ide-ide segar untuk menghidupkan kebersamaan tim maupun komunitas."
+        },
+        "inferior": {
+          "kode": "Ti",
+          "nama": "Introverted Thinking (Analisis Objektif Tanpa Sentimen)",
+          "penjelasan": "Titik rawan yang membuat ESFJ merasa tidak nyaman menghadapi kritik logis yang dingin atau mengambil keputusan yang menyakiti perasaan orang lain."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Membangun Kohesi & Keharmonisan Tim",
+          "deskripsi": "Mampu mencairkan sekat antar-individu dan menciptakan budaya kerja yang saling mendukung.",
+          "momen_bersinar": "Pengelolaan SDM, integrasi tim baru, dan pengembangan komunitas."
+        },
+        {
+          "judul": "Koordinasi Acara & Operasional Praktis",
+          "deskripsi": "Sangat teratur dalam merancang detail logistik sekaligus memastikan kenyamanan setiap peserta.",
+          "momen_bersinar": "Manajemen acara korporat, administrasi kantor, dan layanan tamu VIP."
+        },
+        {
+          "judul": "Empati Responsif & Pelayanan Prima",
+          "deskripsi": "Cepat menangkap keluhan atau kebutuhan klien dan menindaklanjutinya dengan keramahan tulus.",
+          "momen_bersinar": "Layanan pelanggan strategis, hubungan masyarakat, dan pendampingan klien."
+        },
+        {
+          "judul": "Kesetiaan & Dedikasi pada Komitmen Bersama",
+          "deskripsi": "Selalu hadir memenuhi kewajiban sosial maupun profesional dengan integritas dan semangat melayani.",
+          "momen_bersinar": "Peran penghubung lintas divisi dan kepemimpinan berbasis pelayanan."
+        },
+        {
+          "judul": "Komunikasi Interpersonal yang Hangat & Inklusif",
+          "deskripsi": "Pandai merangkul berbagai kalangan sehingga setiap orang merasa dihargai pendapatnya.",
+          "momen_bersinar": "Fasilitasi diskusi kelompok, pendidikan, dan kerja sosial."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Terlalu Memikirkan Penilaian Orang Lain",
+          "jebakan_bawah_sadar": "Mengukur harga diri dari penerimaan sosial sehingga sulit mengambil keputusan tegas yang tidak populer.",
+          "cara_menetralkan": "Tetapkan 3 prinsip prioritas objektif sebagai dasar keputusan sebelum mempertimbangkan reaksi emosional lingkungan."
+        },
+        {
+          "judul": "Sangat Rentan terhadap Kritik Personal",
+          "jebakan_bawah_sadar": "Merasa sangat terpukul ketika niat baik atau usahanya dikritik secara objektif.",
+          "cara_menetralkan": "Latih melihat kritik sebagai umpan balik terhadap proses kerja, bukan penolakan terhadap kasih sayangmu."
+        },
+        {
+          "judul": "Mengorbankan Batas Diri demi Memenuhi Semua Orang",
+          "jebakan_bawah_sadar": "Terus mengambil tanggung jawab membantu orang lain hingga mengalami kelelahan fisik dan emosional.",
+          "cara_menetralkan": "Jadwalkan waktu perawatan diri yang tidak bisa diganggu gugat setiap minggu."
+        },
+        {
+          "judul": "Resistensi terhadap Perubahan Aturan Mendadak",
+          "jebakan_bawah_sadar": "Merasa cemas ketika kebiasaan atau struktur kelompok yang sudah harmonis diubah secara drastis.",
+          "cara_menetralkan": "Fokus pada bagaimana perubahan tersebut dapat membawa manfaat baru bagi kesejahteraan anggota tim."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Konflik terbuka yang penuh permusuhan atau perpecahan di dalam keluarga maupun tim kerja.",
+          "Merasa usaha dan kepeduliannya diabaikan, tidak dihargai, atau disalahpahami.",
+          "Dipaksa mengambil keputusan dingin yang merugikan rekan kerja secara personal."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Ti Grip), ESFJ yang biasanya hangat dan suportif bisa berubah menjadi sangat kritis, sibuk mencari-cari kesalahan logika orang lain dengan nada tajam, atau terjebak dalam overthinking yang menyalahkan diri sendiri secara ekstrem.",
+        "protokol_pemulihan": [
+          "Ambil jeda dari peran mengurus kebutuhan semua orang dan luangkan waktu tenang untuk diri sendiri.",
+          "Berdiskusi dengan satu sahabat atau mentor tepercaya yang mampu memberikan perspektif objektif yang menenangkan.",
+          "Kembali terhubung dengan aktivitas praktis sederhana yang memberi rasa tertib dan damai."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling efektif melalui kerja kelompok interaktif, panduan praktis terstruktur, studi kasus nyata, dan umpan balik positif dari pengajar. Cenderung menunda tugas apabila harus bekerja terisolasi dalam materi teori abstrak tanpa interaksi manusia.",
+        "sebagai_pemimpin": "Memimpin dengan kehangatan pengayom, menjaga kejelasan prosedur kerja, membangun solidaritas tim yang kuat, dan memastikan kesejahteraan anggota diperhatikan.",
+        "sebagai_anggota_tim": "Koordinator kolaborasi yang sangat dapat diandalkan; bersinar di bawah pimpinan yang komunikatif, apresiatif, dan menghargai kerja sama tim.",
+        "lingkungan_ideal": "Budaya kerja yang hangat, kolaboratif, teratur, menjunjung etika saling menghargai, dan berorientasi pada pelayanan manusia.",
+        "lingkungan_toxic": "Lingkungan yang dingin, hiper-kompetitif saling menjatuhkan, penuh kritik sinis, dan mengabaikan hubungan antarmanusia.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Sumber Daya Manusia & Pengembangan Organisasi",
+            "contoh_peran": ["HR Manager / Employee Relations", "People & Culture Specialist", "Internal Communications Lead"],
+            "alasan_kecocokan": "Memanfaatkan empati sosial dan kemampuan koordinasi untuk menjaga kesehatan budaya organisasi."
+          },
+          {
+            "kluster_bidang": "Layanan Pelanggan, Operasional Kantor, & Event",
+            "contoh_peran": ["Customer Service Manager", "Office & Operations Manager", "Corporate Event & Community Coordinator"],
+            "alasan_kecocokan": "Unggul dalam memadukan ketelitian logistik dengan keramahan pelayanan."
+          },
+          {
+            "kluster_bidang": "Pendidikan, Kesehatan, & Pelayanan Sosial",
+            "contoh_peran": ["Pendidik / Guru SD-SMP", "Koordinator Layanan Kesehatan", "Konselor Keluarga"],
+            "alasan_kecocokan": "Selaras dengan panggilan untuk membimbing dan merawat pertumbuhan sesama secara terstruktur."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Hangat, inklusif, ekspresif, dan aktif menanyakan kondisi emosional lawan bicara.",
+        "cara_meyakinkan_tipe_ini": "Sampaikan ide dengan nada ramah, tunjukkan manfaat positifnya bagi keharmonisan tim atau keluarga, dan apresiasi kontribusi mereka.",
+        "gaya_relasi_emosional": "Sangat perhatian, mengingat setiap momen spesial, dan mendedikasikan energi penuh untuk kebahagiaan serta kenyamanan keluarga.",
+        "pola_konflik_dan_solusi": "Sangat tidak nyaman dengan suasana dingin atau pertengkaran. Solusinya adalah memastikan komitmen hubungan tetap aman sebelum membahas perbedaan sudut pandang secara jujur."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Membangun ketegasan objektif dan kemandirian harga diri agar tetap kokoh meski menghadapi perbedaan pendapat atau kritik.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Sebelum menyetujui permintaan bantuan baru, evaluasi secara objektif apakah tugas tersebut selaras dengan prioritas utamamu minggu ini.",
+          "Minggu 3: Saat menerima masukan, tarik napas sejenak dan catat satu poin perbaikan teknis tanpa membawanya ke perasaan pribadi.",
+          "Minggu 4: Sisihkan 2 jam khusus akhir pekan murni untuk kegiatan yang kamu sukai sendiri tanpa mengurus agenda orang lain."
+        ],
+        "pertanyaan_refleksi": [
+          "Keputusan penting mana yang terus kutunda karena terlalu khawatir pada reaksi tidak setuju dari orang sekitar?",
+          "Di area mana aku merasa lelah karena terus memberi perhatian tanpa menyisakan ruang untuk diriku sendiri?",
+          "Bagaimana aku bisa membedakan antara masukan profesional yang membangun dengan penolakan personal?"
+        ]
+      }
     },
     "ENFJ": {
       "kode": "ENFJ",
       "julukan": "The Protagonist / Pemimpin Karismatik",
       "kluster": "Diplomat",
-      "ringkasan_karakter": "Pemimpin karismatik yang penuh empati dan mampu menginspirasi orang lain untuk mencapai potensi tertinggi mereka. ENFJ pandai menyatukan kelompok dan dipandu oleh visi kemanusiaan yang kuat.",
-      "kekuatan_utama": ["Karismatik & Menginspirasi", "Empati Sosio-Emosional Luar Biasa", "Kemampuan Komunikasi Massa", "Pengorganisasi Orang yang Baik", "Visi Kemanusiaan Tinggi"],
-      "kelemahan_utama": ["Terlalu Mengabaikan Kebutuhan Diri", "Sangat Terpukul jika Gagal Membantu", "Cenderung Terlalu Mengatur (Idealistis)", "Sensitif terhadap Konflik"],
-      "gaya_komunikasi": "Inspiratif, persuasif, Penuh dorongan positif, dan mahir membangun antusiasme pendengarnya.",
-      "gaya_relasi": "Sangat berkomitmen, terbuka, memberikan dukungan emosional tanpa batas pada pertumbuhan pasangan.",
-      "gaya_belajar_kerja": "Belajar paling maksimal lewat diskusi kelompok yang berfokus pada ide-ide pengembangan potensi manusia.",
-      "lingkungan_ideal": "Lingkungan organisasi yang berorientasi pada nilai kemanusiaan, kolaboratif, dan mendukung kepemimpinan inklusif.",
-      "potensi_karir": ["Talent Development Manager", "Executive Coach / Motivator", "Direktur Organisasi Nirlaba / LSM", "Konselor Pernikahan / Keluarga", "Manajer Pelatihan (L&D)"],
-      "saran_pengembangan": "Tetapkan batas emosional yang sehat dan luangkan waktu khusus untuk merawat dirimu sendiri (self-care)."
+      "motto_inti": "Kepemimpinan sejati adalah membangkitkan keyakinan dalam diri orang lain bahwa mereka mampu mencapai potensi tertingginya.",
+      "ringkasan_karakter": "ENFJ adalah pemimpin karismatik yang memadukan visi kemanusiaan tajam dengan kecerdasan sosio-emosional luar biasa. Mereka memiliki kemampuan alami untuk membaca potensi tersembunyi dalam diri orang lain, merangkul perbedaan, dan menyatukan kelompok menuju tujuan bersama yang bermakna.\n\nKomunikator persuasif yang penuh empati, ENFJ tidak sekadar mengarahkan dari atas; mereka hadir mendampingi pertumbuhan setiap anggota tim dengan ketulusan. Semangat mereka untuk menciptakan dampak positif bagi sesama menjadikan mereka katalisator perubahan sosial maupun budaya organisasi.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Fe",
+          "nama": "Extraverted Feeling (Kepemimpinan Empatik & Mobilisasi Sosial)",
+          "penjelasan": "Menyelaraskan energi kelompok, menginspirasi kesadaran kolektif, dan merespons kebutuhan emosional manusia secara cepat."
+        },
+        "pendukung": {
+          "kode": "Ni",
+          "nama": "Introverted Intuition (Visi Masa Depan & Pembacaan Pola)",
+          "penjelasan": "Menangkap arah perkembangan jangka panjang dan potensi laten individu maupun organisasi di balik kondisi saat ini."
+        },
+        "tersier": {
+          "kode": "Se",
+          "nama": "Extraverted Sensing (Kehadiran Karismatik & Eksekusi Nyata)",
+          "penjelasan": "Membantu ENFJ tampil memukau saat berbicara di depan publik dan tangkas menangkap momentum interaksi langsung."
+        },
+        "inferior": {
+          "kode": "Ti",
+          "nama": "Introverted Thinking (Evaluasi Logis Dingin & Batas Objektif)",
+          "penjelasan": "Titik rawan yang memicu keraguan diri berlebihan ketika dikritik secara analitis dingin atau saat harus mengambil keputusan rasional yang tidak populer."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Kepemimpinan Karismatik & Menginspirasi",
+          "deskripsi": "Mampu menyalakan antusiasme dan rasa percaya diri anggota tim untuk melampaui target yang semula terasa mustahil.",
+          "momen_bersinar": "Transformasi tim, peluncuran visi organisasi, dan kepemimpinan gerakan sosial."
+        },
+        {
+          "judul": "Empati Sosio-Emosional & Membaca Potensi Manusia",
+          "deskripsi": "Peka terhadap kekuatan unik setiap individu dan pandai menempatkan orang pada peran yang membuat mereka bersinar.",
+          "momen_bersinar": "Coaching eksekutif, pengembangan talenta, dan manajemen perubahan."
+        },
+        {
+          "judul": "Komunikasi Persuasif & Public Speaking Unggul",
+          "deskripsi": "Menyampaikan gagasan kompleks menjadi narasi yang menyentuh hati dan menggerakkan tindakan nyata.",
+          "momen_bersinar": "Presentasi strategis, fasilitasi lokakarya, dan hubungan eksternal."
+        },
+        {
+          "judul": "Kemampuan Membangun Konsensus Lintas Kelompok",
+          "deskripsi": "Lihai menjembatani perbedaan kepentingan menjadi kesepakatan kolaboratif yang saling menguntungkan.",
+          "momen_bersinar": "Negosiasi kemitraan strategis dan mediasi konflik organisasi."
+        },
+        {
+          "judul": "Visi Kemanusiaan yang Berorientasi Dampak",
+          "deskripsi": "Selalu mengaitkan pertumbuhan bisnis atau organisasi dengan nilai kebermanfaatan jangka panjang bagi manusia.",
+          "momen_bersinar": "Perumusan strategi CSR, budaya perusahaan, dan inovasi edukasi."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Terlalu Mengabaikan Kebutuhan Pribadi (Self-Sacrifice)",
+          "jebakan_bawah_sadar": "Terus memprioritaskan pertumbuhan dan masalah orang lain hingga mengalami kelelahan fisik maupun emosional.",
+          "cara_menetralkan": "Jadwalkan waktu pemulihan pribadi secara disiplin sebagai bagian dari tanggung jawab kepemimpinan."
+        },
+        {
+          "judul": "Cenderung Terlalu Mengarahkan karena Idealisme",
+          "jebakan_bawah_sadar": "Saking yakinnya pada potensi seseorang, ENFJ terkadang terlalu aktif mengatur jalan hidup atau cara kerja orang tersebut.",
+          "cara_menetralkan": "Gunakan pendekatan pertanyaan coaching dibanding memberi arahan langsung agar orang lain tetap memiliki rasa kepemilikan."
+        },
+        {
+          "judul": "Sangat Terpukul jika Gagal Membantu atau Dikritik Keras",
+          "jebakan_bawah_sadar": "Menyalahkan diri sendiri secara berlebihan ketika orang yang dibimbing memilih jalan berbeda atau memberi kritik tajam.",
+          "cara_menetralkan": "Sadari batas kendali diri: tugas pemimpin adalah membuka jalan, bukan memikul pilihan hidup setiap orang."
+        },
+        {
+          "judul": "Menunda Keputusan Tegas demi Menjaga Harmoni",
+          "jebakan_bawah_sadar": "Terlalu lama memberi kesempatan pada anggota tim yang tidak berkinerja karena tidak tega mengambil tindakan tegas.",
+          "cara_menetralkan": "Gunakan standar evaluasi objektif berbatas waktu agar keadilan bagi seluruh tim tetap terjaga."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Konflik berkepanjangan atau ketidakpercayaan di dalam tim yang sudah dibina dengan sepenuh hati.",
+          "Lingkungan kerja yang sinis, manipulatif, dan mengabaikan pengembangan manusia.",
+          "Beban tanggung jawab emosional berlebih tanpa waktu istirahat pribadi."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Ti Grip), ENFJ yang biasanya hangat dan optimistis dapat berubah menjadi sangat kritis, sinis terhadap motivasi orang lain, terobsesi mencari-cari kesalahan logika diri sendiri, dan menarik diri secara tiba-tiba.",
+        "protokol_pemulihan": [
+          "Tarik diri sementara dari peran penyelamat atau pemimpin untuk beristirahat di lingkungan yang tenang.",
+          "Berdiskusi dengan mentor atau coach sejawat yang mampu mendengarkan tanpa menuntut solusi dari Anda.",
+          "Lakukan evaluasi objektif di atas kertas untuk memisahkan tanggung jawab pribadi dari masalah orang lain."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling maksimal melalui diskusi kelompok dinamis, studi kasus kepemimpinan manusia, mentoring interaktif, dan materi yang terhubung dengan visi perubahan nyata. Cenderung menunda tugas yang bersifat teknis terisolasi tanpa interaksi manusia.",
+        "sebagai_pemimpin": "Memimpin dengan visi inspiratif, pendekatan coaching personal, pengakuan tulus atas kontribusi tim, dan dorongan kolaborasi kuat.",
+        "sebagai_anggota_tim": "Penggerak inisiatif dan penyatu tim yang bersinar di bawah pimpinan yang visioner, menghargai kecerdasan emosional, dan memberi ruang kepemimpinan.",
+        "lingkungan_ideal": "Organisasi yang berorientasi pada misi kemanusiaan, pengembangan talenta, kolaborasi terbuka, dan budaya saling memberdayakan.",
+        "lingkungan_toxic": "Lingkungan yang otoriter dingin, penuh intrik saling menjatuhkan, dan mengabaikan kesejahteraan psikologis karyawan.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Pengembangan Kepemimpinan, Coaching, & SDM",
+            "contoh_peran": ["VP / Direktur People & Culture", "Executive & Leadership Coach", "Learning & Development (L&D) Head"],
+            "alasan_kecocokan": "Memanfaatkan bakat alami membaca potensi manusia dan menginspirasi transformasi kinerja."
+          },
+          {
+            "kluster_bidang": "Komunikasi Publik, Advokasi, & Organisasi Dampak",
+            "contoh_peran": ["Direktur Organisasi Nirlaba / LSM", "Corporate Communications & PR Director", "Politisi / Pemimpin Komunitas"],
+            "alasan_kecocokan": "Unggul dalam menyatukan visi kolektif dan menggerakkan partisipasi publik secara luas."
+          },
+          {
+            "kluster_bidang": "Konseling, Edukasi, & Konsultasi Organisasi",
+            "contoh_peran": ["Konselor Pernikahan / Keluarga", "Konsultan Transformasi Budaya", "Dekan / Pemimpin Institusi Pendidikan"],
+            "alasan_kecocokan": "Selaras dengan komitmen mendalam pada pertumbuhan intelektual dan emosional manusia."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Inspiratif, persuasif, penuh dorongan positif, dan peka menyesuaikan gaya bicara dengan kebutuhan pendengar.",
+        "cara_meyakinkan_tipe_ini": "Tunjukkan ketulusan niat, jelaskan visi dampak positifnya bagi pertumbuhan manusia, dan ajak berdiskusi secara kolaboratif.",
+        "gaya_relasi_emosional": "Sangat berkomitmen, terbuka, ekspresif dalam dukungan emosional, dan berdedikasi penuh membantu pasangan meraih impiannya.",
+        "pola_konflik_dan_solusi": "Ingin segera menyelesaikan kesalahpahaman melalui dialog terbuka. Solusinya adalah memastikan pasangan yang lebih introvert diberi waktu memproses pikiran sebelum diajak berdiskusi panjang."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Menjaga keseimbangan batas energi pribadi serta menguatkan ketegasan evaluasi objektif dalam mengambil keputusan sulit.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Jadwalkan minimal 3 sesi 'Me-Time Tanpa Ponsel' berdurasi 1 jam setiap minggu untuk memulihkan energi emosional.",
+          "Minggu 3: Dalam sesi bimbingan tim, latih mengajukan 3 pertanyaan eksploratif sebelum memberikan saran solusi.",
+          "Minggu 4: Evaluasi satu keputusan sulit yang sempat tertunda demi menjaga perasaan orang lain, lalu tetapkan langkah objektif yang adil."
+        ],
+        "pertanyaan_refleksi": [
+          "Siapa orang yang sedang kubantu secara berlebihan hingga justru menghambat kemandiriannya untuk belajar sendiri?",
+          "Keputusan tegas apa yang sebenarnya dibutuhkan timku saat ini meskipun terasa tidak nyaman secara emosional?",
+          "Kapan terakhir kali aku mengisi ulang tangki energiku sendiri tanpa merasa bersalah?"
+        ]
+      }
     },
     "ENTJ": {
       "kode": "ENTJ",
       "julukan": "The Commander / Pemimpin Strategis",
       "kluster": "Analyst",
-      "ringkasan_karakter": "Pemimpin alami yang berani, berpengetahuan luas, dan berkemauan keras. ENTJ ahli dalam melihat ketidakefisienan, merancang strategi makro, dan menggerakkan seluruh tim mencapai target besar.",
-      "kekuatan_utama": ["Kepemimpinan Strategis Kuat", "Sangat Efisien & Berfokus Target", "Percaya Diri & Tegas", "Pemikir Konseptual Makro", "Pengambil Keputusan Cepat"],
-      "kelemahan_utama": ["Dominan & Terkesan Tidak Peka", "Kurang Sabar pada Proses Lambat", "Sering Mengabaikan Perasaan Orang", "Cenderung Terlalu Kritis"],
-      "gaya_komunikasi": "Tegas, penuh percaya diri, berfokus pada visi bisnis/strategi jangka panjang, dan menuntut keunggulan.",
-      "gaya_relasi": "Mendorong pasangan untuk sukses bersama, jujur, menghargai percakapan cerdas, dan dapat diandalkan.",
-      "gaya_belajar_kerja": "Belajar lewat analisis kasus bisnis strategis, konsep kepemimpinan, dan tantangan pemecahan masalah makro.",
-      "lingkungan_ideal": "Lingkungan berkinerja tinggi (high-performance), berfokus pada pertumbuhan bisnis cepat, dan profesional.",
-      "potensi_karir": ["C-Level Executive (CEO/COO)", "Management Consultant", "Corporate Strategist", "Investment Banker", "Direktur Program Eksekutif"],
-      "saran_pengembangan": "Latihlah kecerdasan emosional (EQ), dengarkan aspirasi anggota tim dengan sabar, dan apresiasi usaha kecil proses."
+      "motto_inti": "Visi tanpa struktur eksekusi hanyalah angan-angan—bangun sistemnya, gerakkan timnya, dan taklukkan targetnya.",
+      "ringkasan_karakter": "ENTJ adalah pemimpin strategis alami yang memadukan ketajaman visi makro dengan keberanian eksekusi tingkat tinggi. Mereka memiliki kemampuan luar biasa untuk melihat gambaran besar masa depan, mengidentifikasi hambatan struktural dalam organisasi, dan merancang peta jalan terukur untuk mencapai pertumbuhan maksimal.\n\nTegas, percaya diri, dan sangat berorientasi pada pencapaian, ENTJ menikmati tantangan kompleks yang membutuhkan kepemimpinan kuat. Mereka menghargai kompetensi, efisiensi, dan kejujuran intelektual, serta terus mendorong diri maupun orang di sekitarnya menuju standar keunggulan tertinggi.",
+      "fungsi_kognitif": {
+        "dominan": {
+          "kode": "Te",
+          "nama": "Extraverted Thinking (Komando Strategis & Mobilisasi Sistem)",
+          "penjelasan": "Mengorganisasi sumber daya, tim, dan indikator kinerja secara tegas untuk mewujudkan target besar dengan efisiensi maksimal."
+        },
+        "pendukung": {
+          "kode": "Ni",
+          "nama": "Introverted Intuition (Visi Jangka Panjang & Antisipasi Pola)",
+          "penjelasan": "Membaca arah pergerakan industri dan tren masa depan sehingga keputusan strategis selalu selangkah lebih maju."
+        },
+        "tersier": {
+          "kode": "Se",
+          "nama": "Extraverted Sensing (Keberanian Taktis & Eksekusi Real-Time)",
+          "penjelasan": "Memberi ketangkasan mengambil peluang pasar dan kehadiran kepemimpinan yang kuat di lapangan."
+        },
+        "inferior": {
+          "kode": "Fi",
+          "nama": "Introverted Feeling (Kepekaan Emosi Personal & Nilai Batin)",
+          "penjelasan": "Titik rawan yang membuat ENTJ mudah mengabaikan nuansa perasaan orang lain atau merasa terganggu oleh kerentanan emosional diri sendiri."
+        }
+      },
+      "kekuatan_utama": [
+        {
+          "judul": "Kepemimpinan Strategis & Eksekusi Skala Besar",
+          "deskripsi": "Mampu menyatukan visi jangka panjang dengan langkah operasional konkret untuk menggerakkan organisasi maju cepat.",
+          "momen_bersinar": "Kepemimpinan eksekutif, ekspansi bisnis, dan transformasi organisasi."
+        },
+        {
+          "judul": "Ketajaman Deteksi Inefisiensi & Solusi Sistemik",
+          "deskripsi": "Cepat melihat titik lemah dalam proses bisnis dan merancang struktur baru yang jauh lebih produktif.",
+          "momen_bersinar": "Restrukturisasi perusahaan, konsultasi manajemen, dan optimasi kinerja."
+        },
+        {
+          "judul": "Kepercayaan Diri & Ketegasan Mengambil Keputusan",
+          "deskripsi": "Tidak ragu mengambil keputusan berisiko tinggi berdasarkan analisis logis ketika situasi menuntut arah pasti.",
+          "momen_bersinar": "Krisis bisnis, negosiasi tingkat tinggi, dan peluncuran inisiatif strategis."
+        },
+        {
+          "judul": "Standar Keunggulan yang Mendorong Pertumbuhan Tim",
+          "deskripsi": "Menantang anggota tim keluar dari zona nyaman untuk mencapai kapasitas terbaik yang tidak mereka duga.",
+          "momen_bersinar": "Membangun tim berkinerja tinggi (high-performance team)."
+        },
+        {
+          "judul": "Komunikasi Direktif yang Jelas & Persuasif",
+          "deskripsi": "Menyampaikan visi dan ekspektasi dengan artikulasi kuat sehingga seluruh pemangku kepentingan memahami arah gerak.",
+          "momen_bersinar": "Presentasi dewan direksi, pitching investor, dan townhall perusahaan."
+        }
+      ],
+      "kelemahan_utama": [
+        {
+          "judul": "Dominan & Terkesan Kurang Peka terhadap Perasaan",
+          "jebakan_bawah_sadar": "Berfokus penuh pada pencapaian target sehingga nada bicara yang tegas terasa mengintimidasi atau dingin bagi tim.",
+          "cara_menetralkan": "Latih menyampaikan pengakuan empatik atas usaha manusiawi tim sebelum masuk ke evaluasi target."
+        },
+        {
+          "judul": "Kurang Sabar terhadap Proses Belajar yang Lambat",
+          "jebakan_bawah_sadar": "Cepat mengambil alih tugas atau mengkritik tajam ketika orang lain membutuhkan waktu lebih lama untuk memahami konsep.",
+          "cara_menetralkan": "Bedakan antara ketidakmauan bekerja dengan kurva belajar alami yang membutuhkan bimbingan bertahap."
+        },
+        {
+          "judul": "Kecenderungan Mengabaikan Sinyal Kelelahan Diri",
+          "jebakan_bawah_sadar": "Terus memacu ambisi proyek demi proyek tanpa memberi ruang pemulihan emosional dan fisik.",
+          "cara_menetralkan": "Perlakukan waktu istirahat dan relasi keluarga sebagai aset strategis yang wajib dijadwalkan."
+        },
+        {
+          "judul": "Terlalu Cepat Memutuskan Tanpa Menjaring Masukan Bawah",
+          "jebakan_bawah_sadar": "Keyakinan tinggi pada analisis sendiri terkadang menutup informasi penting dari pelaksana teknis di lapangan.",
+          "cara_menetralkan": "Terapkan sesi 'Devil's Advocate' di mana tim didorong mengkritisi rencana sebelum dieksekusi."
+        }
+      ],
+      "dinamika_stres": {
+        "pemicu": [
+          "Ketidakkompetenan, kelambanan birokrasi, dan alasan emosional yang menghambat pencapaian target.",
+          "Kehilangan kendali atas proyek strategis atau berada di bawah pimpinan yang tidak kompeten.",
+          "Kegagalan mencapai standar tinggi yang telah ditetapkan untuk diri sendiri."
+        ],
+        "reaksi_grip_mode": "Saat mengalami stres berat (Inferior Fi Grip), ENTJ yang biasanya percaya diri dan rasional bisa tiba-tiba merasa sangat terasing, meragukan makna seluruh pencapaiannya, menjadi sangat sensitif terhadap penolakan personal, atau meledak secara emosional.",
+        "protokol_pemulihan": [
+          "Tarik diri sejenak dari arena kompetisi kerja untuk melakukan aktivitas fisik intensif atau perjalanan singkat.",
+          "Berbagi cerita secara jujur dengan satu pasangan atau sahabat sejati tanpa harus menjaga citra pemimpin serba kuat.",
+          "Tinjau ulang prioritas nilai hidup jangka panjang agar ambisi kembali selaras dengan makna personal."
+        ]
+      },
+      "ekosistem_kerja": {
+        "gaya_belajar_pemrosesan": "Belajar paling cepat melalui studi kasus bisnis strategis, analisis kerangka sistem makro, diskusi kepemimpinan tingkat tinggi, dan tantangan pemecahan masalah nyata. Cenderung menunda tugas yang bersifat repetitif mekanis tanpa nilai strategis.",
+        "sebagai_pemimpin": "Memimpin dengan visi makro yang jelas, struktur akuntabilitas tegas, meritokrasi kompetensi, dan dorongan inovasi berkelanjutan.",
+        "sebagai_anggota_tim": "Penggerak utama inisiatif strategis yang bersinar ketika diberi tantangan besar, otonomi penuh, dan pimpinan yang berpikiran tajam.",
+        "lingkungan_ideal": "Budaya kerja berkinerja tinggi (high-performance), meritokratis, berorientasi pada pertumbuhan cepat, profesional, dan menghargai ketegasan strategis.",
+        "lingkungan_toxic": "Lingkungan yang lamban, birokratis tanpa arah jelas, penuh politik pasif-agresif, dan anti-ambisi.",
+        "potensi_karir": [
+          {
+            "kluster_bidang": "Kepemimpinan Eksekutif & Strategi Korporasi",
+            "contoh_peran": ["CEO / Managing Director", "Chief Strategy Officer (CSO)", "Corporate Turnaround Executive"],
+            "alasan_kecocokan": "Memanfaatkan perpaduan visi jangka panjang dan ketegasan mobilisasi tim untuk menumbuhkan skala bisnis."
+          },
+          {
+            "kluster_bidang": "Konsultasi Manajemen, Keuangan, & Investasi",
+            "contoh_peran": ["Senior Management Consultant", "Investment Banker / Private Equity", "Venture Builder"],
+            "alasan_kecocokan": "Unggul dalam membedah efisiensi model bisnis dan mengambil keputusan strategis bernilai tinggi."
+          },
+          {
+            "kluster_bidang": "Hukum Bisnis, Kewirausahaan, & Kebijakan Publik",
+            "contoh_peran": ["Managing Partner Firma Hukum", "Scale-up Entrepreneur", "Direktur Program Strategis Nasional"],
+            "alasan_kecocokan": "Selaras dengan keberanian memimpin negosiasi kompleks dan membangun institusi kuat."
+          }
+        ]
+      },
+      "dinamika_interpersonal": {
+        "gaya_komunikasi": "Tegas, penuh percaya diri, terstruktur dari kesimpulan strategis ke argumen pendukung, dan menuntut kejelasan.",
+        "cara_meyakinkan_tipe_ini": "Sampaikan ide dengan percaya diri, langsung ke inti dampak strategis, didukung data logis, dan siap berdiskusi kritis secara setara.",
+        "gaya_relasi_emosional": "Mendorong pasangan untuk bertumbuh dan sukses bersama, sangat dapat diandalkan dalam krisis, serta menghargai percakapan cerdas dan jujur.",
+        "pola_konflik_dan_solusi": "Cenderung menghadapi konflik secara langsung dan logis namun bisa terkesan keras. Solusinya adalah menurunkan nada otoritatif dan memberi ruang bagi validasi perasaan pasangan."
+      },
+      "pengembangan_diri": {
+        "tema_pertumbuhan_utama": "Mengintegrasikan kecerdasan emosional dan kesabaran empatik ke dalam gaya kepemimpinan strategis agar pengaruh jangka panjang semakin kokoh.",
+        "rencana_aksi_30_hari": [
+          "Minggu 1-2: Terapkan 'Aturan Apresiasi Proses'—berikan pengakuan tulus atas usaha dan progres kecil anggota tim setiap minggu, bukan hanya hasil akhir.",
+          "Minggu 3: Dalam rapat strategis, tahan pendapat pribadimu hingga seluruh anggota tim selesai menyampaikan perspektifnya terlebih dahulu.",
+          "Minggu 4: Jadwalkan waktu berkualitas tanpa perangkat kerja bersama orang terdekat untuk merawat fondasi relasi personal."
+        ],
+        "pertanyaan_refleksi": [
+          "Di situasi mana ketegasanku dalam mengejar target tanpa sengaja mematikan rasa aman psikologis orang-orang di sekitarku?",
+          "Masukan jujur apa dari tim atau keluarga yang selama ini kuabaikan karena terlalu fokus pada agenda strategis?",
+          "Bagaimana bentuk kesuksesan hidup yang ingin kucapai bukan hanya di neraca karier, tetapi juga di kedalaman relasi personal?"
+        ]
+      }
     }
   },
   "panduan_interpretasi": {
-    "potensi_blind_spot": "Setiap tipe memiliki kelemahan alami (blind spot) yang muncul apabila preferensi dominannya digunakan secara berlebihan tanpa diimbangi oleh fungsi pendukungnya.",
-    "saran_penggunaan": "Instrumen ini digunakan untuk pemetaan gaya kerja, pengembangan potensi diri, perbaikan dinamika tim, dan bimbingan karir—bukan sebagai tes gugur seleksi atau alat vonis kemampuan."
+    "validitas_asesmen": "Hasil asesmen dinyatakan valid apabila peserta mengisi seluruh 60 butir pernyataan secara bervariasi dan reflektif sesuai kecenderungan alami diri, bukan pola jawaban seragam atau asal pilih.",
+    "potensi_blind_spot": "Setiap tipe kepribadian memiliki kekuatan alami sekaligus area buta (blind spot) yang muncul apabila fungsi dominannya digunakan secara berlebihan tanpa diimbangi fungsi pendukung dan fungsi inferiornya.",
+    "saran_penggunaan": "Laporan APACA Personality Preference Indicator (PPI) ini dirancang sebagai peta pemetaan gaya kerja, pengembangan potensi diri, komunikasi interpersonal, dan bimbingan karier—bukan sebagai alat vonis kemampuan atau label kaku yang membatasi pertumbuhan individu."
   }
 }
