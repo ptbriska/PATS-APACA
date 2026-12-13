@@ -1,146 +1,853 @@
 {
   "kode_tes": "KS6",
   "nama_tes": "APACA Multiple Intelligence Inventory (AMII)",
+  "versi_instrumen": "KS6 - AMII Versi 2.0 (2026)",
   "psikolog_penanggung_jawab": {
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
-  "informasi_kognitif": "Instrumen AMII memetakan 8 potensi biopsikologis untuk memproses informasi dalam menyelesaikan masalah atau menciptakan produk bernilai[cite: 10]. Tes ini tidak menghasilkan skor tunggal IQ (g-factor), melainkan memetakan profil kecerdasan yang berinteraksi satu sama lain[cite: 10].",
-  "rubrik_deskripsi_dimensi": {
-    "Linguistik": {
-      "judul_dimensi": "Kecerdasan Linguistik (Verbal-Linguistic)",
-      "deskripsi_umum": "Kapasitas superior dalam kepekaan terhadap makna, ritme, dan suara dari kata-kata (bahasa lisan maupun tulisan)[cite: 10]. Anda memiliki ketajaman retorika, kemudahan menyerap bahasa baru, dan kemampuan memanipulasi struktur sintaksis untuk mencapai tujuan persuasif maupun artistik[cite: 10].",
-      "karakteristik_belajar": [
-        "Sangat mahir merangkum ide kompleks menjadi narasi yang runtut dan elegan[cite: 10].",
-        "Menyerap informasi paling efisien melalui membaca, menulis esai, berdebat, dan mendengarkan ceramah akademis."
-      ],
-      "rekomendasi_pengembangan": "Salurkan bakat ini melalui penulisan jurnal, publikasi artikel, atau bergabung dengan klub debat. Eksplorasi literatur asing untuk merangsang kelenturan sirkuit linguistik di otak Anda."
+  "informasi_kognitif": "Instrumen AMII memetakan 8 potensi biopsikologis utama manusia dalam memproses informasi, memecahkan masalah kompleks, dan menciptakan karya bernilai. Berbeda dari tes IQ konvensional yang mereduksi kemampuan ke dalam satu angka tunggal (g-factor), profil ini memperlihatkan arsitektur kecerdasan Anda yang dinamis dan saling berinteraksi satu sama lain.",
+  "panduan_membaca_norma": {
+    "ringkasan_t_score": "T-Score adalah skor terstandar dengan rata-rata populasi di angka 50 dan simpangan baku 10. Skor di atas 55 menunjukkan keunggulan yang menonjol dibanding mayoritas populasi, sedangkan skor 45 hingga 54 berada pada rentang fungsional rata-rata.",
+    "ringkasan_persentil": "Persentil menunjukkan posisi relatif Anda dibanding 100 orang pada kelompok norma acuan. Persentil 93% berarti skor Anda melampaui 93 dari 100 orang pada ranah kecerdasan tersebut.",
+    "prinsip_interpretasi": "Skor rendah bukan berarti ketidakmampuan permanen, melainkan ranah yang selama ini jarang terstimulasi atau secara alami membutuhkan energi mental lebih besar untuk diaktifkan."
+  },
+  "catatan_etika": "Laporan ini disusun berdasarkan prinsip psikologi berbasis kekuatan (strength-based assessment). Kecerdasan majemuk bersifat plastis dan dapat berkembang seiring pengalaman, latihan terarah, serta dukungan lingkungan. Gunakan hasil ini sebagai peta navigasi strategis untuk keputusan belajar, penjurusan, dan pengembangan karir—bukan sebagai label kaku yang membatasi potensi diri Anda.",
+  "indikator_validitas_respons": {
+    "valid_diferensiasi_baik": {
+      "status": "VALID & TERDIFERENSIASI BAIK",
+      "kode_warna": "teal",
+      "deskripsi": "Pola jawaban Anda menunjukkan konsistensi reflektif yang sehat dengan variasi pilihan yang jelas antar dimensi. Profil yang dihasilkan dapat diandalkan sebagai dasar pemetaan kekuatan dan rekomendasi karir."
     },
-    "Logika-Matematika": {
-      "judul_dimensi": "Kecerdasan Logika-Matematika (Logical-Mathematical)",
-      "deskripsi_umum": "Kekuatan analitis tingkat tinggi dalam menganalisis masalah secara logis, mengenali pola kausalitas (sebab-akibat), dan menyelidiki isu secara deduktif-ilmiah[cite: 10]. Anda melihat dunia melalui lensa probabilitas, angka, dan struktur rasional.",
-      "karakteristik_belajar": [
-        "Akurat dalam penalaran kuantitatif serta pengerjaan tugas yang tersistem dengan parameter yang jelas[cite: 10].",
-        "Menemukan kepuasan intelektual dalam eksperimen sains, bahasa pemrograman, dan pemecahan teka-teki logika."
-      ],
-      "rekomendasi_pengembangan": "Asah ketajaman logika dengan mempelajari *data science*, algoritma komputasi, atau teori permainan (*game theory*). Biasakan membuat pemodelan statistik sebelum mengambil keputusan besar."
+    "valid_cenderung_ekstrem": {
+      "status": "VALID (POLA RESPONS TEGAS)",
+      "kode_warna": "indigo",
+      "deskripsi": "Anda cenderung menjawab dengan tingkat keyakinan yang sangat tegas pada opsi ekstrem. Hasil ini menggambarkan preferensi yang sangat kuat, namun tetap disarankan memvalidasi ulang dimensi skor ekstrem terhadap pengalaman nyata sehari-hari."
     },
-    "Visual-Spasial": {
-      "judul_dimensi": "Kecerdasan Visual-Spasial (Spatial-Visual)",
-      "deskripsi_umum": "Potensi luar biasa dalam mengenali, memanipulasi, dan merepresentasikan pola ruang luas maupun area terbatas secara mental[cite: 10]. Anda adalah pemikir visual yang mengekstraksi informasi melalui imajinasi spasial, warna, dan geometri[cite: 10].",
-      "karakteristik_belajar": [
-        "Memiliki orientasi arah yang sangat baik dan apresiasi mendalam terhadap estetika seni visual serta pemetaan tata letak[cite: 10].",
-        "Lebih mudah menyerap materi jika disajikan dalam bentuk infografis, sketsa cetak biru (*blueprint*), atau model 3D."
-      ],
-      "rekomendasi_pengembangan": "Gunakan teknik *mind-mapping* visual saat belajar. Terlibatlah dalam aktivitas desain grafis, fotografi, atau rekayasa arsitektural untuk menyalurkan imajinasi spasial Anda."
-    },
-    "Musikal": {
-      "judul_dimensi": "Kecerdasan Musikal (Musical-Rhythmic)",
-      "deskripsi_umum": "Sensitivitas akustik yang mendalam terhadap nada, ritme, timbre, dan pola harmoni suara[cite: 10]. Anda memiliki keterampilan apresiasi, komposisi, serta memori *auditory* yang sangat kuat terhadap aransemen nada[cite: 10].",
-      "karakteristik_belajar": [
-        "Kepekaan tinggi pada nada/ritme dan kemampuan mengingat melodi secara presisi[cite: 10].",
-        "Sering kali memanfaatkan ritme atau ketukan suara sebagai perangkat mnemonik (jembatan keledai) untuk menghafal materi."
-      ],
-      "rekomendasi_pengembangan": "Gunakan musik latar (*instrumental/binaural beats*) untuk mengatur gelombang otak saat belajar. Pelajari instrumen musik baru untuk menstimulasi keseimbangan hemisfer otak kanan dan kiri."
-    },
-    "Kinestetik": {
-      "judul_dimensi": "Kecerdasan Kinestetik (Bodily-Kinesthetic)",
-      "deskripsi_umum": "Potensi superior dalam menggunakan seluruh atau sebagian anggota tubuh untuk menyelesaikan masalah, menciptakan produk, atau mengekspresikan ide[cite: 10]. Tubuh Anda adalah medium instrumen kognitif utama.",
-      "karakteristik_belajar": [
-        "Memiliki kontrol motorik halus dan kasar yang luar biasa, serta koordinasi fisik yang sangat responsif[cite: 10].",
-        "Belajar paling optimal melalui eksperimen *hands-on*, *role-play*, simulasi laboratorium, atau aktivitas mobilitas tinggi."
-      ],
-      "rekomendasi_pengembangan": "Konversikan materi belajar abstrak menjadi proyek fisik yang bisa diraba. Salurkan energi melalui olahraga, teater, seni kriya, atau teknik mekanis yang membutuhkan kejelian tangan."
-    },
-    "Interpersonal": {
-      "judul_dimensi": "Kecerdasan Interpersonal (Social-Interpersonal)",
-      "deskripsi_umum": "Kemampuan tingkat tinggi dalam memahami niat, motivasi, serta keinginan orang lain[cite: 10]. Anda memiliki radar empati yang peka untuk membaca dinamika sosial, memimpin kelompok, dan bekerja sama secara efektif[cite: 10].",
-      "karakteristik_belajar": [
-        "Sangat jeli membaca emosi orang lain, memiliki bakat kepemimpinan, dan ahli dalam kerja kelompok kolaboratif[cite: 10].",
-        "Belajar paling cepat melalui diskusi sebaya, debat, dan mengajar kembali materi kepada teman (*peer-tutoring*)."
-      ],
-      "rekomendasi_pengembangan": "Ambil peran kepemimpinan dalam organisasi atau komunitas. Latih teknik negosiasi lanjutan dan resolusi konflik untuk memaksimalkan kapabilitas diplomasi Anda."
-    },
-    "Intrapersonal": {
-      "judul_dimensi": "Kecerdasan Intrapersonal (Introspective-Intrapersonal)",
-      "deskripsi_umum": "Kapasitas eksistensial untuk memahami diri sendiri, menyelami emosi terdalam, dan mengelola model kerja diri yang sangat presisi dan efektif[cite: 10]. Anda memiliki otonomi, kemandirian batin, dan kesadaran arah hidup yang matang[cite: 10].",
-      "karakteristik_belajar": [
-        "Sangat kuat dalam refleksi diri, pemahaman emosi pribadi, dan penetapan kesadaran tujuan hidup[cite: 10].",
-        "Bekerja dan belajar secara maksimal ketika diberikan ruang isolasi (*solitude*) dan kebebasan mengejar minat independen."
-      ],
-      "rekomendasi_pengembangan": "Lakukan jurnalisme reflektif secara rutin. Rancang peta jalan (*roadmap*) karir secara mandiri berdasarkan nilai filosofis yang Anda yakini, bukan sekadar mengikuti tren sosial."
-    },
-    "Naturalis": {
-      "judul_dimensi": "Kecerdasan Naturalis (Naturalistic)",
-      "deskripsi_umum": "Keahlian observasional tingkat tinggi dalam mengenali, mengategorikan, dan membedakan spesies flora, fauna, serta fenomena ekologi di alam bebas[cite: 10]. Anda memiliki naluri purba yang terkoneksi dengan ritme biosfer.",
-      "karakteristik_belajar": [
-        "Sangat peka dalam mengidentifikasi pola alam, memiliki kepedulian lingkungan yang kuat, dan ahli dalam taksonomi mahluk hidup[cite: 10].",
-        "Membutuhkan koneksi dengan alam (seperti belajar di area taman atau melihat lanskap alam) untuk menyegarkan kapasitas kognitif."
-      ],
-      "rekomendasi_pengembangan": "Eksplorasi ilmu lingkungan, biologi konservasi, atau botani. Terapkan prinsip kategorisasi naturalis Anda untuk mengurai data-data kompleks dalam sistem organisasi yang terstruktur."
+    "valid_cenderung_moderat": {
+      "status": "VALID (POLA RESPONS HATI-HATI)",
+      "kode_warna": "amber",
+      "deskripsi": "Sebagian besar jawaban Anda terkonsentrasi di rentang tengah. Hal ini umum terjadi pada individu yang reflektif dan berhati-hati dalam menilai diri, sehingga perbedaan antar skor terlihat lebih landai."
     }
   },
   "norma_kategorisasi_global": [
     {
-      "rentang_t_score": "T ≥ 65",
-      "percentile": ">93%",
+      "rentang_t_score": "T >= 65",
+      "min_t": 65,
+      "percentile": "Top 7% (>93%)",
       "kategori": "Sangat Tinggi",
       "label_status": "DOMINANT CORE STRENGTH",
-      "deskripsi_kondisi": "Potensi kecerdasan ini berada pada persentil superior dan berfungsi sebagai fondasi keahlian utama Anda[cite: 10]. Arsitektur kognitif Anda secara alamiah memprioritaskan ranah ini untuk memecahkan masalah kompleks."
+      "level_narasi": "tinggi",
+      "deskripsi_kondisi": "Berada pada persentil superior dan berfungsi sebagai mesin kognitif utama Anda. Otak Anda secara otomatis mengandalkan ranah ini saat menghadapi tantangan kompleks maupun mengambil keputusan penting."
     },
     {
-      "rentang_t_score": "55 ≤ T < 65",
+      "rentang_t_score": "55 <= T < 65",
+      "min_t": 55,
       "percentile": "69% - 93%",
       "kategori": "Tinggi",
-      "label_status": "SECONDARY STRENGTH",
-      "deskripsi_kondisi": "Potensi ini berkembang sangat baik dan berperan sebagai penyokong kuat bagi keahlian utama Anda[cite: 10]. Mudah dimobilisasi kapan pun situasi menuntut adaptasi."
+      "label_status": "STRONG ASSET",
+      "level_narasi": "tinggi",
+      "deskripsi_kondisi": "Berkembang sangat baik dan menjadi modal kuat yang mudah dimobilisasi. Ranah ini siap bekerja berdampingan dengan kekuatan utama untuk menciptakan nilai tambah yang khas."
     },
     {
-      "rentang_t_score": "45 ≤ T < 55",
+      "rentang_t_score": "45 <= T < 55",
+      "min_t": 45,
       "percentile": "31% - 68%",
       "kategori": "Sedang",
-      "label_status": "MODERATE ABILITY",
-      "deskripsi_kondisi": "Berada dalam taraf rata-rata populasi standar[cite: 10]. Potensi ini cukup fungsional untuk kehidupan sehari-hari, namun memerlukan usaha sadar untuk digunakan dalam tugas-tugas tingkat lanjut."
+      "label_status": "FUNCTIONAL CAPACITY",
+      "level_narasi": "sedang",
+      "deskripsi_kondisi": "Berada pada taraf fungsional rata-rata populasi. Memadai untuk kebutuhan rutin sehari-hari dan dapat ditingkatkan ke level mahir apabila Anda menaruh fokus latihan secara sengaja."
     },
     {
-      "rentang_t_score": "35 ≤ T < 45",
+      "rentang_t_score": "35 <= T < 45",
+      "min_t": 35,
       "percentile": "7% - 30%",
       "kategori": "Rendah",
-      "label_status": "KURANG BERKEMBANG",
-      "deskripsi_kondisi": "Ranah kecerdasan ini kurang berkembang dan kurang diminati oleh kognisi Anda[cite: 10]. Membutuhkan stimulan ekstra dan lingkungan pendukung agar tidak menjadi penghambat[cite: 10]."
+      "label_status": "DEVELOPING ZONE",
+      "level_narasi": "rendah",
+      "deskripsi_kondisi": "Ranah ini belum menjadi preferensi utama kognisi Anda dan cenderung lebih cepat menguras energi mental jika dipaksakan terus-menerus. Membutuhkan strategi kompensasi atau stimulasi bertahap."
     },
     {
       "rentang_t_score": "T < 35",
+      "min_t": 0,
       "percentile": "< 7%",
       "kategori": "Sangat Rendah",
-      "label_status": "DORMANT / UNDERDEVELOPED",
-      "deskripsi_kondisi": "Potensi ini berada pada taraf terbatas atau tertidur (dormant)[cite: 10]. Sangat tidak disarankan untuk memilih jalur karir utama yang bertumpu murni pada ranah kecerdasan ini."
+      "label_status": "LATENT / ENERGY DRAINER",
+      "level_narasi": "rendah",
+      "deskripsi_kondisi": "Potensi ini berada pada fase laten dan bukan jalur alami otak Anda dalam memecahkan masalah. Sangat disarankan tidak membangun jalur karir utama yang bertumpu penuh pada ranah ini."
     }
   ],
-  "pedoman_rekomendasi_karir": [
+  "arketipe_profil_keseluruhan": {
+    "spesialis_tajam": {
+      "nama_arketipe": "Profil Spesialis Tajam (Focused Peak Architecture)",
+      "tagline": "Kedalaman luar biasa pada 1 hingga 2 ranah puncak yang menjadi daya dobrak utama.",
+      "analisis": "Grafik radar Anda menunjukkan lonjakan yang tegas pada dimensi teratas dibanding dimensi lainnya. Secara psikologis, ini adalah tanda profil spesialis: Anda menghasilkan dampak paling besar ketika memusatkan energi pada bidang keahlian spesifik, bukan memaksakan diri menjadi serba bisa di semua lini.",
+      "strategi_utama": "Bangun reputasi sebagai pakar (subject-matter expert) di jalur kekuatan utama Anda, lalu tutupi area lemah melalui sistem kerja, alat bantu digital, atau kolaborasi dengan rekan tim yang saling melengkapi."
+    },
+    "hibrida_strategis": {
+      "nama_arketipe": "Profil Hibrida Strategis (Multi-Pillar Synergy)",
+      "tagline": "Beberapa kekuatan tinggi yang saling menopang dan menciptakan keunggulan lintas disiplin.",
+      "analisis": "Anda memiliki tiga atau lebih ranah kecerdasan yang sama-sama menonjol di atas rata-rata. Keunggulan profil ini terletak pada kemampuan menggabungkan dua atau tiga sudut pandang berbeda untuk menghasilkan solusi orisinal yang jarang terpikirkan oleh spesialis murni.",
+      "strategi_utama": "Pilih peran, jurusan, atau proyek lintas disiplin yang memadukan dua kekuatan teratas Anda. Tantangan utamanya adalah menjaga fokus agar minat yang luas tidak memecah prioritas eksekusi."
+    },
+    "generalis_adaptif": {
+      "nama_arketipe": "Profil Generalis Adaptif (Balanced Polymath)",
+      "tagline": "Keseimbangan merata lintas dimensi dengan daya adaptasi tinggi di berbagai konteks.",
+      "analisis": "Sebaran skor Anda relatif seimbang tanpa jurang perbedaan yang terlalu ekstrem. Profil ini memberi Anda kelenturan tinggi untuk memahami bahasa berbagai bidang, menjembatani komunikasi antar tim dengan latar belakang berbeda, serta cepat menyesuaikan diri pada perubahan peran.",
+      "strategi_utama": "Karena Anda mampu berkinerja baik di banyak area, kunci sukses Anda adalah memilih secara sadar 1 hingga 2 kompetensi strategis untuk diasah hingga level puncak agar memiliki diferensiasi yang tajam."
+    },
+    "potensi_eksploratif": {
+      "nama_arketipe": "Profil Potensi Eksploratif (Emerging Foundation)",
+      "tagline": "Fase pencarian jati diri kognitif yang siap melonjak lewat eksposur dan latihan terarah.",
+      "analisis": "Sebagian besar dimensi berada pada rentang sedang hingga berkembang. Kondisi ini sering muncul ketika seseorang belum banyak mendapatkan kesempatan praktik nyata, sedang berada pada masa transisi, atau menilai diri dengan standar sangat kritis. Dimensi tertinggi Anda tetap menjadi kompas awal terbaik.",
+      "strategi_utama": "Mulai dari proyek-proyek berskala kecil pada 2 dimensi teratas Anda untuk membangun rasa percaya diri dan bukti kompetensi (quick wins) sebelum memperluas cakupan ke ranah lain."
+    }
+  },
+  "klaster_kognitif_makro": [
     {
-      "kombinasi_dominan": "Linguistik + Interpersonal",
-      "rekomendasi_program_studi": "Hukum, Ilmu Komunikasi, Hubungan Internasional, Psikologi[cite: 10]",
-      "rekomendasi_profesi": "Pengacara, Jurnalis, Public Relations (Humas), Diplomat, Negosiator[cite: 10]",
-      "analisis_potensi": "Perpaduan elegan antara kefasihan merangkai kata dan kepekaan membaca motif sosial. Kombinasi ini melahirkan komunikator ulung yang mampu mempersuasi massa, memenangkan perdebatan hukum, serta menjembatani konflik antarnegara dengan diplomasi."
+      "id": "analitik_simbolik",
+      "nama_klaster": "Klaster Analitik-Simbolik",
+      "dimensi": ["Logika-Matematika", "Linguistik"],
+      "fokus_otak": "Pemrosesan bahasa, struktur argumen, data kuantitatif, dan penalaran deduktif.",
+      "deskripsi": "Menggambarkan ketajaman Anda dalam mengolah simbol, angka, konsep abstrak, serta menyusun pemikiran terstruktur baik secara matematis maupun verbal."
     },
     {
-      "kombinasi_dominan": "Logika + Visual-Spasial",
-      "rekomendasi_program_studi": "Teknik Sipil, Arsitektur, Data Science, Teknik Informatika[cite: 10]",
-      "rekomendasi_profesi": "Arsitek, Software Engineer, Data Analyst, Ahli Perencanaan Kota[cite: 10]",
-      "analisis_potensi": "Sinergi antara ketajaman matematis dan imajinasi spasial-geometris. Profil ini adalah tulang punggung inovasi teknologi dan rekayasa struktur, mampu menerjemahkan algoritma abstrak menjadi arsitektur visual dan perangkat lunak revolusioner."
+      "id": "kreatif_estetik",
+      "nama_klaster": "Klaster Kreatif-Estetik",
+      "dimensi": ["Visual-Spasial", "Musikal"],
+      "fokus_otak": "Imajinasi ruang, harmoni pola, estetika indrawi, dan kepekaan ritme.",
+      "deskripsi": "Mencerminkan kapasitas Anda dalam menangkap keindahan pola, membayangkan bentuk dan komposisi sebelum terwujud, serta mengekspresikan ide secara artistik."
+    },
+    {
+      "id": "sosial_reflektif",
+      "nama_klaster": "Klaster Sosial-Reflektif",
+      "dimensi": ["Interpersonal", "Intrapersonal"],
+      "fokus_otak": "Kecerdasan emosional, dinamika relasi manusia, kesadaran diri, dan kepemimpinan.",
+      "deskripsi": "Menunjukkan kedalaman navigasi psikologis Anda—baik dalam membaca motif dan emosi orang lain maupun mengelola arah hidup, nilai, serta ketenangan batin sendiri."
+    },
+    {
+      "id": "aplikatif_ekologis",
+      "nama_klaster": "Klaster Aplikatif-Ekologis",
+      "dimensi": ["Kinestetik", "Naturalis"],
+      "fokus_otak": "Eksekusi fisik nyata, kepekaan lingkungan hidup, observasi lapangan, dan taksonomi.",
+      "deskripsi": "Merepresentasikan koneksi langsung Anda dengan dunia nyata—belajar melalui praktik langsung, koordinasi tubuh, serta kepekaan terhadap sistem alam dan lingkungan sekitar."
+    }
+  ],
+  "dinamika_kesenjangan_kognitif": {
+    "tinggi": {
+      "label": "Kontras Kognitif Tajam (Gap >= 20 Poin)",
+      "analisis": "Terdapat rentang yang lebar antara kekuatan terkuat dan dimensi terendah Anda. Dalam keseharian, kondisi ini menciptakan perasaan sangat lancar dan antusias saat mengerjakan tugas di zona kekuatan, namun langsung merasa terhambat atau frustrasi drastis ketika dipaksa mengerjakan tugas yang menuntut dimensi terendah. Ini bukan kelemahan karakter, melainkan desain alami otak Anda yang sangat terspesialisasi.",
+      "nasihat_psikolog": "Berhentilah menghabiskan 80% energi untuk memperbaiki kelemahan ekstrem hingga setara rata-rata. Cukup bangun standar minimum yang aman, dan investasikan energi terbaik Anda pada area puncak."
+    },
+    "menengah": {
+      "label": "Diferensiasi Kognitif Sehat (Gap 12 - 19 Poin)",
+      "analisis": "Perbedaan antara kekuatan puncak dan area terendah Anda berada pada tingkat yang sangat ideal. Anda memiliki kompas keunggulan yang jelas untuk menentukan spesialisasi, namun jarak dengan area lemah tidak terlalu jauh sehingga masih relatif mudah dijembatani melalui latihan atau alat bantu.",
+      "nasihat_psikolog": "Gunakan kekuatan utama sebagai motor karir Anda, sambil sesekali melatih dimensi terendah pada konteks yang menyenangkan agar fleksibilitas kerja Anda tetap terjaga."
+    },
+    "rendah": {
+      "label": "Profil Datar & Merata (Gap < 12 Poin)",
+      "analisis": "Selisih antara skor tertinggi dan terendah Anda tergolong tipis. Anda jarang mengalami hambatan ekstrem pada satu jenis tugas tertentu, namun sering kali justru mengalami kebingungan saat harus memilih satu jurusan atau jalur karir spesifik karena merasa banyak bidang sama-sama bisa dikerjakan.",
+      "nasihat_psikolog": "Jangan menunggu satu bakat muncul secara ajaib. Gunakan faktor minat personal, nilai hidup, dan peluang pasar untuk memilih satu fokus dari 3 dimensi teratas Anda, lalu latih secara konsisten."
+    }
+  },
+  "rubrik_deskripsi_dimensi": {
+    "Linguistik": {
+      "judul_dimensi": "Kecerdasan Linguistik (Verbal-Linguistic)",
+      "tagline_singkat": "Arsitek Makna, Narasi & Kekuatan Persuasi",
+      "deskripsi_per_level": {
+        "tinggi": "Anda memiliki kepekaan tinggi terhadap nuansa makna, struktur kalimat, dan daya persuasi bahasa baik lisan maupun tulisan. Anda mampu menyederhanakan gagasan rumit menjadi narasi yang runtut, meyakinkan, dan mudah dipahami berbagai audiens.",
+        "sedang": "Kemampuan verbal dan literasi Anda berada pada taraf fungsional yang baik. Anda mampu menyampaikan gagasan dengan jelas dalam komunikasi harian dan penulisan standar, serta dapat meningkat tajam jika terbiasa menyusun kerangka tulisan sebelum berbicara atau menulis.",
+        "rendah": "Pemrosesan informasi berbasis teks panjang atau tuntutan retorika spontan bukan jalur alami otak Anda. Anda cenderung lebih cepat memahami konsep melalui contoh konkret, visual, atau praktik langsung ketimbang membaca halaman teks padat."
+      },
+      "karakteristik_belajar": [
+        "Cepat menangkap inti persoalan saat membaca, merangkum, atau menulis ulang materi dengan bahasa sendiri.",
+        "Mengingat informasi jauh lebih kuat ketika didiskusikan, diperdebatkan, atau diceritakan kembali kepada orang lain.",
+        "Peka terhadap ketidakkonsistenan argumen, pilihan kata yang kurang tepat, serta alur logika dalam sebuah teks.",
+        "Menikmati eksplorasi kosakata baru, literatur lintas topik, podcast bermutu, dan penyusunan presentasi naratif."
+      ],
+      "manifestasi_nyata": "Di kelas atau ruang rapat, Anda sering menjadi orang yang mampu merumuskan ulang perdebatan yang kusut menjadi satu kalimat kesimpulan yang jernih dan disepakati bersama.",
+      "gaya_kerja_komunikasi": "Komunikatif, terstruktur, dan argumentatif. Anda lebih efektif bekerja jika diberi kejelasan brief tertulis atau ruang untuk mempresentasikan gagasan secara verbal.",
+      "ekosistem_ideal": "Berkembang pesat di lingkungan yang menghargai diskusi ide, publikasi, presentasi, dan pertukaran gagasan. Cepat merasa tertekan pada pekerjaan repetitif yang benar-benar sunyi tanpa ruang ekspresi verbal.",
+      "sisi_bayangan": "Risiko terlalu fokus pada keindahan kata atau berdebat terlalu panjang hingga menunda eksekusi nyata (over-explaining). Mitigasi: selalu tutup setiap diskusi atau tulisan dengan daftar tindakan konkret yang terukur.",
+      "peran_katalisator_top3": "Kehadiran Linguistik di posisi 3 memberi Anda kemampuan menerjemahkan karya dan keahlian utama Anda menjadi narasi yang menjual, persuasif, dan mudah dipahami pengambil keputusan.",
+      "profil_area_pengembangan": "Tugas menulis laporan panjang, membaca dokumen hukum/akademis yang padat tanpa visual, atau presentasi verbal tanpa persiapan cenderung cepat menguras energi mental Anda.",
+      "strategi_kompensasi": "Gunakan struktur poin-poin singkat (bullet points) sebelum menulis paragraf, manfaatkan fitur voice-to-text untuk menuangkan ide secara lisan terlebih dahulu, dan gunakan alat bantu penyuntingan tata bahasa saat menyusun dokumen formal.",
+      "jembatan_kekuatan": "Ubah materi dari dimensi yang lebih lemah menjadi cerita, rangkuman tertulis, atau skrip penjelasan seolah Anda sedang mengajarkannya kepada orang lain.",
+      "blueprint_belajar": {
+        "metode_efektif": [
+          "Teknik Feynman: jelaskan ulang konsep sulit secara lisan atau tertulis dengan bahasa sesederhana mungkin.",
+          "Cornell Note-Taking: bagi catatan menjadi kata kunci, inti materi, dan ringkasan naratif di bagian bawah.",
+          "Debat Terstruktur: uji pemahaman Anda dengan menulis argumen pro dan kontra terhadap sebuah topik."
+        ],
+        "pemicu_kebosanan": "Instruksi teknis yang terpotong-potong tanpa konteks cerita atau alasan di baliknya, serta tugas hafalan mekanis tanpa makna.",
+        "toolkit_media": [
+          "Aplikasi pencatat terstruktur (Notion, Obsidian)",
+          "Klub debat, komunitas menulis, atau publikasi blog/newsletter",
+          "Audiobook dan podcast analitis"
+        ]
+      },
+      "peringatan_ketidakcocokan": "Waspadai jalur studi atau karir yang 80% waktunya dihabiskan untuk penulisan naskah panjang setiap hari, penyuntingan ketat dokumen legal, atau peran juru bicara spontan tanpa dukungan visual/data.",
+      "rekomendasi_pengembangan": "Salurkan ketajaman bahasa melalui penulisan artikel opini, penyusunan modul presentasi, atau forum diskusi terarah. Pelajari kerangka storytelling dan copywriting agar pesan Anda tidak hanya benar secara isi, tetapi juga menggerakkan tindakan.",
+      "rencana_aksi": {
+        "hari_30": "Tulis satu ringkasan ide atau opini berbobot (300-500 kata) setiap pekan dari topik yang sedang Anda pelajari untuk melatih ketajaman sintesis.",
+        "hari_60_kompensasi": "Latih kebiasaan membuat kerangka 3 poin utama sebelum berbicara di rapat atau menulis laporan agar pesan tetap ringkas tanpa membuat Anda kelelahan menyusun kata.",
+        "hari_90_portofolio": "Publikasikan 1 karya tulis mendalam, naskah presentasi, atau video penjelasan berdurasi 5 menit yang memadukan keahlian utama Anda ke ruang publik atau komunitas."
+      },
+      "pertanyaan_refleksi": "Kapan terakhir kali penjelasan lisan atau tulisan Anda berhasil mengubah cara pandang seseorang, dan pola komunikasi apa yang membuat momen itu berhasil?",
+      "catatan_pendukung": "Berikan penjelasan yang jelas secara verbal dan ajak berdiskusi dua arah. Hindari instruksi satu arah yang terlalu singkat tanpa ruang bertanya; hargai gagasan yang mereka sampaikan lewat tulisan maupun argumen."
+    },
+    "Logika-Matematika": {
+      "judul_dimensi": "Kecerdasan Logika-Matematika (Logical-Mathematical)",
+      "tagline_singkat": "Pemecah Masalah Sistematis & Pembaca Pola Kausalitas",
+      "deskripsi_per_level": {
+        "tinggi": "Anda memiliki ketajaman analitis yang kuat dalam membedah masalah secara objektif, mengenali pola sebab-akibat, dan membangun penalaran deduktif berbasis bukti. Anda nyaman bekerja dengan data, angka, sistem terstruktur, dan probabilitas.",
+        "sedang": "Kapasitas penalaran logis dan numerik Anda berada pada taraf fungsional. Anda mampu menangani analisis terstruktur dan hitungan praktis sehari-hari, terutama ketika kerangka kerja dan rumusnya sudah dijelaskan dengan jernih.",
+        "rendah": "Pemrosesan angka abstrak, rumus berlapis, atau analisis statistik murni bukan cara alami otak Anda memahami dunia. Anda lebih efektif menangkap persoalan melalui pendekatan kualitatif, manusiawi, visual, atau praktik langsung."
+      },
+      "karakteristik_belajar": [
+        "Mencari pola, aturan dasar, dan hubungan sebab-akibat di balik setiap fenomena sebelum menerima kesimpulan.",
+        "Sangat akurat saat mengerjakan tugas yang memiliki parameter jelas, alur sistematis, dan indikator keberhasilan terukur.",
+        "Cepat menemukan celah logika atau kontradiksi dalam argumen, data, maupun sistem kerja.",
+        "Menikmati pemecahan teka-teki kompleks, eksperimen terukur, pemodelan data, dan strategi berbasis skenario."
+      ],
+      "manifestasi_nyata": "Ketika tim panik menghadapi masalah pelik, Anda cenderung tetap tenang, memecah persoalan besar menjadi sub-masalah kecil, lalu mengurutkan solusi berdasarkan dampak dan bukti paling kuat.",
+      "gaya_kerja_komunikasi": "Objektif, ringkas, dan berbasis fakta. Anda menghargai argumen yang didukung data, alur kerja yang efisien, serta standar evaluasi yang adil dan transparan.",
+      "ekosistem_ideal": "Tumbuh optimal di lingkungan meritokratis yang menghargai akurasi, pemecahan masalah berbasis data, dan inovasi sistem. Cepat merasa frustrasi di lingkungan penuh drama emosional atau keputusan yang berubah-ubah tanpa alasan logis.",
+      "sisi_bayangan": "Risiko terjebak dalam analysis paralysis (menunda keputusan demi mencari data sempurna) atau terkesan terlalu dingin dan kritis saat merespons perasaan orang lain. Mitigasi: tetapkan batas waktu analisis dan validasi emosi lawan bicara sebelum masuk ke solusi logis.",
+      "peran_katalisator_top3": "Kehadiran Logika-Matematika di posisi 3 menjadikan gagasan utama Anda lebih terstruktur, terukur, dan sulit dibantah karena selalu ditopang kerangka berpikir yang rasional.",
+      "profil_area_pengembangan": "Tugas analisis angka intensif, pemrograman rumit, atau penghitungan finansial mendetail dalam waktu lama cenderung cepat menguras fokus dan menimbulkan kelelahan kognitif.",
+      "strategi_kompensasi": "Otomatiskan perhitungan dengan template spreadsheet, kalkulator finansial, atau aplikasi analitik. Ubah data mentah menjadi grafik visual atau ringkasan naratif agar lebih mudah dibaca dan diambil keputusannya.",
+      "jembatan_kekuatan": "Gunakan pendekatan kerangka kerja (framework), daftar cek (checklist), dan pola terstruktur untuk menguasai ranah lain yang sebelumnya terasa abstrak atau subjektif.",
+      "blueprint_belajar": {
+        "metode_efektif": [
+          "First-Principles Thinking: bedah materi hingga ke prinsip dasarnya agar tidak perlu menghafal mentah.",
+          "Diagram Alur & Tabel Matriks: petakan hubungan antar variabel dalam bentuk skema sebab-akibat.",
+          "Latihan Berbasis Kasus: pelajari teori melalui simulasi soal, studi data nyata, atau eksperimen kecil."
+        ],
+        "pemicu_kebosanan": "Materi yang bertele-tele tanpa struktur jelas, aturan yang tidak konsisten, atau diskusi yang hanya berputar pada opini tanpa bukti.",
+        "toolkit_media": [
+          "Spreadsheet analitik (Excel, Google Sheets) dan perangkat visualisasi data",
+          "Permainan strategi, studi kasus bisnis, atau latihan algoritma/logika",
+          "Kerangka pengambilan keputusan (Decision Matrix, SWOT kuantitatif)"
+        ]
+      },
+      "peringatan_ketidakcocokan": "Hati-hati memilih jurusan atau profesi yang inti pekerjaannya adalah pemodelan matematis murni, audit akuntansi ketat, aktuaria, atau rekayasa algoritma tingkat lanjut tanpa ruang ekspresi kekuatan utama Anda.",
+      "rekomendasi_pengembangan": "Asah ketajaman analitis melalui studi kasus nyata, literasi data, pemodelan keputusan, atau dasar-dasar pemrograman. Biasakan memadukan akurasi data dengan kemampuan bercerita agar analisis Anda mudah diterima audiens non-teknis.",
+      "rencana_aksi": {
+        "hari_30": "Buat satu sistem pencatatan atau matriks evaluasi terukur untuk target belajar, keuangan, atau produktivitas pribadi Anda.",
+        "hari_60_kompensasi": "Bangun template sederhana (misal anggaran atau pelacak proyek otomatis) sehingga Anda tidak perlu melakukan perhitungan manual berulang kali.",
+        "hari_90_portofolio": "Susun satu proyek analisis studi kasus berbasis data nyata di bidang minat Anda lengkap dengan kesimpulan dan rekomendasi strategisnya."
+      },
+      "pertanyaan_refleksi": "Masalah rumit apa yang pernah berhasil Anda urai dengan tenang ketika orang lain bingung, dan langkah logis apa yang saat itu Anda pakai?",
+      "catatan_pendukung": "Jelaskan alasan logis dan tujuan di balik setiap aturan atau target. Berikan umpan balik secara objektif berbasis fakta, bukan sekadar tekanan emosional."
+    },
+    "Visual-Spasial": {
+      "judul_dimensi": "Kecerdasan Visual-Spasial (Spatial-Visual)",
+      "tagline_singkat": "Pemikir Gambar, Desainer Tata Ruang & Visioner Bentuk",
+      "deskripsi_per_level": {
+        "tinggi": "Anda memiliki kapasitas unggul dalam memvisualisasikan bentuk, warna, proporsi, dan hubungan ruang di dalam pikiran. Anda mampu menerjemahkan konsep abstrak menjadi gambaran visual yang utuh, estetis, dan mudah dipahami.",
+        "sedang": "Kepekaan visual dan orientasi ruang Anda berada pada tingkat fungsional yang baik. Anda dapat membaca peta, diagram, serta memahami tata letak dengan cukup lancar, dan akan lebih optimal bila dibantu referensi visual yang jelas.",
+        "rendah": "Membayangkan rotasi objek tiga dimensi, merancang tata letak dari nol, atau memikirkan harmoni visual bukan jalur kognitif terkuat Anda. Anda lebih nyaman bekerja melalui kata-kata, logika verbal, interaksi manusia, atau struktur angka."
+      },
+      "karakteristik_belajar": [
+        "Menyerap informasi jauh lebih cepat melalui grafik, infografis, diagram alur, warna penanda, dan model tiga dimensi.",
+        "Sering memutar 'film mental' di kepala untuk membayangkan hasil akhir sebuah proyek sebelum mulai mengerjakannya.",
+        "Peka terhadap komposisi tata letak, keseimbangan warna, proporsi objek, serta detail visual yang luput dari perhatian orang lain.",
+        "Memiliki daya ingat visual yang kuat terhadap wajah, lokasi, bentuk halaman catatan, dan peta arah."
+      ],
+      "manifestasi_nyata": "Anda langsung menangkap gambaran besar sebuah konsep ketika digambarkan di papan tulis, serta spontan melihat cara membuat presentasi, ruangan, atau produk terlihat jauh lebih rapi dan menarik.",
+      "gaya_kerja_komunikasi": "Berorientasi pada gambaran besar (big picture) dan prototipe visual. Anda berkomunikasi jauh lebih tajam saat dibantu sketsa, slide visual, diagram, atau contoh nyata.",
+      "ekosistem_ideal": "Sangat produktif di ruang kerja yang rapi secara estetis, memiliki kebebasan bereksperimen secara visual, dan menghargai inovasi desain. Cepat jenuh jika terkurung dalam tumpukan dokumen teks polos tanpa variasi visual.",
+      "sisi_bayangan": "Risiko terlalu perfeksionis pada detail estetika hingga memperlambat penyelesaian substansi, atau kesulitan menjelaskan visi brilian di kepala kepada orang lain yang bukan pemikir visual. Mitigasi: buat sketsa kasar cepat (wireframe) sebelum menyempurnakan tampilan.",
+      "peran_katalisator_top3": "Kehadiran Visual-Spasial di posisi 3 memberi Anda sentuhan estetika, kejelasan presentasi, dan kemampuan melihat gambaran besar (helicopter view) yang memperkaya karya utama Anda.",
+      "profil_area_pengembangan": "Tugas perancangan grafis dari nol, membaca cetak biru teknis yang rumit, atau pekerjaan yang menuntut ketepatan orientasi spasial tinggi cenderung cepat melelahkan Anda.",
+      "strategi_kompensasi": "Manfaatkan template desain profesional yang sudah teruji proporsinya, gunakan aplikasi navigasi/peta digital untuk orientasi lokasi, dan berkolaborasi dengan desainer ketika butuh eksekusi visual tingkat tinggi.",
+      "jembatan_kekuatan": "Konversikan konsep rumit dari bidang lain menjadi mind-map berwarna, sketsa alur proses, atau storyboard agar otak Anda langsung menguncinya dalam memori jangka panjang.",
+      "blueprint_belajar": {
+        "metode_efektif": [
+          "Visual Mind-Mapping: hubungkan ide utama dan cabang menggunakan ikon, panah, dan kode warna konsisten.",
+          "Sketchnoting: ubah materi kuliah atau rapat menjadi sketsa sederhana dan diagram kotak-panah.",
+          "Memory Palace: kaitkan konsep yang harus diingat dengan lokasi fisik imajiner di ruangan yang Anda kenal."
+        ],
+        "pemicu_kebosanan": "Buku atau presentasi penuh teks rapat tanpa ilustrasi, serta penjelasan abstrak tanpa contoh bentuk nyata.",
+        "toolkit_media": [
+          "Papan visual digital (Miro, FigJam, Canva, Figma)",
+          "Spidol warna, buku sketsa tanpa garis, dan kartu visual",
+          "Video demonstrasi, simulasi 3D, dan infografis"
+        ]
+      },
+      "peringatan_ketidakcocokan": "Pertimbangkan kembali jalur studi atau karir yang bertumpu penuh pada arsitektur, desain produk/grafis murni, fotografi komersial, atau pemetaan spasial presisi jika tidak ditopang minat kuat dan alat bantu.",
+      "rekomendasi_pengembangan": "Salurkan imajinasi spasial melalui desain presentasi, fotografi, pemetaan sistem, atau perangkat desain digital. Latih kemampuan menerjemahkan ide visual Anda ke dalam ringkasan lisan agar mudah dipahami tim non-visual.",
+      "rencana_aksi": {
+        "hari_30": "Ubah satu catatan materi atau rencana proyek terpenting Anda menjadi peta visual satu halaman (infografis atau mind-map).",
+        "hari_60_kompensasi": "Kumpulkan 3 hingga 5 template visual atau struktur layout siap pakai agar Anda bisa menyajikan presentasi rapi tanpa stres memikirkan desain dari nol.",
+        "hari_90_portofolio": "Bangun satu prototipe visual, portofolio desain, atau presentasi deck berkualitas tinggi yang memvisualisasikan gagasan utama Anda."
+      },
+      "pertanyaan_refleksi": "Saat membayangkan masa depan atau solusi atas masalah penting, gambaran visual seperti apa yang pertama kali muncul di benak Anda?",
+      "catatan_pendukung": "Gunakan contoh visual, bagan, atau demonstrasi konkret saat menjelaskan ekspektasi. Berikan ruang bagi mereka untuk menata lingkungan belajar atau kerja sesuai kenyamanan estetisnya."
+    },
+    "Musikal": {
+      "judul_dimensi": "Kecerdasan Musikal (Musical-Rhythmic)",
+      "tagline_singkat": "Peka Ritme, Harmoni Pola & Resonansi Auditori",
+      "deskripsi_per_level": {
+        "tinggi": "Anda memiliki sensitivitas auditori yang tajam terhadap nada, tempo, timbre, serta pola berulang. Lebih dari sekadar menikmati musik, otak Anda sangat mahir mengenali irama, intonasi suara manusia, dan harmoni struktur dalam berbagai aktivitas.",
+        "sedang": "Apresiasi musikal dan kepekaan ritme Anda berada pada taraf fungsional rata-rata. Anda dapat menikmati musik sebagai pengatur suasana hati dan menjaga tempo dasar, meski tidak menjadikannya saluran utama pemrosesan informasi.",
+        "rendah": "Pemrosesan pola suara, nada, atau ritme bukan cara utama otak Anda mengolah informasi. Anda cenderung lebih mengandalkan mata, logika teks, interaksi sosial, atau gerakan nyata dibanding kepekaan akustik."
+      },
+      "karakteristik_belajar": [
+        "Sangat peka terhadap perubahan intonasi suara, jeda bicara, dan suasana akustik di lingkungan sekitar.",
+        "Mudah mengingat informasi, rumus, atau urutan konsep ketika diubah menjadi pola irama, akronim berirama, atau didengarkan berulang.",
+        "Suasana hati dan tingkat konsentrasi sangat dipengaruhi oleh kualitas suara latar (musik instrumental vs kebisingan acak).",
+        "Mampu menangkap pola struktural dan keseimbangan komposisi, baik dalam audio maupun ritme kerja sehari-hari."
+      ],
+      "manifestasi_nyata": "Anda sering menjadi orang pertama yang menangkap emosi tersembunyi hanya dari nada suara seseorang di telepon, serta mampu mengatur tempo dan dinamika suasana agar tetap harmonis.",
+      "gaya_kerja_komunikasi": "Ritmis dan sensitif terhadap atmosfer. Anda bekerja sangat optimal bila memiliki ritme kerja yang terjaga (seperti blok fokus berpola) serta lingkungan suara yang terkendali.",
+      "ekosistem_ideal": "Tumbuh subur di lingkungan dengan manajemen suasana yang baik, kebebasan mengatur audio fokus, atau industri kreatif, media, edukasi, dan audio. Mudah terganggu oleh kebisingan konstan yang tidak beraturan.",
+      "sisi_bayangan": "Risiko mudah kehilangan fokus akibat gangguan suara kecil di sekitar, atau suasana hati ikut turun drastis saat berada di lingkungan bising dan disharmonis. Mitigasi: gunakan perangkat peredam bising (noise-cancelling) dan daftar putar fokus khusus.",
+      "peran_katalisator_top3": "Kehadiran Musikal di posisi 3 memberi Anda kepekaan tempo, kreativitas ritmis, dan daya tangkap intonasi halus yang memperkaya komunikasi serta sentuhan kreatif Anda.",
+      "profil_area_pengembangan": "Aktivitas yang menuntut ketepatan nada, produksi audio detail, atau belajar semata-mata lewat rekaman suara tanpa dukungan visual dan teks cenderung terasa kurang efektif bagi Anda.",
+      "strategi_kompensasi": "Jika harus belajar dari materi audio atau ceramah panjang, selalu aktifkan transkrip teks atau catatan visual pendamping. Gunakan pengatur waktu (timer visual) untuk menjaga ritme kerja.",
+      "jembatan_kekuatan": "Gunakan rekaman suara sendiri, pola repetisi berirama, atau playlist instrumental spesifik per mata pelajaran/proyek untuk memicu kondisi fokus mendalam (flow state).",
+      "blueprint_belajar": {
+        "metode_efektif": [
+          "Audio Mnemonics: ubah daftar istilah sulit menjadi frasa berirama atau rekaman suara pendek untuk diputar ulang.",
+          "Soundscape Anchoring: gunakan satu jenis musik instrumental khusus untuk satu jenis tugas agar otak cepat masuk mode fokus.",
+          "Ritme Pomodoro Terukur: atur siklus kerja dan jeda dalam tempo teratur agar stamina kognitif stabil."
+        ],
+        "pemicu_kebosanan": "Suasana monoton tanpa variasi intonasi saat penyampaian materi, atau lingkungan penuh kebisingan kacau yang memecah ritme berpikir.",
+        "toolkit_media": [
+          "Headphone peredam bising dan playlist instrumental (lo-fi, klasik, ambient)",
+          "Aplikasi perekam suara (Voice Memos) untuk merangkum gagasan cepat",
+          "Perangkat lunak audio/podcast atau instrumen musik sebagai stimulasi otak"
+        ]
+      },
+      "peringatan_ketidakcocokan": "Hindari jalur profesi yang mengandalkan presisi akustik murni seperti komposer profesional, teknisi tata suara (sound engineer), atau terapi musik klinis sebagai poros utama karir.",
+      "rekomendasi_pengembangan": "Eksplorasi pemanfaatan audio untuk produktivitas, desain pengalaman suara, produksi podcast/video, atau pelatihan instrumen. Pelajari bagaimana prinsip ritme dan harmoni dapat diterapkan dalam public speaking maupun manajemen proyek.",
+      "rencana_aksi": {
+        "hari_30": "Rancang dua daftar putar audio khusus—satu untuk fokus analitis mendalam dan satu untuk sesi kreatif—lalu uji dampaknya pada kecepatan kerja Anda.",
+        "hari_60_kompensasi": "Biasakan mendampingi setiap sesi mendengarkan ceramah atau rapat daring dengan ringkasan visual atau teks agar informasi tidak mudah menguap.",
+        "hari_90_portofolio": "Buat satu karya berbasis audio atau presentasi berirama (misal episode podcast singkat, video narasi, atau aransemen kreatif) yang menyalurkan kepekaan akustik Anda."
+      },
+      "pertanyaan_refleksi": "Lingkungan suara dan ritme kerja seperti apa yang paling sering membuat Anda larut dalam kondisi fokus terbaik tanpa terasa waktu berlalu?",
+      "catatan_pendukung": "Perhatikan nada bicara dan suasana lingkungan saat berinteraksi. Jangan langsung melarang mereka belajar sambil mendengarkan musik instrumental jika terbukti membantu konsentrasi mereka."
+    },
+    "Kinestetik": {
+      "judul_dimensi": "Kecerdasan Kinestetik (Bodily-Kinesthetic)",
+      "tagline_singkat": "Eksekutor Lapangan, Penggerak Aksi & Pemikir Praktis",
+      "deskripsi_per_level": {
+        "tinggi": "Anda memiliki koordinasi tubuh, kontrol motorik, dan kecerdasan gerak yang sangat responsif. Otak Anda memproses ide paling tajam melalui praktik langsung, eksperimen fisik, dan keterlibatan nyata di lapangan.",
+        "sedang": "Kemampuan koordinasi fisik dan belajar melalui praktik berada pada taraf fungsional. Anda dapat mengikuti demonstrasi praktis dengan baik, meski tetap membutuhkan kombinasi penjelasan teori atau visual sebelum mencoba.",
+        "rendah": "Aktivitas fisik intensif, ketangkasan motorik halus berpresisi tinggi, atau pembelajaran berbasis gerak konstan bukan jalur utama kognisi Anda. Anda cenderung lebih nyaman memproses ide secara mental, konseptual, atau duduk tenang."
+      },
+      "karakteristik_belajar": [
+        "Belajar paling cepat melalui praktik langsung (learning by doing), simulasi, studi lapangan, dan eksperimen nyata.",
+        "Memiliki ingatan otot dan intuisi eksekusi yang kuat terhadap langkah kerja yang pernah dilakukan secara langsung.",
+        "Berpikir lebih jernih ketika tubuh diperbolehkan bergerak ringan, berjalan, atau menggunakan alat peraga.",
+        "Cenderung tidak sabar pada teori abstrak yang tidak segera menunjukkan cara penerapannya di dunia nyata."
+      ],
+      "manifestasi_nyata": "Saat orang lain masih sibuk berdiskusi di tataran konsep, Anda sudah membangun purwarupa pertama, turun langsung mengecek kondisi lapangan, dan menguji apa yang benar-benar berhasil.",
+      "gaya_kerja_komunikasi": "Dinamis, ekspresif, dan berorientasi pada aksi nyata. Anda menghargai rapat singkat yang langsung berujung pada pembagian tugas eksekusi di lapangan.",
+      "ekosistem_ideal": "Sangat produktif pada peran dengan mobilitas tinggi, proyek langsung di lapangan, laboratorium, bengkel kreatif, atau aktivitas yang menghasilkan produk fisik nyata. Cepat terkuras energinya bila dipaksa duduk diam menatap layar delapan jam tanpa jeda gerak.",
+      "sisi_bayangan": "Risiko bertindak terlalu cepat sebelum perencanaan matang (impulsif dalam eksekusi) atau tampak gelisah pada forum akademis/rapat panjang. Mitigasi: wajibkan jeda 5 menit untuk mengecek risiko utama sebelum memulai eksekusi besar.",
+      "peran_katalisator_top3": "Kehadiran Kinestetik di posisi 3 mengubah gagasan kuat Anda menjadi aksi nyata di lapangan—memastikan rencana tidak berhenti di atas kertas.",
+      "profil_area_pengembangan": "Pekerjaan yang menuntut ketahanan fisik panjang, ketangkasan tangan berpresisi tinggi, atau mobilitas lapangan terus-menerus cenderung cepat menghabiskan stamina Anda.",
+      "strategi_kompensasi": "Pecah aktivitas fisik atau praktik panjang menjadi sesi pendek dengan waktu pemulihan jelas. Fokuskan peran Anda pada perencanaan, analisis, atau koordinasi, sementara eksekusi teknis fisik dibantu peralatan ergonomis atau rekan spesialis.",
+      "jembatan_kekuatan": "Ubah materi teori yang membosankan menjadi simulasi peran (role-play), demonstrasi alat peraga, atau sesi belajar sambil berjalan santai agar otak tetap aktif.",
+      "blueprint_belajar": {
+        "metode_efektif": [
+          "Hands-On Prototyping: segera praktikkan konsep baru lewat proyek mini, lab, atau simulasi kasus nyata.",
+          "Active Recall Sambil Bergerak: ulang materi sambil berjalan kaki atau menulis di papan tulis berdiri.",
+          "Role-Play & Demonstrasi: peragakan skenario nyata bersama teman untuk mengunci pemahaman prosedur."
+        ],
+        "pemicu_kebosanan": "Ceramah satu arah berjam-jam tanpa jeda fisik, membaca teori murni tanpa studi praktik, dan rutinitas duduk pasif.",
+        "toolkit_media": [
+          "Meja kerja berdiri (standing desk) atau jadwal peregangan tiap 45 menit",
+          "Alat peraga fisik, kit eksperimen, papan tulis besar, dan simulasi lapangan",
+          "Olahraga teratur sebagai katup pelepas stres dan pengisi ulang fokus"
+        ]
+      },
+      "peringatan_ketidakcocokan": "Waspadai jalur profesi yang sepenuhnya menuntut ketangkasan fisik ekstrem, prosedur bedah/teknis motorik halus tingkat tinggi, atau pekerjaan lapangan berat nonstop tanpa ruang berpikir konseptual.",
+      "rekomendasi_pengembangan": "Salurkan energi gerak ke dalam proyek berbasis praktik, manajemen acara lapangan, olahraga, seni pertunjukan, atau rekayasa terapan. Padukan kecepatan aksi Anda dengan kebiasaan mencatat evaluasi singkat setelah selesai beraksi.",
+      "rencana_aksi": {
+        "hari_30": "Terapkan aturan bergerak aktif 5 menit setiap 45 menit kerja/belajar, dan pilih satu keterampilan praktis untuk langsung dipraktikkan tanpa menunggu teori sempurna.",
+        "hari_60_kompensasi": "Susun rutinitas kebugaran ringan yang berkelanjutan agar stamina fisik tetap menopang performa kerja mental Anda tanpa memicu kelelahan.",
+        "hari_90_portofolio": "Selesaikan satu proyek fisik nyata, acara lapangan, atau purwarupa produk yang bisa disentuh, diuji, dan didemonstrasikan secara langsung."
+      },
+      "pertanyaan_refleksi": "Proyek atau pengalaman praktik langsung apa yang paling membuat Anda merasa hidup dan penuh energi saat mengerjakannya?",
+      "catatan_pendukung": "Jangan anggap gerakan kecil saat belajar atau berpikir sebagai tanda kurang fokus. Berikan tugas berbasis praktik, simulasi, atau tanggung jawab lapangan agar potensi mereka keluar maksimal."
+    },
+    "Interpersonal": {
+      "judul_dimensi": "Kecerdasan Interpersonal (Social-Interpersonal)",
+      "tagline_singkat": "Navigator Sosial, Pembangun Kolaborasi & Pemimpin Empatik",
+      "deskripsi_per_level": {
+        "tinggi": "Anda memiliki kepekaan sosial yang tinggi dalam membaca emosi, motif, dan dinamika antarmanusia. Anda mudah membangun rasa percaya, menyatukan perspektif berbeda dalam tim, serta menggerakkan orang lain menuju tujuan bersama.",
+        "sedang": "Keterampilan sosial dan kerja sama tim Anda berada pada taraf fungsional yang sehat. Anda mampu berkolaborasi dengan baik dalam kelompok yang jelas perannya, meski tetap membutuhkan jeda waktu pribadi setelah interaksi panjang.",
+        "rendah": "Interaksi sosial intensif sepanjang hari, membaca kode sosial tersirat, atau berjejaring dengan banyak orang baru bukan sumber energi utama Anda. Anda bekerja jauh lebih tajam pada tugas mandiri atau kolaborasi kelompok kecil yang terstruktur."
+      },
+      "karakteristik_belajar": [
+        "Menyerap materi paling cepat melalui diskusi kelompok, studi kasus kolaboratif, dan sesi tanya jawab aktif.",
+        "Memahami konsep jauh lebih dalam ketika bertugas menjelaskan atau melatihkannya kembali kepada orang lain (peer-tutoring).",
+        "Peka terhadap bahasa tubuh, perubahan suasana hati tim, dan kebutuhan tak terucap dari lawan bicara.",
+        "Termotivasi kuat ketika melihat bagaimana ilmu atau pekerjaan yang ditekuni memberi manfaat nyata bagi banyak orang."
+      ],
+      "manifestasi_nyata": "Anda sering menjadi perekat di dalam kelompok—orang yang menyadari ketika ada anggota tim yang terpinggirkan, mampu mencairkan ketegangan rapat, dan membangun jaringan relasi secara alami.",
+      "gaya_kerja_komunikasi": "Hangat, kolaboratif, dan persuasif. Anda berkembang melalui umpan balik langsung, tukar pikiran tim, serta kejelasan dampak manusiawi dari setiap target.",
+      "ekosistem_ideal": "Tumbuh pesat di lingkungan kerja tim yang dinamis, budaya komunikasi terbuka, layanan klien, kepemimpinan, atau komunitas. Cepat merasa hampa jika terisolasi bekerja sendirian dalam waktu lama tanpa interaksi bermakna.",
+      "sisi_bayangan": "Risiko people-pleasing (sulit berkata tidak demi menjaga harmoni), terlalu menyerap beban emosi orang lain, atau kehilangan fokus kerja mandiri karena terlalu sering membantu orang lain. Mitigasi: latih batasan asertif yang tegas namun tetap hangat.",
+      "peran_katalisator_top3": "Kehadiran Interpersonal di posisi 3 menjadikan keahlian teknis atau analitis Anda mudah diterima pasar, karena Anda mampu membangun kepercayaan dan berkolaborasi lintas tim.",
+      "profil_area_pengembangan": "Peran yang menuntut negosiasi sosial nonstop, layanan pelanggan berintensitas emosional tinggi, atau networking massal setiap hari cenderung cepat memicu kelelahan sosial (social burnout).",
+      "strategi_kompensasi": "Siapkan kerangka percakapan atau agenda rapat tertulis sebelum bertemu orang baru, utamakan komunikasi tertulis/asinkron saat koordinasi rutin, dan jadwalkan waktu tenang untuk mengisi ulang energi setelah sesi sosial panjang.",
+      "jembatan_kekuatan": "Ajak rekan belajar atau mentor untuk mendiskusikan materi dari ranah yang terasa sulit agar proses belajar terasa hidup dan terbimbing secara sosial.",
+      "blueprint_belajar": {
+        "metode_efektif": [
+          "Study Group & Peer Teaching: bentuk kelompok belajar kecil 3-4 orang dan bergantian menjadi pemateri.",
+          "Wawancara Praktisi: pelajari bidang baru dengan berbincang langsung bersama orang yang sudah berpengalaman.",
+          "Simulasi Negosiasi & Studi Kasus Tim: pelajari teori melalui interaksi pemecahan masalah bersama."
+        ],
+        "pemicu_kebosanan": "Belajar sendirian terus-menerus di ruang tertutup tanpa diskusi, serta tugas administratif terisolasi yang tidak jelas manfaatnya bagi orang lain.",
+        "toolkit_media": [
+          "Komunitas profesi, organisasi kampus/kantor, dan forum mentoring",
+          "Metode kolaborasi interaktif (workshop, diskusi panel, kerja tim lintas fungsi)",
+          "Buku psikologi komunikasi, negosiasi, dan kepemimpinan"
+        ]
+      },
+      "peringatan_ketidakcocokan": "Pertimbangkan ulang peran yang 100% bertumpu pada penjualan tatap muka agresif, hubungan masyarakat intensif, atau mediasi konflik harian jika hal tersebut terus menguras energi batin Anda.",
+      "rekomendasi_pengembangan": "Ambil peran fasilitator, pemimpin proyek, atau penghubung antar divisi. Asah keterampilan negosiasi strategis, coaching, dan pengambilan keputusan sulit agar empati Anda tetap berpadu dengan ketegasan.",
+      "rencana_aksi": {
+        "hari_30": "Inisiasi satu sesi diskusi kolaboratif atau mentoring lintas bidang untuk melatih kemampuan mendengar aktif dan menyatukan gagasan tim.",
+        "hari_60_kompensasi": "Siapkan 3 pertanyaan pembuka dan kerangka komunikasi singkat untuk situasi jejaring agar interaksi profesional terasa ringan dan terarah.",
+        "hari_90_portofolio": "Pimpin atau koordinasikan satu proyek kolaboratif berskala nyata yang melibatkan minimal 3 pihak dengan latar belakang berbeda."
+      },
+      "pertanyaan_refleksi": "Dalam situasi tim seperti apa kehadiran Anda paling sering mencairkan kebuntuan, dan batas sehat apa yang perlu Anda jaga agar tidak kelelahan mengurus semua orang?",
+      "catatan_pendukung": "Libatkan mereka dalam percakapan dan hargai kontribusi sosialnya. Saat memberi koreksi, bangun koneksi empatik terlebih dahulu sebelum membahas aspek teknis yang perlu diperbaiki."
+    },
+    "Intrapersonal": {
+      "judul_dimensi": "Kecerdasan Intrapersonal (Introspective-Intrapersonal)",
+      "tagline_singkat": "Kompas Batin, Pemikir Mandiri & Penjaga Integritas Arah",
+      "deskripsi_per_level": {
+        "tinggi": "Anda memiliki kesadaran diri yang mendalam terhadap nilai hidup, pola emosi, kekuatan, dan batas pribadi Anda. Anda mampu bekerja mandiri dengan disiplin tinggi, menjaga kejernihan batin di bawah tekanan, serta membuat keputusan otentik tanpa mudah terbawa arus tren.",
+        "sedang": "Kapasitas refleksi diri dan pengelolaan emosi Anda berada pada taraf fungsional yang stabil. Anda cukup mengenal preferensi pribadi, namun kadang masih terbantu oleh diskusi dengan mentor atau sudut pandang luar saat mengambil keputusan besar.",
+        "rendah": "Refleksi mendalam sendirian dalam keheningan atau membedah dinamika emosi internal secara rutin bukan kebiasaan alami otak Anda. Anda cenderung lebih mudah mengenali pikiran sendiri setelah membicarakannya keluar atau melihat hasil tindakan nyata."
+      },
+      "karakteristik_belajar": [
+        "Belajar paling optimal dalam ruang tenang dan mandiri dengan kebebasan mengatur ritme serta target sendiri.",
+        "Selalu mencari makna personal dan relevansi jangka panjang dari setiap ilmu atau proyek yang dikerjakan.",
+        "Mampu mengevaluasi kesalahan diri secara jujur dan melakukan penyesuaian strategi tanpa perlu terus diawasi.",
+        "Memiliki kepekaan tinggi terhadap ketidaksesuaian antara tindakan sehari-hari dengan prinsip moral pribadi."
+      ],
+      "manifestasi_nyata": "Di tengah tekanan kelompok atau tren sesaat, Anda mampu berhenti sejenak, bertanya apakah langkah ini benar-benar selaras dengan tujuan jangka panjang, lalu mengambil keputusan yang tenang dan berprinsip.",
+      "gaya_kerja_komunikasi": "Mandiri, reflektif, dan bermakna. Anda menghasilkan karya terbaik saat diberi otonomi penuh, tujuan yang selaras dengan nilai pribadi, serta waktu berpikir sebelum diminta merespons.",
+      "ekosistem_ideal": "Tumbuh optimal pada budaya kerja berbasis kepercayaan (high-trust), fleksibilitas kerja mandiri, dan misi yang bermakna. Cepat mengalami penurunan motivasi di lingkungan penuh mikromanajemen atau kultur yang bertentangan dengan nilai batin Anda.",
+      "sisi_bayangan": "Risiko overthinking, terlalu keras mengkritik diri sendiri, atau menarik diri terlalu jauh hingga kesulitan meminta bantuan saat dibutuhkan. Mitigasi: jadwalkan sesi umpan balik rutin dengan 1-2 orang tepercaya agar refleksi tetap berpijak pada realitas.",
+      "peran_katalisator_top3": "Kehadiran Intrapersonal di posisi 3 memberi Anda ketahanan mental, disiplin mandiri, dan konsistensi visi sehingga keahlian utama Anda terus berkembang dalam jangka panjang.",
+      "profil_area_pengembangan": "Tugas yang menuntut kerja terisolasi sepenuhnya tanpa umpan balik luar, atau proses pengambilan keputusan hidup tanpa struktur panduan yang jelas, cenderung membuat Anda ragu atau cepat jenuh.",
+      "strategi_kompensasi": "Gunakan jurnal terstruktur singkat (cukup 3 pertanyaan evaluasi mingguan) dan miliki rekan akuntabilitas (accountability partner) atau mentor untuk membantu memetakan prioritas secara objektif.",
+      "jembatan_kekuatan": "Hubungkan setiap materi sulit dengan tujuan hidup pribadi Anda; begitu otak Anda melihat alasan 'mengapa ini penting bagi masa depan saya', disiplin belajar Anda akan meningkat drastis.",
+      "blueprint_belajar": {
+        "metode_efektif": [
+          "Self-Paced Deep Work: rancang blok belajar mandiri tanpa distraksi dengan target pribadi yang jelas.",
+          "Jurnal Refleksi Belajar: tulis 3 hal yang dipahami, 1 hal yang masih ragu, dan relevansinya dengan tujuan Anda setiap akhir sesi.",
+          "Personal Roadmap: pecah target besar menjadi tonggak mingguan yang Anda kontrol sendiri."
+        ],
+        "pemicu_kebosanan": "Aturan kaku yang tidak masuk akal secara nilai, mikromanajemen ketat, dan aktivitas ramai tanpa ruang jeda untuk berpikir jernih.",
+        "toolkit_media": [
+          "Jurnal reflektif harian/mingguan (fisik atau digital)",
+          "Kerangka penetapan tujuan mandiri (OKR pribadi, Personal Values Map)",
+          "Buku filsafat praktis, biografi tokoh, dan psikologi pengembangan diri"
+        ]
+      },
+      "peringatan_ketidakcocokan": "Hati-hati pada jalur karir mandiri penuh (seperti riset soliter jangka panjang atau pekerja lepas tanpa struktur) bila tidak didampingi sistem pengingat, komunitas, dan target eksternal yang jelas.",
+      "rekomendasi_pengembangan": "Pertajam kompas hidup Anda melalui evaluasi berkala berbasis nilai, pengembangan keahlian mendalam secara mandiri, dan latihan menyampaikan pemikiran reflektif Anda ke forum publik agar dampak Anda meluas.",
+      "rencana_aksi": {
+        "hari_30": "Lakukan audit energi dan nilai pribadi selama 15 menit tiap akhir pekan untuk memetakan aktivitas mana yang paling memberi makna dan mana yang paling menguras batin.",
+        "hari_60_kompensasi": "Tentukan satu mentor atau rekan akuntabilitas untuk sesi evaluasi singkat dua pekan sekali agar arah perkembangan Anda tetap terukur.",
+        "hari_90_portofolio": "Susun peta jalan pengembangan diri 1 tahun yang sepenuhnya selaras dengan nilai pribadi dan kekuatan utama Anda, lalu wujudkan tonggak pertamanya."
+      },
+      "pertanyaan_refleksi": "Keputusan besar apa yang selama ini Anda tunda karena terlalu memikirkan ekspektasi orang lain, padahal nurani Anda sudah tahu jawabannya?",
+      "catatan_pendukung": "Berikan ruang privasi dan waktu berpikir sebelum menuntut jawaban cepat. Percayakan tanggung jawab secara otonom ketimbang mengawasi setiap detail kecil."
+    },
+    "Naturalis": {
+      "judul_dimensi": "Kecerdasan Naturalis (Naturalistic)",
+      "tagline_singkat": "Pengamat Ekosistem, Ahli Klasifikasi & Penjaga Keseimbangan",
+      "deskripsi_per_level": {
+        "tinggi": "Anda memiliki ketajaman observasi yang luar biasa terhadap pola alam, klasifikasi objek, serta keterkaitan antar unsur dalam suatu ekosistem. Kemampuan taksonomi ini tidak hanya kuat di alam terbuka, tetapi juga tajam saat mengelompokkan pola kompleks dalam riset, tren pasar, maupun sistem organisasi.",
+        "sedang": "Kepekaan Anda terhadap lingkungan alam dan pengelompokan pola berada pada taraf fungsional. Anda mampu menikmati kegiatan alam sebagai penyegar pikiran dan mengelompokkan informasi secara sistematis bila diperlukan.",
+        "rendah": "Pengamatan detail hayati, klasifikasi spesies, atau kepekaan terhadap dinamika lingkungan alam bukan jalur kognitif utama Anda. Anda cenderung lebih bersemangat mengolah konsep abstrak, teknologi digital, seni, atau interaksi sosial perkotaan."
+      },
+      "karakteristik_belajar": [
+        "Sangat jeli melihat perbedaan halus, pola musiman, dan keterkaitan sebab-akibat di dalam sistem yang hidup maupun kompleks.",
+        "Belajar paling efektif melalui observasi langsung, pengelompokan kategori (taksonomi), dan studi lapangan berbasis realitas.",
+        "Kapasitas fokus dan kejernihan berpikir meningkat nyata saat dekat dengan elemen alam, cahaya matahari, atau tanaman.",
+        "Memiliki kepedulian organik terhadap keberlanjutan, kesehatan ekosistem, dan keseimbangan jangka panjang."
+      ],
+      "manifestasi_nyata": "Anda mampu mengorganisasi informasi yang berantakan menjadi kategori rapi dengan cepat, serta melihat dampak jangka panjang dari sebuah keputusan terhadap keseluruhan 'ekosistem' di sekitarnya.",
+      "gaya_kerja_komunikasi": "Observasional, sabar, dan berorientasi sistem. Anda bekerja optimal saat dapat mengamati langsung realitas di lapangan lalu menyusun pola klasifikasi yang teratur.",
+      "ekosistem_ideal": "Berkembang pesat di lingkungan yang memiliki akses ke alam, cahaya alami, pekerjaan lapangan, riset keberlanjutan, atau organisasi yang teratur secara ekologis. Cepat mengalami kejenuhan di ruang tertutup tanpa jendela dengan kultur kerja serba artifisial.",
+      "sisi_bayangan": "Risiko terlalu lama mengamati dan mengelompokkan detail hingga lambat mengambil tindakan cepat, atau mudah stres pada lingkungan kerja yang sangat padat, bising, dan tidak ramah lingkungan. Mitigasi: tetapkan kategori prioritas utama (aturan 80/20) agar observasi langsung berujung pada keputusan.",
+      "peran_katalisator_top3": "Kehadiran Naturalis di posisi 3 memberi Anda ketajaman observasi lapangan, kerapian klasifikasi, serta kepekaan terhadap keberlanjutan (sustainability) dalam bidang utama Anda.",
+      "profil_area_pengembangan": "Tugas lapangan di alam bebas, identifikasi detail biologis/lingkungan, atau pekerjaan taksonomi yang menuntut kesabaran observasi jangka panjang cenderung kurang memantik semangat Anda.",
+      "strategi_kompensasi": "Gunakan perangkat pengelompokan digital (tag, folder otomatis, basis data terstruktur) untuk membantu klasifikasi informasi tanpa harus menghafal detail kategori secara manual.",
+      "jembatan_kekuatan": "Terapkan bakat pengelompokan dan cara pandang ekosistem Anda untuk memetakan materi sulit—ibaratkan konsep abstrak sebagai bagian dari sebuah sistem hidup yang saling bergantung.",
+      "blueprint_belajar": {
+        "metode_efektif": [
+          "Taksonomi & Kategorisasi: kelompokkan seluruh materi belajar ke dalam pohon kategori, famili konsep, dan perbandingan ciri khas.",
+          "Observasi Dunia Nyata: cari padanan nyata di lingkungan sekitar untuk setiap teori yang sedang dipelajari.",
+          "Belajar di Ruang Hijau: manfaatkan taman, ruang bercahaya alami, atau meja dengan tanaman untuk meningkatkan daya serap otak."
+        ],
+        "pemicu_kebosanan": "Ruang tertutup pengap tanpa ventilasi alami, serta data acak yang tidak memiliki pola pengelompokan yang jelas.",
+        "toolkit_media": [
+          "Basis data terstruktur (Notion Database, Airtable) untuk sistem klasifikasi",
+          "Kegiatan observasi lapangan, komunitas konservasi, atau proyek keberlanjutan",
+          "Lingkungan kerja berdesain biofilik (tanaman hidup, pencahayaan alami)"
+        ]
+      },
+      "peringatan_ketidakcocokan": "Pertimbangkan ulang jurusan atau karir yang berfokus murni pada agronomi lapangan, kehutanan, biologi konservasi, geologi lapangan, atau kedokteran hewan bila tidak disertai minat pribadi yang kuat.",
+      "rekomendasi_pengembangan": "Salurkan ketajaman observasi ke ranah ilmu lingkungan, ESG/keberlanjutan bisnis, riset lapangan, atau arsitektur informasi (pengelompokan sistem data kompleks). Jaga koneksi rutin dengan alam sebagai strategi pemulihan energi kognitif.",
+      "rencana_aksi": {
+        "hari_30": "Tata ulang ruang belajar/kerja dengan elemen alami dan terapkan sistem klasifikasi kategori yang rapi untuk seluruh dokumen atau materi utama Anda.",
+        "hari_60_kompensasi": "Bangun sistem penandaan (tagging) digital sederhana agar Anda bisa menata dan menemukan kembali informasi kompleks dalam hitungan detik.",
+        "hari_90_portofolio": "Rancang satu inisiatif atau riset kecil yang memetakan pola nyata di lingkungan sekitar Anda (misal audit keberlanjutan, klasifikasi tren, atau proyek komunitas hijau)."
+      },
+      "pertanyaan_refleksi": "Pola halus apa di lingkungan sekitar atau sistem kerja Anda yang sering Anda sadari lebih dulu dibanding orang lain?",
+      "catatan_pendukung": "Ajak belajar atau berdiskusi sesekali di ruang terbuka yang nyaman. Hargai ketelitian mereka dalam mengamati detail dan mengelompokkan informasi secara sistematis."
+    }
+  },
+  "pedoman_rekomendasi_karir": [
+    {
+      "kombinasi_dominan": "Linguistik + Logika-Matematika",
+      "dimensi": ["Linguistik", "Logika-Matematika"],
+      "julukan_persona": "The Analytical Strategist",
+      "analisis_potensi": "Perpaduan langka antara ketajaman penalaran deduktif dan kefasihan menyusun argumen. Anda mampu membedah data atau regulasi yang rumit, menemukan celah logikanya, lalu menyajikannya dalam narasi yang jernih dan tak terbantahkan.",
+      "rekomendasi_program_studi_utama": ["Ilmu Hukum", "Ekonomi & Bisnis", "Statistika", "Ilmu Komputer"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Kebijakan Publik", "Filsafat & Etika AI", "Jurnalisme Data", "Business Analytics"],
+      "rekomendasi_profesi_klasik": ["Pengacara Korporasi", "Analis Kebijakan", "Peneliti Akademis", "Konsultan Manajemen"],
+      "rekomendasi_profesi_modern": ["Technical Product Manager", "Data Storyteller", "AI Policy Strategist", "Legal Tech Consultant"],
+      "peran_tim_ideal": "Arsitek Strategi & Perumus Argumen — mengubah temuan data menjadi keputusan strategis yang meyakinkan pemangku kepentingan.",
+      "potensi_wirausaha": "Lembaga riset/konsultasi strategi, media analisis bisnis berbasis data, atau platform edukasi teknis terstruktur."
+    },
+    {
+      "kombinasi_dominan": "Linguistik + Visual-Spasial",
+      "dimensi": ["Linguistik", "Visual-Spasial"],
+      "julukan_persona": "The Creative Storyteller",
+      "analisis_potensi": "Sinergi kuat antara kekuatan kata dan imajinasi visual. Anda tidak sekadar menulis atau mendesain secara terpisah, melainkan mampu membangun semesta cerita yang hidup—menggabungkan pesan tajam dengan estetika visual yang memikat.",
+      "rekomendasi_program_studi_utama": ["Ilmu Komunikasi", "Desain Komunikasi Visual (DKV)", "Sastra & Penulisan Kreatif", "Perfilman & Televisi"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Desain Interaksi & UX", "Periklanan Digital", "Media & Kajian Budaya", "Kuratorial Seni"],
+      "rekomendasi_profesi_klasik": ["Creative Director", "Penulis Skenario", "Editor Majalah/Buku", "Copywriter Senior"],
+      "rekomendasi_profesi_modern": ["UX Writer & Content Designer", "Brand Strategist", "Creative Content Architect", "Visual Journalist"],
+      "peran_tim_ideal": "Konseptor Kampanye & Narator Visual — merancang pesan merek dan pengalaman informasi yang mudah dicerna sekaligus berkesan.",
+      "potensi_wirausaha": "Agensi branding dan kreatif, rumah produksi konten digital, penerbitan independen, atau studio desain presentasi eksekutif."
+    },
+    {
+      "kombinasi_dominan": "Linguistik + Musikal",
+      "dimensi": ["Linguistik", "Musikal"],
+      "julukan_persona": "The Rhythmic Wordsmith",
+      "analisis_potensi": "Kepekaan ganda terhadap makna bahasa dan alunan nada menciptakan gaya komunikasi yang berkarisma dan mudah diingat. Anda tajam dalam mengatur irama penyampaian, intonasi suara, dan emosi di balik setiap kata.",
+      "rekomendasi_program_studi_utama": ["Ilmu Komunikasi (Penyiaran)", "Seni Musik & Komposisi", "Linguistik & Fonetik", "Sastra"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Produksi Audio & Media Digital", "Terapi Wicara", "Pendidikan Bahasa Asing", "Desain Pengalaman Audio"],
+      "rekomendasi_profesi_klasik": ["Penyiar Radio/TV", "Penulis Lirik & Komposer", "Pengisi Suara (Voice Actor)", "Guru Bahasa"],
+      "rekomendasi_profesi_modern": ["Podcast Producer & Host", "Audio Branding Specialist", "Speech & Presentation Coach", "Sonic Content Creator"],
+      "peran_tim_ideal": "Komunikator Berkarisma & Pengatur Ritme Presentasi — menghidupkan narasi produk dan menjaga energi audiens dalam setiap forum.",
+      "potensi_wirausaha": "Studio produksi podcast dan audio komersial, akademi public speaking, atau agensi personal branding berbasis media suara/video."
+    },
+    {
+      "kombinasi_dominan": "Linguistik + Kinestetik",
+      "dimensi": ["Linguistik", "Kinestetik"],
+      "julukan_persona": "The Dynamic Presenter",
+      "analisis_potensi": "Kefasihan verbal yang dipadukan dengan ekspresi gerak dan energi lapangan menjadikan Anda komunikator yang sangat hidup. Anda belajar dan meyakinkan orang lain bukan hanya lewat teori, melainkan lewat demonstrasi langsung yang penuh antusiasme.",
+      "rekomendasi_program_studi_utama": ["Seni Pertunjukan & Teater", "Ilmu Komunikasi", "Pendidikan Jasmani & Keolahragaan", "Manajemen Pariwisata"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Jurnalisme Lapangan & Olahraga", "Event Management", "Komunikasi Pemasaran", "Pelatihan Korporat"],
+      "rekomendasi_profesi_klasik": ["Reporter Lapangan", "Aktor & Sutradara", "Trainer & Fasilitator", "Pemandu Wisata Profesional"],
+      "rekomendasi_profesi_modern": ["Experiential Marketing Lead", "Corporate Workshop Facilitator", "Live Commerce Host", "Sports Broadcaster"],
+      "peran_tim_ideal": "Duta Lapangan & Demonstrator Produk — menerjemahkan konsep menjadi presentasi interaktif dan eksekusi acara yang memukau.",
+      "potensi_wirausaha": "Lembaga pelatihan berbasis simulasi (experiential training), event organizer tematik, atau kanal edukasi demonstrasi langsung."
+    },
+    {
+      "kombinasi_dominan": "Linguistik + Interpersonal",
+      "dimensi": ["Linguistik", "Interpersonal"],
+      "julukan_persona": "The Diplomatic Persuader",
+      "analisis_potensi": "Perpaduan elegan antara kefasihan merangkai kata dan ketajaman membaca motif sosial. Anda mampu menyampaikan pesan sensitif secara tepat sasaran, memenangkan negosiasi, serta menyatukan pihak-pihak yang berbeda kepentingan.",
+      "rekomendasi_program_studi_utama": ["Hubungan Internasional", "Ilmu Hukum", "Ilmu Komunikasi", "Psikologi"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Manajemen Sumber Daya Manusia", "Public Relations & Diplomasi Korporat", "Bimbingan Konseling", "Pemasaran Strategis"],
+      "rekomendasi_profesi_klasik": ["Diplomat", "Public Relations Manager", "Mediator & Negosiator", "Jurnalis Investigasi"],
+      "rekomendasi_profesi_modern": ["Executive Communications Lead", "Stakeholder Relations Strategist", "Corporate Crisis Consultant", "People & Culture Partner"],
+      "peran_tim_ideal": "Juru Bicara & Jembatan Relasi — mewakili organisasi di depan klien/publik serta menyelesaikan konflik komunikasi secara elegan.",
+      "potensi_wirausaha": "Konsultan kehumasan dan komunikasi krisis, agensi negosiasi/kemitraan bisnis, atau pusat pelatihan kepemimpinan dan komunikasi."
+    },
+    {
+      "kombinasi_dominan": "Linguistik + Intrapersonal",
+      "dimensi": ["Linguistik", "Intrapersonal"],
+      "julukan_persona": "The Thoughtful Author",
+      "analisis_potensi": "Kedalaman refleksi batin yang bertemu dengan ketajaman literasi menghasilkan pemikir dan penulis yang autentik. Anda mampu menangkap lapisan makna psikologis dan filosofis yang dalam, lalu menuangkannya menjadi karya yang menyentuh kesadaran pembaca.",
+      "rekomendasi_program_studi_utama": ["Psikologi", "Filsafat", "Sastra & Kajian Humaniora", "Ilmu Sejarah"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Penulisan Non-Fiksi & Biografi", "Konseling & Pengembangan Diri", "Etika Bisnis", "Kajian Kebijakan Sosial"],
+      "rekomendasi_profesi_klasik": ["Penulis Buku & Esais", "Psikolog / Konselor", "Peneliti Humaniora", "Kolumnis Opini"],
+      "rekomendasi_profesi_modern": ["Thought Leadership Ghostwriter", "Executive Reflective Coach", "Learning Experience Designer", "Independent Newsletter Creator"],
+      "peran_tim_ideal": "Penjaga Kedalaman Makna & Perumus Visi — menyusun narasi nilai organisasi, dokumentasi reflektif, dan panduan pengembangan manusia.",
+      "potensi_wirausaha": "Penerbitan buku/konten edukasi refleksi diri, jasa penulisan biografi dan thought leadership, atau praktik coaching mandiri."
+    },
+    {
+      "kombinasi_dominan": "Linguistik + Naturalis",
+      "dimensi": ["Linguistik", "Naturalis"],
+      "julukan_persona": "The Science & Nature Communicator",
+      "analisis_potensi": "Anda memadukan kepekaan observasi lingkungan dengan kemampuan bertutur yang jernih. Profil ini unggul dalam menerjemahkan isu sains, ekologi, kesehatan, dan keberlanjutan menjadi narasi populer yang menggugah kesadaran publik.",
+      "rekomendasi_program_studi_utama": ["Ilmu Lingkungan", "Biologi", "Ilmu Komunikasi Sains", "Kehutanan & Ekowisata"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Komunikasi Keberlanjutan (ESG)", "Jurnalisme Lingkungan & Sains", "Antropologi Ekologi", "Kebijakan Pangan & Agraria"],
+      "rekomendasi_profesi_klasik": ["Jurnalis Sains & Alam", "Penulis Dokumenter Lingkungan", "Edukator Konservasi", "Humas Lembaga Lingkungan"],
+      "rekomendasi_profesi_modern": ["ESG Reporting & Communications Specialist", "Climate Storytelling Strategist", "Sustainable Tourism Curator", "Science Content Producer"],
+      "peran_tim_ideal": "Penerjemah Isu Ekologi & Pelaporan Keberlanjutan — mengubah temuan lapangan menjadi laporan strategis dan kampanye publik yang berdampak.",
+      "potensi_wirausaha": "Media edukasi lingkungan dan gaya hidup berkelanjutan, konsultan pelaporan ESG, atau operator ekowisata berbasis cerita lokal."
+    },
+    {
+      "kombinasi_dominan": "Logika-Matematika + Visual-Spasial",
+      "dimensi": ["Logika-Matematika", "Visual-Spasial"],
+      "julukan_persona": "The Systems Architect",
+      "analisis_potensi": "Sinergi prestisius antara ketajaman matematis dan imajinasi spasial-geometris. Anda mampu membayangkan struktur kompleks secara tiga dimensi sekaligus menghitung presisi teknisnya—tulang punggung inovasi teknologi dan rekayasa modern.",
+      "rekomendasi_program_studi_utama": ["Arsitektur", "Teknik Informatika", "Teknik Sipil & Industri", "Data Science"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Perencanaan Wilayah & Kota", "Desain Produk Industri", "Robotika & Sistem Cerdas", "Sistem Informasi Geografis (GIS)"],
+      "rekomendasi_profesi_klasik": ["Arsitek", "Software Engineer", "Insinyur Struktur", "Ahli Perencanaan Kota"],
+      "rekomendasi_profesi_modern": ["AI & Machine Learning Architect", "Product & UX Systems Designer", "Data Visualization Engineer", "3D Simulation & Spatial Computing Developer"],
+      "peran_tim_ideal": "Arsitek Sistem & Perancang Solusi Teknis — mengubah kebutuhan kompleks menjadi cetak biru sistem, produk digital, atau infrastruktur presisi.",
+      "potensi_wirausaha": "Startup teknologi/SaaS, studio arsitektur dan desain produk terapan, atau konsultan analitik dan visualisasi data."
+    },
+    {
+      "kombinasi_dominan": "Logika-Matematika + Musikal",
+      "dimensi": ["Logika-Matematika", "Musikal"],
+      "julukan_persona": "The Pattern Harmonicist",
+      "analisis_potensi": "Matematika dan musik berbagi fondasi yang sama: pola, rasio, dan struktur berlapis. Anda memiliki otak yang sangat peka dalam mendeteksi harmoni sistem, urutan algoritma, dan ketepatan ritme teknis.",
+      "rekomendasi_program_studi_utama": ["Teknik Elektro & Akustik", "Matematika", "Ilmu Komputer", "Teknologi Musik"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Audio Engineering & DSP", "Fisika Akustik", "Analisis Sinyal Digital", "Pengembangan Gim (Game Audio & Logic)"],
+      "rekomendasi_profesi_klasik": ["Insinyur Akustik", "Komposer Struktur & Arranger", "Analis Kuantitatif", "Programmer Sistem"],
+      "rekomendasi_profesi_modern": ["Audio AI & Signal Processing Engineer", "Sound Designer untuk Game/VR", "Creative Technologist", "Algorithmic Quantitative Analyst"],
+      "peran_tim_ideal": "Spesialis Pola & Pengoptimal Sistem — menemukan efisiensi struktur dan membangun arsitektur teknis maupun audio berpresisi tinggi.",
+      "potensi_wirausaha": "Pengembang perangkat lunak/plugin audio, konsultan desain akustik ruang modern, atau studio produksi teknologi media interaktif."
+    },
+    {
+      "kombinasi_dominan": "Logika-Matematika + Kinestetik",
+      "dimensi": ["Logika-Matematika", "Kinestetik"],
+      "julukan_persona": "The Precision Engineer",
+      "analisis_potensi": "Kombinasi tajam antara kalkulasi rasional dan keterampilan tangan/eksekusi fisik. Anda tidak berhenti di teori; Anda mampu merakit, menguji, mendiagnosis kerusakan sistem nyata, dan menyempurnakan kinerja perangkat atau proses operasional.",
+      "rekomendasi_program_studi_utama": ["Teknik Mesin", "Teknik Elektro & Mekatronika", "Kedokteran (Bedah/Klinis)", "Teknik Penerbangan"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Teknik Biomedis", "Biomekanika Olahraga", "Teknik Robotika & Otomasi", "Manajemen Operasi & Rantai Pasok"],
+      "rekomendasi_profesi_klasik": ["Insinyur Mekanik & Otomasi", "Dokter Bedah / Spesialis Klinis", "Pilot & Teknisi Aviasi", "Manajer Operasional Pabrik"],
+      "rekomendasi_profesi_modern": ["Robotics & Hardware Prototyping Engineer", "Sports Performance Data Analyst", "Supply Chain Optimization Lead", "Biomedical Device Specialist"],
+      "peran_tim_ideal": "Eksekutor Teknis & Pemecah Masalah Operasional — menguji teori di lapangan dan memastikan sistem fisik berjalan presisi tanpa hambatan.",
+      "potensi_wirausaha": "Bengkel rekayasa dan prototipe perangkat keras, usaha manufaktur presisi, atau layanan optimasi operasional dan logistik."
+    },
+    {
+      "kombinasi_dominan": "Logika-Matematika + Interpersonal",
+      "dimensi": ["Logika-Matematika", "Interpersonal"],
+      "julukan_persona": "The Strategic Leader",
+      "analisis_potensi": "Kombinasi yang sangat dicari di level manajemen dan bisnis: Anda menggabungkan ketajaman analisis angka dengan kemampuan memimpin dan memengaruhi orang. Anda mengambil keputusan berbasis data namun tetap mengeksekusinya secara manusiawi.",
+      "rekomendasi_program_studi_utama": ["Manajemen Bisnis", "Akuntansi & Keuangan", "Teknik Industri", "Ilmu Ekonomi"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Manajemen Produk Digital", "Psikologi Industri & Organisasi", "Analisis Bisnis & Investasi", "Kewirausahaan"],
+      "rekomendasi_profesi_klasik": ["Konsultan Bisnis & Keuangan", "Manajer Proyek", "Analis Investasi / Bankir", "Direktur Operasional"],
+      "rekomendasi_profesi_modern": ["Product Manager", "Growth & Revenue Strategist", "People Analytics Manager", "Venture Capital Associate"],
+      "peran_tim_ideal": "Pemimpin Proyek & Penghubung Bisnis-Teknis — menerjemahkan target bisnis menjadi rencana terukur sekaligus menjaga keselarasan tim.",
+      "potensi_wirausaha": "Bisnis B2B berbasis solusi terukur, firma konsultasi manajemen/keuangan, atau memimpin startup teknologi sebagai co-founder bisnis."
+    },
+    {
+      "kombinasi_dominan": "Logika-Matematika + Intrapersonal",
+      "dimensi": ["Logika-Matematika", "Intrapersonal"],
+      "julukan_persona": "The Deep Researcher",
+      "analisis_potensi": "Ketajaman analitis yang ditopang kemandirian batin dan daya konsentrasi tinggi. Anda mampu menyelami persoalan kompleks seorang diri selama berjam-jam, berpikir jernih tanpa terpengaruh hiruk pikuk luar, dan menghasilkan terobosan ilmiah atau strategis.",
+      "rekomendasi_program_studi_utama": ["Matematika Murni/Terapan", "Fisika", "Ilmu Aktuaria", "Ilmu Komputer & Kriptografi"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Ekonomi Kuantitatif", "Riset Kecerdasan Buatan", "Filsafat Sains & Logika", "Keamanan Siber (Cybersecurity)"],
+      "rekomendasi_profesi_klasik": ["Ilmuwan & Peneliti R&D", "Aktuaris", "Analis Risiko Keuangan", "Arsitek Perangkat Lunak"],
+      "rekomendasi_profesi_modern": ["AI Research Scientist", "Cybersecurity Analyst", "Independent Quantitative Trader", "Deep-Tech Systems Strategist"],
+      "peran_tim_ideal": "Pemikir Mendalam & Penjaga Akurasi Kritis — menangani riset tersulit, audit risiko, dan arsitektur algoritma yang menuntut fokus mutlak.",
+      "potensi_wirausaha": "Konsultan riset independen, pengembang produk perangkat lunak/analitik niche (indie maker), atau analis investasi mandiri."
+    },
+    {
+      "kombinasi_dominan": "Logika-Matematika + Naturalis",
+      "dimensi": ["Logika-Matematika", "Naturalis"],
+      "julukan_persona": "The Empirical Scientist",
+      "analisis_potensi": "Penyatuan naluri observasi ekosistem dengan pisau analisis deduktif sains. Anda unggul dalam memodelkan fenomena alam berbasis data empiris, mengurai kompleksitas biologis, serta merumuskan solusi lingkungan dan pangan yang terukur.",
+      "rekomendasi_program_studi_utama": ["Biologi & Bioteknologi", "Kedokteran Hewan", "Ilmu Lingkungan", "Agronomi & Teknologi Pangan"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Bioinformatika", "Teknik Geologi & Geofisika", "Ilmu Kelautan & Meteorologi", "Energi Terbarukan"],
+      "rekomendasi_profesi_klasik": ["Peneliti Biologi & Ekologi", "Dokter Hewan", "Ahli Teknologi Pangan", "Ilmuwan Geologi"],
+      "rekomendasi_profesi_modern": ["Bioinformatics Specialist", "Climate & Carbon Data Analyst", "Agri-Tech Solutions Architect", "Renewable Energy Engineer"],
+      "peran_tim_ideal": "Ilmuwan Data Alam & Perancang Solusi Berkelanjutan — mengubah pengamatan ekosistem menjadi model ilmiah dan inovasi teknologi hijau.",
+      "potensi_wirausaha": "Bisnis agri-tech atau pangan fungsional berbasis riset, laboratorium pengujian lingkungan, atau konsultan efisiensi energi terbarukan."
+    },
+    {
+      "kombinasi_dominan": "Visual-Spasial + Musikal",
+      "dimensi": ["Visual-Spasial", "Musikal"],
+      "julukan_persona": "The Multimedia Aesthete",
+      "analisis_potensi": "Harmoni sempurna antara imajinasi visual dan kepekaan ritme. Anda memiliki cita rasa estetika multisensori yang tinggi—mampu menciptakan pengalaman visual dan audio yang selaras, atmosferik, dan menyentuh emosi audiens.",
+      "rekomendasi_program_studi_utama": ["Film, Animasi & Televisi", "Desain Komunikasi Visual", "Seni Musik & Multimedia", "Desain Interior"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Desain Gim & Media Interaktif", "Produksi Konten Digital", "Tata Panggung & Pencahayaan", "Immersive Experience Design"],
+      "rekomendasi_profesi_klasik": ["Sutradara Film & Video Musik", "Animator & Motion Designer", "Desainer Tata Panggung", "Art Director"],
+      "rekomendasi_profesi_modern": ["Motion & Sound Experience Designer", "VR/AR Immersive Artist", "Creative Video Producer", "Interactive Installation Designer"],
+      "peran_tim_ideal": "Pengarah Estetika & Pengalaman Multisensori — menyelaraskan tampilan visual, tempo penyajian, dan atmosfer produk kreatif.",
+      "potensi_wirausaha": "Studio animasi dan motion graphics, rumah produksi video komersial, atau agensi desain pengalaman pameran dan acara imersif."
+    },
+    {
+      "kombinasi_dominan": "Visual-Spasial + Kinestetik",
+      "dimensi": ["Visual-Spasial", "Kinestetik"],
+      "julukan_persona": "The Master Craftsperson",
+      "analisis_potensi": "Koneksi langsung antara mata, imajinasi ruang, dan ketepatan tangan. Anda mampu membayangkan bentuk indah di pikiran lalu mewujudkannya secara nyata menjadi karya fisik, produk, gerakan, atau ruang yang fungsional dan memikat.",
+      "rekomendasi_program_studi_utama": ["Desain Produk & Kriya", "Desain Mode (Fashion)", "Seni Rupa & Patung", "Tata Boga & Kuliner"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Sinematografi & Fotografi", "Kedokteran Gigi & Prostetik", "Desain Interior Terapan", "Koreografi & Seni Gerak"],
+      "rekomendasi_profesi_klasik": ["Desainer Produk / Fashion", "Chef & Culinary Artist", "Sinematografer / Fotografer", "Dokter Gigi / Ahli Bedah Estetis"],
+      "rekomendasi_profesi_modern": ["Industrial Prototype Maker", "3D Printing & Fabrication Specialist", "Visual Merchandising Director", "Drone Cinematographer"],
+      "peran_tim_ideal": "Pembuat Purwarupa & Eksekutor Visual Nyata — mengubah sketsa konsep menjadi produk fisik, foto, atau ruang nyata berstandar tinggi.",
+      "potensi_wirausaha": "Merek fashion/kriya/furnitur independen, bisnis kuliner artisan, studio fotografi dan produksi visual, atau jasa desain dan bangun interior."
+    },
+    {
+      "kombinasi_dominan": "Visual-Spasial + Interpersonal",
+      "dimensi": ["Visual-Spasial", "Interpersonal"],
+      "julukan_persona": "The Human-Centered Designer",
+      "analisis_potensi": "Imajinasi visual yang dipandu oleh empati mendalam terhadap manusia. Anda tidak mendesain semata demi ego estetika, melainkan menciptakan produk, ruang, dan pengalaman yang benar-benar dipahami, disukai, dan memudahkan hidup penggunanya.",
+      "rekomendasi_program_studi_utama": ["Desain Interior", "Desain Komunikasi Visual", "Ilmu Komunikasi & Periklanan", "Arsitektur"],
+      "rekomendasi_program_studi_lintas_disiplin": ["User Experience (UX) Design", "Manajemen Merek (Brand Management)", "Desain Layanan (Service Design)", "Pendidikan Seni"],
+      "rekomendasi_profesi_klasik": ["Desainer Interior Klien", "Art Director Agensi", "Perencana Acara & Dekorasi", "Guru / Fasilitator Kreatif"],
+      "rekomendasi_profesi_modern": ["UI/UX & Product Designer", "Customer Experience (CX) Architect", "Design Thinking Facilitator", "Creative Brand Consultant"],
+      "peran_tim_ideal": "Desainer Berpusat pada Pengguna — menjembatani kebutuhan emosional klien/pengguna ke dalam solusi desain yang intuitif dan menarik.",
+      "potensi_wirausaha": "Studio UI/UX dan desain layanan, konsultan desain ruang komersial/kafe, atau agensi branding dan acara berbasis pengalaman pelanggan."
+    },
+    {
+      "kombinasi_dominan": "Visual-Spasial + Intrapersonal",
+      "dimensi": ["Visual-Spasial", "Intrapersonal"],
+      "julukan_persona": "The Visionary Artist",
+      "analisis_potensi": "Kedalaman dunia batin yang diekspresikan melalui bahasa visual yang orisinal. Anda memiliki selera estetika yang sangat khas, tidak mudah meniru tren permukaan, dan mampu bekerja mandiri menuntaskan karya visual yang penuh makna personal.",
+      "rekomendasi_program_studi_utama": ["Seni Rupa Murni", "Ilustrasi & Desain Grafis", "Fotografi", "Arsitektur"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Terapi Seni (Art Therapy)", "Kurasi & Sejarah Seni", "Desain Konsep (Concept Art)", "Penulisan & Ilustrasi Buku"],
+      "rekomendasi_profesi_klasik": ["Ilustrator & Seniman Visual", "Fotografer Editorial/Fine Art", "Kurator Galeri", "Arsitek Konseptual"],
+      "rekomendasi_profesi_modern": ["Game & Film Concept Artist", "Independent Digital Creator / Designer", "Art Therapy Practitioner", "Boutique Brand Identity Designer"],
+      "peran_tim_ideal": "Pengembang Visi Orisinal & Penjaga Karakter Visual — menciptakan identitas estetika autentik yang membedakan produk dari kompetitor.",
+      "potensi_wirausaha": "Studio ilustrasi dan lisensi karya seni, bisnis cetak seni dan merchandise orisinal, atau praktik desain identitas visual butik."
+    },
+    {
+      "kombinasi_dominan": "Visual-Spasial + Naturalis",
+      "dimensi": ["Visual-Spasial", "Naturalis"],
+      "julukan_persona": "The Ecological Designer",
+      "analisis_potensi": "Perpaduan indah antara kepekaan ruang dan kecintaan pada pola alam. Anda melihat estetika sejati dalam harmoni ekosistem—sangat berbakat merancang lanskap, arsitektur ramah lingkungan, atau dokumentasi visual alam yang memukau.",
+      "rekomendasi_program_studi_utama": ["Arsitektur Lanskap", "Arsitektur Berkelanjutan", "Geografi & Kartografi", "Fotografi & Film Dokumenter"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Desain Produk Ramah Lingkungan", "Perencanaan Tata Ruang Hijau", "Ilustrasi Ilmiah & Botani", "Desain Biofilik"],
+      "rekomendasi_profesi_klasik": ["Arsitek Lanskap", "Fotografer Alam & Margasatwa", "Perencana Taman & Kawasan", "Ilustrator Sains/Botani"],
+      "rekomendasi_profesi_modern": ["Biophilic & Green Building Designer", "GIS Spatial Mapping Specialist", "Eco-Packaging Designer", "Nature Documentary Cinematographer"],
+      "peran_tim_ideal": "Perancang Ruang Hijau & Pemeta Visual Lingkungan — menyatukan fungsi estetika ruang dengan keberlanjutan ekologis.",
+      "potensi_wirausaha": "Studio arsitektur lanskap dan taman urban, usaha desain produk/kemasan ramah lingkungan, atau jasa dokumentasi visual ekowisata."
+    },
+    {
+      "kombinasi_dominan": "Musikal + Kinestetik",
+      "dimensi": ["Musikal", "Kinestetik"],
+      "julukan_persona": "The Expressive Performer",
+      "analisis_potensi": "Penyatuan naluriah antara ketepatan ritme dan keluwesan gerak tubuh. Anda mengekspresikan energi, emosi, dan ketepatan waktu secara fisik—profil alami para penampil panggung, koreografer, dan instruktur gerak yang memikat.",
+      "rekomendasi_program_studi_utama": ["Seni Tari & Koreografi", "Seni Musik (Pertunjukan)", "Seni Pertunjukan & Teater Musikal", "Pendidikan Jasmani"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Terapi Gerak & Musik", "Produksi Acara & Konser", "Olahraga Ritmik & Kebugaran", "Pendidikan Seni Anak"],
+      "rekomendasi_profesi_klasik": ["Musisi / Instrumentalis", "Koreografer & Penari Profesional", "Instruktur Kebugaran Ritmik", "Sutradara Panggung"],
+      "rekomendasi_profesi_modern": ["Live Event & Concert Show Director", "Movement & Rhythm Coach", "Performance Content Creator", "Somatic Wellness Instructor"],
+      "peran_tim_ideal": "Penggerak Energi & Pengarah Panggung — menyelaraskan alur waktu, koreografi, dan energi pertunjukan maupun acara langsung.",
+      "potensi_wirausaha": "Sanggar seni pertunjukan atau studio kebugaran ritmik, jasa manajemen panggung dan konser, atau akademi musik dan gerak."
+    },
+    {
+      "kombinasi_dominan": "Musikal + Interpersonal",
+      "dimensi": ["Musikal", "Interpersonal"],
+      "julukan_persona": "The Resonant Connector",
+      "analisis_potensi": "Kepekaan nada dan kehangatan sosial membuat Anda sangat mahir membangun ikatan emosional melalui suara, musik, dan suasana. Anda secara alami mampu membaca energi ruangan lalu mengarahkan harmoni antarmanusia.",
+      "rekomendasi_program_studi_utama": ["Pendidikan Musik", "Terapi Musik", "Ilmu Komunikasi & Media", "Manajemen Seni & Hiburan"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Psikologi & Konseling Kreatif", "Manajemen Artis & Industri Musik", "Pengembangan Komunitas Kreatif", "Produksi Hiburan"],
+      "rekomendasi_profesi_klasik": ["Guru & Konduktor Musik", "Terapis Musik", "Manajer Artis / Promotor", "Pembawa Acara (MC)"],
+      "rekomendasi_profesi_modern": ["Music & Culture Community Manager", "Creative Event Producer", "Audio-Driven Wellness Facilitator", "Talent & Entertainment Strategist"],
+      "peran_tim_ideal": "Penyelaras Harmoni Tim & Penggerak Komunitas — membangun atmosfer positif, memfasilitasi kolaborasi kreatif, dan menghubungkan talenta.",
+      "potensi_wirausaha": "Agensi manajemen talenta dan hiburan, sekolah musik berbasis komunitas, atau layanan fasilitasi acara dan wellness berbasis musik."
+    },
+    {
+      "kombinasi_dominan": "Musikal + Intrapersonal",
+      "dimensi": ["Musikal", "Intrapersonal"],
+      "julukan_persona": "The Soulful Composer",
+      "analisis_potensi": "Kedalaman refleksi batin yang tersalur melalui kepekaan nada dan ritme. Anda mampu menerjemahkan pengalaman emosional yang halus menjadi karya audio atau kontemplatif yang autentik dan menenangkan jiwa.",
+      "rekomendasi_program_studi_utama": ["Komposisi Musik", "Etnomusikologi", "Psikologi", "Filsafat & Kajian Seni"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Terapi Musik & Kesehatan Mental", "Produksi Musik Independen", "Desain Audio Meditatif", "Kajian Budaya Audio"],
+      "rekomendasi_profesi_klasik": ["Komposer & Penulis Lagu", "Peneliti Musik", "Terapis Berbasis Seni/Suara", "Produser Musik Independen"],
+      "rekomendasi_profesi_modern": ["Mindfulness & Sound Healing Designer", "Film/Game Emotional Score Composer", "Independent Audio Essayist", "Creative Solopreneur"],
+      "peran_tim_ideal": "Pencipta Kedalaman Emosi — merancang nuansa, suara, dan pengalaman reflektif yang memberikan jiwa pada sebuah karya.",
+      "potensi_wirausaha": "Studio produksi skor musik/audio lisensi, aplikasi atau konten audio relaksasi/fokus, atau jasa konsultasi kreatif independen."
+    },
+    {
+      "kombinasi_dominan": "Musikal + Naturalis",
+      "dimensi": ["Musikal", "Naturalis"],
+      "julukan_persona": "The Acoustic Naturalist",
+      "analisis_potensi": "Sensitivitas luar biasa terhadap ritme kehidupan dan lanskap suara alam. Anda menikmati ketenangan akustik alami, peka terhadap harmoni lingkungan, dan berbakat memadukan seni suara dengan kepekaan ekologis.",
+      "rekomendasi_program_studi_utama": ["Etnomusikologi", "Biologi (Bioakustik)", "Teknologi Audio & Lingkungan", "Ilmu Lingkungan"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Desain Lanskap Suara (Soundscape Design)", "Ekowisata & Budaya Lokal", "Produksi Dokumenter Alam", "Arsitektur Akustik Alami"],
+      "rekomendasi_profesi_klasik": ["Peneliti Bioakustik / Suara Alam", "Etnomusikolog", "Perekam Suara Lapangan (Field Recordist)", "Pengrajin Instrumen Tradisional"],
+      "rekomendasi_profesi_modern": ["Nature Soundscape & Wellness Producer", "Environmental Noise Consultant", "Eco-Retreat Experience Curator", "Documentary Sound Designer"],
+      "peran_tim_ideal": "Pengamat Harmoni Lingkungan — menghadirkan keseimbangan akustik, ketenangan atmosfer, dan keaslian pengalaman berbasis alam.",
+      "potensi_wirausaha": "Layanan desain ruang retret/eco-wellness, perpustakaan audio alam dan relaksasi, atau usaha kriya instrumen musik berbahan alami."
     },
     {
       "kombinasi_dominan": "Kinestetik + Interpersonal",
-      "rekomendasi_program_studi": "Pendidikan Jasmani, Fisioterapi, Manajemen Pariwisata, Seni Pertunjukan[cite: 10]",
-      "rekomendasi_profesi": "Pelatih Olahraga, Fisioterapis, Event Organizer, Aktor/Sutradara[cite: 10]",
-      "analisis_potensi": "Kekuatan motorik fisik yang digerakkan oleh karisma sosial. Individu dengan kombinasi ini memiliki energi eksekusi lapangan yang tak tertandingi, mahir mengorkestrasi pergerakan tim dalam lingkungan dinamis, serta memberikan dampak terapeutik secara langsung."
+      "dimensi": ["Kinestetik", "Interpersonal"],
+      "julukan_persona": "The Energizing Mobilizer",
+      "analisis_potensi": "Energi eksekusi lapangan yang digerakkan oleh karisma sosial. Anda tidak memimpin dari balik meja semata—Anda turun langsung memberi contoh, membangun semangat tim, dan memberikan dampak fisik maupun emosional yang nyata kepada orang lain.",
+      "rekomendasi_program_studi_utama": ["Fisioterapi", "Pendidikan Jasmani & Kepelatihan", "Manajemen Perhotelan & Pariwisata", "Keperawatan / Kedokteran"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Manajemen Acara (Event Management)", "Terapi Okupasi", "Pemasaran Lapangan & Aktivasi Merek", "Seni Pertunjukan"],
+      "rekomendasi_profesi_klasik": ["Fisioterapis & Rehabilitasi", "Pelatih Olahraga Profesional", "Event Organizer", "Manajer Operasional Hotel/Resor"],
+      "rekomendasi_profesi_modern": ["Corporate Wellness & Team-Building Lead", "Brand Activation Director", "Sports & Lifestyle Community Coach", "Hospitality Experience Manager"],
+      "peran_tim_ideal": "Penggerak Lapangan & Motivator Aksi — menjaga moral tim di situasi dinamis dan memastikan eksekusi acara atau layanan berjalan prima.",
+      "potensi_wirausaha": "Klinik fisioterapi/kebugaran personal, agensi event organizer dan team-building, atau bisnis perhotelan dan wisata pengalaman."
     },
     {
-      "kombinasi_dominan": "Naturalis + Logika",
-      "rekomendasi_program_studi": "Biologi, Kedokteran Hewan, Pertanian, Ilmu Lingkungan, Kehutanan[cite: 10]",
-      "rekomendasi_profesi": "Peneliti Biologi, Dokter Hewan, Konservasionis, Ilmuwan Ekologi[cite: 10]",
-      "analisis_potensi": "Penyatuan naluri taksonomi ekosistem dengan pisau analisis deduktif sains. Individu ini merupakan pakar pemecah kode genetika alam, pelestari biosfer, serta garda depan dalam merumuskan solusi krisis lingkungan hidup berbasis data empiris."
+      "kombinasi_dominan": "Kinestetik + Intrapersonal",
+      "dimensi": ["Kinestetik", "Intrapersonal"],
+      "julukan_persona": "The Disciplined Practitioner",
+      "analisis_potensi": "Kesatuan antara ketangguhan fisik dan penguasaan diri yang tinggi. Anda memiliki disiplin latihan yang konsisten, kesadaran tubuh-pikiran (mind-body connection) yang tajam, dan mampu mendorong batas performa diri sendiri secara mandiri.",
+      "rekomendasi_program_studi_utama": ["Ilmu Keolahragaan", "Fisioterapi & Rehabilitasi", "Seni Kriya & Manufaktur Halus", "Psikologi Olahraga"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Kesehatan Holistik & Somatik", "Tata Boga Artisan", "Ergonomi & Keselamatan Kerja", "Teknik Presisi Mandiri"],
+      "rekomendasi_profesi_klasik": ["Atlet / Pelatih Performa Mandiri", "Praktisi Yoga / Pilates / Bela Diri", "Pengrajin Ahli (Master Artisan)", "Terapis Rehabilitasi Fisik"],
+      "rekomendasi_profesi_modern": ["Mind-Body Performance Coach", "Ergonomics & Movement Specialist", "Boutique Culinary / Craft Founder", "Solo Adventure & Endurance Guide"],
+      "peran_tim_ideal": "Eksekutor Andal & Standar Disiplin — dapat dipercaya menuntaskan tugas teknis atau fisik sulit secara mandiri dengan konsistensi tinggi.",
+      "potensi_wirausaha": "Studio kebugaran holistik/somatik, bengkel kriya atau kuliner artisan mandiri, atau layanan coaching disiplin performa fisik-mental."
+    },
+    {
+      "kombinasi_dominan": "Kinestetik + Naturalis",
+      "dimensi": ["Kinestetik", "Naturalis"],
+      "julukan_persona": "The Outdoor Specialist",
+      "analisis_potensi": "Sinergi alami antara ketangguhan fisik dan kepekaan terhadap alam bebas. Anda paling hidup ketika bergerak langsung di lapangan, mengelola sumber daya hayati, atau memimpin ekspedisi serta proyek konservasi nyata.",
+      "rekomendasi_program_studi_utama": ["Kehutanan", "Pertanian & Perkebunan", "Ilmu Kelautan & Perikanan", "Geologi & Pertambangan"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Ekowisata & Manajemen Alam Terbuka", "Kedokteran Hewan Lapangan", "Konservasi Sumber Daya Alam", "Olahraga Alam Bebas"],
+      "rekomendasi_profesi_klasik": ["Ahli Kehutanan & Konservasi", "Pengelola Agribisnis / Perkebunan", "Peneliti Kelautan & Penyelam Ilmiah", "Pemandu Ekspedisi Alam"],
+      "rekomendasi_profesi_modern": ["Regenerative Farming Entrepreneur", "Adventure & Eco-Tourism Operator", "Field Environmental Specialist", "Disaster Response & SAR Coordinator"],
+      "peran_tim_ideal": "Pemimpin Ekspedisi & Eksekutor Lapangan — tangguh menghadapi dinamika alam nyata dan ahli mengelola operasional berbasis sumber daya alam.",
+      "potensi_wirausaha": "Agribisnis organik/pertanian modern, operator ekowisata dan petualangan alam, atau jasa lanskap dan perawatan ekosistem."
+    },
+    {
+      "kombinasi_dominan": "Interpersonal + Intrapersonal",
+      "dimensi": ["Interpersonal", "Intrapersonal"],
+      "julukan_persona": "The Wise Mentor",
+      "analisis_potensi": "Puncak kecerdasan emosional: Anda mengenal kedalaman batin sendiri sekaligus mampu menyelami psikologi orang lain tanpa kehilangan batas diri. Profil ini melahirkan pemimpin autentik, konselor tepercaya, dan pembangun budaya organisasi yang sehat.",
+      "rekomendasi_program_studi_utama": ["Psikologi", "Bimbingan & Konseling", "Manajemen Sumber Daya Manusia", "Sosiologi"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Kepemimpinan & Pengembangan Organisasi", "Kesejahteraan Sosial", "Pendidikan & Pedagogi", "Etika & Budaya Korporat"],
+      "rekomendasi_profesi_klasik": ["Psikolog Klinis / Organisasi", "Direktur SDM (HR Director)", "Konselor & Pendidik", "Pemimpin Lembaga Sosial"],
+      "rekomendasi_profesi_modern": ["Executive & Leadership Coach", "Chief People & Culture Officer", "Organizational Change Consultant", "Mental Health Program Director"],
+      "peran_tim_ideal": "Penjaga Budaya & Mentor Tim — menumbuhkan potensi individu, menjaga kesehatan psikologis tim, dan mengambil keputusan kepemimpinan yang bijak.",
+      "potensi_wirausaha": "Biro psikologi dan pengembangan SDM, praktik executive coaching, atau platform edukasi kesehatan mental dan kepemimpinan."
+    },
+    {
+      "kombinasi_dominan": "Interpersonal + Naturalis",
+      "dimensi": ["Interpersonal", "Naturalis"],
+      "julukan_persona": "The Community Ecologist",
+      "analisis_potensi": "Anda menjembatani kepentingan manusia dengan kelestarian alam. Kemampuan membangun empati komunitas dipadukan dengan pemahaman ekosistem menjadikan Anda penggerak perubahan sosial-lingkungan yang diterima di berbagai lapisan masyarakat.",
+      "rekomendasi_program_studi_utama": ["Pembangunan Wilayah & Masyarakat", "Ilmu Lingkungan", "Kesehatan Masyarakat", "Pariwisata Berkelanjutan"],
+      "rekomendasi_program_studi_lintas_disiplin": ["CSR & Pemberdayaan Masyarakat", "Penyuluhan Pertanian & Pangan", "Antropologi Sosial-Ekologi", "Kebijakan Lingkungan"],
+      "rekomendasi_profesi_klasik": ["Manajer CSR & Pemberdayaan", "Penyuluh Kesehatan / Pertanian", "Koordinator Program Konservasi", "Pengelola Ekowisata Komunitas"],
+      "rekomendasi_profesi_modern": ["ESG & Community Impact Lead", "Circular Economy Partnership Manager", "Sustainable Supply Chain Facilitator", "Social-Eco Enterprise Founder"],
+      "peran_tim_ideal": "Penggerak Komunitas & Duta Keberlanjutan — menyelaraskan program lingkungan atau bisnis dengan kebutuhan sosial masyarakat lokal.",
+      "potensi_wirausaha": "Wirausaha sosial ramah lingkungan (eco-social enterprise), wisata berbasis komunitas desa, atau agensi program CSR dan pemberdayaan."
+    },
+    {
+      "kombinasi_dominan": "Intrapersonal + Naturalis",
+      "dimensi": ["Intrapersonal", "Naturalis"],
+      "julukan_persona": "The Mindful Steward",
+      "analisis_potensi": "Ketenangan reflektif yang terhubung erat dengan keteraturan alam. Anda memiliki ketelitian observasi yang sabar, kemandirian kerja yang tinggi, serta kepedulian mendalam terhadap kualitas hidup yang selaras dan berkelanjutan.",
+      "rekomendasi_program_studi_utama": ["Biologi & Botani", "Ilmu Gizi & Kesehatan Holistik", "Ilmu Lingkungan", "Agroteknologi"],
+      "rekomendasi_program_studi_lintas_disiplin": ["Ekopsikologi & Kesehatan Alami", "Konservasi Biodiversitas", "Pertanian Berkelanjutan", "Riset Ekologi Independen"],
+      "rekomendasi_profesi_klasik": ["Peneliti Botani / Ekologi", "Ahli Gizi & Kesehatan Alami", "Kurator Kebun Raya / Koleksi Hayati", "Penulis Alam & Refleksi"],
+      "rekomendasi_profesi_modern": ["Holistic Nutrition & Lifestyle Researcher", "Independent Sustainability Auditor", "Urban Farming & Botanical Specialist", "Eco-Wellness Program Designer"],
+      "peran_tim_ideal": "Penjaga Kualitas & Pengamat Jangka Panjang — meneliti detail sistem secara tekun dan memastikan arah kerja tetap berkelanjutan tanpa tergesa-gesa.",
+      "potensi_wirausaha": "Usaha produk herbal/organik/botani berbasis riset, konsultan gaya hidup sehat dan nutrisi alami, atau jasa audit keberlanjutan independen."
     }
   ]
 }
