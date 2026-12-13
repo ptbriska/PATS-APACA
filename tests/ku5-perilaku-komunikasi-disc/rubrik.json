@@ -1,237 +1,1479 @@
 {
   "kode_tes": "KU5",
   "nama_tes": "APACA General Behavior Preference Indicator (GBPI - DISC)",
+  "versi_rubrik": "2.0-Executive",
   "psikolog_penanggung_jawab": {
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
-  "informasi_umum": "APACA General Behavior Preference Indicator (GBPI-DISC) mengukur gaya perilaku kerja dan interaksi harian individu berdasarkan teori Marston (1928). Instrumen ini memetakan gaya respons terhadap Tantangan (Dominance), Hubungan Sosial (Influence), Ritme & Kecepatan (Steadiness), serta Aturan & Standar (Compliance).",
+  "informasi_umum": "APACA General Behavior Preference Indicator (GBPI-DISC) adalah instrumen pemetaan gaya perilaku kerja, pola komunikasi, dan preferensi pengambilan keputusan yang dikembangkan berdasarkan kerangka teori perilaku William Moulton Marston (1928). Instrumen ini memetakan empat dimensi respons manusia terhadap lingkungan: ketegasan menghadapi Tantangan (Dominance), keluwesan membangun Pengaruh Sosial (Influence), konsistensi menjaga Ritme & Harmoni (Steadiness), serta ketelitian mematuhi Aturan & Standar Kualitas (Compliance).",
+  "panduan_membaca_laporan": [
+    "Tidak ada profil DISC yang 'lebih baik' atau 'lebih buruk'. Setiap kombinasi memiliki keunggulan strategis sekaligus titik lengah alami jika digunakan secara berlebihan.",
+    "Perhatikan perbedaan antara Grafik 1 (Public Self) dan Grafik 2 (Core Self). Jarak yang lebar menunjukkan Anda sedang melakukan penyesuaian peran yang besar di lingkungan saat ini.",
+    "Gunakan bagian Communication Playbook (Do's & Don'ts) dan Rencana Aksi 30 Hari sebagai panduan praktis untuk meningkatkan efektivitas kerja, kepemimpinan, maupun relasi personal."
+  ],
   "penjelasan_grafik": {
     "grafik_1_most": {
       "nama": "Grafik 1: Public Self (Mask / Most)",
-      "fungsi": "Menggambarkan gambaran perilaku yang ditunjukkan individu ke lingkungan luar sebagai bentuk adaptasi terhadap tuntutan sosial, peran kerja, atau harapan orang sekitar."
+      "subjudul": "Perilaku Adaptasi Luar",
+      "fungsi": "Menggambarkan pola perilaku yang secara sadar Anda tampilkan kepada lingkungan luar sebagai bentuk penyesuaian terhadap tuntutan pekerjaan, ekspektasi sosial, atau peran kepemimpinan saat ini.",
+      "cara_baca": "Titik puncak pada grafik ini menunjukkan gaya komunikasi dan tindakan yang paling sering Anda proyeksikan ketika berinteraksi secara profesional maupun sosial."
     },
     "grafik_2_least": {
       "nama": "Grafik 2: Core Self (Stress / Least)",
-      "fungsi": "Menggambarkan perilaku alami, instingtif, dan pola respons sejatinya ketika berada di bawah tekanan, stres berat, atau dalam kondisi tanpa kewaspadaan emosional."
+      "subjudul": "Perilaku Alami & Respons Bawah Tekanan",
+      "fungsi": "Menggambarkan kecenderungan perilaku dasar, instingtif, dan pola reaksi alami Anda ketika berada di bawah tekanan berat, kelelahan emosional, atau situasi darurat tanpa sempat memasang 'topeng sosial'.",
+      "cara_baca": "Semakin tinggi titik pada grafik terkalibrasi ini, semakin kuat sifat bawaan tersebut menjadi jangkar reaksi otomatis Anda saat menghadapi krisis."
     },
     "grafik_3_change": {
       "nama": "Grafik 3: Mirror Self (Summary / Difference)",
-      "fungsi": "Merupakan hasil gabungan integratif (Selisih Most - Least) yang mencerminkan persepsi diri individu secara komprehensif dalam situasi normal sehari-hari."
+      "subjudul": "Persepsi Diri Integratif Sehari-hari",
+      "fungsi": "Merupakan hasil sintesis komprehensif (Selisih Most - Least) yang merepresentasikan citra diri utuh dan kecenderungan perilaku yang paling konsisten dirasakan oleh diri sendiri maupun orang-orang terdekat Anda.",
+      "cara_baca": "Grafik ini menjadi acuan utama penentuan arketipe profil kombinasi Anda. Titik di atas garis 0 menunjukkan dimensi dominan, sedangkan di bawah garis 0 menunjukkan dimensi yang kurang diutamakan."
+    },
+    "panduan_zona_grafik": {
+      "zona_atas": "Dimensi di atas garis tengah (Midline) merupakan motor penggerak utama yang paling mudah terlihat oleh orang lain.",
+      "zona_tengah": "Dimensi di sekitar garis tengah (Midline) menunjukkan fleksibilitas situasional—Anda dapat mengaktifkannya saat dibutuhkan.",
+      "zona_bawah": "Dimensi di bawah garis tengah merupakan area perilaku yang jarang Anda gunakan secara alami dan membutuhkan energi ekstra bila dituntut lingkungan."
     }
   },
   "norma_kategorisasi_segmen": [
     {
+      "min": 7,
+      "max": 24,
       "rentang_skor_selisih": "≥ +7",
       "segmen": "Segmen 6 - 7 (Sangat Tinggi)",
       "kategori": "Sangat Dominan",
-      "deskripsi": "Karakteristik dimensi ini sangat menonjol, menjadi gaya perilaku utama yang terlihat jelas oleh orang lain."
+      "warna_badge": "#059669",
+      "deskripsi": "Karakteristik dimensi ini menjadi motor perilaku utama yang sangat menonjol, konsisten, dan langsung dikenali oleh orang lain."
     },
     {
+      "min": 2,
+      "max": 6,
       "rentang_skor_selisih": "+2 s/d +6",
       "segmen": "Segmen 4 - 5 (Tinggi)",
-      "kategori": "Cenderung Diatas Rata-Rata",
-      "deskripsi": "Individu nyaman dan sering menggunakan gaya perilaku ini dalam sebagian besar situasi harian."
+      "kategori": "Cenderung Di Atas Rata-Rata",
+      "warna_badge": "#0284c7",
+      "deskripsi": "Anda nyaman, terampil, dan sering mengandalkan gaya perilaku ini sebagai kekuatan pendukung dalam aktivitas harian."
     },
     {
+      "min": -1,
+      "max": 1,
       "rentang_skor_selisih": "-1 s/d +1",
       "segmen": "Segmen 3 (Garis Tengah / Midline)",
       "kategori": "Fleksibel / Seimbang",
-      "deskripsi": "Individu berada di titik netral dan dapat menyesuaikan perilakunya sesuai dengan tuntutan situasi."
+      "warna_badge": "#d97706",
+      "deskripsi": "Anda berada pada titik keseimbangan situasional sehingga mampu menyesuaikan intensitas perilaku ini sesuai kebutuhan konteks."
     },
     {
+      "min": -6,
+      "max": -2,
       "rentang_skor_selisih": "-6 s/d -2",
       "segmen": "Segmen 1 - 2 (Rendah)",
-      "kategori": "Cenderung Dibawah Rata-Rata",
-      "deskripsi": "Individu jarang menampilkan karakter dimensi ini kecuali jika benar-benar terdesak oleh keadaan."
+      "kategori": "Cenderung Di Bawah Rata-Rata",
+      "warna_badge": "#475569",
+      "deskripsi": "Anda jarang menjadikan pendekatan dimensi ini sebagai pilihan pertama dan lebih nyaman menggunakan gaya perilaku lain."
     },
     {
+      "min": -24,
+      "max": -7,
       "rentang_skor_selisih": "≤ -7",
       "segmen": "Segmen 0 (Sangat Rendah)",
       "kategori": "Sangat Rendah",
-      "deskripsi": "Individu cenderung menampilkan perilaku yang bertolak belakang dengan gaya bawaan dimensi ini."
+      "warna_badge": "#dc2626",
+      "deskripsi": "Anda cenderung menampilkan pola perilaku yang bertolak belakang dengan karakteristik bawaan dimensi ini."
     }
   ],
   "dimensi_utama": {
     "D": {
-      "nama": "Dominance (D) - Respon Terhadap Tantangan",
-      "fokus": "Pengambilan keputusan, ketegasan, orientasi hasil, dan keberanian menghadapi persaingan.",
-      "skor_tinggi": "Tegas, cepat, mandiri, fokus hasil, berani ambil risiko, dan langsung pada tujuan.",
-      "skor_rendah": "Koperatif, bertenggang rasa, hati-hati, menghindari konflik, dan lebih suka mendukung."
+      "kode": "D",
+      "nama": "Dominance (D) — Respons Terhadap Tantangan & Masalah",
+      "fokus": "Ketegasan mengambil keputusan, keberanian mengambil risiko, kendali situasi, dan orientasi pencapaian hasil.",
+      "kata_kunci_tinggi": ["Tegas", "Berorientasi Hasil", "Berani Ambil Risiko", "Kompetitif"],
+      "kata_kunci_rendah": ["Koperatif", "Hati-hati", "Menghindari Konflik", "Suportif"],
+      "level_interpretasi": {
+        "sangat_tinggi": "Anda memiliki dorongan kendali dan orientasi hasil yang sangat kuat. Anda tidak segan menerobos hambatan, mengambil keputusan cepat di tengah ketidakpastian, dan menuntut standar pencapaian tinggi dari diri sendiri maupun lingkungan.",
+        "tinggi": "Anda cukup tegas, proaktif, dan percaya diri dalam menghadapi tantangan. Anda berani menyuarakan pendapat secara langsung serta termotivasi oleh target konkret dan ruang otonomi.",
+        "seimbang": "Anda bersikap realistis dan situasional terhadap tantangan. Anda mampu bersikap tegas ketika kondisi menuntut kepemimpinan, namun tetap terbuka untuk berkompromi demi menjaga kelancaran proses.",
+        "rendah": "Anda lebih mengutamakan pendekatan kolaboratif dan non-konfrontatif dalam menyelesaikan masalah. Anda cenderung menimbang dampak relasional sebelum bertindak dan tidak terobsesi mendominasi situasi.",
+        "sangat_rendah": "Anda sangat menghindari konflik terbuka, pemaksaan kehendak, maupun keputusan sepihak. Anda merasa jauh lebih nyaman bekerja dalam peran pendukung yang damai dengan risiko minimal."
+      },
+      "perilaku_bawah_tekanan": "Saat terdesak, dorongan Dominance yang tinggi memicu reaksi mengambil alih kendali secara sepihak, berbicara lebih keras/tajam, dan kehilangan kesabaran terhadap proses yang lambat.",
+      "dinamika_adaptasi": {
+        "jika_dipaksakan_di_publik": "Anda sedang menuntut diri untuk tampil lebih tegas, dominan, dan cepat memutuskan sesuatu dibandingkan sifat alami Anda—sering terjadi saat memegang posisi pimpinan baru atau target agresif.",
+        "jika_ditekan_di_publik": "Anda sengaja menahan ketegasan dan mengalah demi menjaga keharmonisan lingkungan, meskipun di dalam hati Anda ingin segera mengambil alih arah keputusan."
+      }
     },
     "I": {
-      "nama": "Influence (I) - Respon Terhadap Orang Lain",
-      "fokus": "Keterampilan persuasi, komunikasi, antusiasme, optimisme, dan jejaring sosial.",
-      "skor_tinggi": "Persuasif, antusias, mudah bergaul, hangat, komunikatif, dan penuh energi sosial.",
-      "skor_rendah": "Faktual, terstruktur, pendiam, mengandalkan data dibanding persuasi, serta menjaga jarak."
+      "kode": "I",
+      "nama": "Influence (I) — Respons Terhadap Orang Lain & Persuasi",
+      "fokus": "Keterampilan komunikasi persuasif, antusiasme, optimisme, ekspresi emosi, dan pembangunan jejaring sosial.",
+      "kata_kunci_tinggi": ["Persuasif", "Antusias", "Ekspresif", "Optimis"],
+      "kata_kunci_rendah": ["Faktual", "Reflektif", "Pendiam", "Objektif"],
+      "level_interpretasi": {
+        "sangat_tinggi": "Anda memancarkan energi sosial yang sangat tinggi, ekspresif, dan magnetis. Anda sangat mahir mencairkan suasana, meyakinkan orang lain lewat antusiasme, dan membangun jejaring luas dalam waktu singkat.",
+        "tinggi": "Anda hangat, komunikatif, dan mudah menjalin keakraban. Anda menikmati interaksi kolaboratif, berpikir optimis, dan mampu menginspirasi orang di sekitar Anda.",
+        "seimbang": "Anda mampu bersikap ramah dan komunikatif saat berinteraksi, namun juga bisa bekerja tenang secara mandiri tanpa harus selalu menjadi pusat perhatian.",
+        "rendah": "Anda lebih mengandalkan fakta, logika, dan tindakan nyata daripada persuasi verbal. Anda cenderung selektif dalam bersosialisasi dan tidak menyukai basa-basi yang berlebihan.",
+        "sangat_rendah": "Anda sangat menjaga privasi, bekerja optimal dalam ketenangan, dan berkomunikasi secara singkat serta langsung pada substansi tanpa melibatkan ekspresi emosional yang ramai."
+      },
+      "perilaku_bawah_tekanan": "Saat tertekan, skor Influence tinggi cenderung merespons dengan berbicara lebih banyak untuk mencari dukungan emosional, membuat janji impulsif, atau menghindari konfrontasi fakta yang tidak menyenangkan.",
+      "dinamika_adaptasi": {
+        "jika_dipaksakan_di_publik": "Anda sedang berusaha ekstra untuk tampil ramah, ekspresif, dan aktif membangun relasi (misalnya tuntutan presentasi, negosiasi, atau layanan publik), padahal energi sosial alami Anda lebih hemat.",
+        "jika_ditekan_di_publik": "Anda sengaja meredam sisi ekspresif dan spontanitas Anda agar terlihat lebih serius, formal, atau menjaga wibawa di lingkungan yang kaku."
+      }
     },
     "S": {
-      "nama": "Steadiness (S) - Respon Terhadap Ritme & Perubahan",
-      "fokus": "Kesabaran, konsistensi, empati, loyalitas, dan penciptaan suasana harmonis.",
-      "skor_tinggi": "Sabar, konsisten, pendengar baik, setia kawan, tenang, dan menyukai keharmonisan.",
-      "skor_rendah": "Dinamis, cepat bosan, menyukai variasi, cepat bertindak, dan impulsif terhadap perubahan."
+      "kode": "S",
+      "nama": "Steadiness (S) — Respons Terhadap Ritme & Perubahan",
+      "fokus": "Kesabaran, konsistensi kerja, empati, loyalitas jangka panjang, serta penciptaan stabilitas lingkungan.",
+      "kata_kunci_tinggi": ["Sabar", "Konsisten", "Empatik", "Loyal"],
+      "kata_kunci_rendah": ["Dinamis", "Cepat Bosan", "Adaptif Perubahan", "Spontan"],
+      "level_interpretasi": {
+        "sangat_tinggi": "Anda adalah jangkar stabilitas yang sangat sabar, setia, dan penuh empati. Anda bekerja dengan ritme yang konsisten, menjadi pendengar yang tulus, dan menjaga keharmonisan tim di atas ego pribadi.",
+        "tinggi": "Anda tenang, dapat diandalkan, dan menyukai alur kerja yang terprediksi. Anda menghargai hubungan jangka panjang dan memberikan dukungan nyata kepada rekan kerja maupun keluarga.",
+        "seimbang": "Anda cukup stabil dalam menuntaskan rutinitas, namun tetap mampu menyesuaikan kecepatan kerja apabila situasi menuntut perubahan prioritas secara mendadak.",
+        "rendah": "Anda memiliki tempo kerja yang dinamis, menyukai variasi tugas, dan cepat merasa jenuh dengan rutinitas yang terlalu monoton. Anda relatif siap menghadapi perubahan mendadak.",
+        "sangat_rendah": "Anda sangat gesit, gelisah jika harus diam di satu rutinitas lama, dan justru merasa hidup ketika menghadapi situasi serba cepat dengan variasi tantangan baru setiap hari."
+      },
+      "perilaku_bawah_tekanan": "Saat terdesak, skor Steadiness tinggi cenderung memendam kekecewaan demi menghindari keributan, bersikap pasif-agresif, atau membeku (sulit mengambil keputusan cepat) ketika dipaksa berubah mendadak.",
+      "dinamika_adaptasi": {
+        "jika_dipaksakan_di_publik": "Anda sedang melatih kesabaran ekstra, menahan tempo cepat Anda, dan berusaha mengikuti alur tim yang lebih lambat demi menjaga stabilitas kerja.",
+        "jika_ditekan_di_publik": "Anda dipaksa bergerak serba cepat, multitasking, dan menghadapi perubahan mendadak yang sebenarnya menguras rasa aman batin Anda."
+      }
     },
     "C": {
-      "nama": "Compliance (C) - Respon Terhadap Aturan & Standar",
-      "fokus": "Ketelitian, akurasi, pemikiran analitis, kerapian, dan kepatuhan pada tata tertib.",
-      "skor_tinggi": "Analitis, teliti, taat aturan, hati-hati, objektif, dan menjaga standar kualitas tinggi.",
-      "skor_rendah": "Bebas, fleksibel, berfokus gambaran besar, menyukai eksperimen, dan mengabaikan detail kaku."
+      "kode": "C",
+      "nama": "Compliance (C) — Respons Terhadap Aturan & Standar Kualitas",
+      "fokus": "Ketelitian analisis, akurasi data, pemikiran sistematis, kepatuhan prosedur, dan pengendalian risiko.",
+      "kata_kunci_tinggi": ["Analitis", "Teliti", "Sistematis", "Objektif"],
+      "kata_kunci_rendah": ["Fleksibel", "Intuitif", "Bebas Aturan", "Big-Picture"],
+      "level_interpretasi": {
+        "sangat_tinggi": "Anda memiliki standar akurasi, logika analitis, dan kedisiplinan prosedur yang sangat tinggi. Anda tidak mudah percaya pada asumsi tanpa bukti data dan selalu memastikan setiap detail tersusun tanpa cacat.",
+        "tinggi": "Anda terstruktur, cermat, dan menghargai aturan yang jelas. Anda suka mempersiapkan rencana dengan matang sebelum bertindak agar terhindar dari kesalahan yang tidak perlu.",
+        "seimbang": "Anda menghargai ketertiban dan akurasi data, namun tidak terjebak pada perfeksionisme kaku ketika situasi membutuhkan fleksibilitas lapangan.",
+        "rendah": "Anda lebih berfokus pada gambaran besar dan hasil praktis daripada rincian teknis atau aturan birokratis. Anda nyaman mengambil keputusan berdasarkan intuisi dan pengalaman.",
+        "sangat_rendah": "Anda sangat independen terhadap aturan baku, tidak menyukai prosedur administratif yang berbelit, dan lebih suka bereksperimen bebas mencari cara tercepat."
+      },
+      "perilaku_bawah_tekanan": "Saat tertekan, skor Compliance tinggi cenderung menarik diri untuk menganalisis ulang detail secara berlebihan (analysis paralysis), bersikap sangat kritis terhadap kesalahan orang lain, dan menjadi kaku pada aturan.",
+      "dinamika_adaptasi": {
+        "jika_dipaksakan_di_publik": "Anda sedang menuntut diri untuk bekerja jauh lebih teliti, administratif, dan patuh pada prosedur ketat dibandingkan kebiasaan alami Anda yang lebih bebas.",
+        "jika_ditekan_di_publik": "Anda terpaksa mengambil keputusan cepat tanpa data lengkap atau melonggarkan standar kualitas pribadi demi mengejar tenggat waktu lingkungan."
+      }
     }
+  },
+  "analisis_beban_adaptasi": {
+    "rendah": {
+      "label": "Selaras & Autentik (Beban Adaptasi Rendah)",
+      "indikator": "Perilaku kerja harian Anda berjalan sangat selaras dengan karakter alami Anda.",
+      "narasi": "Grafik Public Self dan Core Self Anda menunjukkan pola yang konsisten. Artinya, Anda tidak perlu menghabiskan banyak energi psikologis untuk 'berpura-pura' menjadi orang lain di lingkungan kerja maupun sosial. Kondisi ini mendukung ketahanan mental jangka panjang dan kejernihan pengambilan keputusan."
+    },
+    "sedang": {
+      "label": "Adaptasi Situasional Sehat (Beban Adaptasi Moderat)",
+      "indikator": "Anda melakukan penyesuaian peran yang terukur agar selaras dengan tuntutan lingkungan.",
+      "narasi": "Terdapat pergeseran moderat antara perilaku yang Anda tampilkan di luar (Most) dengan karakter instingtif Anda (Least). Ini menandakan kedewasaan profesional—Anda mampu menyesuaikan gaya komunikasi dan tempo kerja sesuai tuntutan peran tanpa kehilangan jati diri utama Anda."
+    },
+    "tinggi": {
+      "label": "Masking Intensif / Waspada Kelelahan Mental (Beban Adaptasi Tinggi)",
+      "indikator": "Terdapat jarak yang cukup lebar antara tuntutan peran luar dengan sifat alami Anda.",
+      "narasi": "Anda sedang mengerahkan energi adaptasi yang besar untuk menampilkan perilaku yang berbeda dari sifat instingtif Anda. Meski menunjukkan kemampuan penyesuaian diri yang tinggi, mempertahankan 'topeng peran' ini terus-menerus tanpa jeda pemulihan berisiko memicu kelelahan emosional (burnout) atau ledakan stres mendadak."
+    }
+  },
+  "nuansa_primer_sekunder": {
+    "DI": "Sebagai tipe D yang didukung I, dorongan utama Anda adalah menaklukkan target dan memegang kendali arah (D), sementara pesona komunikasi dan antusiasme (I) Anda gunakan sebagai senjata strategis untuk memenangkan dukungan orang lain.",
+    "ID": "Sebagai tipe I yang didukung D, magnet utama Anda terletak pada kehangatan sosial, optimisme, dan kemampuan menginspirasi orang (I), yang diperkuat oleh keberanian mengeksekusi ide secara cepat dan tegas (D).",
+    "DS": "Sebagai tipe D yang didukung S, Anda memadukan ketegasan berorientasi hasil (D) dengan stamina ketekunan yang tenang (S)—menjadikan Anda eksekutor gigih yang jarang panik namun pantang mundur sebelum target tercapai.",
+    "SD": "Sebagai tipe S yang didukung D, fondasi utama Anda adalah kesabaran, loyalitas, dan menjaga stabilitas tim (S), namun Anda memiliki ketegasan tersembunyi (D) yang muncul kuat saat prinsip atau orang-orang yang Anda lindungi terancam.",
+    "DC": "Sebagai tipe D yang didukung C, fokus utama Anda adalah mencapai kemenangan dan efisiensi maksimal (D), yang dikawal secara ketat oleh ketajaman analisis logis dan standar kualitas tinggi (C).",
+    "CD": "Sebagai tipe C yang didukung D, Anda mengutamakan akurasi data, sistem yang rapi, dan ketepatan analisis (C), lalu menggunakan ketegasan (D) untuk memastikan standar tersebut dieksekusi tanpa kompromi.",
+    "IS": "Sebagai tipe I yang didukung S, Anda mengawali interaksi dengan antusiasme, keramahan, dan energi positif (I), lalu merawat hubungan tersebut dalam jangka panjang lewat empati dan kesetiaan yang tulus (S).",
+    "SI": "Sebagai tipe S yang didukung I, kekuatan inti Anda adalah ketenangan, kesabaran, dan sifat suportif (S), yang dibalut oleh keramahan komunikasi yang hangat sehingga orang lain merasa langsung diterima (I).",
+    "IC": "Sebagai tipe I yang didukung C, Anda unggul dalam menyampaikan ide secara menarik dan persuasif (I), namun tetap menjaga kredibilitas lewat persiapan data dan struktur argumen yang rapi (C).",
+    "CI": "Sebagai tipe C yang didukung I, Anda bertumpu pada kedalaman analisis dan ketelitian fakta (C), lalu memanfaatkan keluwesan komunikasi (I) untuk menerjemahkan hal-hal teknis agar mudah dipahami audiens luas.",
+    "SC": "Sebagai tipe S yang didukung C, Anda mengutamakan kestabilan, ketenangan, dan kerja sama harmonis (S), yang diperkuat oleh ketelitian prosedur dan kepatuhan pada aturan (C).",
+    "CS": "Sebagai tipe C yang didukung S, fokus utama Anda adalah kesempurnaan kualitas, akurasi detail, dan sistem kerja bebas cacat (C), yang Anda jalankan dengan kesabaran luar biasa dan konsistensi tinggi (S)."
   },
   "pola_kombinasi_disc": {
     "High_D": {
       "kode_pola": "High D",
       "nama_pola": "The Driver / Eksekutor Tegas",
-      "ringkasan_perilaku": "Individu yang sangat mandiri, berorientasi penuh pada pencapaian target, cepat bertindak, dan tidak ragu mengambil kendali saat dihadapkan pada hambatan atau krisis.",
-      "kekuatan_utama": ["Pengambil Keputusan Cepat", "Tegas & Berani", "Penyelesai Masalah Produktif", "Tahan Banting", "Orientasi Hasil Tinggi"],
-      "kelemahan_utama": ["Cenderung Kurang Sabar", "Terkesan Menekan Orang Lain", "Sulit Menjadi Pendengar Baik", "Mengabaikan Detail Kecil"],
-      "gaya_komunikasi": "Direct, ringkas, berfokus pada hasil akhir, lugas, dan tidak menyukai obrolan yang berbelit-belit.",
-      "gaya_relasi": "Menghargai kemandirian dan kesetaraan, bertindak sebagai pelindung/pemimpin yang diandalkan.",
-      "gaya_belajar_kerja": "Belajar paling cepat lewat tantangan pemecahan masalah nyata yang berdampak instan.",
-      "lingkungan_ideal": "Lingkungan serba cepat, kompetitif, memberikan wewenang penuh, dan berfokus pada hasil.",
-      "pemicu_motivasi": "Otonomi ruang gerak, pencapaian target tinggi, serta kesempatan memimpin.",
-      "pemicu_stres": "Birokrasi yang lambat, rutinitas membosankan, dan mikro-manajemen dari orang lain.",
-      "potensi_karir": ["General Manager", "Crisis Manager", "Entrepreneur", "Sales Director", "Konsultan Manajemen"],
-      "saran_pengembangan": "Latihlah kesabaran untuk mendengarkan pandangan orang lain dan berikan apresiasi atas proses kerja tim."
+      "tagline_karakter": "Pengambil keputusan cepat yang fokus pada hasil akhir, terobosan, dan kendali situasi.",
+      "ringkasan_perilaku": "Anda adalah individu yang mandiri, berani mengambil risiko terukur, dan berorientasi penuh pada pencapaian hasil nyata. Ketika orang lain masih ragu menganalisis situasi, Anda sudah melangkah maju mengambil kendali dan meretas hambatan secara langsung.",
+      "kekuatan_utama": [
+        {
+          "judul": "Kecepatan & Ketegasan Keputusan",
+          "deskripsi": "Mampu memotong keraguan dalam situasi krisis dan menetapkan arah tindakan secara lugas tanpa membuang waktu."
+        },
+        {
+          "judul": "Orientasi Hasil & Terobosan",
+          "deskripsi": "Fokus pada dampak akhir dan pencapaian target tinggi, bukan sekadar kesibukan administratif."
+        },
+        {
+          "judul": "Mentalitas Tahan Banting",
+          "deskripsi": "Tidak mudah gentar menghadapi penolakan, persaingan ketat, maupun tekanan target yang berat."
+        },
+        {
+          "judul": "Inisiatif & Kemandirian Tinggi",
+          "deskripsi": "Bergerak proaktif tanpa perlu menunggu instruksi detail dan berani memikul tanggung jawab penuh."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Otoritarianisme & Mengabaikan Faktor Manusia",
+        "deskripsi": "Ketika dorongan mengejar hasil digunakan secara berlebihan, ketegasan Anda dapat berubah menjadi sikap tidak sabar, terkesan mengintimidasi rekan tim yang lebih lambat, dan melewatkan detail teknis yang krusial."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Kurang Sabar Mendengarkan Proses",
+          "deskripsi": "Cenderung memotong pembicaraan yang bertele-tele dan kurang memberi ruang bagi orang lain untuk mencerna perubahan."
+        },
+        {
+          "judul": "Kepekaan Emosional Terbatas",
+          "deskripsi": "Terkadang lebih memprioritaskan efisiensi tugas dibandingkan perasaan atau kebutuhan pengakuan emosional tim."
+        },
+        {
+          "judul": "Mengabaikan Detail Administratif",
+          "deskripsi": "Cepat bosan dengan pekerjaan rutin, dokumentasi rinci, atau aturan birokratis yang dianggap menghambat laju."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Cepat, intuitif-pragmatis, dan berorientasi pada dampak hasil (bottom-line). Anda menilai opsi berdasarkan pertanyaan: 'Mana yang paling cepat menghasilkan kemenangan?'",
+      "gaya_komunikasi": "Direct, ringkas, to the point, dan fokus pada solusi. Anda menyukai percakapan yang langsung menuju inti masalah tanpa basa-basi panjang.",
+      "gaya_relasi": "Menghargai kemandirian, kejujuran lugas, dan kompetensi. Anda menunjukkan kepedulian melalui tindakan melindungi serta menyelesaikan masalah nyata bagi orang terdekat.",
+      "gaya_belajar_kerja": "Belajar paling efektif melalui praktik langsung (learning by doing), tantangan pemecahan masalah nyata, dan studi kasus yang menuntut keputusan cepat.",
+      "gaya_kepemimpinan": "Kepemimpinan direktif dan visioner yang memberikan target jelas, menuntut akuntabilitas tinggi, dan berani mengambil keputusan sulit di garis depan.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Inisiator & Eksekutor Terobosan (Pathfinder)",
+        "kontribusi_utama": "Menggerakkan tim keluar dari kebuntuan, menetapkan target ambisius, dan memastikan proyek bergerak maju."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Hubungan lugas dan kompetitif; sepakati pembagian wilayah wewenang sejak awal agar tidak terjadi benturan ego.",
+        "dengan_tipe_I": "Energi tinggi dan cepat; beri mereka ruang berekspresi namun bantu mengarahkan antusiasme mereka ke target konkret.",
+        "dengan_tipe_S": "Perbedaan tempo paling kontras; turunkan nada bicara, jelaskan alasan perubahan secara bertahap, dan hindari nada mendesak.",
+        "dengan_tipe_C": "Saling melengkapi secara strategis; siapkan data faktual dan berikan waktu bagi mereka untuk memverifikasi risiko."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Sampaikan kesimpulan atau inti usulan di 30 detik pertama percakapan.",
+          "Fokus pada hasil akhir, efisiensi waktu, dan solusi konkret.",
+          "Berikan otonomi ruang gerak dan wewenang untuk mengeksekusi tugas.",
+          "Tampilkan sikap percaya diri, jujur, dan berbasis kompetensi nyata."
+        ],
+        "donts": [
+          "Bertele-tele dengan latar belakang cerita yang terlalu panjang.",
+          "Melakukan mikro-manajemen atau mendikte langkah teknis secara kaku.",
+          "Bersikap ragu-ragu, defensif, atau terlalu emosional saat berdiskusi.",
+          "Menghambat keputusan dengan birokrasi tanpa solusi alternatif."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan kerja dinamis, kompetitif, minim birokrasi, memberikan kebebasan penuh dalam mengambil keputusan, serta menghargai pencapaian hasil nyata.",
+      "lingkungan_tidak_ideal": "Lingkungan birokratis yang lamban, penuh rutinitas repetitif, dan diawasi secara mikro tanpa wewenang mandiri.",
+      "pemicu_motivasi": "Otonomi penuh, tantangan target besar, peluang memimpin, dan pengakuan atas pencapaian hasil nyata.",
+      "pemicu_stres": "Kehilangan kendali atas situasi, kelambanan tim, aturan birokratis yang berbelit, dan instruksi yang tidak jelas arahnya.",
+      "strategi_pemulihan_stres": "Lakukan aktivitas fisik intensitas tinggi untuk melepaskan ketegangan, ambil jeda sejenak dari rapat operasional, dan delegasikan rincian teknis kepada tim pendukung.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Visionary Founder / Growth Commander",
+        "penjelasan": "Sangat tajam dalam membuka pasar baru, melakukan ekspansi cepat, negosiasi tingkat tinggi, dan menyelamatkan bisnis di masa krisis."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Chief Executive / General Manager",
+          "alasan": "Membutuhkan keberanian mengambil keputusan strategis lintas divisi dan ketegasan mengawal target perusahaan."
+        },
+        {
+          "peran": "Entrepreneur / Business Owner",
+          "alasan": "Memberikan otonomi penuh untuk mengeksekusi ide bisnis dan mengubah tantangan pasar menjadi peluang."
+        },
+        {
+          "peran": "Sales & Expansion Director",
+          "alasan": "Selaras dengan mentalitas kompetitif dan dorongan tinggi untuk menembus target pertumbuhan agresif."
+        },
+        {
+          "peran": "Turnaround / Crisis Management Consultant",
+          "alasan": "Mengoptimalkan ketenangan di bawah tekanan untuk merestrukturisasi organisasi secara cepat."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Teknik Jeda 5 Detik",
+          "target_kebiasaan": "Melatih kesabaran mendengar sebelum merespons.",
+          "langkah_praktis": "Dalam setiap rapat atau diskusi, tahan diri selama 5 detik setelah lawan bicara selesai sebelum memberikan keputusan atau koreksi."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Komunikasi Empatik Terstruktur",
+          "target_kebiasaan": "Menjelaskan konteks 'Mengapa' di balik instruksi cepat.",
+          "langkah_praktis": "Tambahkan 1 kalimat alasan strategis setiap kali mendelegasikan tugas mendadak agar tim tipe S dan C tidak merasa ditekan."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Audit Detail Kritis",
+          "target_kebiasaan": "Mencegah kesalahan eksekusi akibat terburu-buru.",
+          "langkah_praktis": "Gunakan daftar periksa (checklist) 3 poin bersama rekan bertipe C sebelum menandatangani atau meluncurkan keputusan besar."
+        }
+      ],
+      "saran_pengembangan": "Latihlah kesabaran untuk mendengarkan sudut pandang tim secara utuh sebelum memutuskan, serta berikan apresiasi atas proses kerja keras mereka."
     },
     "High_I": {
       "kode_pola": "High I",
       "nama_pola": "The Communicator / Inspirator Sosial",
-      "ringkasan_perilaku": "Individu yang ramah, antusias, komunikatif, dan sangat pandai membangun hubungan. Mampu menginspirasi dan menghidupkan suasana di kelompok mana pun ia berada.",
-      "kekuatan_utama": ["Kemampuan Persuasi Handal", "Ramah & Supel", "Penyelaras Suasana (Ice Breaker)", "Optimis & Kreatif", "Membangun Jejaring Cepat"],
-      "kelemahan_utama": ["Impulsif dalam Bertindak", "Kurang Disiplin pada Detail Data", "Rentang Konsentrasi Mudah Dialihkan", "Suka Menunda Pembukuan/Administrasi"],
-      "gaya_komunikasi": "Ekspresif, penuh semangat, menggunakan cerita visual yang hidup, dan berfokus pada hubungan interaksi.",
-      "gaya_relasi": "Sangat perhatian, membawa kegembiraan, hangat, dan selalu mengutamakan penerimaan sosial.",
-      "gaya_belajar_kerja": "Belajar paling efektif dalam kelompok diskusi interaktif, aktivitas visual, dan simulasi sosial.",
-      "lingkungan_ideal": "Lingkungan dinamis, kaya akan interaksi manusia, demokratis, dan memberikan pengakuan publik.",
-      "pemicu_motivasi": "Apresiasi sosial, popularitas, kesempatan berinteraksi, dan kebebasan berekspresi.",
-      "pemicu_stres": "Isolasi sosial, lingkungan kerja kaku di belakang meja, dan penolakan dari lingkungan sekitar.",
-      "potensi_karir": ["Public Relations (PR)", "Event Organizer", "Brand Ambassador", "Customer Relations Manager", "Motivator / Trainer"],
-      "saran_pengembangan": "Disiplinkan diri dalam mencatat detail penting dan fokus menuntaskan komitmen awal sebelum mengumbar janji baru."
+      "tagline_karakter": "Katalisator optimis yang menggerakkan orang melalui antusiasme, cerita, dan kehangatan relasi.",
+      "ringkasan_perilaku": "Anda adalah pribadi yang ekspresif, optimis, persuasif, dan memiliki magnet sosial yang kuat. Anda mampu mencairkan suasana yang kaku, membangun jejaring dengan cepat, dan menginspirasi orang lain untuk percaya pada visi besar.",
+      "kekuatan_utama": [
+        {
+          "judul": "Persuasi & Komunikasi Magnetis",
+          "deskripsi": "Mampu menyampaikan gagasan secara hidup, emosional, dan meyakinkan sehingga mudah diterima audiens luas."
+        },
+        {
+          "judul": "Pembangun Jejaring & Relasi Cepat",
+          "deskripsi": "Sangat luwes membuka percakapan dengan siapa saja dan menciptakan rasa keakraban secara instan."
+        },
+        {
+          "judul": "Optimisme & Pencair Suasana",
+          "deskripsi": "Menjadi sumber energi positif yang menjaga semangat tim tetap menyala saat menghadapi kebuntuan."
+        },
+        {
+          "judul": "Kreativitas & Ide Spontan",
+          "deskripsi": "Kaya akan gagasan segar, sudut pandang out-of-the-box, dan solusi kolaboratif."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Over-Promising & Impulsivitas",
+        "deskripsi": "Antusiasme tinggi sering membuat Anda mudah mengiyakan banyak komitmen baru sebelum menuntaskan pekerjaan lama, serta cenderung melebih-lebihkan estimasi waktu tanpa mengecek detail teknis."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Kurang Konsisten pada Detail & Administrasi",
+          "deskripsi": "Cepat kehilangan minat pada pekerjaan dokumentasi, pencatatan angka, dan tindak lanjut rutin."
+        },
+        {
+          "judul": "Fokus Mudah Terpecah",
+          "deskripsi": "Tertarik pada terlalu banyak ide atau obrolan baru sehingga prioritas utama kerap tertunda."
+        },
+        {
+          "judul": "Sensitif terhadap Penolakan Sosial",
+          "deskripsi": "Cenderung menghindari penyampaian umpan balik tegas karena khawatir merusak suasana atau tidak disukai."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Spontan, intuitif, dan mempertimbangkan dampak sosial. Anda menilai opsi berdasarkan pertanyaan: 'Apakah ide ini menarik, didukung orang, dan terasa tepat?'",
+      "gaya_komunikasi": "Ekspresif, penuh cerita, hangat, antusias, dan menggunakan bahasa tubuh maupun visualisasi yang hidup.",
+      "gaya_relasi": "Sangat terbuka, ramah, suportif secara emosional, dan senang merayakan pencapaian bersama orang lain.",
+      "gaya_belajar_kerja": "Belajar paling optimal melalui diskusi kelompok interaktif, brainstorming, simulasi role-play, dan pembelajaran berbasis cerita.",
+      "gaya_kepemimpinan": "Kepemimpinan inspiratif dan partisipatif yang memotivasi tim lewat visi besar, pengakuan publik, dan kedekatan personal.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Katalisator Moral & Duta Hubungan Eksternal (Connector)",
+        "kontribusi_utama": "Menyatukan energi tim, menjual ide ke pihak luar, dan menjaga antusiasme kolaborasi."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Sinergi cepat dan penuh aksi; jaga fokus pada hasil nyata dan hindari obrolan yang terlalu melebar.",
+        "dengan_tipe_I": "Sangat seru dan kreatif; pastikan ada catatan tertulis agar ide-ide brilian tidak menguap begitu saja.",
+        "dengan_tipe_S": "Harmonis dan hangat; beri mereka waktu untuk merespons dan jangan memaksa perubahan mendadak terlalu cepat.",
+        "dengan_tipe_C": "Butuh jembatan data; lengkapi presentasi antusias Anda dengan fakta terstruktur dan jadwal yang realistis."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Awali percakapan dengan sapaan hangat dan bangun kedekatan personal terlebih dahulu.",
+          "Gunakan cerita, contoh visual, dan energi positif saat mempresentasikan ide.",
+          "Berikan pengakuan dan apresiasi tulus atas kontribusi serta ide-ide mereka.",
+          "Rangkum poin kesepakatan secara tertulis di akhir pertemuan."
+        ],
+        "donts": [
+          "Langsung menyerang dengan kritik dingin atau tumpukan angka kering tanpa konteks.",
+          "Mengabaikan kontribusi mereka atau memperlakukan mereka secara kaku dan formal.",
+          "Memaksa mereka bekerja terisolasi sendirian dalam waktu lama.",
+          "Memotong antusiasme mereka dengan sinisme sebelum ide selesai disampaikan."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan kerja kolaboratif, dinamis, penuh interaksi manusia, fleksibel, dan memberikan panggung ekspresi serta apresiasi terbuka.",
+      "lingkungan_tidak_ideal": "Pekerjaan administratif di belakang meja sendirian dengan aturan kaku dan minim interaksi sosial.",
+      "pemicu_motivasi": "Apresiasi sosial, popularitas, kesempatan berinteraksi dengan banyak orang, dan kebebasan mengekspresikan kreativitas.",
+      "pemicu_stres": "Isolasi sosial, penolakan atau kritik personal di depan umum, serta rutinitas klerikal yang membosankan.",
+      "strategi_pemulihan_stres": "Berdiskusi ringan dengan sahabat atau mentor positif, berganti suasana ruang kerja, dan merayakan progres kecil yang sudah tercapai.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Rainmaker / Brand Evangelist",
+        "penjelasan": "Sangat unggul dalam membangun komunitas pelanggan, kemitraan strategis, kampanye pemasaran, dan pitching investor atau klien."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Public Relations & Communications Lead",
+          "alasan": "Memanfaatkan keluwesan membangun citra positif dan jaringan media secara persuasif."
+        },
+        {
+          "peran": "Business Partnership & Community Manager",
+          "alasan": "Selaras dengan kemampuan menjaga hubungan hangat dan menggerakkan kolaborasi ekosistem."
+        },
+        {
+          "peran": "Corporate Trainer / Facilitator / Educator",
+          "alasan": "Mengoptimalkan gaya komunikasi ekspresif untuk menyampaikan materi secara memikat."
+        },
+        {
+          "peran": "Creative Marketing & Brand Strategist",
+          "alasan": "Memberikan ruang luas bagi spontanitas ide dan pemahaman psikologi audiens."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Aturan 'Satu Tuntas Sebelum Baru'",
+          "target_kebiasaan": "Mengendalikan dorongan mengiyakan komitmen impulsif.",
+          "langkah_praktis": "Sebelum menerima proyek atau janji baru, wajibkan diri menulis 3 langkah tindak lanjut dari komitmen yang sedang berjalan."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Blok Waktu Administrasi 20 Menit",
+          "target_kebiasaan": "Meningkatkan kedisiplinan pada detail dan dokumentasi.",
+          "langkah_praktis": "Sisihkan 20 menit di akhir hari kerja khusus untuk merapikan catatan rapat, email tindak lanjut, dan jadwal esok hari."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Latihan Umpan Balik Lugas",
+          "target_kebiasaan": "Berani menyampaikan koreksi objektif tanpa takut tidak disukai.",
+          "langkah_praktis": "Praktikkan formula 'Apresiasi + Fakta Perbaikan + Dukungan' saat memberikan evaluasi kepada rekan tim."
+        }
+      ],
+      "saran_pengembangan": "Disiplinkan diri dalam mencatat rincian kesepakatan dan fokus menuntaskan komitmen awal sebelum membuka inisiatif baru."
     },
     "High_S": {
       "kode_pola": "High S",
       "nama_pola": "The Relater / Penjaga Harmoni",
-      "ringkasan_perilaku": "Individu yang sabar, tenang, konsisten, dan sangat dapat diandalkan. Menjadi pilar stabilitas dalam kelompok yang selalu siap mendengarkan dan mendukung sesama secara tulus.",
-      "kekuatan_utama": ["Pendengar yang Sangat Empatik", "Loyalitas & Konsistensi Tinggi", "Pencipta Kedamaian Kelompok", "Sabar & Tekun", "Kerja Sama Tim Apik"],
-      "kelemahan_utama": ["Resisten terhadap Perubahan Mendadak", "Kesusahan Berkata 'Tidak'", "Memendam Emosi/Konflik", "Lambat Mengambil Keputusan Darurat"],
-      "gaya_komunikasi": "Santun, tenang, hangat, penuh perhatian emosional, dan mendengarkan secara aktif.",
-      "gaya_relasi": "Setia kawan, jujur, membangun ikatan jangka panjang, dan menciptakan kenyamanan emosional.",
-      "gaya_belajar_kerja": "Belajar dengan ritme yang teratur, metode bertahap yang konsisten, dan bimbingan yang ramah.",
-      "lingkungan_ideal": "Lingkungan yang stabil, minim perselisihan, kolaboratif, dan memiliki kejelasan alur harian.",
-      "pemicu_motivasi": "Rasa aman, keharmonisan kelompok, kejelasan peran, dan suasana kekeluargaan.",
-      "pemicu_stres": "Perubahan mendadak yang tidak terencana, perselisihan terbuka, dan tuntutan serba terburu-buru.",
-      "potensi_karir": ["Counselor / HR Welfare", "Customer Support Specialist", "Pendidik / Teacher", "Pekerja Sosial", "Administrator Layanan"],
-      "saran_pengembangan": "Latihlah ketegasan untuk menyampaikan ketidaksetujuan secara terbuka dan belajar beradaptasi cepat dengan perubahan."
+      "tagline_karakter": "Jangkar stabilitas yang sabar, empatik, loyal, dan menjaga konsistensi tim hingga tuntas.",
+      "ringkasan_perilaku": "Anda adalah pribadi yang tenang, sabar, tulus, dan sangat dapat diandalkan. Di tengah lingkungan yang mudah panik atau terpecah, kehadiran Anda menjadi penyejuk yang menjaga keharmonisan, kesetiaan tim, dan kelangsungan proses kerja secara konsisten.",
+      "kekuatan_utama": [
+        {
+          "judul": "Empati & Pendengar Aktif",
+          "deskripsi": "Mampu menangkap perasaan orang lain secara mendalam dan menciptakan ruang aman bagi siapa pun untuk bercerita."
+        },
+        {
+          "judul": "Loyalitas & Konsistensi Tinggi",
+          "deskripsi": "Setia pada komitmen jangka panjang, bekerja dengan ritme stabil, dan menuntaskan tanggung jawab tanpa banyak mengeluh."
+        },
+        {
+          "judul": "Perekat Harmoni Kelompok",
+          "deskripsi": "Terampil meredakan ketegangan interpersonal dan menyatukan berbagai karakter dalam semangat kerja sama."
+        },
+        {
+          "judul": "Kesabaran & Ketekunan Proses",
+          "deskripsi": "Sanggup mendampingi tugas maupun pengembangan orang lain secara bertahap dengan penuh ketelatenan."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "People-Pleasing & Memendam Konflik",
+        "deskripsi": "Keinginan kuat untuk menjaga kedamaian sering membuat Anda sulit berkata 'tidak', mengorbankan kebutuhan pribadi, dan memendam kekecewaan terlalu lama hingga akhirnya meledak diam-diam."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Resisten terhadap Perubahan Mendadak",
+          "deskripsi": "Membutuhkan waktu adaptasi lebih lama ketika arah kebijakan atau rutinitas diubah secara tiba-tiba tanpa penjelasan."
+        },
+        {
+          "judul": "Keraguan Mengambil Keputusan Tegas",
+          "deskripsi": "Cenderung menunda keputusan sulit apabila berpotensi menimbulkan ketidaknyamanan atau konflik terbuka."
+        },
+        {
+          "judul": "Sulit Menolak Permintaan Tambahan",
+          "deskripsi": "Sering menanggung beban kerja berlebih karena tidak tega menolak permintaan bantuan rekan."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Pertimbangan matang, konsultatif, dan berorientasi pada stabilitas. Anda menilai opsi berdasarkan pertanyaan: 'Bagaimana dampaknya terhadap orang-orang terkait dan keamanan jangka panjang?'",
+      "gaya_komunikasi": "Tenang, santun, penuh perhatian, suportif, dan lebih banyak mendengar secara empatik daripada mendominasi pembicaraan.",
+      "gaya_relasi": "Setia kawan, jujur, hangat, dan membangun kepercayaan mendalam dalam jangka panjang.",
+      "gaya_belajar_kerja": "Belajar paling efektif melalui panduan bertahap yang jelas, suasana suportif, dan kesempatan mempraktikkan materi dengan ritme teratur.",
+      "gaya_kepemimpinan": "Kepemimpinan melayani (servant leadership) yang membangun loyalitas tinggi melalui keteladanan, perhatian personal, dan keadilan tim.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Penjaga Stabilitas & Perekat Tim (Harmonizer)",
+        "kontribusi_utama": "Menjaga kelangsungan operasional harian, merawat budaya saling dukung, dan memastikan tidak ada anggota tim yang tertinggal."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Jangan takut pada gaya bicara langsung mereka; sampaikan fakta singkat dan tegaskan batasan kapasitas kerja Anda secara tenang.",
+        "dengan_tipe_I": "Hubungan hangat dan menyenangkan; bantu mereka menjaga konsistensi eksekusi ide yang sudah disepakati.",
+        "dengan_tipe_S": "Sangat nyaman dan selaras; dorong satu sama lain untuk berani mengambil inisiatif baru keluar dari zona nyaman.",
+        "dengan_tipe_C": "Kolaborasi tenang dan rapi; manfaatkan kejelasan struktur mereka untuk memperkuat rasa aman dalam bekerja."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Gunakan nada bicara yang tenang, tulus, dan menghargai kontribusi mereka.",
+          "Jelaskan alasan perubahan serta dampaknya secara bertahap dan logis.",
+          "Berikan kepastian peran, alur kerja, dan waktu yang cukup untuk merespons.",
+          "Tunjukkan apresiasi pribadi atas kesetiaan dan dukungan konsisten mereka."
+        ],
+        "donts": [
+          "Mendesak keputusan penting secara mendadak dengan nada konfrontatif.",
+          "Mengubah aturan atau prioritas setiap hari tanpa penjelasan yang jelas.",
+          "Menciptakan suasana kompetisi saling menjatuhkan di dalam tim.",
+          "Menganggap diamnya mereka sebagai tanda setuju sepenuhnya tanpa bertanya."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan kerja yang stabil, harmonis, kolaboratif, memiliki kejelasan peran harian, dan menghargai loyalitas jangka panjang.",
+      "lingkungan_tidak_ideal": "Lingkungan penuh konflik terbuka, perubahan arah mendadak setiap saat, dan tekanan tenggat waktu agresif tanpa dukungan.",
+      "pemicu_motivasi": "Rasa aman, keharmonisan tim, kejelasan tanggung jawab, dan pengakuan tulus atas kesetiaan kerja.",
+      "pemicu_stres": "Perselisihan terbuka, perubahan mendadak tanpa persiapan, tuntutan bersikap agresif, dan ketidakpastian peran.",
+      "strategi_pemulihan_stres": "Luangkan waktu tenang di lingkungan yang nyaman, lakukan rutinitas relaksasi teratur, dan curahkan pikiran kepada satu orang kepercayaan yang empatik.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Culture Keeper / Client Retention Pillar",
+        "penjelasan": "Sangat bernilai dalam menjaga retensi pelanggan jangka panjang, membangun loyalitas tim operasional, dan memastikan layanan berjalan stabil."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Human Resources & People Welfare Specialist",
+          "alasan": "Mengoptimalkan empati tinggi dan kemampuan mendengarkan untuk merawat kesejahteraan karyawan."
+        },
+        {
+          "peran": "Customer Success & Account Retention Manager",
+          "alasan": "Selaras dengan kesabaran membangun kepercayaan pelanggan jangka panjang secara tulus."
+        },
+        {
+          "peran": "Counselor / Educator / Social Development Officer",
+          "alasan": "Memberikan ruang bagi pendampingan manusia yang sabar, bertahap, dan berdampak nyata."
+        },
+        {
+          "peran": "Operations & Service Coordinator",
+          "alasan": "Memanfaatkan konsistensi kerja dan ketenangan dalam menjaga kelancaran alur tim."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Latihan Kalimat 'Tidak' yang Santun",
+          "target_kebiasaan": "Melindungi kapasitas energi dari beban berlebih.",
+          "langkah_praktis": "Gunakan kalimat: 'Saya ingin membantu, namun saat ini saya sedang menuntaskan prioritas X. Bisakah kita jadwalkan setelah itu?' saat menerima tugas mendadak."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Menyuarakan Pendapat di Awal Rapat",
+          "target_kebiasaan": "Mengatasi kecenderungan memendam sudut pandang pribadi.",
+          "langkah_praktis": "Siapkan 1 poin pandangan pribadi sebelum rapat dimulai dan sampaikan pada 15 menit pertama diskusi."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Eksperimen Perubahan Kecil",
+          "target_kebiasaan": "Meningkatkan kelenturan menghadapi situasi baru.",
+          "langkah_praktis": "Ubah satu rutinitas kerja kecil secara sadar dan catat bahwa perubahan terukur dapat membawa efisiensi baru."
+        }
+      ],
+      "saran_pengembangan": "Latihlah ketegasan asertif untuk menyampaikan ketidaksetujuan secara terbuka sejak dini dan bangun kelenturan menghadapi perubahan."
     },
     "High_C": {
       "kode_pola": "High C",
       "nama_pola": "The Analyst / Pengawas Kualitas",
-      "ringkasan_perilaku": "Individu yang analitis, teliti, taat aturan, dan mengutamakan keakuratan data. Selalu memastikan segala sesuatu dikerjakan sesuai standar tinggi tanpa cacat.",
-      "kekuatan_utama": ["Akurasi & Ketelitian Tinggi", "Pemikiran Logis & Analitis", "Disiplin pada Prosedur/Standar", "Perencanaan Matang", "Pengendali Kualitas (QC)"],
-      "kelemahan_utama": ["Terlalu Perfeksionis", "Terjebak 'Analysis Paralysis'", "Kaku pada Perubahan Aturan", "Cenderung Terlalu Kritis"],
-      "gaya_komunikasi": "Faktual, tertata, berbasis data, objektif, dan tidak menyukai bahasa spekulatif tanpa bukti.",
-      "gaya_relasi": "Menghargai kejujuran dan ketertiban, menjaga privasi pribadi, serta menunjukkan kepedulian lewat ketepatan janji.",
-      "gaya_belajar_kerja": "Belajar paling efektif lewat membaca modul terstruktur, riset mandiri, dan analisis data mendalam.",
-      "lingkungan_ideal": "Lingkungan yang tenang, teratur, menghargai fakta objektif, dan memiliki standar kualitas jelas.",
-      "pemicu_motivasi": "Kepastian data, pujian atas ketelitian, standar kerja tinggi, dan ruang untuk analisis mandiri.",
-      "pemicu_stres": "Hasil kerja yang berantakan, tekanan bertindak tanpa data jelas, serta suasana serba tidak pasti.",
-      "potensi_karir": ["Data Analyst", "Quality Assurance (QA)", "Akuntan / Auditor", "Sistem Analis TIK", "Spesialis Kepatuhan (Compliance)"],
-      "saran_pengembangan": "Turunkan standar perfeksionisme berlebih dalam situasi darurat dan belajar menerima bahwa kesalahan kecil adalah bagian dari proses."
+      "tagline_karakter": "Arsitek ketelitian yang memastikan setiap keputusan berdiri di atas data, logika, dan standar tinggi.",
+      "ringkasan_perilaku": "Anda adalah pribadi yang analitis, cermat, sistematis, dan menjunjung tinggi integritas kualitas. Anda tidak mudah puas dengan jawaban yang dangkal dan selalu memastikan setiap sistem, data, maupun keputusan telah teruji akurasinya.",
+      "kekuatan_utama": [
+        {
+          "judul": "Ketelitian & Akurasi Tinggi",
+          "deskripsi": "Mampu mendeteksi celah kesalahan, inkonsistensi data, dan potensi risiko yang terlewat oleh orang lain."
+        },
+        {
+          "judul": "Pemikiran Logis & Sistematis",
+          "deskripsi": "Menyusun masalah kompleks menjadi kerangka kerja terstruktur dengan argumen objektif berbasis bukti."
+        },
+        {
+          "judul": "Penjaga Standar Kualitas (QC)",
+          "deskripsi": "Menjamin hasil kerja memiliki kredibilitas tinggi, rapi, dan sesuai dengan prosedur maupun regulasi."
+        },
+        {
+          "judul": "Perencanaan & Mitigasi Risiko",
+          "deskripsi": "Selalu menyiapkan skenario cadangan dan perhitungan matang sebelum mengeksekusi langkah penting."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Analysis Paralysis & Perfeksionisme Kaku",
+        "deskripsi": "Dorongan kuat untuk menghindari kesalahan dapat membuat Anda terlalu lama mengumpulkan data hingga kehilangan momentum peluang, serta terkesan terlalu kritis terhadap karya orang lain."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Menunda Eksekusi Demi Kesempurnaan",
+          "deskripsi": "Sulit merilis hasil kerja jika merasa masih ada 5% detail yang belum sempurna."
+        },
+        {
+          "judul": "Cenderung Terlalu Kritis & Skeptis",
+          "deskripsi": "Lebih cepat melihat kekurangan daripada mengapresiasi kemajuan awal yang sudah dicapai tim."
+        },
+        {
+          "judul": "Kurang Nyaman dengan Ambiguitas",
+          "deskripsi": "Mudah tertekan ketika dipaksa bertindak cepat tanpa panduan aturan atau data pendukung yang memadai."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Analitis, objektif, berbasis data, dan hati-hati. Anda menilai opsi berdasarkan pertanyaan: 'Apa bukti faktualnya, bagaimana prosedurnya, dan apa risiko terburuknya?'",
+      "gaya_komunikasi": "Faktual, terstruktur, presisi, tenang, dan menghindari pernyataan spekulatif atau hiperbola emosional.",
+      "gaya_relasi": "Selektif, menghargai privasi dan integritas, serta menunjukkan kepedulian lewat ketepatan janji dan solusi praktis yang akurat.",
+      "gaya_belajar_kerja": "Belajar paling efektif melalui riset mandiri mendalam, modul terstruktur, data empiris, dan waktu refleksi yang tenang.",
+      "gaya_kepemimpinan": "Kepemimpinan berbasis keahlian dan sistem yang menetapkan standar kualitas tinggi, kejelasan prosedur, dan objektivitas evaluasi.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Arsitek Sistem & Pengawal Kualitas (Quality Guardian)",
+        "kontribusi_utama": "Mencegah kesalahan fatal, menyusun SOP yang andal, dan memastikan keputusan tim didukung fakta valid."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Sajikan ringkasan risiko dan solusi efisien terlebih dahulu sebelum masuk ke lampiran detail teknis.",
+        "dengan_tipe_I": "Hargai kreativitas ide besar mereka, lalu bantu menerjemahkannya ke dalam langkah kerja yang terukur.",
+        "dengan_tipe_S": "Partner kerja yang tenang dan solid; berikan kejelasan prosedur yang memberi mereka rasa aman.",
+        "dengan_tipe_C": "Diskusi intelektual yang tajam; sepakati batas waktu analisis agar tidak terjebak perdebatan detail tanpa akhir."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Siapkan data konkret, fakta terverifikasi, dan argumen yang runtut.",
+          "Berikan waktu yang cukup bagi mereka untuk menganalisis sebelum meminta keputusan.",
+          "Sampaikan ekspektasi, aturan, dan standar kualitas secara tertulis dan jelas.",
+          "Hargai ketelitian, keahlian, dan integritas kerja mereka secara objektif."
+        ],
+        "donts": [
+          "Memaksa keputusan mendadak dengan alasan 'pakai feeling saja'.",
+          "Memberikan instruksi yang kabur, berubah-ubah, atau penuh hiperbola emosional.",
+          "Mengabaikan detail kesalahan atau membiarkan standar kualitas turun.",
+          "Mengkritik kompetensi mereka secara terbuka tanpa bukti objektif."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan kerja yang tenang, teratur, profesional, menghargai objektivitas data, dan memiliki standar kualitas yang jelas.",
+      "lingkungan_tidak_ideal": "Lingkungan kerja serba improvisasi tanpa aturan jelas, penuh tekanan emosional, dan mengabaikan akurasi demi kecepatan semata.",
+      "pemicu_motivasi": "Kepastian data, standar keunggulan tinggi, ruang analisis mandiri, dan pengakuan atas akurasi serta keahlian.",
+      "pemicu_stres": "Pekerjaan yang ceroboh, tenggat waktu terburu-buru tanpa data cukup, aturan yang inkonsisten, dan drama emosional.",
+      "strategi_pemulihan_stres": "Tarik diri sejenak ke ruang tenang yang teratur, rapikan kembali daftar prioritas secara tertulis, dan batasi paparan kebisingan atau gangguan mendadak.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The System Architect / Risk & Quality Controller",
+        "penjelasan": "Sangat krusial dalam membangun fondasi keuangan, kepatuhan hukum, audit operasional, dan skalabilitas sistem bisnis."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Data Analyst / Business Intelligence Specialist",
+          "alasan": "Mengoptimalkan ketajaman membaca pola data menjadi dasar keputusan bisnis yang akurat."
+        },
+        {
+          "peran": "Financial Auditor / Risk & Compliance Officer",
+          "alasan": "Selaras dengan ketelitian tinggi, objektivitas, dan disiplin menjaga kepatuhan standar."
+        },
+        {
+          "peran": "System Architect / Quality Assurance Lead",
+          "alasan": "Memanfaatkan pola pikir sistematis untuk merancang proses kerja yang efisien dan minim cacat."
+        },
+        {
+          "peran": "Research & Policy Specialist",
+          "alasan": "Memberikan ruang eksplorasi analitis mendalam berbasis bukti ilmiah dan metodologi ketat."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Prinsip '80% Siap Eksekusi'",
+          "target_kebiasaan": "Mengatasi jebakan analysis paralysis.",
+          "langkah_praktis": "Tetapkan batas waktu riset yang ketat; jika data sudah mencapai tingkat keyakinan 80%, segera ambil keputusan atau rilis draf awal."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Rasio Apresiasi 2:1",
+          "target_kebiasaan": "Menyeimbangkan ketajaman kritik dengan pengakuan positif.",
+          "langkah_praktis": "Sebelum menyampaikan koreksi kesalahan kepada rekan kerja, sebutkan terlebih dahulu 2 hal yang sudah dikerjakan dengan baik."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Ringkasan Eksekutif 3 Poin",
+          "target_kebiasaan": "Menyederhanakan penyampaian data kompleks.",
+          "langkah_praktis": "Latih diri merangkum hasil analisis panjang menjadi maksimal 3 poin kesimpulan utama saat berkomunikasi dengan tipe D dan I."
+        }
+      ],
+      "saran_pengembangan": "Turunkan standar perfeksionisme berlebih dalam situasi darurat dan terapkan batas waktu analisis agar keputusan tetap lincah."
     },
     "DI_ID": {
       "kode_pola": "DI / ID",
       "nama_pola": "The Persuasive Conductor / Penggerak Karismatik",
-      "ringkasan_perilaku": "Kombinasi antara keberanian mengejar target (D) dan keluwesan komunikasi persuasif (I). Mampu menggerakkan orang banyak untuk mencapai target besar dengan antusiasme tinggi.",
-      "kekuatan_utama": ["Kepemimpinan Karismatik", "Persuasif & Tegas", "Pencipta Peluang Baru", "Pengambil Inisiatif Cepat", "Membangun Energi Tim"],
-      "kelemahan_utama": ["Kurang Teliti pada Rincian Prosedur", "Cenderung Mendominasi Percakapan", "Cepat Bosan jika Tidak Ada Tantangan Baru"],
-      "gaya_komunikasi": "Energik, antusias, berorientasi hasil, serta mahir mempengaruhi pendapat orang lain.",
-      "gaya_relasi": "Mendorong orang sekitar untuk bertumbuh pesat dan membawa dinamika hubungan yang seru.",
-      "gaya_belajar_kerja": "Suka belajar lewat proyek tantangan kelompok yang memberikan ruang memimpin.",
-      "lingkungan_ideal": "Lingkungan dinamis, penuh target besar, fleksibel, dan memberikan panggung apresiasi.",
-      "pemicu_motivasi": "Tantangan baru, pengakuan atas pencapaian, dan wewenang untuk memimpin gerakan.",
-      "pemicu_stres": "Rutinitas kaku tanpa ruang inovasi dan tidak adanya pengakuan atas usaha kerjanya.",
-      "potensi_karir": ["Business Development Lead", "Campaign Director", "Sales Executive Manager", "Startup Founder"],
-      "saran_pengembangan": "Imbangi antusiasme besar dengan ketelitian mengawal detail eksekusi hingga tuntas."
+      "tagline_karakter": "Pemimpin visioner yang memadukan ketegasan eksekusi dengan daya tarik persuasi sosial.",
+      "ringkasan_perilaku": "Anda memiliki kombinasi dinamis antara dorongan kuat mengejar target (D) dan keluwesan komunikasi persuasif (I). Anda tidak hanya berani menetapkan visi ambisius, tetapi juga mampu memikat, menggerakkan, dan membangun momentum antusiasme orang banyak untuk mewujudkannya.",
+      "kekuatan_utama": [
+        {
+          "judul": "Kepemimpinan Karismatik & Menggerakkan",
+          "deskripsi": "Mampu menggabungkan ketegasan arah dengan energi sosial yang membuat orang lain antusias mengikuti visi Anda."
+        },
+        {
+          "judul": "Inisiator Peluang & Negosiator Ulung",
+          "deskripsi": "Cepat melihat celah pertumbuhan baru dan luwes meyakinkan mitra maupun klien untuk sepakat."
+        },
+        {
+          "judul": "Kecepatan Adaptasi & Aksi",
+          "deskripsi": "Tidak mudah terjebak keraguan; segera bergerak menguji ide di lapangan sambil membangun dukungan."
+        },
+        {
+          "judul": "Kepercayaan Diri & Optimisme Tinggi",
+          "deskripsi": "Memancarkan keyakinan kuat bahkan di tengah tantangan besar sehingga menularkan keberanian pada tim."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Dominasi Percakapan & Eksekusi Terburu-buru",
+        "deskripsi": "Kombinasi D dan I membuat tempo berpikir dan berbicara Anda sangat cepat, sehingga berisiko mendominasi ruangan, melewatkan masukan tim yang pendiam, dan mengabaikan detail tindak lanjut."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Kurang Sabar dengan Rincian Prosedur",
+          "deskripsi": "Cenderung menyerahkan urusan teknis dan administratif ke belakang demi mengejar momentum besar."
+        },
+        {
+          "judul": "Cepat Bosan pada Rutinitas Pemeliharaan",
+          "deskripsi": "Sangat bersemangat di fase peluncuran awal, namun mudah kehilangan fokus saat proyek memasuki fase pemeliharaan rutin."
+        },
+        {
+          "judul": "Impulsif dalam Mengambil Komitmen",
+          "deskripsi": "Optimisme tinggi terkadang membuat Anda meremehkan hambatan teknis di lapangan."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Cepat, visioner, dan berorientasi peluang. Anda memadukan insting target (D) dengan pembacaan sentimen orang (I) untuk segera mengeksekusi momentum.",
+      "gaya_komunikasi": "Energik, persuasif, lugas namun hangat, penuh visi besar, dan mahir membangkitkan antusiasme audiens.",
+      "gaya_relasi": "Dinamis, ekspresif, mendorong pertumbuhan orang-orang di sekitar Anda, dan menyukai lingkar pertemanan yang progresif.",
+      "gaya_belajar_kerja": "Belajar paling efektif melalui proyek tantangan kolaboratif, diskusi strategis yang hidup, dan peran kepemimpinan langsung.",
+      "gaya_kepemimpinan": "Kepemimpinan transformasional yang menginspirasi tim lewat visi besar sekaligus mendorong keberanian mengambil aksi cepat.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Visioner & Penggerak Momentum (Trailblazer)",
+        "kontribusi_utama": "Membuka peluang baru, memenangkan dukungan pemangku kepentingan, dan menjaga energi ekspansi tim."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Energi tinggi dan fokus hasil; jaga keselarasan tujuan agar persaingan berubah menjadi kolaborasi strategis.",
+        "dengan_tipe_I": "Sangat kreatif dan ekspresif; libatkan rekan tipe C/S untuk mengawal jadwal dan detail teknisnya.",
+        "dengan_tipe_S": "Turunkan tempo kecepatan Anda saat berdiskusi dan berikan ruang aman bagi mereka untuk menyampaikan kekhawatiran.",
+        "dengan_tipe_C": "Hormati kebutuhan mereka akan data; jangan memaksa mereka menyetujui ide besar tanpa bukti kelayakan."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Tampilkan energi positif, antusiasme, dan fokus pada visi besar serta hasil nyata.",
+          "Berikan panggung ekspresi dan kebebasan ruang gerak untuk mengeksekusi ide.",
+          "Sampaikan ide secara ringkas, visual, dan menantang potensi pertumbuhan.",
+          "Siapkan sistem pendukung administratif agar mereka bisa fokus pada strategi dan relasi."
+        ],
+        "donts": [
+          "Membatasi mereka dengan birokrasi kaku dan pengawasan detail mikro.",
+          "Menggunakan nada pesimis, lamban, atau terlalu skeptis tanpa solusi.",
+          "Mengabaikan kontribusi dan pencapaian mereka di hadapan tim.",
+          "Memaksa mereka mengerjakan tugas rutin terisolasi dalam jangka panjang."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan dinamis, ekspansif, berorientasi inovasi dan target besar, serta memberikan ruang otonomi dan apresiasi publik.",
+      "lingkungan_tidak_ideal": "Lingkungan birokratis yang statis, penuh pekerjaan klerikal repetitif, dan mengekang inisiatif baru.",
+      "pemicu_motivasi": "Tantangan pertumbuhan baru, pengakuan atas kepemimpinan, kebebasan berekspresi, dan pencapaian target berdampak luas.",
+      "pemicu_stres": "Rutinitas kaku tanpa ruang inovasi, kehilangan otonomi, dan lingkungan kerja yang pasif atau pesimis.",
+      "strategi_pemulihan_stres": "Lakukan aktivitas sosial yang menyegarkan bersama rekan visioner, ubah suasana kerja, dan delegasikan detail operasional kepada partner bertipe S atau C.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Growth Catalyst / Charismatic CEO",
+        "penjelasan": "Sangat tajam dalam memimpin ekspansi pasar, pitching kemitraan strategis, branding produk, dan menggerakkan tim penjualan."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Business Development & Strategic Partnership Director",
+          "alasan": "Memadukan keberanian menembus pasar baru dengan keluwesan membangun aliansi bisnis."
+        },
+        {
+          "peran": "Startup Founder / Managing Director",
+          "alasan": "Mengoptimalkan visi besar, kecepatan eksekusi, dan kemampuan menarik talenta maupun investor."
+        },
+        {
+          "peran": "Campaign & Commercial Strategy Lead",
+          "alasan": "Selaras dengan kemampuan menciptakan gerakan pasar yang persuasif dan berorientasi target."
+        },
+        {
+          "peran": "Executive Coach / Management Consultant",
+          "alasan": "Memanfaatkan ketajaman diagnosis masalah sekaligus gaya penyampaian yang menginspirasi klien."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Partner Akuntabilitas Detail",
+          "target_kebiasaan": "Memastikan setiap ide besar memiliki pengawal eksekusi.",
+          "langkah_praktis": "Pasangkan diri Anda dengan rekan bertipe C atau S pada setiap proyek baru untuk mengonversi visi menjadi jadwal kerja terukur."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Aturan Bicara 40% - Mendengar 60%",
+          "target_kebiasaan": "Mengurangi dominasi percakapan dalam rapat tim.",
+          "langkah_praktis": "Ajukan pertanyaan terbuka dan biarkan seluruh anggota tim menyampaikan pendapat sebelum Anda menyimpulkan arah keputusan."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Audit Komitmen Berjalan",
+          "target_kebiasaan": "Menuntaskan proyek lama sebelum membuka inisiatif baru.",
+          "langkah_praktis": "Evaluasi seluruh proyek aktif di akhir bulan dan tutup atau delegasikan proyek yang tidak lagi selaras dengan prioritas utama."
+        }
+      ],
+      "saran_pengembangan": "Imbangi antusiasme dan kecepatan inisiatif Anda dengan disiplin mengawal detail eksekusi serta memberi ruang dengar bagi tim."
     },
     "DS_SD": {
       "kode_pola": "DS / SD",
       "nama_pola": "The Determined Achiever / Eksekutor Tekun",
-      "ringkasan_perilaku": "Perpaduan unik antara ketegasan hasil (D) dan ketekunan konsisten (S). Mampu mengejar target tinggi secara tenang, stabil, dan pantang menyerah hingga tuntas.",
-      "kekuatan_utama": ["Stamina Kerja Tinggi", "Pantang Menyerah", "Konsisten Mengejar Target", "Tenang dalam Krisis", "Dapat Diandalkan Penuh"],
-      "kelemahan_utama": ["Bisa Sangat Keras Kepala", "Memendam Frustrasi Sendiri", "Cenderung Lambat Membuka Diri"],
-      "gaya_komunikasi": "Lugas namun tenang, fokus pada aksi nyata ketimbang janji lisan.",
-      "gaya_relasi": "Setia, menjadi pelindung yang sangat kuat bagi keluarga atau tim yang dipimpinnya.",
-      "gaya_belajar_kerja": "Belajar paling efektif lewat target terukur yang dikerjakan secara bertahap dan konsisten.",
-      "lingkungan_ideal": "Lingkungan yang menghargai ketekunan, memiliki target jelas, dan minim interupsi gosip.",
-      "pemicu_motivasi": "Pencapaian target jangka panjang dan kemajuan nyata yang dapat diukur.",
-      "pemicu_stres": "Perubahan arah target yang terlalu sering dan ketidakefisienan tim kerja.",
-      "potensi_karir": ["Project Manager", "Operations Specialist", "Kepala Cabang / Branch Lead", "Spesialis Manufaktur"],
-      "saran_pengembangan": "Belajarlah lebih fleksibel menerima sudut pandang baru dan jangan terlalu membeban emosi diri."
+      "tagline_karakter": "Kombinasi langka antara ketegasan mengejar target dengan ketekunan stabil yang pantang menyerah.",
+      "ringkasan_perilaku": "Anda memadukan ketegasan berorientasi hasil (D) dengan kesabaran dan konsistensi kerja yang tinggi (S). Berbeda dengan tipe D murni yang meledak-ledak, Anda mengejar target ambisius secara tenang, terukur, dan memiliki daya tahan luar biasa hingga garis finis.",
+      "kekuatan_utama": [
+        {
+          "judul": "Stamina Eksekusi & Daya Tahan Tinggi",
+          "deskripsi": "Sanggup memikul proyek jangka panjang yang berat dengan konsistensi stabil tanpa mudah kehilangan semangat."
+        },
+        {
+          "judul": "Ketenangan dalam Situasi Krisis",
+          "deskripsi": "Tetap fokus pada solusi praktis dan menjaga stabilitas tim saat lingkungan sekitar mulai panik."
+        },
+        {
+          "judul": "Ketegasan yang Melindungi",
+          "deskripsi": "Berani mengambil keputusan sulit secara objektif demi menjaga keamanan dan keberlangsungan tim."
+        },
+        {
+          "judul": "Keandalan & Integritas Tindakan",
+          "deskripsi": "Lebih banyak membuktikan komitmen lewat kerja nyata daripada sekadar janji verbal."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Keras Kepala & Memendam Beban Sendiri",
+        "deskripsi": "Perpaduan determinasi D dan ketahanan S dapat membuat Anda sangat sulit mengubah pendirian ketika sudah yakin pada satu cara, serta cenderung memikul beban masalah sendirian tanpa meminta bantuan."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Sulit Dibelokkan Jika Sudah Punya Pendirian",
+          "deskripsi": "Cenderung bertahan pada rencana awal meskipun situasi lapangan menuntut fleksibilitas baru."
+        },
+        {
+          "judul": "Kurang Ekspresif Secara Sosial",
+          "deskripsi": "Terkadang terlihat terlalu serius, tertutup, atau lambat membuka keakraban emosional dengan orang baru."
+        },
+        {
+          "judul": "Cenderung Memendam Frustrasi",
+          "deskripsi": "Menahan ketidakpuasan demi kelancaran kerja, namun bisa bersikap sangat keras ketika batas toleransi terlewati."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Pragmatis, terukur, dan konsisten. Anda mempertimbangkan efektivitas hasil (D) sekaligus dampak keberlanjutan bagi tim (S) sebelum mengunci keputusan.",
+      "gaya_komunikasi": "Lugas, tenang, hemat kata, sopan, dan berfokus pada tindakan nyata daripada retorika.",
+      "gaya_relasi": "Setia, protektif, sangat dapat diandalkan dalam jangka panjang, dan menunjukkan kepedulian melalui dukungan konkret.",
+      "gaya_belajar_kerja": "Belajar paling efektif melalui target terukur yang dikerjakan secara bertahap dengan praktik langsung dan minim gangguan.",
+      "gaya_kepemimpinan": "Kepemimpinan kokoh dan protektif yang memimpin lewat keteladanan kerja keras, kejelasan arah, dan perlindungan terhadap tim.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Tulang Punggung Eksekusi (Steady Driver)",
+        "kontribusi_utama": "Menuntaskan proyek-proyek krusial secara konsisten dan menjaga kestabilan operasional di bawah tekanan."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Saling menghormati ketegasan; sepakati pembagian target yang jelas agar sama-sama produktif.",
+        "dengan_tipe_I": "Gunakan energi sosial mereka untuk mencairkan suasana, sementara Anda menjaga fokus penyelesaian tugas.",
+        "dengan_tipe_S": "Sangat selaras dan saling percaya; dorong keberanian bersama untuk mengambil terobosan baru.",
+        "dengan_tipe_C": "Kolaborasi solid berbasis hasil dan sistem; manfaatkan ketelitian mereka untuk memvalidasi detail teknis."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Sampaikan tujuan dengan jelas, lugas, dan menghargai ketekunan kerja mereka.",
+          "Berikan kejelasan alur tanggung jawab serta ruang otonomi untuk mengeksekusinya.",
+          "Tunjukkan konsistensi antara ucapan dan tindakan nyata.",
+          "Berikan apresiasi tulus atas daya tahan dan keandalan mereka menuntaskan tugas."
+        ],
+        "donts": [
+          "Mengubah arah target berkali-kali tanpa alasan yang jelas.",
+          "Menuntut basa-basi sosial berlebihan atau drama emosional.",
+          "Memotong proses kerja mereka secara mendadak dengan mikro-manajemen.",
+          "Mengingkari kesepakatan atau meremehkan komitmen jangka panjang mereka."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan kerja yang profesional, menghargai ketekunan dan hasil nyata, memiliki target jelas, serta minim gosip maupun drama.",
+      "lingkungan_tidak_ideal": "Lingkungan yang kacau tanpa konsistensi arah, penuh politik kantor, dan menuntut perubahan prioritas setiap hari.",
+      "pemicu_motivasi": "Pencapaian target jangka panjang, kemajuan terukur, kepercayaan penuh atas tanggung jawab, dan stabilitas tim.",
+      "pemicu_stres": "Perubahan arah kebijakan yang inkonsisten, ketidakefisienan tim, dan gangguan berulang terhadap fokus kerja.",
+      "strategi_pemulihan_stres": "Ambil waktu istirahat fisik yang berkualitas di lingkungan tenang, lakukan aktivitas terstruktur seperti olahraga mandiri, dan komunikasikan beban kerja secara terbuka.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Execution Backbone / Chief Operating Pillar",
+        "penjelasan": "Sangat andal dalam membangun operasional cabang, mengawal proyek bernilai besar hingga tuntas, dan menjaga stabilitas pertumbuhan bisnis."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Head of Operations / Branch Manager",
+          "alasan": "Memadukan ketegasan mencapai target bisnis dengan kemampuan menjaga kestabilan tim operasional."
+        },
+        {
+          "peran": "Senior Project & Program Manager",
+          "alasan": "Mengoptimalkan stamina kerja jangka panjang untuk mengawal proyek kompleks hingga selesai tepat waktu."
+        },
+        {
+          "peran": "Supply Chain & Manufacturing Lead",
+          "alasan": "Selaras dengan kebutuhan ketangguhan lapangan, konsistensi alur, dan pemecahan masalah praktis."
+        },
+        {
+          "peran": "Team Lead / Field Supervisor",
+          "alasan": "Memanfaatkan gaya kepemimpinan protektif dan keteladanan langsung di lapangan."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Uji Fleksibilitas Sudut Pandang",
+          "target_kebiasaan": "Mengurangi kecenderungan bertahan kaku pada satu cara.",
+          "langkah_praktis": "Saat menghadapi hambatan proyek, wajibkan diri meminta minimal 2 alternatif solusi dari rekan tim sebelum mengunci keputusan."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Ekspresi Apresiasi Verbal",
+          "target_kebiasaan": "Meningkatkan kehangatan komunikasi interpersonal.",
+          "langkah_praktis": "Sampaikan apresiasi lisan secara spesifik kepada anggota tim minimal 2 kali seminggu, tidak hanya melalui tindakan diam."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Delegasi Beban Berat",
+          "target_kebiasaan": "Berhenti memikul seluruh tekanan sendirian.",
+          "langkah_praktis": "Identifikasi 1 tanggung jawab operasional rutin dan delegasikan secara penuh kepada anggota tim yang siap berkembang."
+        }
+      ],
+      "saran_pengembangan": "Bangun kelenturan untuk menerima sudut pandang baru dan biasakan mengomunikasikan beban pikiran sebelum menumpuk."
     },
     "DC_CD": {
       "kode_pola": "DC / CD",
       "nama_pola": "The Precise Strategist / Konseptor Kritis",
-      "ringkasan_perilaku": "Kombinasi antara dorongan hasil cepat (D) dan kecermatan analisis tinggi (C). Berfokus menciptakan strategi bernilai tinggi yang efisien, akurat, dan minim risiko.",
-      "kekuatan_utama": ["Pemikiran Strategis Tajam", "Akurat & Efisien", "Standar Kualitas Sangat Tinggi", "Objektif dalam Krisis"],
-      "kelemahan_utama": ["Terlalu Kritis pada Kesalahan Tim", "Keras dalam Menuntut Hasil", "Dingin dalam Komunikasi Emosional"],
-      "gaya_komunikasi": "To the point, analitis, berbasis data dan argumen logis yang sulit dibantah.",
-      "gaya_relasi": "Menghargai profesionalisme dan komitmen, menunjukkan kepedulian lewat perbaikan sistem.",
-      "gaya_belajar_kerja": "Belajar paling cepat lewat studi kasus kompleks, analisis data, dan riset strategi.",
-      "lingkungan_ideal": "Lingkungan profesional, berfokus pada inovasi logis, tanpa ketidaktelitian operasional.",
-      "pemicu_motivasi": "Masalah rumit yang membutuhkan solusi efisien dan standar keunggulan tinggi.",
-      "pemicu_stres": "Hasil kerja tim yang ceroboh dan argumen emosional tanpa landasan fakta.",
-      "potensi_karir": ["Corporate Strategist", "Chief Risk Officer", "System Architect", "Konsultan Efisiensi Bisnis"],
-      "saran_pengembangan": "Latihlah kelembutan dalam menyampaikan koreksi agar tidak membuat orang lain merasa diintimidasi."
+      "tagline_karakter": "Ahli strategi tajam yang memadukan ketegasan eksekusi dengan kecermatan analisis tinggi.",
+      "ringkasan_perilaku": "Anda memiliki perpaduan kuat antara dorongan mencapai hasil tinggi (D) dan standar akurasi analitis yang ketat (C). Anda berpikir tajam, objektif, dan strategis—selalu merancang solusi paling efisien yang berdiri di atas logika kokoh serta minim celah kesalahan.",
+      "kekuatan_utama": [
+        {
+          "judul": "Ketajaman Strategis & Pemecahan Masalah Kompleks",
+          "deskripsi": "Mampu membedah masalah rumit hingga ke akar penyebabnya dan merumuskan solusi jangka panjang yang presisi."
+        },
+        {
+          "judul": "Standar Kualitas & Efisiensi Tinggi",
+          "deskripsi": "Menuntut hasil kerja yang tidak hanya cepat tercapai, tetapi juga akurat, rapi, dan dapat dipertanggungjawabkan."
+        },
+        {
+          "judul": "Objektivitas Tinggi di Tengah Krisis",
+          "deskripsi": "Mengambil keputusan berdasarkan fakta dan logika strategis tanpa mudah terpengaruh tekanan emosional."
+        },
+        {
+          "judul": "Kemandirian Intelektual & Inovasi Sistem",
+          "deskripsi": "Berani menantang sistem lama yang tidak efisien dan merancang arsitektur kerja yang jauh lebih unggul."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Kritik Tajam & Ekspektasi Tanpa Kompromi",
+        "deskripsi": "Kombinasi D dan C membuat Anda sangat cepat melihat ketidakefisienan maupun kesalahan orang lain, sehingga berisiko terdengar dingin, sarkastik, atau terlalu keras saat memberikan evaluasi."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Terlalu Kritis terhadap Kesalahan Tim",
+          "deskripsi": "Standar pribadi yang sangat tinggi terkadang membuat Anda sulit memaklumi proses belajar orang lain."
+        },
+        {
+          "judul": "Komunikasi Terkesan Dingin atau Kaku",
+          "deskripsi": "Fokus penuh pada fakta dan hasil membuat dimensi kehangatan personal sering terabaikan."
+        },
+        {
+          "judul": "Sulit Mendelegasikan Tugas Kritis",
+          "deskripsi": "Cenderung mengambil alih pekerjaan jika merasa standar kualitas orang lain belum memenuhi ekspektasi."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Strategis, berbasis bukti, dan berorientasi efisiensi. Anda menganalisis data secara mendalam (C) lalu mengeksekusi keputusan secara tegas tanpa ragu (D).",
+      "gaya_komunikasi": "To the point, analitis, padat logika, objektif, dan mengutamakan presisi argumen.",
+      "gaya_relasi": "Menghargai kecerdasan, integritas, dan profesionalisme; menunjukkan kepedulian lewat perbaikan sistem dan saran strategis.",
+      "gaya_belajar_kerja": "Belajar paling efektif melalui studi kasus kompleks, riset mandiri, pemodelan strategi, dan pemecahan masalah tingkat tinggi.",
+      "gaya_kepemimpinan": "Kepemimpinan strategis dan berbasis kompetensi yang mendorong tim mencapai keunggulan kualitas dan efisiensi terukur.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Arsitek Strategi & Pengendali Efisiensi (Master Strategist)",
+        "kontribusi_utama": "Merancang cetak biru solusi kompleks, mengeliminasi pemborosan proses, dan menjaga ketajaman arah bisnis."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Fokus pada hasil strategis dan ROI; hindari perdebatan ego dan sepakati metrik keberhasilan bersama.",
+        "dengan_tipe_I": "Saring ide-ide kreatif mereka secara konstruktif tanpa mematikan antusiasme mereka dengan kritik terlalu tajam.",
+        "dengan_tipe_S": "Sampaikan koreksi dengan nada tenang dan personal; berikan panduan langkah yang jelas agar mereka tidak merasa dihakimi.",
+        "dengan_tipe_C": "Diskusi analitis berkualitas tinggi; pastikan ada batas waktu jelas agar tidak larut dalam analisis tanpa eksekusi."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Sajikan argumen yang logis, terstruktur, berbasis data, dan langsung pada solusi.",
+          "Hargai ketajaman analisis, standar kualitas, dan kemandirian berpikir mereka.",
+          "Berikan tantangan intelektual atau masalah strategis yang membutuhkan solusi efisien.",
+          "Jaga profesionalisme, ketepatan waktu, dan integritas fakta."
+        ],
+        "donts": [
+          "Menyampaikan argumen emosional tanpa landasan data yang valid.",
+          "Meminta mereka menurunkan standar kualitas demi alasan kompromi sosial.",
+          "Bertele-tele atau mengulang informasi yang sudah jelas secara logis.",
+          "Melakukan mikro-manajemen atas metode kerja yang sudah mereka rancang."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan profesional yang kompetitif secara intelektual, menghargai inovasi berbasis logika, dan menuntut standar keunggulan tinggi.",
+      "lingkungan_tidak_ideal": "Lingkungan kerja yang ceroboh, penuh drama emosional, dan mengambil keputusan berdasarkan popularitas semata.",
+      "pemicu_motivasi": "Masalah rumit yang menuntut solusi cerdas, otonomi strategis, standar kualitas tinggi, dan pengakuan atas kompetensi.",
+      "pemicu_stres": "Kecerobohan operasional, argumen tidak logis, birokrasi tidak efisien, dan ketidakkompetenan yang dibiarkan.",
+      "strategi_pemulihan_stres": "Ambil waktu menyendiri untuk menata ulang sistem kerja, lakukan riset atau hobi yang mengasah logika tenang, dan kurangi interaksi rapat yang tidak produktif.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Strategic Architect / Chief Transformation Officer",
+        "penjelasan": "Sangat tajam dalam merancang model bisnis berprofit tinggi, efisiensi operasional skala besar, dan manajemen risiko strategis."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Corporate Strategist / Management Consultant",
+          "alasan": "Mengoptimalkan ketajaman diagnosis masalah kompleks menjadi rencana aksi bisnis yang presisi."
+        },
+        {
+          "peran": "Chief Technology / Product Architect",
+          "alasan": "Memadukan visi inovasi tegas dengan ketelitian struktur sistem yang kokoh."
+        },
+        {
+          "peran": "Chief Risk Officer / Investment Analyst",
+          "alasan": "Selaras dengan objektivitas berbasis data dalam mengambil keputusan bernilai besar."
+        },
+        {
+          "peran": "Business Process Re-engineering Lead",
+          "alasan": "Memanfaatkan dorongan efisiensi tinggi untuk memangkas ketidakefektifan organisasi."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Teknik Koreksi Empatik",
+          "target_kebiasaan": "Melunakkan penyampaian evaluasi agar tidak terkesan mengintimidasi.",
+          "langkah_praktis": "Gunakan pertanyaan eksploratif ('Menurutmu bagian mana yang bisa kita perkuat?') alih-alih langsung menunjuk kesalahan tim."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Check-in Personal 5 Menit",
+          "target_kebiasaan": "Membangun jembatan relasi sebelum masuk ke agenda tugas.",
+          "langkah_praktis": "Luangkan 5 menit pertama di awal pertemuan untuk menanyakan kabar atau apresiasi progres tim sebelum membahas data."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Toleransi Kesalahan Belajar",
+          "target_kebiasaan": "Membedakan kesalahan fatal dengan kesalahan proses belajar.",
+          "langkah_praktis": "Izinkan anggota tim mengeksekusi tugas dengan metode mereka sendiri selama indikator hasil utamanya tetap terjaga."
+        }
+      ],
+      "saran_pengembangan": "Latihlah kehangatan interpersonal dan kelembutan saat menyampaikan koreksi agar ketajaman strategi Anda mudah diterima tim."
     },
     "IS_SI": {
       "kode_pola": "IS / SI",
       "nama_pola": "The Harmonious Connector / Pengayom Ramah",
-      "ringkasan_perilaku": "Perpaduan antara kehangatan sosial (I) dan kesabaran empati (S). Menjadi sosok perekat hubungan yang disukai banyak orang karena kebaikan, keterbukaan, dan kesetiaannya.",
-      "kekuatan_utama": ["Empati Sosial Luar Biasa", "Pendengar & Penasihat Baik", "Menciptakan Suasana Nyaman", "Inklusif & Suka Membantu"],
-      "kelemahan_utama": ["Sangat Takut Menyakiti Orang", "Menghindari Konflik walau Penting", "Kesusahan Membuat Keputusan Tegas"],
-      "gaya_komunikasi": "Ramah, penuh kehangatan, inklusif, dan selalu memastikan orang lain merasa dihargai.",
-      "gaya_relasi": "Sangat setia, penuh kasih sayang, dan mendedikasikan waktu untuk kebahagiaan pasangan/teman.",
-      "gaya_belajar_kerja": "Belajar paling maksimal dalam iklim suportif, bebas dari tekanan persaingan ketat.",
-      "lingkungan_ideal": "Lingkungan kekeluargaan, kolaboratif, saling menghargai, dan minim ketegangan emosional.",
-      "pemicu_motivasi": "Keharmonisan relasi, kesempatan membantu sesama, dan lingkungan yang hangat.",
-      "pemicu_stres": "Suasana kompetisi saling menjatuhkan dan kritik keras secara terbuka.",
-      "potensi_karir": ["Human Resources (HR) Officer", "Konselor / Therapist", "Community Manager", "Guru / Pendidik"],
-      "saran_pengembangan": "Belajarlah bersikap asertif dan berani mengambil keputusan tegas demi kebaikan jangka panjang."
+      "tagline_karakter": "Perekat manusia yang memadukan kehangatan sosial dengan empati tulus dan kesetiaan.",
+      "ringkasan_perilaku": "Anda memiliki perpaduan alami antara keramahan sosial (I) dan kesabaran empatik (S). Anda adalah sosok yang sangat mudah didekati, tulus peduli pada kesejahteraan orang lain, dan mampu menciptakan iklim kebersamaan yang hangat di mana pun Anda berada.",
+      "kekuatan_utama": [
+        {
+          "judul": "Empati Sosial & Kecerdasan Emosional Tinggi",
+          "deskripsi": "Sangat peka membaca suasana hati orang lain dan mampu merespons dengan kehangatan yang menenangkan."
+        },
+        {
+          "judul": "Pembangun Kepercayaan & Iklim Inklusif",
+          "deskripsi": "Membuat orang baru maupun lama merasa diterima, dihargai, dan nyaman berkontribusi."
+        },
+        {
+          "judul": "Mediator Konflik yang Tulus",
+          "deskripsi": "Terampil menjembatani perbedaan pendapat dengan pendekatan kekeluargaan tanpa mempermalukan pihak mana pun."
+        },
+        {
+          "judul": "Dukungan & Kesetiaan Jangka Panjang",
+          "deskripsi": "Hadir secara konsisten mendampingi rekan kerja, klien, maupun orang terdekat dalam suka maupun duka."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Menghindari Konflik Demi Diterima Semua Orang",
+        "deskripsi": "Kombinasi I dan S membuat penerimaan sosial dan harmoni sangat penting bagi Anda, sehingga berisiko menunda keputusan tegas yang tidak populer atau membiarkan perilaku kurang disiplin berlarut-larut."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Sangat Sulit Menyampaikan Kritik Keras",
+          "deskripsi": "Khawatir menyakiti perasaan orang lain sehingga umpan balik sering diperhalus terlalu jauh."
+        },
+        {
+          "judul": "Rentan Terbebani Masalah Emosional Orang Lain",
+          "deskripsi": "Terlalu mudah menyerap keluh kesah lingkungan hingga menguras energi pribadi."
+        },
+        {
+          "judul": "Kurang Tegas Menjaga Batasan Waktu & Tugas",
+          "deskripsi": "Mudah mengiyakan permintaan bantuan demi menjaga hubungan baik."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Berorientasi manusia dan harmoni. Anda mempertimbangkan perasaan pihak terkait (S) serta penerimaan kelompok (I) sebelum mengambil keputusan.",
+      "gaya_komunikasi": "Ramah, hangat, inklusif, penuh dukungan verbal, dan selalu memastikan lawan bicara merasa dihargai.",
+      "gaya_relasi": "Sangat setia, penuh kasih, terbuka, dan mendedikasikan energi besar untuk merawat keharmonisan hubungan.",
+      "gaya_belajar_kerja": "Belajar paling efektif dalam kelompok diskusi suportif, bimbingan kolaboratif, dan lingkungan yang bebas dari tekanan persaingan keras.",
+      "gaya_kepemimpinan": "Kepemimpinan suportif dan mengayomi yang menggerakkan tim lewat kedekatan emosional, apresiasi tulus, dan semangat kekeluargaan.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Duta Budaya & Pengayom Tim (Community Builder)",
+        "kontribusi_utama": "Merawat ikatan emosional tim, meningkatkan keterlibatan anggota, dan menjaga kepuasan klien."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Jangan mengambil gaya bicara langsung mereka secara personal; sampaikan poin ringkas dengan percaya diri.",
+        "dengan_tipe_I": "Hubungan penuh energi positif dan kehangatan; jaga agar diskusi tetap berujung pada pembagian tugas jelas.",
+        "dengan_tipe_S": "Sangat harmonis dan saling menguatkan; dorong satu sama lain untuk berani mengambil langkah tegas saat dibutuhkan.",
+        "dengan_tipe_C": "Hargai ketelitian mereka dan jangan menganggap gaya faktual mereka sebagai sikap dingin terhadap Anda."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Gunakan pendekatan personal yang hangat, tulus, dan penuh penghargaan.",
+          "Libatkan mereka dalam kolaborasi tim yang berdampak positif bagi orang lain.",
+          "Berikan apresiasi secara tulus atas kebaikan dan dukungan mereka terhadap kelompok.",
+          "Ciptakan suasana diskusi yang aman dan saling menghormati."
+        ],
+        "donts": [
+          "Menggunakan nada bicara kasar, konfrontatif, atau mengkritik di depan umum.",
+          "Memaksa mereka bekerja dalam isolasi dingin tanpa interaksi manusia.",
+          "Menciptakan persaingan saling menjatuhkan antaranggota tim.",
+          "Memanfaatkan kebaikan mereka dengan membebankan tugas berlebih tanpa pengakuan."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan kerja kekeluargaan, kolaboratif, saling menghargai, berorientasi pelayanan manusia, dan minim ketegangan agresif.",
+      "lingkungan_tidak_ideal": "Lingkungan berbudaya 'sikut-sikutan', penuh kritik keras terbuka, dan menuntut sikap dingin tanpa empati.",
+      "pemicu_motivasi": "Keharmonisan hubungan, kesempatan membantu orang lain bertumbuh, apresiasi tulus, dan iklim kerja suportif.",
+      "pemicu_stres": "Konflik interpersonal terbuka, penolakan sosial, kritik tajam, dan suasana kerja yang dingin atau kompetitif ekstrem.",
+      "strategi_pemulihan_stres": "Habiskan waktu berkualitas bersama keluarga atau sahabat dekat yang suportif, tetapkan batas waktu dari keluh kesah orang lain, dan lakukan aktivitas relaksasi yang menenangkan.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Heart of the Organization / Customer & Culture Champion",
+        "penjelasan": "Sangat unggul dalam membangun loyalitas komunitas pelanggan, budaya perusahaan yang sehat, dan pelayanan klien berempati tinggi."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Human Resources & Culture Engagement Lead",
+          "alasan": "Mengoptimalkan empati dan kehangatan sosial untuk membangun tim yang loyal dan harmonis."
+        },
+        {
+          "peran": "Customer Experience & Community Relations Manager",
+          "alasan": "Selaras dengan kemampuan membuat pelanggan merasa dihargai dan terikat secara emosional."
+        },
+        {
+          "peran": "Counselor / Therapist / People Development Coach",
+          "alasan": "Memanfaatkan kepekaan emosional dan kesabaran dalam mendampingi pertumbuhan individu."
+        },
+        {
+          "peran": "Educator / Public Service & NGO Coordinator",
+          "alasan": "Memberikan makna kontribusi sosial langsung yang selaras dengan nilai kemanusiaan mereka."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Komunikasi Asertif Objektif",
+          "target_kebiasaan": "Berani menyampaikan ketidaksesuaian tanpa merasa bersalah.",
+          "langkah_praktis": "Latih menyampaikan umpan balik dengan memisahkan perilaku dari pribadi: 'Saya sangat menghargai semangatmu, namun untuk target X kita perlu memperbaiki bagian Y.'"
+        },
+        {
+          "minggu_fokus": "Minggu 3: Batas Energi Emosional",
+          "target_kebiasaan": "Mencegah kelelahan akibat terlalu menyerap masalah orang lain.",
+          "langkah_praktis": "Bedakan antara 'mendengarkan dengan empati' dan 'mengambil alih beban masalah orang lain'; tetapkan batas waktu konsultasi harian."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Keputusan Tegas Berbasis Prinsip",
+          "target_kebiasaan": "Tidak menunda keputusan sulit demi menjaga kenyamanan sesaat.",
+          "langkah_praktis": "Pilih 1 keputusan yang selama ini tertunda karena khawatir menyinggung pihak lain, lalu komunikasikan secara santun namun tegas."
+        }
+      ],
+      "saran_pengembangan": "Bangun keberanian bersikap asertif dan tegas mengambil keputusan objektif demi kebaikan jangka panjang."
     },
     "IC_CI": {
       "kode_pola": "IC / CI",
       "nama_pola": "The Persuasive Analyst / Pengulas Cerdas",
-      "ringkasan_perilaku": "Kombinasi antara keterampilan komunikasi luas (I) dan ketelitian data (C). Mampu menyajikan analisis data rumit menjadi presentasi yang menarik dan mudah dipahami orang awam.",
-      "kekuatan_utama": ["Penyaji Data yang Komunikatif", "Detail namun Tetap Supel", "Kreatif dalam Penyusunan Informasi", "Objektif namun Ramah"],
-      "kelemahan_utama": ["Sering Ragu Antara Kecepatan vs Kerapian", "Rentan Terlalu Banyak Berpikir sebelum Bertindak"],
-      "gaya_komunikasi": "Menarik, terstruktur, berbasis data namun disampaikan dengan gaya bahasa yang populer.",
-      "gaya_relasi": "Menyenangkan untuk diajak diskusi intelektual, dapat diandalkan dalam memberi saran yang akurat.",
-      "gaya_belajar_kerja": "Belajar paling efektif lewat kombinasi data grafis, diskusi interaktif, dan penulisan ulasan.",
-      "lingkungan_ideal": "Lingkungan yang mengapresiasi kerapian data dan memberikan panggung untuk presentasi.",
-      "pemicu_motivasi": "Kesesuaian data yang diapresiasi publik dan kesempatan berbagi wawasan berkualitas.",
-      "pemicu_stres": "Harus mempresentasikan materi tanpa persiapan data yang cukup.",
-      "potensi_karir": ["Market Research Analyst", "Technical Public Relations", "Content Strategist Data-driven", "Jurnalis Investigasi"],
-      "saran_pengembangan": "Tetapkan batas waktu riset agar tidak terlalu lama menunda peluncuran karya."
+      "tagline_karakter": "Komunikator berbasis data yang mampu menerjemahkan analisis rumit menjadi narasi memikat.",
+      "ringkasan_perilaku": "Anda memadukan keluwesan komunikasi sosial (I) dengan ketajaman analisis dan ketelitian data (C). Kombinasi ini menjadikan Anda penerjemah ulung yang mampu menyusun riset mendalam lalu menyajikannya secara kreatif, menarik, dan mudah dipahami audiens luas.",
+      "kekuatan_utama": [
+        {
+          "judul": "Penyaji Data yang Komunikatif & Persuasif",
+          "deskripsi": "Mampu mengubah angka, riset, dan konsep teknis menjadi presentasi maupun tulisan yang memikat."
+        },
+        {
+          "judul": "Kreativitas Terstruktur & Kredibel",
+          "deskripsi": "Ide-ide segar Anda tidak sekadar spontan, tetapi didukung oleh riset dan argumentasi yang rapi."
+        },
+        {
+          "judul": "Kepekaan Kualitas & Estetika Penyampaian",
+          "deskripsi": "Memperhatikan akurasi substansi sekaligus cara penyajian agar berkesan bagi audiens."
+        },
+        {
+          "judul": "Keluwesan Diskusi Intelektual",
+          "deskripsi": "Menyenangkan diajak bertukar pikiran karena objektif secara data namun tetap ramah dan terbuka."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Tarik-Menarik Antara Spontanitas vs Perfeksionisme",
+        "deskripsi": "Sisi I mendorong Anda untuk segera berbagi ide dengan antusias, sementara sisi C menahan Anda untuk mengecek ulang detail—sehingga kerap menimbulkan keraguan internal sebelum merilis karya."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Overthinking Sebelum Peluncuran Karya",
+          "deskripsi": "Cenderung menunda publikasi atau presentasi karena ingin data sekaligus tampilannya sempurna."
+        },
+        {
+          "judul": "Sensitif terhadap Kritik Atas Kualitas Karya",
+          "deskripsi": "Menganggap masukan teknis pada hasil kerja sebagai penilaian terhadap kredibilitas pribadi."
+        },
+        {
+          "judul": "Energi Terkuras Saat Transisi Riset ke Sosial",
+          "deskripsi": "Membutuhkan jeda antara fase analisis mendalam dan fase tampil di hadapan banyak orang."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Evaluatif sekaligus komunikatif. Anda menimbang akurasi bukti faktual (C) sambil memperhitungkan bagaimana keputusan tersebut akan diterima audiens (I).",
+      "gaya_komunikasi": "Terstruktur, artikulatif, ramah, berbasis fakta, dan mampu menggunakan analogi cerdas untuk menjelaskan hal rumit.",
+      "gaya_relasi": "Hangat namun selektif; menyukai percakapan bermakna dan dapat diandalkan dalam memberikan saran yang objektif.",
+      "gaya_belajar_kerja": "Belajar paling efektif melalui kombinasi data grafis, studi kasus terstruktur, penulisan ulasan, dan diskusi interaktif.",
+      "gaya_kepemimpinan": "Kepemimpinan edukatif dan persuasif yang mengarahkan tim melalui kejelasan standar kualitas sekaligus komunikasi yang memotivasi.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Penerjemah Strategi & Edukator Kualitas (Insight Communicator)",
+        "kontribusi_utama": "Menjembatani tim teknis/analitis dengan tim bisnis/klien melalui komunikasi berbasis data yang menarik."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Sajikan kesimpulan utama dan dampak bisnis terlebih dahulu sebelum menjelaskan metodologi riset Anda.",
+        "dengan_tipe_I": "Partner kreatif yang seru; bantu memberi struktur dan validasi data pada ide-ide spontan mereka.",
+        "dengan_tipe_S": "Komunikasi berjalan hangat dan teratur; berikan panduan langkah yang jelas saat berkolaborasi.",
+        "dengan_tipe_C": "Sangat nyambung dalam kedalaman analisis; manfaatkan kemampuan komunikasi Anda untuk mempresentasikan temuan bersama."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Berikan kombinasi antara kebebasan kreatif dan kejelasan standar kualitas yang diharapkan.",
+          "Hargai kedalaman riset sekaligus cara penyajian ide mereka yang menarik.",
+          "Sediakan waktu persiapan data yang cukup sebelum mereka tampil mempresentasikan materi.",
+          "Ajak berdiskusi secara intelektual dengan sikap terbuka dan menghargai."
+        ],
+        "donts": [
+          "Meminta mereka mempresentasikan materi penting secara mendadak tanpa data valid.",
+          "Meremehkan ketelitian riset mereka atau memaksa hasil yang asal jadi.",
+          "Bersikap terlalu kaku dan dingin hingga mematikan kreativitas penyampaian mereka.",
+          "Memberikan kritik pedas secara emosional tanpa dasar fakta yang jelas."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan kerja modern yang menghargai riset berkualitas, inovasi komunikasi, presentasi strategis, dan kolaborasi cerdas.",
+      "lingkungan_tidak_ideal": "Lingkungan kerja serba terburu-buru tanpa standar akurasi atau rutinitas klerikal kaku tanpa ruang ekspresi.",
+      "pemicu_motivasi": "Apresiasi atas karya yang akurat sekaligus memikat, ruang riset kreatif, dan kesempatan berbagi wawasan berkualitas.",
+      "pemicu_stres": "Harus tampil tanpa persiapan data memadai, kritik atas kredibilitas karya, dan tarik-ulur standar kualitas yang tidak konsisten.",
+      "strategi_pemulihan_stres": "Beri jeda seimbang antara waktu riset mandiri yang tenang dengan diskusi ringan bersama rekan satu frekuensi.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Thought Leader / Data-Driven Storyteller",
+        "penjelasan": "Sangat tajam dalam membangun otoritas merek melalui edukasi pasar, riset konsumen, dan presentasi solusi bernilai tinggi."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Market Research & Consumer Insights Lead",
+          "alasan": "Memadukan ketajaman membaca data pasar dengan kemampuan merumuskannya menjadi strategi bisnis."
+        },
+        {
+          "peran": "Product Marketing & Technical Communications Manager",
+          "alasan": "Mengoptimalkan kemampuan menerjemahkan fitur teknis menjadi nilai jual yang dipahami pelanggan."
+        },
+        {
+          "peran": "Data-Driven Content Strategist / Investigative Journalist",
+          "alasan": "Selaras dengan kecintaan pada akurasi riset dan penyampaian narasi yang kuat."
+        },
+        {
+          "peran": "Academic / Corporate Learning Designer",
+          "alasan": "Memanfaatkan struktur kurikulum yang rapi dengan metode penyampaian yang interaktif."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Time-Boxing Riset & Eksekusi",
+          "target_kebiasaan": "Mengakhiri tarik-ulur antara riset tambahan dan peluncuran karya.",
+          "langkah_praktis": "Bagi waktu proyek dengan rasio tegas: 60% riset & penyusunan, 40% finalisasi & publikasi tanpa menambah lingkup baru."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Pemisahan Kritik Karya vs Diri",
+          "target_kebiasaan": "Menerima masukan teknis dengan lebih ringan.",
+          "langkah_praktis": "Saat menerima revisi, catat poin perbaikan sebagai 'data peningkatan versi 2.0' alih-alih evaluasi pribadi."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Prototipe Cepat (MVP)",
+          "target_kebiasaan": "Berani menguji ide lebih awal di hadapan audiens terbatas.",
+          "langkah_praktis": "Bagikan kerangka konsep awal kepada 2 rekan terpercaya sebelum menghabiskan waktu menyempurnakan tampilan visual."
+        }
+      ],
+      "saran_pengembangan": "Tetapkan batas waktu riset yang jelas agar tidak menunda peluncuran ide dan pisahkan kritik terhadap karya dari harga diri."
     },
     "SC_CS": {
       "kode_pola": "SC / CS",
       "nama_pola": "The Careful Specialist / Pendukung Teliti",
-      "ringkasan_perilaku": "Perpaduan antara kesabaran tinggi (S) dan ketelitian mendalam (C). Sangat tekun mengerjakan tugas-tugas terstruktur yang membutuhkan konsentrasi tinggi dan kerapian tanpa cela.",
-      "kekuatan_utama": ["Sangat Teliti & Rapih", "Sabar Mengurus Detail", "Setia & Konsisten", "Disiplin Prosedur Tinggi"],
-      "kelemahan_utama": ["Sangat Takut Membuat Kesalahan", "Lambat Bertindak jika Tanpa Petunjuk", "Resisten terhadap Risiko Baru"],
-      "gaya_komunikasi": "Tenang, terstruktur, sopan, faktual, dan tidak menyukai kejutan mendadak.",
-      "gaya_relasi": "Sangat stabil, dapat dipercaya 100%, dan menjaga komitmen hubungan dengan rapi.",
-      "gaya_belajar_kerja": "Belajar paling baik lewat panduan langkah demi langkah (SOP) yang jelas dan teratur.",
-      "lingkungan_ideal": "Lingkungan yang tenang, terstruktur, memiliki kepastian aturan, dan bebas dari kekacauan.",
-      "pemicu_motivasi": "Kepastian alur kerja, petunjuk yang jelas, dan pengakuan atas kerapian kinerjanya.",
-      "pemicu_stres": "Instruksi yang membingungkan, perubahan aturan mendadak, dan tenggat waktu yang sangat terburu-buru.",
-      "potensi_karir": ["Quality Control Specialist", "Research Assistant", "Arsiparis / Librarian", "Financial Auditor", "Sistem Administrator"],
-      "saran_pengembangan": "Latihlah keberanian untuk mengambil risiko terukur dan melangkah keluar dari zona nyaman."
+      "tagline_karakter": "Penjaga kualitas dan stabilitas yang tekun, rapi, loyal, dan bekerja dengan akurasi tinggi.",
+      "ringkasan_perilaku": "Anda memadukan kesabaran dan konsistensi tinggi (S) dengan ketelitian analisis serta kepatuhan prosedur (C). Anda adalah pribadi yang sangat dapat diandalkan untuk mengawal detail-detail krusial dengan tenang, rapi, dan bebas kesalahan dari awal hingga akhir.",
+      "kekuatan_utama": [
+        {
+          "judul": "Ketelitian & Kerapian Eksekusi Luar Biasa",
+          "deskripsi": "Sangat cermat mengurus rincian teknis, dokumentasi, dan kualitas kerja sehingga meminimalkan risiko kesalahan."
+        },
+        {
+          "judul": "Kesabaran & Ketekunan Konsisten",
+          "deskripsi": "Sanggup menuntaskan tugas-tugas kompleks yang membutuhkan konsentrasi tinggi dengan ritme yang stabil."
+        },
+        {
+          "judul": "Disiplin Prosedur & Keandalan Penuh",
+          "deskripsi": "Patuh pada standar operasional, menepati komitmen dengan rapi, dan menjadi jangkar kepercayaan tim."
+        },
+        {
+          "judul": "Ketenangan & Objektivitas Suportif",
+          "deskripsi": "Tidak mudah terpancing emosi; menganalisis situasi dengan kepala dingin sambil tetap menjaga sikap santun."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Kehati-hatian Berlebihan & Takut Salah",
+        "deskripsi": "Kombinasi S dan C menciptakan kebutuhan tinggi akan kepastian dan keamanan, sehingga berisiko membuat Anda ragu melangkah apabila panduan belum 100% lengkap atau situasi berubah mendadak."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Lambat Bertindak Tanpa Panduan Jelas",
+          "deskripsi": "Membutuhkan kepastian SOP atau contoh acuan sebelum berani mengambil keputusan mandiri."
+        },
+        {
+          "judul": "Resisten terhadap Risiko & Perubahan Mendadak",
+          "deskripsi": "Merasa tidak nyaman ketika dipaksa berimprovisasi cepat di luar prosedur yang sudah teruji."
+        },
+        {
+          "judul": "Cenderung Menahan Inisiatif di Rapat",
+          "deskripsi": "Lebih memilih mengamati dan memastikan akurasi pikiran sebelum berbicara."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Hati-hati, sistematis, dan berorientasi mitigasi risiko. Anda memverifikasi prosedur (C) sekaligus memastikan keamanan dan kestabilan dampaknya (S).",
+      "gaya_komunikasi": "Tenang, sopan, terstruktur, faktual, dan menghindari pernyataan spekulatif maupun kejutan mendadak.",
+      "gaya_relasi": "Sangat setia, stabil, menjaga privasi dan komitmen dengan rapi, serta dapat dipercaya sepenuhnya.",
+      "gaya_belajar_kerja": "Belajar paling efektif melalui modul langkah demi langkah (SOP) yang terstruktur, contoh konkret, dan latihan bertahap yang tenang.",
+      "gaya_kepemimpinan": "Kepemimpinan terstruktur dan suportif yang menjaga kejelasan aturan, keadilan tim, dan konsistensi kualitas operasional.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Spesialis Kualitas & Penjaga Sistem (Precision Anchor)",
+        "kontribusi_utama": "Memastikan operasional berjalan rapi, akurat, patuh regulasi, dan stabil dalam jangka panjang."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Sampaikan rangkuman fakta dan kesiapan risiko secara singkat; jangan terintimidasi oleh gaya bicara cepat mereka.",
+        "dengan_tipe_I": "Bantu menerjemahkan antusiasme ide mereka menjadi langkah kerja tertulis yang realistis dan terukur.",
+        "dengan_tipe_S": "Hubungan kerja yang sangat tenang dan solid; saling dorong untuk berani mengambil keputusan lebih cepat.",
+        "dengan_tipe_C": "Sangat selaras dalam ketelitian dan struktur; tetapkan batas waktu agar penyelesaian tugas tetap lincah."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Berikan instruksi, ekspektasi, dan prosedur secara tertulis, jelas, dan runtut.",
+          "Sampaikan perubahan rencana lebih awal disertai alasan logis dan waktu persiapan.",
+          "Hargai ketelitian, kerapian, dan kesetiaan kerja mereka secara tulus.",
+          "Ciptakan lingkungan kerja yang tenang, teratur, dan minim gangguan mendadak."
+        ],
+        "donts": [
+          "Memberikan instruksi kabur dengan kalimat 'kerjakan saja semau kamu'.",
+          "Mengubah prioritas atau tenggat waktu secara mendadak tanpa penjelasan.",
+          "Mendesak mereka mengambil keputusan besar secara impulsif tanpa data.",
+          "Menciptakan suasana kerja yang kacau, bising, dan penuh drama emosional."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan kerja yang terstruktur, tenang, memiliki kepastian prosedur dan standar kualitas, serta menghargai ketekunan.",
+      "lingkungan_tidak_ideal": "Lingkungan penuh improvisasi mendadak, ketidakpastian aturan, dan tekanan tenggat waktu terburu-buru.",
+      "pemicu_motivasi": "Kepastian alur kerja, petunjuk yang jelas, standar kualitas tinggi, dan pengakuan atas akurasi serta keandalan.",
+      "pemicu_stres": "Instruksi yang membingungkan, perubahan mendadak tanpa persiapan, risiko kesalahan tinggi, dan tenggat waktu terburu-buru.",
+      "strategi_pemulihan_stres": "Tarik diri sejenak ke ruang kerja yang rapi dan tenang, susun ulang daftar tugas secara berurutan, dan selesaikan satu langkah kecil untuk mengembalikan rasa kendali.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Operational Precision Specialist / Quality & Compliance Anchor",
+        "penjelasan": "Sangat berharga dalam menjaga akurasi keuangan, kepatuhan prosedur, pengendalian kualitas produk, dan keandalan layanan jangka panjang."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Quality Control & Assurance Specialist",
+          "alasan": "Mengoptimalkan ketelitian tinggi dan kesabaran memeriksa detail untuk menjamin standar produk."
+        },
+        {
+          "peran": "Financial Controller / Accounting & Tax Specialist",
+          "alasan": "Selaras dengan akurasi angka, kepatuhan regulasi, dan konsistensi pencatatan."
+        },
+        {
+          "peran": "System Administrator / Database & Documentation Lead",
+          "alasan": "Memanfaatkan keteraturan struktur dan keandalan menjaga keamanan data organisasi."
+        },
+        {
+          "peran": "Research Assistant / Compliance & Legal Analyst",
+          "alasan": "Memberikan ruang ketekunan menelaah dokumen dan prosedur secara mendalam dan akurat."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Keputusan Mandiri Berisiko Terukur",
+          "target_kebiasaan": "Melatih keberanian bertindak tanpa menunggu petunjuk 100% lengkap.",
+          "langkah_praktis": "Ambil minimal 1 keputusan operasional harian secara mandiri setelah memastikan dampak risikonya berada dalam batas aman."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Kerangka Improvisasi 3 Langkah",
+          "target_kebiasaan": "Meningkatkan ketenangan saat menghadapi perubahan mendadak.",
+          "langkah_praktis": "Saat rencana berubah tiba-tiba, gunakan formula: '1. Cek fakta baru, 2. Amankan prioritas utama, 3. Konfirmasi penyesuaian ke tim.'"
+        },
+        {
+          "minggu_fokus": "Minggu 4: Berbagi Kepakaran Secara Proaktif",
+          "target_kebiasaan": "Meningkatkan visibilitas kontribusi di dalam tim.",
+          "langkah_praktis": "Bagikan 1 temuan perbaikan proses atau pencegahan risiko dalam rapat tim tanpa menunggu ditanya terlebih dahulu."
+        }
+      ],
+      "saran_pengembangan": "Latihlah keberanian mengambil risiko terukur dan melangkah keluar dari zona nyaman prosedur saat situasi menuntut kelincahan."
+    },
+    "Balanced_Adaptive": {
+      "kode_pola": "FLEX / ADAPTIVE",
+      "nama_pola": "The Situational Integrator / Adaptor Fleksibel",
+      "tagline_karakter": "Pribadi serba bisa yang mampu menyesuaikan gaya perilaku secara luwes sesuai tuntutan situasi.",
+      "ringkasan_perilaku": "Profil grafik Anda berada di sekitar garis tengah (Midline) pada keempat dimensi DISC. Ini menunjukkan kemampuan adaptasi situasional yang tinggi atau fase transisi peran—Anda tidak terkunci pada satu gaya kaku, melainkan mampu bersikap tegas, persuasif, sabar, maupun analitis sesuai kebutuhan konteks.",
+      "kekuatan_utama": [
+        {
+          "judul": "Keluwesan Situasional Tinggi",
+          "deskripsi": "Mampu menyesuaikan gaya komunikasi dan pendekatan kerja ketika berhadapan dengan berbagai karakter yang berbeda."
+        },
+        {
+          "judul": "Jembatan Lintas Divisi & Karakter",
+          "deskripsi": "Terampil menjadi mediator dan penerjemah komunikasi antara tim teknis, tim kreatif, maupun pimpinan."
+        },
+        {
+          "judul": "Keseimbangan Perspektif Keputusan",
+          "deskripsi": "Mampu menimbang hasil, manusia, proses, dan data secara proporsional tanpa ekstremitas berlebihan."
+        },
+        {
+          "judul": "Stabilitas Emosional di Berbagai Peran",
+          "deskripsi": "Relatif mudah masuk ke peran baru yang membutuhkan kombinasi keterampilan beragam."
+        }
+      ],
+      "jebakan_kelebihan": {
+        "judul": "Keraguan Identitas Peran & Over-Adaptation",
+        "deskripsi": "Karena terlalu mampu menyesuaikan diri dengan ekspektasi sekitar, Anda berisiko merasa bingung menentukan prioritas gaya pribadi atau kelelahan akibat terus mengikuti ritme orang lain."
+      },
+      "kelemahan_utama": [
+        {
+          "judul": "Kurang Menampilkan Ciri Khas Dominan",
+          "deskripsi": "Orang lain terkadang membutuhkan waktu lebih lama untuk memprediksi sikap utama Anda dalam situasi kritis."
+        },
+        {
+          "judul": "Rentan Terbawa Arus Lingkungan",
+          "deskripsi": "Cenderung menyesuaikan diri dengan budaya sekitar sehingga arah personal bisa kabur jika tidak punya jangkar tujuan."
+        },
+        {
+          "judul": "Kelelahan Evaluasi Multidimensi",
+          "deskripsi": "Terlalu banyak mempertimbangkan berbagai sudut pandang sekaligus dapat memperlambat keputusan."
+        }
+      ],
+      "pola_pengambilan_keputusan": "Seimbang dan kontekstual. Anda menyesuaikan metode pengambilan keputusan berdasarkan jenis masalah yang sedang dihadapi.",
+      "gaya_komunikasi": "Netral, luwes, diplomatis, dan mampu menyelaraskan kosakata dengan lawan bicara.",
+      "gaya_relasi": "Terbuka, mudah bergaul dengan berbagai kalangan, dan tidak memaksakan satu gaya interaksi tunggal.",
+      "gaya_belajar_kerja": "Belajar efektif melalui berbagai metode yang dikombinasikan—baik diskusi, praktik, maupun analisis terstruktur.",
+      "gaya_kepemimpinan": "Kepemimpinan situasional yang menyesuaikan gaya arahan berdasarkan tingkat kesiapan masing-masing anggota tim.",
+      "peran_dalam_tim": {
+        "posisi_strategis": "Integrator Lintas Fungsi & Mediator Situasional",
+        "kontribusi_utama": "Menjembatani perbedaan gaya antaranggota tim dan mengisi celah peran yang dibutuhkan organisasi."
+      },
+      "dinamika_interaksi_antar_tipe": {
+        "dengan_tipe_D": "Tampilkan ketegasan dan fokus hasil secara langsung saat berdiskusi dengan mereka.",
+        "dengan_tipe_I": "Ikuti energi hangat mereka sambil membantu menjaga struktur kesepakatan.",
+        "dengan_tipe_S": "Gunakan pendekatan tenang dan suportif untuk membangun kepercayaan mendalam.",
+        "dengan_tipe_C": "Sajikan struktur logis dan data yang rapi saat membahas detail teknis."
+      },
+      "panduan_komunikasi_praktis": {
+        "dos": [
+          "Jelaskan konteks situasi dan tujuan utama secara terbuka.",
+          "Libatkan mereka dalam peran koordinasi lintas fungsi yang membutuhkan keluwesan.",
+          "Berikan ruang bagi mereka untuk memilih pendekatan kerja yang paling efektif.",
+          "Hargai kemampuan mereka menjembatani berbagai sudut pandang."
+        ],
+        "donts": [
+          "Memaksa mereka masuk ke dalam kotak peran tunggal yang terlalu sempit dan kaku.",
+          "Menganggap sikap diplomatis mereka sebagai ketidaktegasan prinsip.",
+          "Memberikan tuntutan peran yang saling bertentangan tanpa kejelasan prioritas.",
+          "Mengabaikan kebutuhan mereka akan waktu refleksi pribadi."
+        ]
+      },
+      "lingkungan_ideal": "Lingkungan kerja kolaboratif lintas fungsi yang dinamis, memberikan ruang fleksibilitas peran, dan menghargai kecerdasan adaptif.",
+      "lingkungan_tidak_ideal": "Lingkungan ekstrem yang menuntut perilaku agresif sepihak atau rutinitas birokratis statis tanpa variasi.",
+      "pemicu_motivasi": "Keberagaman tantangan, peran penghubung strategis, fleksibilitas metode kerja, dan pengakuan atas kontribusi integratif.",
+      "pemicu_stres": "Konflik kepentingan yang memaksa memihak secara ekstrem dan tuntutan peran yang kabur berkepanjangan.",
+      "strategi_pemulihan_stres": "Luangkan waktu refleksi mandiri untuk menyelaraskan kembali nilai serta prioritas pribadi di luar ekspektasi lingkungan sekitar.",
+      "peran_strategis_bisnis": {
+        "arketipe_bisnis": "The Cross-Functional Integrator / Generalist Coordinator",
+        "penjelasan": "Sangat efektif menjadi penghubung antara tim visi, tim operasional, dan tim teknis dalam fase pertumbuhan organisasi."
+      },
+      "potensi_karir": [
+        {
+          "peran": "Cross-Functional Project Coordinator / Scrum Master",
+          "alasan": "Mengoptimalkan keluwesan berkomunikasi dengan tim teknis, bisnis, maupun klien secara seimbang."
+        },
+        {
+          "peran": "Account Manager / Client Relationship Partner",
+          "alasan": "Selaras dengan kemampuan menyesuaikan gaya layanan dengan beragam karakter klien."
+        },
+        {
+          "peran": "Generalist HR / Organizational Development Partner",
+          "alasan": "Memanfaatkan keseimbangan empati manusia dengan objektivitas kebutuhan bisnis."
+        },
+        {
+          "peran": "Management Trainee / Rotational Leadership Track",
+          "alasan": "Memberikan ruang eksplorasi berbagai fungsi bisnis sebelum mengunci spesialisasi utama."
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu_fokus": "Minggu 1-2: Audit Jangkar Nilai Pribadi",
+          "target_kebiasaan": "Memperjelas identitas kekuatan utama di luar adaptasi lingkungan.",
+          "langkah_praktis": "Catat 3 aktivitas kerja yang paling memberi Anda energi alami (bukan sekadar tuntutan peran) dan jadikan prioritas utama."
+        },
+        {
+          "minggu_fokus": "Minggu 3: Sikap Tegas di Titik Krusial",
+          "target_kebiasaan": "Menunjukkan posisi jelas saat tim membutuhkan arah.",
+          "langkah_praktis": "Dalam situasi rapat yang buntu, ambil inisiatif merangkum opsi dan mengusulkan 1 keputusan konkret."
+        },
+        {
+          "minggu_fokus": "Minggu 4: Evaluasi Grafik Most vs Least",
+          "target_kebiasaan": "Memahami arah transisi peran saat ini.",
+          "langkah_praktis": "Bandingkan grafik Public Self dan Core Self Anda untuk melihat dimensi mana yang sedang sengaja Anda latih."
+        }
+      ],
+      "saran_pengembangan": "Pertajam satu hingga dua kekuatan khas sebagai jangkar identitas profesional agar keluwesan adaptif Anda tetap memiliki arah yang tegas."
     }
   },
   "panduan_interpretasi": {
-    "catatan_penggunaan": "Profil DISC menggambarkan gaya perilaku yang tampak dan dapat berkembang seiring waktu serta tuntutan peran. Digunakan untuk pemetaan tim, perbaikan komunikasi, dan pengembangan potensi diri—bukan sebagai tes gugur atau vonis karakter kaku.",
-    "validitas_profil": "Perhatikan grafik Least (Core Self) untuk melihat pola asli saat berada di bawah stres, dan bandingkan dengan Most (Public Self) untuk melihat sejauh mana individu melakukan adaptasi peran dalam kehidupan sehari-hari."
+    "catatan_penggunaan": "Profil DISC menggambarkan kecenderungan gaya perilaku yang tampak dan dapat berkembang seiring pengalaman hidup, kematangan emosional, serta tuntutan peran. Laporan ini dirancang sebagai peta pengembangan diri, penyelarasan komunikasi, dan pemetaan peran tim—bukan sebagai vonis karakter yang kaku atau alat seleksi tunggal.",
+    "validitas_profil": "Perhatikan perbandingan antara Grafik 1 (Public Self) dan Grafik 2 (Core Self). Apabila terdapat selisih mencolok pada salah satu dimensi, hal tersebut mencerminkan proses adaptasi peran aktif yang sedang Anda jalani di lingkungan saat ini.",
+    "etika_asesmen": "Seluruh hasil interpretasi dalam dokumen ini bersifat rahasia dan ditujukan untuk pemberdayaan potensi peserta secara konstruktif."
   }
 }
