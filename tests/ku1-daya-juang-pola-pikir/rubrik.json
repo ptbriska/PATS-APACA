@@ -1,211 +1,722 @@
 {
   "kode_tes": "KU1",
   "nama_tes": "APACA Grit & Growth Mindset Inventory (AGMI)",
+  "versi_rubrik": "2.0-Premium",
   "psikolog_penanggung_jawab": {
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
-  "informasi_umum": "APACA Grit & Growth Mindset Inventory (AGMI) mengukur determinasi jangka panjang (Grit) serta pola pikir kapasitas diri (Mindset) individu. Instrumen ini menghasilkan Dual Output yang memetakan sejauh mana seseorang memiliki ketahanan eksekusi dan keyakinan bahwa kemampuan diri dapat terus ditingkatkan melalui usaha dan strategi.",
+  "informasi_umum": "APACA Grit & Growth Mindset Inventory (AGMI) merupakan instrumen psikometri berbasis Dual Output yang memetakan sinergi antara determinasi jangka panjang (Grit) dan pola pikir kapasitas diri (Growth Mindset). Asesmen ini dirancang untuk membaca tidak hanya seberapa keras seseorang bertahan menghadapi hambatan, tetapi juga bagaimana struktur keyakinannya dalam memaknai kegagalan, kritik, dan proses penguasaan keahlian.",
+  "catatan_metodologi_dan_etika": {
+    "label_validitas_lolos": "TERVERIFIKASI & KONSISTEN",
+    "deskripsi_validitas_lolos": "Pola jawaban pada seluruh 40 butir pernyataan menunjukkan variasi respons yang wajar dan tidak terindikasi pengisian asal-asalan (careless responding), sehingga profil ini layak dijadikan dasar refleksi dan pengembangan diri.",
+    "sifat_dinamis_hasil": "Grit dan Growth Mindset bukanlah sifat bawaan lahir yang permanen (fixed trait), melainkan kapasitas psikologis yang plastis dan dapat dilatih ulang melalui perubahan lingkungan, pola kebiasaan, serta strategi kognitif yang tepat.",
+    "rekomendasi_reasesmen": "Hasil ini merekam potret psikologis Anda pada fase saat ini. Disarankan melakukan asesmen ulang dalam rentang 6 hingga 12 bulan setelah menjalankan rencana pengembangan untuk mengevaluasi pergeseran profil secara objektif.",
+    "catatan_penggunaan": "Laporan ini disusun untuk tujuan pengembangan diri, coaching, pemetaan potensi karier/studi, dan manajemen talenta. Tidak digunakan sebagai satu-satunya dasar diagnosis klinis psikiatris."
+  },
   "norma_kategorisasi_grit": [
     {
       "rentang_skor_persen": "81% - 100%",
+      "min_persen": 81,
+      "max_persen": 100,
       "t_score": "T ≥ 63",
       "kategori": "Exceptionally Gritty",
       "label_status": "EXCEPTIONAL GRIT / SANGAT ULET",
-      "deskripsi_kondisi": "Individu memiliki stamina mental dan kesetiaan jangka panjang yang luar biasa pada visi utama. Tidak gampang goyah oleh kegagalan, kritik, atau godaan tren baru.",
-      "dampak_perilaku": "Sangat mandiri, mampu bertahan dalam proyek berdurasi bertahun-tahun, serta menganggap rintangan besar sebagai pijakan untuk melompat lebih tinggi.",
-      "tindakan_lanjutan": "Berikan tanggung jawab memimpin proyek rintisan jangka panjang, program riset kompleks, atau peran strategis tinggi."
+      "makna_normatif": "Berada pada kelompok 10% teratas secara normatif. Daya tahan mental dan kesetiaan pada target jangka panjang Anda jauh melampaui rata-rata populasi umum.",
+      "deskripsi_kondisi": "Individu memiliki stamina mental dan kesetiaan jangka panjang yang luar biasa pada visi utama. Tidak mudah goyah oleh kegagalan berulang, kritik tajam, kebosanan rutin, maupun godaan tren sesaat.",
+      "dampak_perilaku": "Sangat mandiri dalam mengeksekusi target, mampu bertahan dalam proyek berdurasi bertahun-tahun dengan hasil yang tertunda, serta secara natural memandang rintangan besar sebagai pijakan untuk melompat lebih tinggi.",
+      "tindakan_lanjutan": "Ambil tanggung jawab memimpin proyek rintisan jangka panjang, riset kompleks, atau peran strategis berisiko tinggi—sambil tetap membangun sistem pemulihan energi agar ketangguhan tidak berubah menjadi kelelahan kronis."
     },
     {
       "rentang_skor_persen": "61% - 80%",
+      "min_persen": 61,
+      "max_persen": 80,
       "t_score": "55 ≤ T < 63",
       "kategori": "High Grit",
       "label_status": "HIGH GRIT / TANGGUH & TEKUN",
-      "deskripsi_kondisi": "Individu memiliki ketekunan dan kedisiplinan kerja yang stabil. Mampu mempertahankan fokus pada tujuan utama meskipun motivasi emosional sedang menurun.",
-      "dampak_perilaku": "Konsisten menyelesaikan apa yang telah dimulai, tidak gampang menyerah saat menemui jalan buntu, dan berkinerja tinggi dalam rutinitas berat.",
-      "tindakan_lanjutan": "Pertahankan ekosistem kerja yang kondusif dan bantu mengasah strategi penetapan target bertahap."
+      "makna_normatif": "Berada di atas rata-rata populasi umum. Anda memiliki fondasi ketekunan yang solid dan dapat diandalkan untuk menyelesaikan target menantang.",
+      "deskripsi_kondisi": "Individu memiliki ketekunan dan kedisiplinan kerja yang stabil. Mampu mempertahankan fokus pada tujuan utama meskipun gairah emosional di awal mulai menurun.",
+      "dampak_perilaku": "Konsisten menyelesaikan komitmen yang telah dimulai, tidak mudah mundur saat menemui jalan buntu, serta mampu menjaga kinerja tetap tinggi dalam rutinitas kerja yang berat.",
+      "tindakan_lanjutan": "Pertahankan ekosistem kerja yang kondusif, tajamkan prioritas pada 1–2 sasaran berdampak tinggi, dan asah strategi pemecahan masalah kreatif saat menghadapi hambatan struktural."
     },
     {
       "rentang_skor_persen": "41% - 60%",
+      "min_persen": 41,
+      "max_persen": 60,
       "t_score": "45 ≤ T < 55",
       "kategori": "Moderate Grit",
       "label_status": "MODERATE GRIT / FLUKTUATIF",
-      "deskripsi_kondisi": "Individu bekerja keras jika situasi lingkungan mendukung, namun rentan mengalami penurunan daya juang jika hambatan terlalu besar atau kehilangan pendorong eksternal.",
-      "dampak_perilaku": "Semangat kerja cenderung bergantung pada suasana hati atau pujian langsung; terkadang tergoda mengalihkan fokus ke ide baru sebelum target lama tuntas.",
-      "tindakan_lanjutan": "Bantu memecah target jangka panjang menjadi milestone jangka pendek (quick wins) untuk menjaga konsistensi motivasi."
+      "makna_normatif": "Berada pada rentang rata-rata populasi. Daya juang Anda sangat responsif terhadap kejelasan struktur, dukungan lingkungan, dan kedekatan imbalan/hasil.",
+      "deskripsi_kondisi": "Individu mampu bekerja keras ketika situasi lingkungan mendukung dan target terasa dekat, namun rentan mengalami penurunan daya juang apabila hambatan terasa berkepanjangan atau kehilangan pendorong eksternal.",
+      "dampak_perilaku": "Semangat kerja cenderung naik-turun mengikuti suasana hati atau apresiasi langsung; terkadang tergoda mengalihkan fokus ke ide baru yang lebih segar sebelum target lama benar-benar tuntas.",
+      "tindakan_lanjutan": "Pecah target jangka panjang menjadi tahapan pendek (milestone mingguan dengan quick wins) dan bangun sistem akuntabilitas eksternal untuk menjaga konsistensi saat motivasi menurun."
     },
     {
       "rentang_skor_persen": "0% - 40%",
+      "min_persen": 0,
+      "max_persen": 40,
       "t_score": "T < 45",
       "kategori": "Low Grit",
       "label_status": "LOW GRIT / RENTAN MENYERAH",
-      "deskripsi_kondisi": "Individu cepat merasa bosan, sering berganti tujuan saat antusiasme awal memudar, dan mudah menyerah begitu dihadapkan pada tekanan atau kegagalan pertama.",
-      "dampak_perilaku": "Proastinasi tinggi, sering meninggalkan proyek di tengah jalan, dan kesulitan mencapai penguasaan keahlian tingkat lanjut (mastery).",
-      "tindakan_lanjutan": "Diperlukan pendampingan akuntabilitas yang ketat, pelatihan manajemen diri, serta evaluasi kejelasan tujuan karier/studi."
+      "makna_normatif": "Berada di bawah rata-rata normatif. Stamina eksekusi dan daya tahan terhadap kebosanan atau tekanan saat ini menjadi titik paling krusial untuk segera diperkuat.",
+      "deskripsi_kondisi": "Individu cenderung cepat merasa bosan, sering berganti tujuan begitu antusiasme awal memudar, dan mudah kehilangan momentum ketika dihadapkan pada tekanan berat atau kegagalan pertama.",
+      "dampak_perilaku": "Rentan mengalami prokrastinasi, sering meninggalkan proyek atau komitmen di tengah jalan, serta kesulitan mencapai tingkat penguasaan keahlian mendalam (mastery) pada satu bidang spesifik.",
+      "tindakan_lanjutan": "Bangun pendampingan akuntabilitas yang ketat, evaluasi ulang apakah tujuan saat ini benar-benar selaras dengan nilai pribadi, dan latih kebiasaan menyelesaikan target-target kecil secara konsisten."
     }
   ],
   "norma_kategorisasi_mindset": [
     {
       "rentang_skor_persen": "81% - 100%",
       "skor_mentah": "66 - 80",
+      "min_rs": 66,
+      "max_rs": 80,
       "tipologi": "Strong Growth Mindset",
       "label_status": "STRONG GROWTH / PEMBELAJAR SEJATI",
-      "deskripsi_kondisi": "Individu meyakini secara mendalam bahwa kecerdasan dan bakat adalah otot yang bisa terus dilatih. Sangat proaktif mencari umpan balik dan tidak takut terlihat belum mengerti.",
-      "dampak_perilaku": "Merapatkan diri pada tantangan sulit, menganggap kritik sebagai bahan bakar perbaikan, serta terinspirasi oleh keberhasilan orang lain.",
-      "tindakan_lanjutan": "Fasilitasi dengan materi-materi pengembangan tingkat lanjut (enrichment) dan otonomi eksperimentasi."
+      "makna_normatif": "Berada di ujung positif kontinum pola pikir. Anda memiliki keyakinan mendalam dan terinternalisasi bahwa kapabilitas manusia selalu dapat ditempa melalui strategi dan latihan.",
+      "deskripsi_kondisi": "Individu meyakini secara mendalam bahwa kecerdasan dan bakat ibarat otot yang terus berkembang bila dilatih. Sangat proaktif mencari umpan balik dan tidak merasa terancam ketika terlihat belum menguasai sesuatu.",
+      "dampak_perilaku": "Menyambut dan merangkul tantangan sulit, mengolah kritik tajam menjadi bahan bakar perbaikan, serta menjadikan keberhasilan orang lain sebagai sumber inspirasi dan referensi belajar.",
+      "tindakan_lanjutan": "Fasilitasi diri dengan tantangan tingkat lanjut (stretch assignment), ruang eksperimentasi mandiri, serta peran mentor untuk menularkan budaya belajar kepada lingkungan sekitar."
     },
     {
       "rentang_skor_persen": "61% - 80%",
       "skor_mentah": "51 - 65",
+      "min_rs": 51,
+      "max_rs": 65,
       "tipologi": "Leaning Growth",
       "label_status": "LEANING GROWTH / TERBUKA BERTUMBUH",
-      "deskripsi_kondisi": "Individu secara umum terbuka pada pengembangan diri dan percaya usaha itu penting, namun terkadang masih meragukan kapasitasnya saat menemui kelemahan spesifik.",
-      "dampak_perilaku": "Berani mencoba hal baru di situasi normal, tetapi bisa bersikap agak ragu ketika menghadapi kegagalan di bidang yang dianggap bukan keahliannya.",
-      "tindakan_lanjutan": "Berikan reinforcement positif pada proses dan strategi yang digunakan, bukan hanya pada hasil akhir."
+      "makna_normatif": "Berada pada zona condong bertumbuh. Secara prinsip Anda percaya pada kekuatan usaha, meski masih ada beberapa situasi sensitif yang sesekali memicu keraguan diri.",
+      "deskripsi_kondisi": "Individu secara umum terbuka pada pengembangan diri dan meyakini usaha itu penting, namun terkadang masih meragukan kapasitas pribadinya saat menghadapi kegagalan di area yang dianggap bukan bakat alaminya.",
+      "dampak_perilaku": "Berani mencoba hal baru pada situasi yang relatif aman, tetapi bisa bersikap agak ragu atau defensif ringan ketika menerima kritik mendadak di depan umum atau pada bidang yang kurang dikuasai.",
+      "tindakan_lanjutan": "Perkuat pengakuan terhadap proses dan strategi yang digunakan—bukan semata hasil akhir—serta identifikasi pemicu spesifik yang masih membuat Anda ragu untuk mencoba."
     },
     {
       "rentang_skor_persen": "41% - 60%",
       "skor_mentah": "36 - 50",
+      "min_rs": 36,
+      "max_rs": 50,
       "tipologi": "Leaning Fixed",
-      "label_status": "LEANING FIXED / CENDERUNG DEFENTIF",
-      "deskripsi_kondisi": "Individu cenderung menganggap bakat lahiriah sebagai penentu utama kesuksesan. Mulai enggan mengambil risiko tantangan baru demi melindungi zona nyaman.",
-      "dampak_perilaku": "Agak sensitif terhadap kritik, merasa terancam jika orang lain lebih sukses, dan cenderung bertahan pada tugas-tugas yang sudah pasti dikuasai.",
-      "tindakan_lanjutan": "Edukasi konsep neuroplastisitas otak dan latih reframing kalimat 'Saya tidak bisa' menjadi 'Saya BELUM bisa'."
+      "label_status": "LEANING FIXED / CENDERUNG DEFENSIF",
+      "makna_normatif": "Berada pada zona condong statis. Kebutuhan untuk tampak kompeten dan menghindari kesalahan mulai lebih dominan dibandingkan dorongan untuk bereksperimen.",
+      "deskripsi_kondisi": "Individu cenderung memandang bakat lahiriah sebagai faktor penentu utama keberhasilan. Mulai enggan mengambil risiko tantangan baru demi melindungi reputasi diri dan kenyamanan emosional.",
+      "dampak_perilaku": "Cukup sensitif terhadap kritik, cenderung membandingkan diri secara tidak sehat ketika orang lain lebih berhasil, dan lebih memilih bertahan pada tugas-tugas yang sudah pasti bisa diselesaikan dengan aman.",
+      "tindakan_lanjutan": "Pahami cara kerja neuroplastisitas otak, latih pembingkaian ulang (reframing) kalimat 'Saya tidak berbakat' menjadi 'Saya belum menemukan strateginya', dan biasakan mengevaluasi kesalahan sebagai data netral."
     },
     {
       "rentang_skor_persen": "0% - 40%",
       "skor_mentah": "20 - 35",
+      "min_rs": 20,
+      "max_rs": 35,
       "tipologi": "Strong Fixed Mindset",
       "label_status": "STRONG FIXED / POLA PIKIR KAKU",
-      "deskripsi_kondisi": "Individu meyakini kecerdasan dan bakat adalah bawaan lahir yang statis. Menganggap usaha keras sebagai bukti bahwa seseorang tidak berbakat.",
-      "dampak_perilaku": "Sangat defensif terhadap masukan, menyembunyikan kesalahan, menghindari tantangan, serta cepat frustrasi saat mengalami kegagalan.",
-      "tindakan_lanjutan": "Ganti iklim evaluasi; berikan rasa aman psikologis (psychological safety) dan apresiasi keberanian mencoba."
+      "makna_normatif": "Berada di sisi protektif kontinum pola pikir. Keyakinan bahwa kemampuan bersifat statis berpotensi membatasi ruang tumbuh Anda meski potensi asli Anda sebenarnya besar.",
+      "deskripsi_kondisi": "Individu meyakini kecerdasan, bakat, dan karakter adalah bawaan lahir yang sulit diubah. Sering kali secara tidak sadar menganggap kebutuhan untuk berusaha keras sebagai bukti kurangnya bakat.",
+      "dampak_perilaku": "Sangat defensif terhadap masukan, cenderung menyembunyikan kekeliruan agar tidak dinilai buruk, menghindari tugas yang berisiko gagal, serta cepat merasa frustrasi dan tidak berdaya saat menemui hambatan.",
+      "tindakan_lanjutan": "Bangun rasa aman psikologis terlebih dahulu; mulai eksperimen pada proyek berisiko rendah tanpa tekanan penilaian publik, dan catat bukti-bukti kecil bahwa keterampilan Anda meningkat melalui latihan."
     }
   ],
   "rubrik_dimensi_utama": {
     "Consistency of Interest": {
-      "judul_dimensi": "Consistency of Interest (Konsistensi Minat - Skala Grit)",
-      "deskripsi": "Mengukur kemampuan menjaga kesetiaan pada tujuan utama jangka panjang tanpa gampang teralih oleh ide baru atau tren singkat.",
+      "judul_dimensi": "Consistency of Interest (Konsistensi Minat)",
+      "pilar": "Grit",
+      "deskripsi": "Mengukur kemampuan menjaga kesetiaan arah pada tujuan utama jangka panjang tanpa mudah terdistraksi oleh ide baru, rasa bosan, atau tren jangka pendek.",
+      "narasi_kekuatan_dominan": "Kompas visi Anda adalah aset terkuat. Di tengah dunia yang penuh distraksi, kemampuan Anda mengunci fokus pada satu sasaran jangka panjang membuat energi Anda terakumulasi secara eksponensial—bukan tercecer ke banyak hal setengah matang.",
+      "narasi_area_prioritas": "Fokus arah menjadi titik ungkit terbesar Anda saat ini. Memperbaiki konsistensi minat akan memberikan dampak tercepat pada hasil nyata Anda, karena selama ini banyak energi berharga yang habis hanya untuk memulai hal baru dari nol berulang kali.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Fokus Visi Kokoh",
-          "interpretasi": "Individu memiliki komitmen tinggi pada satu arah sasaran, tidak gampang bosan, dan tekun merawat minat utamanya berbulan-bulan hingga bertahun-tahun.",
-          "saran_pengembangan": "Pertahankan ketajaman fokus dan pastikan sasaran jangka panjang tetap relevan dengan dinamika lingkungan."
+          "interpretasi": "Anda memiliki komitmen jangka panjang yang sangat terarah. Tidak mudah tergoda oleh tren sesaat, mampu merawat satu minat inti selama berbulan-bulan hingga bertahun-tahun, dan tahu persis apa yang harus ditolak demi menjaga fokus.",
+          "manifestasi_perilaku": [
+            "Mampu mengatakan 'tidak' pada proyek sampingan yang tidak selaras dengan prioritas utama.",
+            "Tetap mengerjakan sasaran jangka panjang meski fase antusiasme awal sudah lama berlalu.",
+            "Memiliki jejak keahlian yang semakin dalam dan terakumulasi di bidang yang jelas."
+          ],
+          "risiko_dampak": "Waspadai risiko 'tunnel vision' (terlalu kaku bertahan pada rencana lama padahal konteks pasar atau kebutuhan sudah berubah secara fundamental).",
+          "saran_pengembangan": "Pertahankan ketajaman fokus sambil menjadwalkan audit strategi berkala setiap 6 bulan agar arah jangka panjang tetap relevan.",
+          "latihan_mikro": "Lakukan 'Strategic Compass Review' setiap kuartal (30 menit): cek apakah 1 target utama Anda masih relevan dengan realitas saat ini, dan apakah ada cara yang lebih cerdas untuk mencapainya."
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Minat Cenderung Terbagi",
-          "interpretasi": "Memiliki tujuan utama, namun terkadang antusiasmenya mudah goyah ketika melihat ide baru yang tampak lebih menarik di tengah jalan.",
-          "saran_pengembangan": "Buat kriteria seleksi ketat sebelum mengambil proyek baru agar fokus pada target utama tidak buyar."
+          "interpretasi": "Anda sebenarnya memiliki tujuan utama yang jelas, namun fokusnya masih mudah goyah ketika muncul ide baru yang tampak lebih menjanjikan, lebih cepat memberi hasil, atau lebih menarik secara emosional.",
+          "manifestasi_perilaku": [
+            "Sering memiliki 3–5 rencana atau kursus/proyek berjalan bersamaan dengan progres yang sama-sama melambat.",
+            "Sangat bersemangat pada 2–4 minggu pertama, lalu mulai melirik opsi lain saat pekerjaan masuk fase repetitif.",
+            "Terkadang bingung menentukan mana prioritas nomor satu ketika jadwal mulai padat."
+          ],
+          "risiko_dampak": "Berisiko menjadi 'serba tahu di permukaan namun belum benar-benar menguasai satu keunggulan kompetitif' yang membedakan Anda dari orang lain.",
+          "saran_pengembangan": "Terapkan filter seleksi yang ketat sebelum menyetujui proyek atau minat baru agar target utama tetap terlindungi.",
+          "latihan_mikro": "Terapkan aturan 'Parking Lot Ide': setiap kali muncul ide baru yang menarik, tulis di buku khusus dan larang diri mengeksekusinya selama 14 hari sampai target prioritas saat ini tuntas."
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Minat Mudah Berganti (Distracted)",
-          "interpretasi": "Sangat cepat berganti fokus dan minat; antusias di awal tetapi cepat kehilangan rasa peduli sebelum target tercapai.",
-          "saran_pengembangan": "Disiplinkan diri dengan membatasi jumlah target utama maksimal 1–2 sasaran dalam satu periode."
+          "interpretasi": "Fokus minat Anda bergerak sangat cepat dari satu ketertarikan ke ketertarikan lain. Anda cenderung mengandalkan ledakan antusiasme awal (novelty), sehingga ketika rasa baru itu hilang, komitmen pun ikut terputus.",
+          "manifestasi_perilaku": [
+            "Banyak proyek, buku, rencana belajar, atau inisiatif yang berhenti di kisaran progres 20%–40%.",
+            "Mudah terpengaruh oleh apa yang sedang ramai dikerjakan rekan sebaya atau tren media sosial.",
+            "Sering merasa sibuk dan lelah, tetapi sulit menunjuk satu pencapaian besar yang benar-benar tuntas."
+          ],
+          "risiko_dampak": "Menghambat terbentuknya keahlian tingkat lanjut (mastery) serta menggerus kepercayaan diri sendiri akibat terlalu sering mengingkari janji pada target pribadi.",
+          "saran_pengembangan": "Batasi jumlah target utama secara drastis menjadi maksimal 1 sasaran prioritas dalam satu siklus 90 hari.",
+          "latihan_mikro": "Praktikkan 'Aturan 1-1-90': pilih 1 keterampilan/proyek saja, dedikasikan minimal 1 blok waktu harian (30–45 menit), dan kunci komitmen tanpa mengganti topik selama 90 hari penuh."
         }
       }
     },
     "Perseverance of Effort": {
-      "judul_dimensi": "Perseverance of Effort (Ketekunan Berusaha - Skala Grit)",
-      "deskripsi": "Mengukur resiliensi dan kerja keras dalam menghadapi hambatan, kegagalan, dan ketidakpastian tanpa memilih mundur.",
+      "judul_dimensi": "Perseverance of Effort (Ketekunan Berusaha)",
+      "pilar": "Grit",
+      "deskripsi": "Mengukur daya tahan mental, etos kerja keras, dan resiliensi dalam menembus kebuntuan, kegagalan, serta ketidakpastian tanpa memilih mundur.",
+      "narasi_kekuatan_dominan": "Daya dobrak dan etos kerja keras adalah mesin penggerak utama Anda. Ketika orang lain mulai melambat atau mundur saat situasi menjadi rumit, Anda justru memiliki stamina untuk tetap mendorong pekerjaan hingga melewati garis finis.",
+      "narasi_area_prioritas": "Stamina eksekusi saat menghadapi gesekan adalah area perbaikan paling strategis bagi Anda. Memperkuat otot ketahanan di bawah tekanan akan langsung mengubah ide-ide bagus Anda menjadi pencapaian nyata.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Daya Juang & Resiliensi Tinggi",
-          "interpretasi": "Memiliki etos kerja keras luar biasa, pantang menyerah saat gagal, dan selalu menuntaskan kewajiban yang telah dimulai.",
-          "saran_pengembangan": "Jaga keseimbangan energi agar stamina kerja keras tidak memicu kelelahan fisik (burnout)."
+          "interpretasi": "Anda memiliki etos kerja yang tangguh dan daya pulih (bounce-back) yang cepat. Kegagalan atau hambatan teknis tidak menghentikan langkah Anda, melainkan memicu dorongan lebih kuat untuk menuntaskan apa yang sudah dimulai.",
+          "manifestasi_perilaku": [
+            "Tetap hadir dan menyelesaikan kewajiban meski kondisi mood sedang tidak ideal atau dukungan minim.",
+            "Cepat bangkit setelah mengalami penolakan, nilai buruk, atau proyek yang tersendat.",
+            "Dipercaya oleh tim atau lingkungan untuk memegang tugas-tugas berat yang menuntut daya tahan."
+          ],
+          "risiko_dampak": "Rentan mengabaikan sinyal kelelahan tubuh dan emosi (burnout), atau terjebak pada pola 'kerja keras membabi buta' padahal strateginya perlu diubah.",
+          "saran_pengembangan": "Padukan stamina kerja keras Anda dengan manajemen energi dan jeda pemulihan yang terencana.",
+          "latihan_mikro": "Jadwalkan 'Recovery & Efficiency Check' setiap akhir pekan: tanyakan, 'Mana usaha keras minggu ini yang benar-benar berdampak, dan mana yang bisa dikerjakan lebih cerdas tanpa menguras tenaga?'"
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Daya Juang Kondisional",
-          "interpretasi": "Tekun mengerjakan tugas jika ada dorongan atau tenggat waktu, namun bisa berkecil hati jika rintangan terasa terlalu bertumpuk.",
-          "saran_pengembangan": "Latih pemecahan masalah (problem solving) secara terstruktur saat menghadapi kebuntuan."
+          "interpretasi": "Anda sanggup bekerja tekun ketika ada tenggat waktu yang jelas, pengawasan, atau hasil yang terlihat dekat. Namun, ketika hambatan bertumpuk tanpa solusi cepat, motivasi dan daya dorong Anda mudah merosot.",
+          "manifestasi_perilaku": [
+            "Kinerja memuncak saat mendekati deadline, tetapi cenderung kendor pada proyek jangka panjang tanpa pengingat rutin.",
+            "Sanggup menghadapi 1–2 hambatan awal, namun mulai menunda-nunda jika kebuntuan berlangsung berhari-hari.",
+            "Sangat terbantu ketika bekerja bersama rekan atau mentor yang menjaga ritme kerja."
+          ],
+          "risiko_dampak": "Berpotensi tertahan di level performa 'cukup baik', namun kesulitan menembus fase tersulit tepat sebelum terobosan besar terjadi.",
+          "saran_pengembangan": "Bangun sistem pemecahan masalah terstruktur agar kebuntuan tidak langsung mematikan momentum kerja.",
+          "latihan_mikro": "Gunakan 'Protokol 15 Menit Saat Buntu': ketika tugas terasa terlalu berat dan muncul keinginan menunda, wajibkan diri mengerjakan bagian terkecil selama 15 menit saja tanpa target sempurna."
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Mudah Menyerah di Bawah Tekanan",
-          "interpretasi": "Memiliki daya tahan kerja yang tipis; cenderung memilih berhenti atau mencari alasan saat pengerjaan tugas menjadi rumit.",
-          "saran_pengembangan": "Latih toleransi terhadap frustrasi melalui target-target kecil yang dinaikkan tingkat kesulitannya secara bertahap."
+          "interpretasi": "Toleransi Anda terhadap rasa frustrasi, kesulitan teknis, dan ketidaknyamanan proses saat ini masih tipis. Begitu tugas berubah menjadi rumit, mekanisme menghindar cenderung mengambil alih.",
+          "manifestasi_perilaku": [
+            "Cepat mencari alasan rasional untuk berhenti atau menunda saat menemui bagian pekerjaan yang sulit.",
+            "Mudah merasa kewalahan (overwhelmed) ketika menghadapi target besar yang belum jelas langkah awalnya.",
+            "Cenderung memilih jalur tercepat atau termudah meskipun kualitas hasilnya jauh di bawah potensi sebenarnya."
+          ],
+          "risiko_dampak": "Memperkuat siklus keraguan diri ('saya memang tidak sanggup menyelesaikan hal sulit') dan membuat peluang karier atau akademik bernilai tinggi lepas begitu saja.",
+          "saran_pengembangan": "Latih otot toleransi frustrasi secara bertahap melalui target kecil yang tingkat kesulitannya dinaikkan perlahan.",
+          "latihan_mikro": "Terapkan 'Tangga Ketahanan Harian': pilih 1 tugas tidak nyaman setiap pagi, pecah menjadi 3 langkah mikro berdurasi maksimal 10 menit, dan rayakan penyelesaiannya sebelum beralih ke tugas ringan."
         }
       }
     },
     "Belief in Malleability": {
-      "judul_dimensi": "Belief in Malleability (Keyakinan Kapasitas - Skala Mindset)",
-      "deskripsi": "Mengukur keyakinan mendasar bahwa kecerdasan, bakat, dan karakter dapat dikembangkan melalui latihan, strategi, dan usaha.",
+      "judul_dimensi": "Belief in Malleability (Keyakinan Kapasitas Diri)",
+      "pilar": "Growth Mindset",
+      "deskripsi": "Mengukur keyakinan mendasar bahwa kecerdasan, bakat, keterampilan, dan karakter bukanlah takdir statis, melainkan kapasitas yang dapat terus dibentuk melalui latihan dan strategi.",
+      "narasi_kekuatan_dominan": "Kepercayaan mendalam pada potensi perkembangan manusia adalah modal psikologis terkuat Anda. Anda tidak membatasi masa depan diri sendiri hanya berdasarkan nilai masa lalu atau label 'bakat bawaan'.",
+      "narasi_area_prioritas": "Memperbarui 'sistem operasi' keyakinan Anda terhadap bakat dan kecerdasan adalah langkah paling krusial. Tanpa keyakinan bahwa kemampuan bisa berubah, dorongan untuk berlatih dan bangkit dari kegagalan akan selalu terasa sia-sia.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Keyakinan Pertumbuhan Matang",
-          "interpretasi": "Sangat percaya bahwa bakat awal hanyalah titik start. Menganggap usaha dan latihan sebagai kunci utama penguasaan keahlian.",
-          "saran_pengembangan": "Terus eksplorasi domain-domain baru yang membutuhkan kurva belajar tinggi."
+          "interpretasi": "Anda sungguh meyakini bahwa bakat awal hanyalah titik start, bukan garis finis. Anda memandang latihan terarah (deliberate practice), metode yang tepat, dan konsistensi sebagai kunci utama penguasaan bidang apa pun.",
+          "manifestasi_perilaku": [
+            "Berani mempelajari keterampilan lintas bidang meski sebelumnya tidak memiliki latar belakang di sana.",
+            "Tidak mudah melabeli diri sendiri atau orang lain sebagai 'tidak berbakat' atau 'memang sudah dari sananya'.",
+            "Fokus mencari tahu 'metode apa yang salah' daripada menyalahkan tingkat kecerdasan sendiri."
+          ],
+          "risiko_dampak": "Jika tidak diimbangi dengan realisme prioritas, terkadang bisa terlalu optimistis mengambil terlalu banyak area belajar baru sekaligus hingga melampaui batas waktu yang tersedia.",
+          "saran_pengembangan": "Arahkan keyakinan pertumbuhan ini pada penguasaan keterampilan bernilai tinggi yang memiliki kurva belajar curam.",
+          "latihan_mikro": "Buat 'Log Bukti Kompetensi' setiap bulan: catat 2 keterampilan yang 6 bulan lalu terasa sulit namun kini sudah Anda kuasai, lalu petakan strategi belajar mana yang paling efektif bagi Anda."
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Keyakinan Kapasitas Campuran",
-          "interpretasi": "Percaya kecerdasan bisa dilatih pada bidang tertentu (misal: keterampilan teknis), tetapi menganggap bidang lain (misal: seni/kepemimpinan) murni bakat lahir.",
-          "saran_pengembangan": "Bongkar asumsi kaku pada domain yang dianggap 'bukan bakat saya'."
+          "interpretasi": "Anda memiliki pola pikir bertumbuh secara selektif: percaya kemampuan bisa dilatih pada bidang tertentu (misalnya keterampilan teknis), namun masih diam-diam meyakini bidang lain (misalnya kepemimpinan, komunikasi, atau analitik) murni ditentukan bakat lahir.",
+          "manifestasi_perilaku": [
+            "Aktif belajar di zona yang sudah agak dikuasai, tetapi cepat menyerah dengan kalimat 'itu memang bukan bakat saya' di area tertentu.",
+            "Terkadang masih membandingkan kecepatan belajar diri sendiri dengan orang lain yang tampak 'natural'.",
+            "Keyakinan pada usaha melemah jika belum melihat peningkatan signifikan dalam waktu singkat."
+          ],
+          "risiko_dampak": "Tanpa sadar membangun 'langit-langit kaca' (glass ceiling) sendiri pada kompetensi kunci yang sebenarnya sangat dibutuhkan untuk naik level karier.",
+          "saran_pengembangan": "Identifikasi 1–2 area yang selama ini Anda cap sebagai 'bukan bakat saya', lalu uji asumsi tersebut dengan metode latihan terstruktur.",
+          "latihan_mikro": "Audit 'Daftar Larangan Diri': tulis 3 kalimat berpola 'Saya memang tidak jago di...' yang sering Anda ucapkan, lalu tambahkan kata 'BELUM' di depannya dan cari 1 teknik dasar untuk melatih salah satunya minggu ini."
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Keyakinan Kapasitas Statis (Fixed)",
-          "interpretasi": "Menganggap bakat dan kecerdasan adalah takdir bawaan lahir yang tidak banyak bisa diubah oleh usaha.",
-          "saran_pengembangan": "Pelajari kisah-kisah tokoh sukses yang membangun keahliannya melalui ribuan jam latihan terstruktur (deliberate practice)."
+          "interpretasi": "Di level bawah sadar, Anda masih kuat memegang keyakinan bahwa kecerdasan dan bakat adalah kartu nasib yang dibagi sejak lahir. Akibatnya, kebutuhan untuk bekerja keras sering ditafsirkan sebagai tanda kurang cerdas atau kurang berbakat.",
+          "manifestasi_perilaku": [
+            "Cepat menyimpulkan ketidakmampuan permanen hanya dari 1 atau 2 kali kegagalan awal.",
+            "Cenderung kagum berlebihan pada 'bakat alami' orang lain tanpa melihat ribuan jam latihan di balik layar.",
+            "Enggan berinvestasi waktu pada pelatihan keterampilan baru karena merasa hasilnya tidak akan banyak berubah."
+          ],
+          "risiko_dampak": "Menyebabkan stagnasi potensi jangka panjang dan memicu rasa tidak berdaya (learned helplessness) ketika tuntutan pekerjaan atau zaman berubah cepat.",
+          "saran_pengembangan": "Bangun ulang perspektif tentang neuroplastisitas melalui pengalaman langsung mempelajari satu keterampilan baru dari nol.",
+          "latihan_mikro": "Jalankan 'Eksperimen Bukti 14 Hari': pilih 1 keterampilan spesifik yang sebelumnya sama sekali tidak Anda kuasai (misalnya mengetik 10 jari, rumus spreadsheet, atau presentasi singkat), latih 15 menit per hari, dan bandingkan rekaman hari ke-1 vs hari ke-14."
         }
       }
     },
     "Response to Challenge": {
-      "judul_dimensi": "Response to Challenge & Feedback (Respons Tantangan & Umpan Balik - Skala Mindset)",
-      "deskripsi": "Mengukur keberanian merangkul tugas sulit, penerimaan terhadap kritik konstruktif, serta keterbukaan belajar dari orang lain.",
+      "judul_dimensi": "Response to Challenge & Feedback (Respons Tantangan & Umpan Balik)",
+      "pilar": "Growth Mindset",
+      "deskripsi": "Mengukur keberanian merangkul tugas sulit di luar zona nyaman, kelapangan emosional dalam menerima kritik konstruktif, serta keterbukaan belajar dari kesuksesan orang lain.",
+      "narasi_kekuatan_dominan": "Ketangguhan ego dan keterbukaan Anda terhadap umpan balik adalah akselerator karier yang langka. Sementara banyak orang sibuk membela diri dari kritik, Anda mampu mengonversi masukan pahit menjadi lompatan kualitas tercepat.",
+      "narasi_area_prioritas": "Cara Anda bereaksi secara emosional terhadap tantangan sulit dan kritik adalah penghambat utama yang paling layak dibenahi sekarang. Melatih ketenangan saat menerima masukan akan membuka akses pembelajaran yang jauh lebih cepat.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Proaktif & Resentment-Free",
-          "interpretasi": "Antusias pada tantangan baru, menjadikan kritik sebagai sarana belajar, dan terinspirasi oleh keberhasilan orang lain.",
-          "saran_pengembangan": "Jadikan feedback sebagai rutinitas harian untuk mempercepat siklus perbaikan diri."
+          "interpretasi": "Anda menyambut tugas sulit sebagai arena bertumbuh, mampu memisahkan kritik terhadap karya dari harga diri pribadi, serta merasa terinspirasi—bukan terancam—saat melihat orang lain berprestasi tinggi.",
+          "manifestasi_perilaku": [
+            "Secara aktif meminta masukan jujur dari atasan, mentor, atau rekan sebelum pekerjaan difinalisasi.",
+            "Tetap tenang dan ingin tahu ('bagian mana yang bisa diperbaiki?') ketika menerima koreksi tajam.",
+            "Berani mengajukan diri pada penugasan menantang meski tahu risiko kesalahannya lebih besar."
+          ],
+          "risiko_dampak": "Jika terlalu sering menerima semua masukan tanpa filter prioritas, Anda bisa kehilangan arah autentik sendiri—pastikan tetap membedakan kritik konstruktif dari opini acak.",
+          "saran_pengembangan": "Jadikan siklus umpan balik terstruktur sebagai standar kerja dan jadilah teladan budaya diskusi sehat di tim Anda.",
+          "latihan_mikro": "Saat meminta masukan, gunakan pertanyaan spesifik: 'Jika karya ini baru bernilai 7/10, 1 hal paling konkret apa yang akan membawanya menjadi 9/10?'"
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Toleransi Tantangan Sedang",
-          "interpretasi": "Menerima tantangan jika merasa memiliki persiapan cukup, namun masih agak cemas jika masukan yang diberikan disampaikan secara keras.",
-          "saran_pengembangan": "Bangun kebiasaan meminta umpan balik secara proaktif (seeking feedback) dari figur yang tepercaya."
+          "interpretasi": "Anda bersedia menerima tantangan baru selama merasa memiliki persiapan cukup dan risiko terlihat gagal tidak terlalu besar. Terhadap kritik, Anda bisa menerimanya jika disampaikan secara halus, namun masih mudah tegang jika disampaikan secara lugas atau mendadak.",
+          "manifestasi_perilaku": [
+            "Menerima masukan dengan baik secara verbal, namun di dalam hati masih merasa sedikit tersinggung atau kepikiran berhari-hari.",
+            "Cenderung menunda membagikan hasil kerja hingga terasa 'cukup aman' agar tidak banyak dikoreksi.",
+            "Lebih nyaman mengambil tantangan yang satu tingkat di atas kemampuan saat ini, tetapi ragu jika lompatannya terlalu jauh."
+          ],
+          "risiko_dampak": "Memperlambat laju perbaikan karena Anda melewatkan umpan balik dini yang sebenarnya dapat menghemat banyak waktu dan tenaga.",
+          "saran_pengembangan": "Latih kebiasaan mencari umpan balik lebih awal (early feedback) dari figur yang Anda percaya sebelum pekerjaan selesai 100%.",
+          "latihan_mikro": "Gunakan 'Jeda 10 Detik Anti-Defensif': setiap kali menerima kritik, tahan dorongan untuk langsung menjelaskan alasan; tarik napas, catat poinnya, dan ucapkan 'Terima kasih, bagian mana yang paling prioritas saya perbaiki?'"
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Defensif & Menghindari Risiko",
-          "interpretasi": "Sangat takut terlihat salah, menghindari tugas sulit demi menjaga ego, dan menganggap kritik sebagai serangan personal.",
-          "saran_pengembangan": "Ubah cara pandang terhadap kesalahan: kesalahan adalah data untuk belajar, bukan penilaian harga diri."
+          "interpretasi": "Terdapat kecenderungan kuat untuk melindungi harga diri dari rasa malu atau penilaian negatif. Kritik sering kali terasa seperti serangan personal terhadap nilai diri Anda, sehingga zona nyaman menjadi tempat berlindung utama.",
+          "manifestasi_perilaku": [
+            "Refleks langsung membela diri, mencari pembenaran, atau menyalahkan situasi saat pekerjaan dikoreksi.",
+            "Menghindari tugas baru yang belum pernah dikerjakan demi menjaga citra 'tidak pernah salah'.",
+            "Merasa minder, iri, atau terancam secara diam-diam saat rekan sebaya mencapai pencapaian lebih tinggi."
+          ],
+          "risiko_dampak": "Lingkungan sekitar (atasan/rekan) lama-kelamaan enggan memberi masukan jujur karena takut memicu reaksi defensif—akibatnya Anda kehilangan cermin objektif untuk berkembang.",
+          "saran_pengembangan": "Latih pemisahan identitas: kesalahan adalah informasi tentang strategi yang belum tepat, bukan vonis atas nilai diri Anda sebagai manusia.",
+          "latihan_mikro": "Praktikkan 'Audit Kesalahan Netral' seminggu sekali: tulis 1 kekeliruan yang Anda buat minggu ini menggunakan sudut pandang orang ketiga yang objektif (seperti ilmuwan mencatat data eksperimen), lalu tulis 1 penyesuaian untuk minggu depan."
         }
+      }
+    }
+  },
+  "dinamika_gap_analysis": {
+    "threshold_gap_persen": 15,
+    "internal_grit": {
+      "perseverance_dominan": {
+        "judul_pola": "Pekerja Keras dengan Fokus Terpecah (High Effort, Low Focus)",
+        "tag_status": "GAP TERDETEKSI • PERSEVERANCE > CONSISTENCY",
+        "analisis_dinamika": "Skor Ketekunan Berusaha Anda jauh melampaui Konsistensi Minat. Secara psikologis, ini menunjukkan Anda bukan orang yang malas—justru Anda punya mesin kerja yang kuat. Masalahnya, energi besar tersebut terlalu sering dialihkan ke target baru (Shiny Object Syndrome) sebelum investasi kerja keras sebelumnya sempat berbuah manis.",
+        "strategi_penyeimbang": "Anda tidak butuh tambahan motivasi kerja keras; Anda butuh 'rem pengunci arah'. Kurangi jumlah proyek aktif hingga setengahnya dan kunci satu target utama minimal selama 90 hari agar kerja keras Anda terakumulasi menjadi hasil nyata."
+      },
+      "consistency_dominan": {
+        "judul_pola": "Setia pada Visi, Namun Rentan Lelah Saat Gesekan Menumpuk",
+        "tag_status": "GAP TERDETEKSI • CONSISTENCY > PERSEVERANCE",
+        "analisis_dinamika": "Skor Konsistensi Minat Anda jauh lebih tinggi daripada Ketekunan Berusaha. Anda sangat tahu apa yang Anda inginkan dalam jangka panjang dan tidak mudah berpaling ke tren lain. Namun, ketika realitas eksekusi menjadi rumit, lambat, atau penuh hambatan teknis, stamina operasional Anda cenderung cepat terkuras.",
+        "strategi_penyeimbang": "Jembatani visi besar Anda dengan sistem eksekusi harian yang terukur. Pecah target jangka panjang menjadi tugas mikro harian yang terlalu kecil untuk gagal, serta gunakan rekan akuntabilitas saat memasuki fase proyek yang berat."
+      },
+      "seimbang_tinggi": {
+        "judul_pola": "Sinergi Arah & Stamina yang Solid",
+        "tag_status": "SELARAS OPTIMAL • GRIT SEIMBANG TINGGI",
+        "analisis_dinamika": "Konsistensi Minat dan Ketekunan Berusaha Anda berjalan beriringan pada level tinggi. Anda bukan hanya tahu ke mana melangkah, tetapi juga memiliki daya tahan untuk terus mendaki ketika jalur terasa terjal. Ini merupakan fondasi langka untuk mencapai penguasaan tingkat ahli (mastery).",
+        "strategi_penyeimbang": "Jaga keberlanjutan performa dengan memastikan sasaran jangka panjang tetap selaras dengan nilai hidup dan ritme pemulihan fisik-mental Anda."
+      },
+      "seimbang_sedang": {
+        "judul_pola": "Daya Juang Seimbang Namun Masih Kondisional",
+        "tag_status": "SELARAS MODERAT • PERLU PENGUATAN RITME",
+        "analisis_dinamika": "Tidak ada ketimpangan ekstrem antara arah minat dan ketekunan usaha Anda; keduanya berada di zona menengah. Artinya, Anda memiliki modal dasar yang wajar, namun performa Anda masih sangat ditentukan oleh seberapa terstruktur lingkungan dan seberapa jelas imbalan jangka pendeknya.",
+        "strategi_penyeimbang": "Tingkatkan kedua dimensi secara bersamaan lewat ritme mingguan yang disiplin: tetapkan 1 sasaran prioritas per kuartal dan pantau progresnya setiap hari Jumat."
+      },
+      "seimbang_rendah": {
+        "judul_pola": "Fase Rekalibrasi Arah & Stamina Eksekusi",
+        "tag_status": "PERHATIAN PRIORITAS • KEDUA DIMENSI RENDAH",
+        "analisis_dinamika": "Baik arah minat maupun ketekunan usaha saat ini sama-sama berada di zona rendah. Sering kali pola ini muncul bukan semata karena kurang mampu, melainkan karena tujuan yang sedang dijalani belum terasa bermakna secara pribadi, atau sedang mengalami kelelahan mental yang belum pulih.",
+        "strategi_penyeimbang": "Mulai dari langkah paling mendasar: pilih satu target kecil yang paling bermakna dan realistis untuk diselesaikan dalam 14 hari ke depan demi membangun kembali kepercayaan diri atas kapasitas eksekusi Anda."
+      }
+    },
+    "internal_mindset": {
+      "belief_dominan": {
+        "judul_pola": "Fenomena 'False Growth Mindset' (Kognitif Terbuka, Emosi Defensif)",
+        "tag_status": "GAP TERDETEKSI • BELIEF > RESPONSE",
+        "analisis_dinamika": "Secara intelektual Anda sangat percaya bahwa kemampuan dapat berkembang melalui latihan, namun skor Respons Tantangan & Kritik Anda tertinggal cukup jauh. Ini merupakan pola psikologis yang sangat umum: di kepala Anda paham kegagalan adalah bagian dari belajar, tetapi ketika kritik atau tugas berisiko benar-benar datang, refleks emosional Anda masih merasa terancam dan ingin menjaga citra diri.",
+        "strategi_penyeimbang": "Jembatani kesenjangan antara 'tahu secara teori' dan 'nyaman secara emosi'. Latih paparan bertahap terhadap kritik pada proyek berisiko rendah, dan sadari bahwa rasa tidak nyaman saat dikoreksi adalah sensasi normal—bukan tanda bahaya."
+      },
+      "response_dominan": {
+        "judul_pola": "Berani Menghadapi Medan, Namun Masih Meragukan Kapasitas Diri",
+        "tag_status": "GAP TERDETEKSI • RESPONSE > BELIEF",
+        "analisis_dinamika": "Di lapangan Anda cukup berani menerima tantangan dan terbuka terhadap masukan, tetapi keyakinan dasar Anda bahwa bakat/kecerdasan bisa ditempa masih tertinggal. Anda sering memaksa diri maju karena tuntutan tanggung jawab atau etika profesional, namun diam-diam masih membawa narasi batin bahwa potensi Anda memiliki batas tetap.",
+        "strategi_penyeimbang": "Dokumentasikan kemajuan nyata Anda dari tantangan-tantangan yang sudah berhasil dilewati. Otak membutuhkan bukti konkret bahwa keberhasilan Anda bukan kebetulan, melainkan hasil dari kapasitas yang memang bertumbuh."
+      },
+      "seimbang_tinggi": {
+        "judul_pola": "Growth Mindset Otentik & Terinternalisasi",
+        "tag_status": "SELARAS OPTIMAL • MINDSET SEIMBANG TINGGI",
+        "analisis_dinamika": "Keyakinan kognitif dan reaksi emosional Anda terhadap tantangan sudah sinkron pada level tinggi. Anda tidak hanya berbicara tentang pentingnya belajar, tetapi sungguh mempraktikkannya saat menerima kritik dan menghadapi tugas sulit.",
+        "strategi_penyeimbang": "Gunakan kematangan pola pikir ini untuk mengambil peran kolaboratif atau kepemimpinan yang membutuhkan budaya eksperimen dan keterbukaan umpan balik."
+      },
+      "seimbang_sedang": {
+        "judul_pola": "Pola Pikir Transisional (Kontekstual)",
+        "tag_status": "SELARAS MODERAT • TERGANTUNG SITUASI",
+        "analisis_dinamika": "Keyakinan kapasitas dan respons terhadap tantangan Anda sejalan pada level menengah. Anda cenderung bersikap terbuka saat situasi kondusif, tetapi masih bisa bergeser menjadi defensif saat tekanan tinggi atau berada di luar zona keahlian utama.",
+        "strategi_penyeimbang": "Kenali 2 situasi spesifik yang paling sering memicu mode defensif Anda (misal: kritik mendadak atau target baru tanpa panduan), lalu siapkan respons standar yang lebih tenang sebelumnya."
+      },
+      "seimbang_rendah": {
+        "judul_pola": "Pola Pikir Protektif & Menghindari Evaluasi",
+        "tag_status": "PERHATIAN PRIORITAS • KEDUA DIMENSI RENDAH",
+        "analisis_dinamika": "Keyakinan bahwa kemampuan bersifat statis dan kecenderungan menghindari risiko saling menguatkan. Semakin Anda menghindari tantangan demi rasa aman, semakin sedikit pula bukti baru yang bisa meyakinkan Anda bahwa diri Anda sebenarnya mampu berkembang.",
+        "strategi_penyeimbang": "Putus lingkaran ini lewat eksperimen sangat kecil yang aman dari penilaian orang lain, sehingga Anda dapat merasakan langsung bahwa latihan terarah benar-benar mengubah hasil."
+      }
+    },
+    "sinkronisasi_pilar": {
+      "grit_dominan": {
+        "judul_pola": "Mesin Eksekusi Kuat, Perlu Kelenturan Belajar",
+        "tag_status": "TIMPANG PILAR • GRIT > MINDSET",
+        "analisis_dinamika": "Daya tahan kerja keras Anda jauh melampaui kelenturan pola pikir Anda. Kekuatan ini membuat Anda sangat andal dalam menjalankan hal yang sudah jelas jalurnya, namun berisiko membuat Anda 'keras kepala pada cara lama' atau mengalami tekanan batin berat ketika metode andalan Anda mulai dikritik atau tidak lagi efektif.",
+        "strategi_penyeimbang": "Arahkan sebagian ketekunan Anda untuk melatih fleksibilitas strategi—bukan hanya memperkeras usaha, melainkan rutin menanyakan apakah cara kerjanya bisa diperbarui."
+      },
+      "mindset_dominan": {
+        "judul_pola": "Kaya Gagasan & Terbuka Belajar, Perlu Disiplin Tuntas",
+        "tag_status": "TIMPANG PILAR • MINDSET > GRIT",
+        "analisis_dinamika": "Pola pikir belajar Anda jauh lebih tinggi daripada daya tahan eksekusi jangka panjang Anda. Anda cepat menangkap konsep baru, terbuka pada kritik, dan penuh gagasan perbaikan—namun implementasinya sering tersendat saat memasuki fase kerja repetitif yang membosankan.",
+        "strategi_penyeimbang": "Kurangi konsumsi teori atau ide baru untuk sementara waktu, dan alihkan energi pada eksekusi tuntas satu proyek sampai menghasilkan karya nyata yang bisa diukur."
+      },
+      "selaras_tinggi": {
+        "judul_pola": "Harmoni Ketangguhan & Pertumbuhan Optimal",
+        "tag_status": "SINKRONISASI IDEAL • DUAL OUTPUT TINGGI",
+        "analisis_dinamika": "Kedua pilar utama Anda—daya juang jangka panjang dan pola pikir bertumbuh—bekerja dalam harmoni tinggi. Anda memiliki ketekunan untuk bertahan sekaligus kerendahan hati intelektual untuk terus memperbaiki strategi di tengah jalan.",
+        "strategi_penyeimbang": "Fokus pada pemilihan arena tantangan yang sepadan dengan kapasitas Anda serta perluas dampak melalui kepemimpinan atau pengembangan orang lain."
+      },
+      "selaras_sedang": {
+        "judul_pola": "Keseimbangan Moderat dengan Ruang Akselerasi Besar",
+        "tag_status": "SINKRONISASI MODERAT • POTENSI TERBUKA",
+        "analisis_dinamika": "Grit dan Growth Mindset Anda bergerak cukup seimbang pada zona menengah. Tidak ada benturan besar antar pilar, yang berarti sedikit peningkatan disiplin sistemik dan keberanian mengambil tantangan terukur akan serentak mendongkrak kedua pilar.",
+        "strategi_penyeimbang": "Pilih satu proyek 30 hari yang sedikit di atas zona nyaman Anda untuk melatih stamina eksekusi sekaligus keterbukaan terhadap umpan balik secara bersamaan."
+      },
+      "selaras_rendah": {
+        "judul_pola": "Kebutuhan Fondasi Ulang Kepercayaan Diri & Rutinitas",
+        "tag_status": "SINKRONISASI RENDAH • BUTUH PENDEKATAN BERTAHAP",
+        "analisis_dinamika": "Kedua pilar saat ini berada di zona rendah secara bersamaan. Kombinasi ini sering terjadi pada masa transisi berat, pascakegagalan yang mengguncang kepercayaan diri, atau berada di lingkungan yang kurang mendukung pertumbuhan. Kabar baiknya, perubahan kecil yang konsisten pada satu sisi akan langsung memberi efek domino positif ke sisi lainnya.",
+        "strategi_penyeimbang": "Hindari target muluk di awal. Fokus membangun kemenangan-kemenangan mikro harian (micro-wins) yang mengembalikan rasa kendali diri dan bukti bahwa usaha Anda membawa perubahan."
       }
     }
   },
   "matriks_tipologi_kombinasi": [
     {
+      "kode_pola": "RESILIENT_MASTER",
       "nama_pola": "The Resilient Master (Ketangguhan Eksekusi & Pembelajar Sejati)",
-      "kriteria": "Indeks Grit ≥ 65% DAN Mindset Profile ≥ 51 (Growth)",
-      "analisis_klinis": "Profil ideal seorang eksekutor dan pembelajar sejati. Memiliki kesetiaan sasaran jangka panjang yang dipadukan dengan dorongan untuk terus memperbaiki diri. Tidak takut gagal dan sanggup menanggung penderitaan proses demi penguasaan keahlian.",
-      "rekomendasi_perkembangan": "Sangat cocok untuk proyek rintisan (startup), beasiswa tinggi, kepemimpinan krisis, dan peran strategis berisiko tinggi."
+      "subjudul_arketipe": "Arketipe Eksekutor Adaptif & Penguasaan Jangka Panjang",
+      "kriteria": "Indeks Grit ≥ 61% DAN Mindset Profile ≥ 51 (Growth)",
+      "ringkasan_eksekutif_template": "Halo {nama}, profil asesmen Anda menempatkan Anda pada tipologi The Resilient Master (Grit {grit}% | Growth Mindset {mindset}%). Ini merupakan kombinasi psikologis terkuat: Anda memiliki ketahanan untuk menuntaskan target jangka panjang sekaligus kelenturan untuk terus belajar dari kesalahan. Modal terkuat Anda saat ini terletak pada {kekuatan}, sementara titik ungkit pengembangan terbesar Anda berada pada {prioritas}.",
+      "analisis_klinis": "Profil ideal seorang eksekutor strategis sekaligus pembelajar sejati. Secara psikodinamika, dorongan kerja keras Anda tidak digerakkan oleh rasa takut gagal atau kebutuhan pembuktian ego, melainkan oleh rasa ingin tahu dan komitmen autentik terhadap penguasaan keahlian (mastery). Anda sanggup menanggung ketidaknyamanan proses jangka panjang sambil tetap fleksibel mengoreksi strategi ketika menerima umpan balik baru.",
+      "kekuatan_inti": [
+        "Stamina jangka panjang yang dipadukan dengan kecepatan adaptasi saat strategi lama tidak lagi bekerja.",
+        "Ketangguhan emosional tinggi: kritik dan kegagalan langsung diolah menjadi data perbaikan tanpa drama personal.",
+        "Kemandirian tinggi dalam menuntaskan proyek kompleks dengan tingkat ketidakpastian tinggi."
+      ],
+      "blind_spot": [
+        "Risiko Over-Commitment & Burnout Terselubung: karena merasa mampu menangani hampir semua tantangan, Anda rentan mengambil beban melampaui kapasitas pemulihan fisik-emosional.",
+        "Frustrasi terhadap Ritme Orang Lain: tanpa disadari bisa menjadi kurang sabar menghadapi rekan yang lebih lambat belajar atau lebih mudah menyerah.",
+        "Mengabaikan Perayaan Proses: terlalu cepat melompat ke target lebih tinggi segera setelah satu pencapaian selesai, sehingga rasa puas terasa singkat."
+      ],
+      "respons_tekanan": "Di bawah krisis atau kegagalan, Anda cenderung tetap tenang secara kognitif, cepat melakukan analisis akar masalah, dan segera menyusun rencana pemulihan. Namun, jika tekanan berkepanjangan tanpa jeda istirahat, kelelahan dapat muncul dalam bentuk sikap terlalu keras pada diri sendiri.",
+      "ekosistem_kerja": {
+        "ideal": "Lingkungan dinamis dengan otonomi tinggi, target menantang jangka panjang, budaya umpan balik yang jujur, serta ruang luas untuk inovasi dan kepemimpinan (misalnya proyek rintisan, riset strategis, atau peran ekspansi).",
+        "menguras_energi": "Lingkungan birokratis yang kaku, mikromanajemen berlebihan, budaya menyalahkan (blame culture) yang menghukum eksperimen, atau pekerjaan rutin berulang tanpa ruang pertumbuhan."
+      },
+      "rekomendasi_perkembangan": "Arahkan potensi Anda pada penugasan strategis berisiko tinggi, proyek rintisan, beasiswa kompetitif, atau peran kepemimpinan transformasional—sambil membangun disiplin delegasi dan batas energi yang sehat.",
+      "action_plan_30_hari": [
+        {
+          "minggu": "Minggu 1",
+          "fase": "Audit Beban & Prioritas Dampak",
+          "fokus_utama": "Menyaring komitmen agar energi hanya mengalir ke target berdaya ungkit tertinggi.",
+          "aksi_konkret": "Daftar seluruh proyek dan komitmen aktif Anda, lalu pangkas atau delegasikan 20% aktivitas yang menyita waktu namun berdampak rendah.",
+          "indikator_berhasil": "Tersisa maksimal 2–3 prioritas utama dengan blok waktu kerja mendalam yang terlindungi."
+        },
+        {
+          "minggu": "Minggu 2",
+          "fase": "Desain Tantangan Tingkat Lanjut",
+          "fokus_utama": "Menguji area terlemah dari 4 dimensi AGMI agar profil semakin utuh.",
+          "aksi_konkret": "Tetapkan 1 'stretch goal' spesifik yang sedikit di luar zona keahlian Anda saat ini dan minta 1 mentor/rekan senior memberi kritik tajam atas rencana eksekusinya.",
+          "indikator_berhasil": "Minimal 2 penyesuaian strategi konkret lahir dari umpan balik eksternal."
+        },
+        {
+          "minggu": "Minggu 3",
+          "fase": "Penguatan Empati & Multiplikasi Dampak",
+          "fokus_utama": "Mengubah ketangguhan pribadi menjadi kepemimpinan yang mengangkat orang lain.",
+          "aksi_konkret": "Bantu 1 rekan kerja atau anggota tim yang sedang menemui kebuntuan dengan membimbing proses berpikirnya, bukan langsung mengambil alih pekerjaannya.",
+          "indikator_berhasil": "Rekan tersebut mampu menemukan langkah solusi mandiri melalui diskusi bersama Anda."
+        },
+        {
+          "minggu": "Minggu 4",
+          "fase": "Konsolidasi Energi & Evaluasi Keberlanjutan",
+          "fokus_utama": "Memastikan performa puncak dapat dipertahankan dalam jangka panjang tanpa burnout.",
+          "aksi_konkret": "Susun protokol istirahat mingguan yang tidak bisa diganggu gugat serta catat 3 pencapaian bulan ini untuk dirayakan secara sadar.",
+          "indikator_berhasil": "Terbentuk ritme kerja-pemulihan yang stabil dengan tingkat energi harian terjaga."
+        }
+      ],
+      "pertanyaan_refleksi": [
+        "Komitmen atau proyek mana yang saat ini saya pertahankan semata karena rasa tanggung jawab tinggi, padahal sudah saatnya didelegasikan atau dihentikan?",
+        "Di bidang apa saya sebenarnya masih terlalu nyaman mengandalkan kekuatan lama dan belum berani menjadi pemula lagi?",
+        "Bagaimana cara saya menyeimbangkan standar tinggi untuk diri sendiri dengan empati terhadap kecepatan belajar orang lain di sekitar saya?",
+        "Tanda-tanda kelelahan fisik atau mental apa yang selama ini paling sering saya abaikan demi mengejar target?"
+      ],
+      "panduan_coaching": {
+        "untuk_individu": {
+          "pengelolaan_energi": "Perlakukan pemulihan (tidur, jeda, refleksi) sebagai bagian wajib dari strategi performa tinggi, bukan hadiah setelah lelah.",
+          "reframing_selftalk": "Ubah dorongan 'Saya harus menuntaskan semuanya sendiri' menjadi 'Dampak terbesar saya lahir dari fokus yang tajam dan kolaborasi yang cerdas.'",
+          "aturan_menghadapi_gagal": "Setelah mengevaluasi pelajaran dari kegagalan, berikan ruang jeda emosional singkat sebelum langsung tancap gas ke eksekusi berikutnya."
+        },
+        "untuk_atasan_pembimbing": {
+          "gaya_komunikasi": "Gunakan komunikasi setara, transparan, dan berbasis visi besar; hindari pengawasan mikro yang membatasi ruang inisiatifnya.",
+          "teknik_umpan_balik": "Berikan umpan balik yang langsung pada substansi strategis, disertai tantangan reflektif tingkat lanjut ('Bagaimana jika skala proyek ini dinaikkan 3 kali lipat?').",
+          "desain_tantangan": "Percayakan proyek perintisan, penanganan krisis, atau peran mentoring bagi talenta junior untuk mencegah kejenuhan."
+        },
+        "untuk_organisasi_hr": {
+          "strategi_retensi": "Sediakan jalur akselerasi karier, otonomi proyek, dan eksposur pada tantangan strategis; kelompok ini cepat pergi jika merasa berhenti bertumbuh.",
+          "desain_kpi_target": "Terapkan target berbasis dampak jangka menengah-panjang (OKR yang menantang) disertai ruang eksperimen terukur.",
+          "kebutuhan_pelatihan": "Executive leadership, strategic delegation, systems thinking, serta pencegahan burnout bagi high-performer."
+        }
+      }
     },
     {
+      "kode_pola": "FRAGILE_PERFECTIONIST",
       "nama_pola": "The Fragile Perfectionist (Eksekutor Rentan Burnout)",
-      "kriteria": "Indeks Grit ≥ 65% DAN Mindset Profile ≤ 50 (Fixed)",
-      "analisis_klinis": "Bekerja sangat keras dan tekun, namun dorongannya didasari oleh ketakutan untuk terlihat gagal (Fixed Mindset). Sangat rentan mengalami kelelahan emosional (burnout) dan bersikap defensif ketika hasil kerja kerasnya dikritik.",
-      "rekomendasi_perkembangan": "Apresiasi usaha dan strateginya, bukan hanya hasilnya. Bantu ia memisahkan antara performa kerja dan harga dirinya sebagai manusia."
+      "subjudul_arketipe": "Arketipe Pekerja Keras dengan Beban Ekspektasi Diri Tinggi",
+      "kriteria": "Indeks Grit ≥ 61% DAN Mindset Profile ≤ 50 (Fixed)",
+      "ringkasan_eksekutif_template": "Halo {nama}, profil asesmen Anda menunjukkan pola The Fragile Perfectionist (Grit {grit}% | Growth Mindset {mindset}%). Anda memiliki etos kerja dan ketekunan eksekusi yang sangat kuat, namun masih membawa ketegangan batin terhadap risiko kesalahan dan kritik. Modal terbesar Anda ada pada {kekuatan}, sementara melenturkan area {prioritas} akan langsung melepas beban mental dan membuat performa Anda jauh lebih sehat.",
+      "analisis_klinis": "Secara permukaan Anda tampak sangat tangguh, disiplin, dan berprestasi tinggi karena skor Grit yang kuat. Namun secara psikodinamika, mesin kerja keras Anda sebagian besar digerakkan oleh ketakutan akan kegagalan, rasa malu, atau kebutuhan membuktikan bahwa diri Anda 'cukup kompeten' (Fixed Mindset). Akibatnya, setiap target terasa seperti ujian atas harga diri—membuat Anda sangat rentan terhadap kelelahan emosional (burnout), kecemasan performa, dan reaksi defensif ketika hasil kerja keras Anda dikritik.",
+      "kekuatan_inti": [
+        "Disiplin eksekusi tinggi, dapat diandalkan, dan memiliki standar kualitas kerja yang ketat.",
+        "Ketekunan kuat dalam menyelesaikan tanggung jawab berat hingga tuntas meski membutuhkan jam kerja panjang.",
+        "Dedikasi mendalam pada bidang yang sudah dikuasai sehingga sering dipercaya memegang pekerjaan krusial."
+      ],
+      "blind_spot": [
+        "Menyamakan Nilai Diri dengan Hasil Kerja: satu kesalahan kecil dapat memicu kritik batin yang sangat kejam dan menjatuhkan suasana hati berhari-hari.",
+        "Jebakan Over-Working di Zona Aman: bekerja ekstra keras pada keahlian lama demi hasil sempurna, namun diam-diam menghindari tantangan baru yang berisiko membuat Anda terlihat seperti pemula.",
+        "Resistensi terhadap Masukan: karena sudah mencurahkan tenaga besar, kritik sering terasa tidak adil atau menyakitkan secara personal."
+      ],
+      "respons_tekanan": "Saat menghadapi kegagalan atau kritik tajam, reaksi awal cenderung tegang, defensif, atau menyalahkan diri sendiri secara berlebihan. Anda mungkin merespons dengan bekerja dua kali lebih keras secara kaku (brute force) daripada berhenti sejenak untuk mengubah pendekatan.",
+      "ekosistem_kerja": {
+        "ideal": "Lingkungan yang menghargai kualitas kerja sekaligus memiliki rasa aman psikologis tinggi—tempat eksperimen diperbolehkan, kesalahan dibahas secara objektif tanpa penghakiman personal, dan proses sama dihargainya dengan hasil.",
+        "menguras_energi": "Lingkungan hiper-kompetitif yang penuh perbandingan status, atasan yang hanya memuji hasil sempurna tanpa peduli proses, atau budaya kerja yang mempermalukan kekeliruan di depan umum."
+      },
+      "rekomendasi_perkembangan": "Latih pemisahan antara 'kualitas karya' dan 'nilai diri sebagai manusia'. Geser bahan bakar kerja keras Anda dari 'takut terlihat gagal' menjadi 'ingin tahu seberapa jauh saya bisa berkembang'.",
+      "action_plan_30_hari": [
+        {
+          "minggu": "Minggu 1",
+          "fase": "Deteksi Suara Perfeksionis",
+          "fokus_utama": "Menyadari momen ketika kerja keras berubah menjadi rasa takut salah.",
+          "aksi_konkret": "Catat setiap kali Anda menunda menyerahkan pekerjaan karena merasa 'belum sempurna' atau saat hati terasa panas menerima masukan; identifikasi pikiran otomatis di baliknya.",
+          "indikator_berhasil": "Memiliki catatan minimal 5 pemicu defensif/perfeksionis pribadi beserta pola reaksinya."
+        },
+        {
+          "minggu": "Minggu 2",
+          "fase": "Eksperimen 'Cukup Baik untuk Umpan Balik'",
+          "fokus_utama": "Memutus kebiasaan menyembunyikan proses hingga sempurna 100%.",
+          "aksi_konkret": "Bagikan draf kerja pada tahap progres 70% kepada rekan atau atasan tepercaya untuk meminta masukan perbaikan dini sebelum difinalisasi.",
+          "indikator_berhasil": "Berhasil merilis minimal 2 draf awal dan menerima masukan tanpa langsung membela diri."
+        },
+        {
+          "minggu": "Minggu 3",
+          "fase": "Latihan Menjadi Pemula (Beginner's Mind)",
+          "fokus_utama": "Melatih kenyamanan emosional saat belum mahir di satu hal.",
+          "aksi_konkret": "Pelajari 1 keterampilan baru di luar bidang andalan Anda selama 15 menit per hari, dengan niat sengaja menikmati proses canggung dan kesalahan awal.",
+          "indikator_berhasil": "Menuntaskan 7 hari latihan dengan jurnal refleksi kemajuan dari hari ke-1 ke hari ke-7."
+        },
+        {
+          "minggu": "Minggu 4",
+          "fase": "Rekalibrasi Standar Sehat",
+          "fokus_utama": "Mengganti standar perfeksionisme kaku menjadi standar keunggulan yang adaptif.",
+          "aksi_konkret": "Evaluasi satu kegagalan/koreksi bulan ini dengan format: (1) Fakta objektif, (2) Strategi yang perlu diubah, (3) 1 hal yang sudah berjalan baik.",
+          "indikator_berhasil": "Mampu meninjau kekurangan kerja secara tenang tanpa memicu kritik diri yang merusak."
+        }
+      ],
+      "pertanyaan_refleksi": [
+        "Jika saya membuat kesalahan yang terlihat oleh orang lain, ketakutan terburuk apa yang sebenarnya paling saya hindari?",
+        "Seberapa banyak kerja keras saya selama ini digerakkan oleh rasa senang bertumbuh vs. rasa cemas dianggap tidak cukup baik?",
+        "Tugas atau peluang menantang apa yang pernah saya tolak secara halus karena takut tidak bisa langsung tampil sempurna?",
+        "Bagaimana saya biasanya menasihati sahabat baik jika ia gagal—dan mengapa saya belum menerapkan kebaikan yang sama pada diri sendiri?"
+      ],
+      "panduan_coaching": {
+        "untuk_individu": {
+          "pengelolaan_energi": "Tetapkan batas 'selesai yang optimal' (aturan 80/20) agar Anda tidak menghabiskan 50% energi tambahan hanya untuk mengejar kesempurnaan 5% terakhir yang tidak kritis.",
+          "reframing_selftalk": "Ganti kalimat 'Kalau ini salah berarti saya gagal' menjadi 'Draf ini adalah versi 1.0 yang memang dirancang untuk disempurnakan.'",
+          "aturan_menghadapi_gagal": "Terapkan aturan tunda reaksi 24 jam terhadap kritik yang terasa menusuk; baca ulang isi kritiknya keesokan hari saat emosi mereda untuk mengambil nilai gunanya saja."
+        },
+        "untuk_atasan_pembimbing": {
+          "gaya_komunikasi": "Bangun rasa aman psikologis; hindari memuji dengan label statis ('Kamu memang paling pintar/perfeksionis') karena justru menambah beban takut salah.",
+          "teknik_umpan_balik": "Apresiasi proses, riset, dan keberanian mencoba terlebih dahulu, lalu arahkan koreksi secara spesifik pada metode/dokumen—bukan pada kepribadiannya.",
+          "desain_tantangan": "Berikan ruang 'sandbox' atau proyek uji coba eksplisit di mana revisi awal dianggap sebagai indikator progres yang normal."
+        },
+        "untuk_organisasi_hr": {
+          "strategi_retensi": "Pantau indikasi kelelahan diam-diam (quiet burnout); kelompok ini jarang mengeluh meski beban mentalnya sudah jenuh.",
+          "desain_kpi_target": "Sertakan metrik pembelajaran dan iterasi (misalnya eksperimen atau perbaikan proses) di samping metrik ketepatan hasil.",
+          "kebutuhan_pelatihan": "Growth mindset praktis, psychological safety, emotional agility, dan manajemen stres kerja berbasis kognitif."
+        }
+      }
     },
     {
+      "kode_pola": "IDLE_IDEALIST",
       "nama_pola": "The Idle Idealist (Pemimpi Berpotensi tanpa Eksekusi)",
+      "subjudul_arketipe": "Arketipe Pembelajar Visioner yang Butuh Sistem Eksekusi",
       "kriteria": "Indeks Grit ≤ 60% DAN Mindset Profile ≥ 51 (Growth)",
-      "analisis_klinis": "Paham secara konsep bahwa kemampuan bisa bertumbuh dan sangat terbuka pada ide baru. Namun, ia tidak memiliki stamina ketekunan (Grit) untuk mewujudkannya secara konsisten. Mudah berganti ide sebelum ide lama tuntas.",
-      "rekomendasi_perkembangan": "Terapkan disiplin eksekusi: buat jadwal rutinitas kaku, batasi jumlah proyek aktif, dan dampingi hingga tuntas."
+      "ringkasan_eksekutif_template": "Halo {nama}, profil asesmen Anda berada pada tipologi The Idle Idealist (Grit {grit}% | Growth Mindset {mindset}%). Anda memiliki pola pikir terbuka, kreatif, dan keyakinan kuat bahwa diri Anda bisa terus bertumbuh—namun tantangan utamanya terletak pada konsistensi dan daya tahan menuntaskan eksekusi hingga akhir. Kekuatan utama Anda ada pada {kekuatan}, dan membenahi {prioritas} akan langsung mengubah potensi besar Anda menjadi prestasi nyata.",
+      "analisis_klinis": "Anda memiliki 'perangkat lunak' pola pikir yang sangat sehat: terbuka pada ide baru, tidak takut belajar hal asing, dan percaya pada potensi perkembangan diri. Namun, secara psikodinamika, 'mesin eksekusi' (Grit) Anda belum terlatih menanggung rasa bosan dan pengulangan jangka panjang. Akibatnya, muncul kesenjangan lebar antara wawasan yang Anda ketahui dan hasil konkret yang Anda selesaikan—sering antusias memulai berbagai rencana besar, lalu kehilangan napas di tengah jalan saat fase serunya memudar.",
+      "kekuatan_inti": [
+        "Keterbukaan intelektual tinggi: cepat menyerap konsep baru, tren, dan perspektif lintas disiplin.",
+        "Tidak mudah tersinggung oleh masukan dan memiliki sikap optimistis terhadap perubahan.",
+        "Kreatif melihat peluang serta sangat baik pada fase inisiasi ide dan curah gagasan (brainstorming)."
+      ],
+      "blind_spot": [
+        "Ilusi Kemajuan (Productive Procrastination): merasa sudah berkembang karena banyak membaca, menonton materi, atau berdiskusi, padahal eksekusi nyatanya belum bergerak.",
+        "Penyakit 'Setengah Jalan': terlalu banyak tab terbuka dalam hidup—memulai proyek baru tepat ketika proyek lama memasuki bagian tersulit.",
+        "Ketergantungan pada Mood: menunggu 'merasa terinspirasi' sebelum bekerja, padahal konsistensi justru dibangun saat inspirasi sedang absen."
+      ],
+      "respons_tekanan": "Saat menemui kebuntuan panjang atau rutinitas yang membosankan, Anda tidak lantas merasa 'bodoh', tetapi cenderung mengalihkan perhatian ke ide baru yang terasa lebih segar, lebih menjanjikan, atau memberikan dopamin instan.",
+      "ekosistem_kerja": {
+        "ideal": "Lingkungan yang memadukan ruang eksplorasi ide dengan struktur eksekusi yang jelas—memiliki tenggat waktu berkala (sprint mingguan), mentor/partner eksekusi yang disiplin, dan umpan balik progres yang cepat terlihat.",
+        "menguras_energi": "Pekerjaan soliter berjangka sangat panjang tanpa milestone antara, tanpa sistem akuntabilitas, dan penuh tugas administratif repetitif tanpa kejelasan dampak."
+      },
+      "rekomendasi_perkembangan": "Kurangi konsumsi ide baru dan alihkan fokus total pada disiplin penyelesaian (finishing habit). Bangun sistem rutinitas eksternal agar eksekusi tidak lagi bergantung pada naik-turunnya suasana hati.",
+      "action_plan_30_hari": [
+        {
+          "minggu": "Minggu 1",
+          "fase": "Diet Ide & Kunci 1 Target Utama",
+          "fokus_utama": "Menghentikan kebocoran fokus dari terlalu banyak rencana sekaligus.",
+          "aksi_konkret": "Pilih HANYA 1 proyek/target terpenting untuk 30 hari ke depan; bekukan seluruh ide atau kursus lain di daftar tunggu (Parking Lot).",
+          "indikator_berhasil": "Satu target tunggal tertulis jelas lengkap dengan definisi 'tuntas' yang terukur."
+        },
+        {
+          "minggu": "Minggu 2",
+          "fase": "Membangun Sistem Anti-Mood",
+          "fokus_utama": "Membuat eksekusi berjalan otomatis pada jam yang sama setiap hari.",
+          "aksi_konkret": "Tetapkan 1 blok waktu wajib (minimal 45 menit per hari di jam energi terbaik) khusus untuk memproduksi karya nyata—bukan sekadar riset atau konsumsi konten.",
+          "indikator_berhasil": "Minimal 5 dari 7 hari blok eksekusi terlaksana meski suasana hati sedang tidak bersemangat."
+        },
+        {
+          "minggu": "Minggu 3",
+          "fase": "Menembus 'Lembah Kebosanan'",
+          "fokus_utama": "Melatih otot bertahan ketika fase awal yang seru sudah berganti fase repetitif.",
+          "aksi_konkret": "Libatkan 1 rekan akuntabilitas (accountability partner) dan kirimkan laporan bukti progres harian/dua harian kepadanya.",
+          "indikator_berhasil": "Tetap mengeksekusi proyek yang sama melewati titik di mana Anda biasanya mulai bosan atau ingin ganti topik."
+        },
+        {
+          "minggu": "Minggu 4",
+          "fase": "Ritual Penyelesaian (Ship & Finish)",
+          "fokus_utama": "Merasakan kemenangan nyata dari menuntaskan satu hal hingga garis finis.",
+          "aksi_konkret": "Selesaikan dan publikasikan/serahkan hasil akhir proyek 30 hari Anda, lalu evaluasi hambatan eksekusi terbesar yang berhasil Anda kalahkan.",
+          "indikator_berhasil": "Satu keluaran (output) konkret selesai 100% dan terdokumentasi."
+        }
+      ],
+      "pertanyaan_refleksi": [
+        "Proyek atau rencana besar mana yang paling sering saya bicarakan selama 6 bulan terakhir, namun progres nyatanya belum mencapai 50%?",
+        "Di titik mana saya biasanya mulai merasa bosan dan tiba-tiba menemukan 'ide baru yang tampak lebih brilian'?",
+        "Aktivitas belajar atau riset apa yang diam-diam saya gunakan sebagai pelarian halus dari pekerjaan eksekusi yang tidak nyaman?",
+        "Jika saya hanya boleh menuntaskan SATU hal dalam 90 hari ke depan agar hidup/karier saya melompat paling jauh, hal apakah itu?"
+      ],
+      "panduan_coaching": {
+        "untuk_individu": {
+          "pengelolaan_energi": "Terapkan rasio 20:80—maksimal 20% waktu untuk belajar/mencari ide baru, dan 80% untuk mengeksekusi apa yang sudah Anda ketahui.",
+          "reframing_selftalk": "Ganti kalimat 'Saya tunggu mood bagus dulu biar hasilnya maksimal' menjadi 'Aksi kecil memicu motivasi, bukan sebaliknya.'",
+          "aturan_menghadapi_gagal": "Saat progres tersendat, jangan mengganti tujuan utamanya—cukup kecilkan langkah hariannya agar momentum tidak terputus."
+        },
+        "untuk_atasan_pembimbing": {
+          "gaya_komunikasi": "Hargai kreativitas dan inisiatif belajarnya, lalu arahkan percakapan secara tegas menuju tenggat, langkah konkret, dan komitmen penyelesaian.",
+          "teknik_umpan_balik": "Gunakan check-in singkat namun rutin (misalnya mingguan) yang fokus pada 'apa yang sudah selesai 100% minggu ini', bukan sekadar 'apa rencananya'.",
+          "desain_tantangan": "Pecah proyek besar menjadi siklus sprint 1–2 minggu dengan target keluaran jelas, dan pasangkan dengan rekan kerja yang kuat dalam disiplin operasional."
+        },
+        "untuk_organisasi_hr": {
+          "strategi_retensi": "Salurkan rasa ingin tahunya ke proyek perbaikan lintas fungsi yang terstruktur agar tidak mudah jenuh, namun tetap ikat dengan akuntabilitas penyelesaian.",
+          "desain_kpi_target": "Gunakan indikator milestone bertahap (leading & lagging indicators) alih-alih hanya satu evaluasi besar di akhir tahun.",
+          "kebutuhan_pelatihan": "Execution discipline (4DX / OKR execution), manajemen waktu berbasis prioritas, habit design, dan pengelolaan distraksi."
+        }
+      }
     },
     {
+      "kode_pola": "DEFENSIVE_STAGNATOR",
       "nama_pola": "The Defensive Stagnator (Rentan Stagnasi & Menyerah)",
+      "subjudul_arketipe": "Arketipe Mode Protektif yang Membutuhkan Fondasi Ulang",
       "kriteria": "Indeks Grit ≤ 60% DAN Mindset Profile ≤ 50 (Fixed)",
-      "analisis_klinis": "Memiliki kombinasi daya juang rendah dan pola pikir kaku. Cepat menyerah saat menghadapi tantangan dan cenderung menyalahkan faktor luar (bakat/lingkungan) saat mengalami kegagalan.",
-      "rekomendasi_perkembangan": "Beri rasa aman psikologis. Mulai dari tugas-tugas kecil yang menjamin rasa menang (micro-wins) untuk membangun kepercayaan diri."
+      "ringkasan_eksekutif_template": "Halo {nama}, hasil asesmen saat ini menempatkan Anda pada pola The Defensive Stagnator (Grit {grit}% | Growth Mindset {mindset}%). Bukan berarti Anda tidak memiliki potensi—pola ini umumnya mencerminkan mekanisme perlindungan diri akibat kelelahan, trauma kegagalan sebelumnya, atau ketiadaan arah yang memicu semangat. Memanfaatkan {kekuatan} sambil memperbaiki {prioritas} secara bertahap akan menjadi kunci untuk membalikkan keadaan.",
+      "analisis_klinis": "Kombinasi daya juang yang rendah dan pola pikir yang cenderung protektif menciptakan siklus defensif: ketika tugas terasa sulit, keyakinan bahwa 'saya memang tidak berbakat' cepat muncul, yang kemudian memicu dorongan untuk berhenti demi melindungi harga diri dari rasa gagal. Dalam banyak kasus klinis dan karier, pola ini bukan cerminan kurangnya kecerdasan, melainkan tanda bahwa seseorang sedang kehilangan rasa kendali diri (self-efficacy), belum menemukan tujuan yang terasa bermakna, atau terlalu lama berada dalam lingkungan yang penuh kritik tanpa dukungan.",
+      "kekuatan_inti": [
+        "Sensitivitas tinggi terhadap risiko: mampu cepat menyadari potensi hambatan atau hal-hal yang bisa gagal dalam sebuah rencana.",
+        "Ruang lompatan pertumbuhan terbesar: perubahan kebiasaan mikro sekecil apa pun akan langsung menghasilkan peningkatan nyata yang cepat terasa.",
+        "Kejujuran dalam mengisi asesmen menunjukkan kesiapan awal untuk melihat kondisi diri secara apa adanya."
+      ],
+      "blind_spot": [
+        "Siklus Penghindaran yang Memperkuat Diri: menghindari tantangan memang memberi rasa lega sementara, namun dalam jangka panjang justru menggerus rasa percaya diri.",
+        "Lokus Kendali Eksternal: kecenderungan menyalahkan bakat, keberuntungan, atau keadaan sekitar sehingga merasa tidak punya kuasa untuk mengubah situasi.",
+        "Menunggu Keyakinan Sebelum Bertindak: menunggu merasa 'pasti bisa' sebelum mulai melangkah, padahal rasa percaya diri hanya tumbuh setelah bertindak."
+      ],
+      "respons_tekanan": "Di bawah tekanan atau evaluasi, respons alamiah cenderung menarik diri, menunda-nunda (prokrastinasi emosional), mencari pembenaran, atau cepat menyatakan menyerah agar ketegangan batin segera berhenti.",
+      "ekosistem_kerja": {
+        "ideal": "Lingkungan yang suportif, terstruktur rapi, memiliki rasa aman psikologis tinggi, dengan panduan langkah demi langkah yang jelas serta apresiasi tulus atas setiap kemajuan kecil.",
+        "menguras_energi": "Lingkungan yang serba dibiarkan sendiri tanpa arahan jelas, penuh sindiran atau perbandingan sosial yang tajam, serta target langsung melonjak terlalu tinggi tanpa pendampingan."
+      },
+      "rekomendasi_perkembangan": "Bangun ulang kepercayaan diri dari bawah melalui strategi 'Micro-Wins' (kemenangan kecil yang hampir pasti berhasil), lingkungan yang suportif, dan pendampingan terstruktur sebelum mengambil tantangan berisiko besar.",
+      "action_plan_30_hari": [
+        {
+          "minggu": "Minggu 1",
+          "fase": "Membangun Kemenangan Mikro (Micro-Wins)",
+          "fokus_utama": "Mengembalikan rasa kendali diri bahwa Anda mampu menepati janji pada diri sendiri.",
+          "aksi_konkret": "Pilih 1 kebiasaan super kecil berdurasi 10 menit per hari (sangat mudah hingga mustahil gagal) dan beri tanda centang setiap kali selesai.",
+          "indikator_berhasil": "Rantai konsistensi minimal 6 dari 7 hari berturut-turut tanpa putus."
+        },
+        {
+          "minggu": "Minggu 2",
+          "fase": "Mengubah Narasi Batin (Reframing)",
+          "fokus_utama": "Mengenali dan melunakkan kalimat pasrah yang mematikan usaha.",
+          "aksi_konkret": "Setiap kali muncul pikiran 'Saya memang tidak bisa/tidak berbakat', tulis di catatan lalu ubah menjadi: 'Bagian spesifik mana yang belum saya pahami, dan siapa/sumber apa yang bisa membantu?'",
+          "indikator_berhasil": "Minimal 5 kalimat statis berhasil diubah menjadi pertanyaan solusi yang konkret."
+        },
+        {
+          "minggu": "Minggu 3",
+          "fase": "Paparan Tantangan Aman (Safe Stretch)",
+          "fokus_utama": "Berani menyentuh tugas yang sebelumnya dihindari dalam dosis kecil.",
+          "aksi_konkret": "Ambil 1 tugas yang selama ini Anda tunda, pecah menjadi 3 bagian kecil, dan selesaikan bagian pertama selama 20 menit bersama rekan/mentor yang suportif.",
+          "indikator_berhasil": "Berhasil menembus hambatan awal tugas tertunda tanpa melarikan diri ke distraksi."
+        },
+        {
+          "minggu": "Minggu 4",
+          "fase": "Dokumentasi Bukti Pertumbuhan",
+          "fokus_utama": "Melihat bukti objektif bahwa usaha terarah benar-benar mengubah kapasitas Anda.",
+          "aksi_konkret": "Bandingkan posisi Anda di hari ke-1 dan hari ke-30; tulis 3 bukti konkret kemampuan atau ketahanan yang meningkat selama sebulan ini, lalu tetapkan 1 target kecil untuk bulan berikutnya.",
+          "indikator_berhasil": "Terdokumentasinya bukti kemajuan pribadi sebagai fondasi kepercayaan diri baru."
+        }
+      ],
+      "pertanyaan_refleksi": [
+        "Pengalaman gagal atau kritik di masa lalu mana yang tanpa sadar masih membuat saya takut mencoba hal baru hari ini?",
+        "Di bidang apa dalam hidup saya pernah berhasil menguasai sesuatu yang awalnya terasa sangat sulit? Bagaimana saya melakukannya waktu itu?",
+        "Tugas kecil apa yang selama ini saya hindari bukan karena benar-benar mustahil, melainkan karena rasa tidak nyaman saat memulainya?",
+        "Siapa 1 orang yang membuat saya merasa aman untuk belajar dan bertanya tanpa takut dihakimi?"
+      ],
+      "panduan_coaching": {
+        "untuk_individu": {
+          "pengelolaan_energi": "Jangan membandingkan langkah awal Anda dengan pencapaian orang lain yang sudah berlari bertahun-tahun; fokuslah hanya mengalahkan versi diri Anda kemarin sebesar 1%.",
+          "reframing_selftalk": "Ganti vonis 'Kalau gagal artinya saya tidak mampu' menjadi 'Kesalahan adalah biaya belajar normal yang pasti dibayar setiap pemula.'",
+          "aturan_menghadapi_gagal": "Saat dorongan menyerah datang, buat kesepakatan dengan diri sendiri: 'Saya boleh berhenti, tapi baru setelah saya mencoba satu cara lain selama 10 menit saja.'"
+        },
+        "untuk_atasan_pembimbing": {
+          "gaya_komunikasi": "Prioritaskan empati, kejelasan instruksi, dan rasa aman psikologis; hindari nada menghakimi atau membandingkan dengan rekan lain.",
+          "teknik_umpan_balik": "Soroti kemajuan sekecil apa pun terlebih dahulu agar ia melihat korelasi langsung antara usahanya dan hasil, lalu berikan maksimal 1–2 koreksi paling mudah diperbaiki.",
+          "desain_tantangan": "Gunakan pendekatan bertahap (scaffolding): mulai dari tugas terstruktur dengan probabilitas keberhasilan tinggi, lalu naikkan tingkat kemandiriannya perlahan."
+        },
+        "untuk_organisasi_hr": {
+          "strategi_retensi": "Lakukan evaluasi kecocokan peran (person-job fit) dan cek kemungkinan kelelahan atau demotivasi kontekstual sebelum mengambil kesimpulan negatif atas kinerja.",
+          "desain_kpi_target": "Gunakan target jangka pendek yang sangat konkret dan terukur dengan sesi mentoring rutin dua mingguan.",
+          "kebutuhan_pelatihan": "Coaching penguatan self-efficacy, manajemen prokrastinasi, komunikasi asertif, dan pelatihan keterampilan dasar secara praktis (hands-on)."
+        }
+      }
     }
   ],
   "panduan_pengembangan_dan_coaching": {
     "untuk_individu": {
-      "fokus_grit": "Tetapkan 1 'Top Goal' jangka panjang dan berkomitmenlah tidak menggantinya selama minimal 6 bulan.",
-      "fokus_mindset": "Setiap kali mengalami kegagalan, tanyakan pada diri sendiri: 'Pelajaran apa yang bisa saya ambil untuk strategi berikutnya?'"
+      "fokus_grit": "Tetapkan 1 'Top Goal' jangka panjang yang bermakna dan berkomitmenlah tidak menggantinya selama minimal 90 hingga 180 hari.",
+      "fokus_mindset": "Setiap kali mengalami kegagalan, tanyakan pada diri sendiri: 'Strategi spesifik apa yang bisa saya perbaiki pada percobaan berikutnya?'"
     },
     "untuk_atasan_pembimbing": {
-      "pujian_berbasis_proses": "Pujilah kerja keras, ketekunan, dan strategi yang digunakan bawahan/anak ('Kerja bagus pada risetmu!'), BUKAN memuji kecerdasannya ('Kamu memang genius!').",
-      "pembinaan_kritik": "Sampaikan kritik secara spesifik pada tindakan yang dapat diubah, bukan pada karakter kepribadiannya."
+      "pujian_berbasis_proses": "Pujilah kerja keras, ketekunan, dan strategi yang digunakan ('Riset dan iterasimu sangat rapi!'), bukan memuji label bawaan ('Kamu memang jenius!').",
+      "pembinaan_kritik": "Sampaikan kritik secara spesifik pada tindakan atau karya yang dapat diubah, bukan pada karakter kepribadian individu."
     },
     "untuk_organisasi_hr": {
-      "budaya_agile": "Ciptakan lingkungan kerja yang menoleransi eksperimen terukur (fail fast, learn faster) agar karyawan tidak takut berinovasi.",
-      "seleksi_talenta": "Gunakan skor AGMI untuk mengidentifikasi talenta berpotensi tinggi (HiPo) yang tahan banting dalam penugasan ekspansi."
+      "budaya_agile": "Bangun rasa aman psikologis yang menoleransi eksperimen terukur (fail fast, learn faster) agar talenta berani berinovasi tanpa takut dihakimi.",
+      "seleksi_talenta": "Gunakan profil Dual Output AGMI untuk memetakan kebutuhan pendampingan talenta secara presisi—bukan sekadar melabeli skor tinggi atau rendah."
     }
   }
 }
