@@ -1,197 +1,1226 @@
 {
   "kode_tes": "KS9",
   "nama_tes": "APACA Learning Approach / Method Test (LAM)",
+  "versi_rubrik": "2.0-Premium",
   "psikolog_penanggung_jawab": {
-    "nama": "Dra. Fitriani Rahayu, M.Psi., Psikolog",
-    "sipp": "2026-0819-PSI-01"
+    "nama": "Tim Asesmen APACA",
+    "sipp": "-"
   },
-  "informasi_umum": "Instrumen LAM memetakan pendekatan makro pembelajaran siswa yang mencakup sumber kendali, metodologi kognitif, preferensi struktur, dan orientasi motivasi. Hasil tes ini bukan pengukur IQ, melainkan panduan ekosistem belajar yang paling optimal untuk memaksimalkan potensi anak.",
-  
+  "informasi_umum": "Instrumen APACA Learning Approach / Method (LAM) memetakan arsitektur makro pendekatan pembelajaran individu yang mencakup empat pilar utama: sumber kendali belajar, metodologi aktivitas kognitif, kebutuhan struktur, dan orientasi motivasi. Hasil asesmen ini bukan merupakan pengukur kecerdasan intelektual (IQ) ataupun vonis batas kemampuan akademik, melainkan peta diagnostik ekosistem belajar paling optimal agar potensi siswa/mahasiswa dapat berkembang tanpa gesekan psikologis yang tidak perlu.",
+  "batasan_penggunaan": "Profil pendekatan belajar bersifat dinamis dan dapat berkembang seiring kematangan usia, tuntutan jenjang pendidikan, serta pengalaman belajar. Gunakan laporan ini sebagai panduan kolaborasi antara peserta, orang tua, dan pendidik untuk merancang strategi belajar yang adaptif, bukan sebagai label kaku yang membatasi ruang eksplorasi.",
+
+  "response_pattern_notes": {
+    "tajam": {
+      "label": "Profil Terdiferensiasi Tajam (Spesifik)",
+      "warna": "#0284c7",
+      "deskripsi": "Peserta menunjukkan preferensi belajar yang sangat tegas dengan rentang kontras tinggi antara metode yang disukai dan yang dihindari. Keunggulannya, strategi pendampingan dapat dirancang secara sangat presisi; namun peserta membutuhkan jembatan adaptasi khusus saat berada di kelas konvensional yang tidak sesuai gaya alaminya."
+    },
+    "adaptif": {
+      "label": "Profil Adaptif & Seimbang (Fleksibel)",
+      "warna": "#059669",
+      "deskripsi": "Sebaran skor peserta relatif seimbang tanpa kontras ekstrem antar pendekatan. Ini menandakan kelenturan kognitif yang baik: peserta mampu bertahan dan belajar di berbagai format kelas, meskipun tetap memiliki beberapa preferensi relatif tertinggi yang akan mempercepat performa bila dioptimalkan."
+    },
+    "tinggi_ekstrem": {
+      "label": "Catatan Klinis: Kecenderungan Respon Tinggi (Acquiescence)",
+      "warna": "#d97706",
+      "deskripsi": "Rata-rata keseluruhan jawaban peserta sangat tinggi di hampir seluruh pernyataan. Hal ini dapat mencerminkan antusiasme belajar yang luas dan keterbukaan terhadap hampir semua metode, atau kecenderungan menyetujui pernyataan secara umum. Fokuskan interpretasi pada 1–2 sub-dimensi dengan skor relatif tertinggi di tiap pilar."
+    },
+    "rendah_ekstrem": {
+      "label": "Catatan Klinis: Kecenderungan Respon Rendah / Kelelahan Belajar",
+      "warna": "#dc2626",
+      "deskripsi": "Rata-rata keseluruhan skor berada di zona rendah pada sebagian besar dimensi. Pola ini perlu dicermati sebagai kemungkinan kejenuhan akademik (academic burnout), rendahnya motivasi belajar saat ini, atau sikap sangat selektif terhadap lingkungan belajar. Disarankan memulai dari pendekatan dengan skor relatif tertinggi secara bertahap tanpa tekanan target nilai."
+    },
+    "normal": {
+      "label": "Pola Respon Valid & Konsisten",
+      "warna": "#0f766e",
+      "deskripsi": "Distribusi jawaban pada 100 butir pernyataan menunjukkan variasi yang wajar dan konsisten. Hasil pemetaan ini dapat diandalkan sebagai gambaran objektif atas preferensi metodologi belajar peserta saat ini."
+    }
+  },
+
+  "indeks_fleksibilitas": {
+    "Tinggi": {
+      "label": "Fleksibilitas Belajar Tinggi",
+      "warna": "#059669",
+      "deskripsi": "Peserta memiliki daya adaptasi tinggi terhadap berbagai gaya mengajar dan suasana kelas. Ia tetap dapat menyerap materi secara efektif meski metode pengajaran berubah-ubah."
+    },
+    "Moderat": {
+      "label": "Fleksibilitas Belajar Moderat",
+      "warna": "#0284c7",
+      "deskripsi": "Peserta cukup mampu beradaptasi pada beberapa metode alternatif, namun performa puncaknya baru benar-benar keluar ketika 1–2 pilar dominannya terpenuhi."
+    },
+    "Spesifik": {
+      "label": "Fleksibilitas Belajar Spesifik (Sensitif Lingkungan)",
+      "warna": "#d97706",
+      "deskripsi": "Peserta sangat sensitif terhadap kecocokan metode belajar. Di lingkungan yang tepat ia dapat melesat jauh, tetapi di lingkungan yang berlawanan ia cepat kehilangan energi dan motivasi."
+    }
+  },
+
+  "arketipe_pembelajar": {
+    "kombinasi": [
+      {
+        "id": "ark_independent_solver",
+        "syarat_sumber": "Self-directed",
+        "syarat_orientasi": ["Problem-oriented", "Skill-oriented"],
+        "gelar": "The Independent Problem-Solver",
+        "tagline": "Mandiri, taktis, dan selalu mencari solusi nyata dari setiap ilmu yang dipelajari.",
+        "deskripsi_singkat": "Tipe pemelajar yang tidak menunggu disuruh dan tidak puas hanya dengan teori di atas kertas. Ia melesat paling cepat saat diberi ruang otonomi untuk memecahkan tantangan konkret dengan caranya sendiri."
+      },
+      {
+        "id": "ark_autonomous_scholar",
+        "syarat_sumber": "Self-directed",
+        "syarat_orientasi": ["Knowledge-oriented", "Mastery-oriented"],
+        "gelar": "The Autonomous Scholar",
+        "tagline": "Pemikir mendalam yang membangun penguasaan ilmu secara mandiri hingga ke akar.",
+        "deskripsi_singkat": "Memiliki mesin rasa ingin tahu internal yang kuat dan disiplin riset alami. Ia menikmati proses mendalami suatu topik secara menyeluruh tanpa perlu diawasi secara ketat."
+      },
+      {
+        "id": "ark_free_explorer",
+        "syarat_sumber": "Self-directed",
+        "syarat_orientasi": ["Exploration-oriented"],
+        "gelar": "The Boundless Explorer",
+        "tagline": "Penjelajah gagasan yang tumbuh subur di ruang kebebasan dan lintas disiplin.",
+        "deskripsi_singkat": "Didorong oleh rasa penasaran luas yang sering melampaui batas silabus resmi. Ia mudah menghubungkan ide dari berbagai bidang jika tidak dikekang rutinitas kaku."
+      },
+      {
+        "id": "ark_self_achiever",
+        "syarat_sumber": "Self-directed",
+        "syarat_orientasi": ["Performance-oriented"],
+        "gelar": "The Self-Driven Achiever",
+        "tagline": "Mandiri, berorientasi target, dan mampu mengatur strategi sendiri demi prestasi puncak.",
+        "deskripsi_singkat": "Menggabungkan inisiatif tinggi dengan ambisi terukur. Ia mampu merancang ritme belajar sendiri selama standar keberhasilan dan target pencapaiannya jelas."
+      },
+      {
+        "id": "ark_structured_achiever",
+        "syarat_sumber": "Teacher-directed",
+        "syarat_orientasi": ["Performance-oriented", "Knowledge-oriented"],
+        "gelar": "The Structured Achiever",
+        "tagline": "Tekun, sistematis, dan bersinar terang di bawah bimbingan instruktur yang terarah.",
+        "deskripsi_singkat": "Memiliki ketaatan tinggi terhadap alur pembelajaran formal. Ketika arahan guru dan kriteria penilaian disampaikan dengan jernih, ia mampu mengeksekusi materi dengan ketelitian tinggi."
+      },
+      {
+        "id": "ark_guided_craftsman",
+        "syarat_sumber": "Teacher-directed",
+        "syarat_orientasi": ["Skill-oriented", "Mastery-oriented", "Problem-oriented"],
+        "gelar": "The Methodical Apprentice",
+        "tagline": "Menyerap keahlian langkah demi langkah melalui contoh langsung dari pengajar berpengalaman.",
+        "deskripsi_singkat": "Belajar paling efektif melalui pemodelan (modeling) dari figur ahli. Setelah pondasi awal dipahami dengan benar lewat instruksi jelas, ketekunannya menguasai keterampilan sangat kuat."
+      },
+      {
+        "id": "ark_social_catalyst",
+        "syarat_sumber": "Peer learning",
+        "syarat_orientasi": ["Exploration-oriented", "Knowledge-oriented", "Problem-oriented"],
+        "gelar": "The Social Knowledge Catalyst",
+        "tagline": "Menajamkan pemahaman lewat dialog hidup dan pertukaran ide bersama rekan sebaya.",
+        "deskripsi_singkat": "Otaknya bekerja paling aktif saat berinteraksi sosial. Menjelaskan ulang materi kepada teman atau berdiskusi dua arah membuatnya menyerap konsep jauh lebih cepat daripada membaca sendirian."
+      },
+      {
+        "id": "ark_team_builder",
+        "syarat_sumber": "Collaborative learning",
+        "syarat_orientasi": ["Problem-oriented", "Skill-oriented", "Performance-oriented"],
+        "gelar": "The Collaborative Builder",
+        "tagline": "Produktif dalam sinergi tim untuk mewujudkan target dan karya nyata bersama.",
+        "deskripsi_singkat": "Energi belajarnya berlipat ganda ketika memiliki peran jelas di dalam kelompok. Ia menyukai dinamika kerja tim yang saling melengkapi demi hasil bersama yang terukur."
+      },
+      {
+        "id": "ark_mentored_specialist",
+        "syarat_sumber": "Mentored learning",
+        "syarat_orientasi": ["Mastery-oriented", "Skill-oriented", "Performance-oriented"],
+        "gelar": "The Mentored Specialist",
+        "tagline": "Berkembang pesat melalui pendampingan personal dan umpan balik mendalam satu-lawan-satu.",
+        "deskripsi_singkat": "Sangat menghargai hubungan intelektual yang dekat dengan mentor atau tutor. Koreksi personal yang cepat dan spesifik memicu lonjakan kualitas belajarnya secara signifikan."
+      }
+    ],
+    "fallback_by_sumber": {
+      "Teacher-directed": {
+        "gelar": "The Guided Learner",
+        "tagline": "Optimal saat memperoleh pijakan materi yang jelas dan sistematis dari pengajar.",
+        "deskripsi_singkat": "Membutuhkan kejelasan arah di tahap awal agar energi mentalnya fokus pada pemahaman isi pelajaran, bukan kebingungan menentukan langkah."
+      },
+      "Self-directed": {
+        "gelar": "The Self-Navigated Learner",
+        "tagline": "Pemegang kendali penuh atas ritme, arah, dan kedalaman belajarnya sendiri.",
+        "deskripsi_singkat": "Memiliki inisiatif belajar internal yang kuat dan berkembang optimal ketika diberi kepercayaan serta akses sumber daya yang kaya."
+      },
+      "Peer learning": {
+        "gelar": "The Interactive Peer Learner",
+        "tagline": "Tumbuh melalui percakapan setara dan saling belajar bersama teman sebaya.",
+        "deskripsi_singkat": "Interaksi sejawat bukan distraksi baginya, melainkan medium utama untuk menguji pemahaman dan mempertahankan motivasi."
+      },
+      "Collaborative learning": {
+        "gelar": "The Synergistic Team Learner",
+        "tagline": "Menghasilkan performa terbaik melalui kerja tim yang terorganisasi dan saling mendukung.",
+        "deskripsi_singkat": "Termotivasi oleh tanggung jawab kolektif dan pembagian peran yang jelas dalam menuntaskan proyek atau tantangan belajar."
+      },
+      "Mentored learning": {
+        "gelar": "The Personalized Protege",
+        "tagline": "Melesat paling cepat lewat bimbingan personal dan diskusi terarah bersama mentor.",
+        "deskripsi_singkat": "Membutuhkan ruang aman untuk bertanya secara intensif dan mendapatkan umpan balik individual yang disesuaikan dengan kecepatannya."
+      }
+    }
+  },
+
   "rubrik_dimensi": {
     "Sumber_Pembelajaran": {
-      "deskripsi": "Mengukur tingkat independensi dan orientasi interaksi anak dalam memandu proses belajarnya.",
+      "label_tampilan": "Sumber Kendali Belajar",
+      "deskripsi": "Mengukur tingkat independensi dan orientasi interaksi sosial yang paling efektif dalam memandu proses belajar peserta.",
       "sub_dimensi": {
         "Teacher-directed": {
-          "deskripsi_profil": "Anak sangat bergantung pada instruksi penuh dan penjelasan langsung dari guru atau figur otoritas.",
-          "insight_untuk_orangtua": "Jangan paksa anak untuk belajar murni otodidak. Mereka butuh Anda duduk di sampingnya sebagai 'guru' untuk membedah materi di awal waktu belajar.",
-          "rekomendasi_sekolah": "Berikan paparan materi (lecturing) yang jelas sebelum memberikan tugas mandiri. Siswa ini rentan cemas jika dilepas tanpa instruksi awal."
+          "label_id": "Terarah Pengajar / Figur Otoritas",
+          "deskripsi_profil": "Peserta memperoleh rasa aman kognitif dan pemahaman paling optimal ketika menerima penjelasan sistematis, contoh konkret, dan arahan bertahap langsung dari guru, dosen, atau orang tua. Ia lebih efisien menyerap fondasi konsep terlebih dahulu sebelum diminta mempraktikkannya secara mandiri.",
+          "pemicu_motivasi": "Instruksi awal yang runtut, contoh pengerjaan jelas, dan kejelasan ekspektasi dari pengajar.",
+          "pematah_semangat": "Dilepas tanpa panduan awal ('coba cari sendiri dulu') atau instruksi tugas yang samar.",
+          "insight_untuk_orangtua": "Jangan langsung memaksa anak belajar murni otodidak pada materi baru. Luangkan 15–20 menit pertama di awal sesi belajar untuk duduk mendampingi, membedah peta materi, dan memastikan ia paham contoh soal pertama sebelum dilepas mengerjakan sisanya.",
+          "rekomendasi_sekolah": "Terapkan model pemodelan bertahap (I Do → We Do → You Do). Berikan paparan konsep inti yang terstruktur sebelum menugaskan latihan mandiri agar siswa tidak mengalami kecemasan kognitif di awal.",
+          "strategi_untuk_siswa": "Gunakan teknik 'Pra-Baca & Catat Pertanyaan': baca ringkasan bab sebelum kelas dimulai, lalu catat poin penjelasan guru secara berurutan menggunakan metode Cornell Notes agar mudah diulang di rumah.",
+          "tanda_ketidakcocokan": "Mudah panik atau diam membeku (freeze) saat diberi tugas terbuka tanpa contoh; sering bertanya berulang kali 'ini maksudnya gimana?' atau menunda mulai karena takut salah langkah.",
+          "hindari_hal_ini": "Menyindir anak sebagai 'tidak mandiri' atau 'manja' hanya karena ia membutuhkan penjelasan awal, serta langsung memarahi saat ia banyak bertanya tentang prosedur tugas.",
+          "alat_dan_media_rekomendasi": [
+            "Video pembelajaran bertahap (step-by-step tutorial)",
+            "Modul cetak lengkap dengan contoh soal dan pembahasan",
+            "Template catatan Cornell Notes",
+            "Rekaman penjelasan guru/dosen untuk diulang"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Teacher-directed rendah namun kelas didominasi arahan satu arah dari guru, latih diri untuk mengambil 'benang merah' inti materi saja selama kelas, lalu olah ulang dengan gaya eksplorasi atau diskusi pribadi setelah jam pelajaran selesai."
         },
         "Self-directed": {
-          "deskripsi_profil": "Anak memiliki inisiatif tinggi untuk menentukan arah, materi, dan kecepatan belajarnya sendiri tanpa perlu disuruh.",
-          "insight_untuk_orangtua": "Fasilitasi anak dengan buku, internet, atau akses perpustakaan. Kurangi kontrol berlebih (micromanaging) pada jadwal belajarnya karena mereka sudah mandiri.",
-          "rekomendasi_sekolah": "Berikan ruang otonomi. Siswa tipe ini sangat cocok untuk program pengayaan (enrichment) atau proyek riset mandiri."
+          "label_id": "Mandiri / Otonomi Tinggi",
+          "deskripsi_profil": "Peserta memiliki motor penggerak internal yang kuat untuk menentukan tujuan, memilih referensi, serta mengatur kecepatan belajarnya sendiri. Ia merasa jauh lebih bersemangat saat dipercaya memegang kendali atas proses kognitifnya dibandingkan terus-menerus diatur secara mikro.",
+          "pemicu_motivasi": "Kebebasan memilih sumber belajar, ruang otonomi mengatur jadwal, dan kepercayaan penuh atas target pribadi.",
+          "pematah_semangat": "Pengawasan mikro (micromanaging), jadwal kaku yang dipaksakan dari luar, atau materi yang diulang terlalu lambat.",
+          "insight_untuk_orangtua": "Berperanlah sebagai penyedia fasilitas (buku, akses internet sehat, ruang tenang, kursus daring) dan mitra diskusi, bukan mandor jadwal. Sepakati target hasil akhirnya saja, lalu biarkan anak mengatur cara dan urutan belajarnya.",
+          "rekomendasi_sekolah": "Berikan ruang akselerasi, modul pengayaan (enrichment), atau proyek riset independen. Jika tugas inti sudah selesai lebih cepat, siapkan tantangan lanjutan agar siswa tidak bosan.",
+          "strategi_untuk_siswa": "Terapkan sistem 'Self-Study Sprint': tentukan target mingguan sendiri, gunakan teknik Active Recall (menguji diri sendiri tanpa melihat buku), dan buat bank ringkasan digital pribadi yang terus diperbarui.",
+          "tanda_ketidakcocokan": "Tampak membangkang, cepat bosan, sengaja mengabaikan tugas rutin yang dianggap sepele, atau kehilangan gairah belajar ketika terlalu sering disuruh-suruh.",
+          "hindari_hal_ini": "Mengintervensi cara belajarnya setiap 10 menit, memaksakan satu metode catatan baku, atau meremehkan sumber belajar tambahan yang ia temukan sendiri.",
+          "alat_dan_media_rekomendasi": [
+            "Aplikasi manajemen pengetahuan (Notion / Obsidian)",
+            "Platform belajar mandiri daring & perpustakaan digital",
+            "Flashcard spaced-repetition (Anki / Quizlet)",
+            "Buku referensi mendalam & jurnal populer"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Self-directed rendah namun dituntut belajar mandiri (seperti kuliah daring atau persiapan ujian), pecah waktu belajar menjadi blok sangat pendek (15–20 menit) dengan daftar centang konkret yang dibuat bersama orang tua atau teman belajar."
         },
         "Peer learning": {
-          "deskripsi_profil": "Anak menyerap informasi paling cepat ketika berinteraksi, berdiskusi, atau saling mengajari dengan teman sebayanya.",
-          "insight_untuk_orangtua": "Izinkan anak untuk sering melakukan kerja kelompok atau video call dengan temannya saat belajar. Bagi mereka, berdiskusi dengan teman adalah proses kognitif, bukan sekadar main-main.",
-          "rekomendasi_sekolah": "Gunakan metode tutor sebaya di kelas. Jadikan siswa ini sebagai penggerak kelompok diskusi kecil."
+          "label_id": "Belajar Bersama Teman Sebaya",
+          "deskripsi_profil": "Peserta memproses dan mengendapkan informasi paling kuat melalui interaksi sejawat yang setara. Bagi profil ini, berbicara, bertukar catatan, saling mengetes, dan menjelaskan ulang materi kepada teman merupakan mekanisme kognitif utama—bukan sekadar aktivitas bersosialisasi.",
+          "pemicu_motivasi": "Kelompok belajar sebaya, sesi saling tanya-jawab dengan teman, dan suasana belajar yang hangat secara sosial.",
+          "pematah_semangat": "Belajar terisolasi sendirian di kamar dalam waktu lama tanpa ruang bertukar pikiran.",
+          "insight_untuk_orangtua": "Jangan langsung melarang anak belajar bersama teman atau belajar lewat panggilan video. Bantu mereka menetapkan aturan sederhana (misal: 45 menit bahas materi, 10 menit istirahat) agar sesi belajar bersama tetap produktif.",
+          "rekomendasi_sekolah": "Manfaatkan metode tutor sebaya (peer tutoring) dan pasangan diskusi (think-pair-share). Menunjuk siswa ini menjelaskan materi ke teman yang kesulitan justru akan melipatgandakan pemahamannya sendiri.",
+          "strategi_untuk_siswa": "Gunakan 'Feynman Peer Method': setelah mempelajari satu bab, ajak 1–2 teman untuk bergantian menjelaskan ulang konsep tersebut dengan bahasa sederhana selama 5 menit, lalu saling menguji dengan soal acak.",
+          "tanda_ketidakcocokan": "Cepat mengantuk, melamun, mudah terdistraksi gawai saat belajar sendirian, serta merasa berat memulai belajar bila tidak ada teman seperjuangan.",
+          "hindari_hal_ini": "Mengisolasi anak belajar sendirian sebagai hukuman, atau langsung menuduh kerja kelompok sebagai 'alasan main-main' tanpa melihat hasil pemahamannya.",
+          "alat_dan_media_rekomendasi": [
+            "Sesi belajar kelompok daring (Discord Study Room / Google Meet)",
+            "Dokumen catatan kolaboratif (Google Docs / Miro)",
+            "Kartu kuis tanya-jawab berpasangan",
+            "Komunitas belajar atau klub mata pelajaran"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Peer learning rendah namun guru mewajibkan belajar kelompok dengan teman sebaya, siapkan catatan pribadi terlebih dahulu sebelum diskusi agar tetap merasa nyaman, lalu ambil peran sebagai penyimak aktif atau penyusun rangkuman."
         },
         "Collaborative learning": {
-          "deskripsi_profil": "Anak sangat produktif dan termotivasi ketika bekerja dalam format tim untuk menyelesaikan sebuah tugas bersama.",
-          "insight_untuk_orangtua": "Latih anak keterampilan komunikasi asertif agar mereka tidak mendominasi atau malah pasif saat kerja kelompok.",
-          "rekomendasi_sekolah": "Sering berikan tugas kolaboratif yang menuntut pembagian peran yang jelas dalam tim."
+          "label_id": "Kolaboratif Berbasis Tim",
+          "deskripsi_profil": "Peserta menemukan puncak produktivitas dan tanggung jawabnya ketika bekerja dalam tim terstruktur dengan tujuan bersama. Ia terdorong oleh rasa saling membutuhkan antar anggota tim dan merasa lebih kreatif saat menggabungkan keahliannya dengan kontribusi orang lain.",
+          "pemicu_motivasi": "Proyek tim dengan pembagian peran jelas, target bersama, dan suasana kerja sama yang saling menghargai.",
+          "pematah_semangat": "Kompetisi individual yang kaku, tugas soliter berkepanjangan, atau anggota tim yang pasif (free-rider).",
+          "insight_untuk_orangtua": "Latih keterampilan komunikasi asertif dan negosiasi peran di rumah agar anak tahu cara menghadapi teman tim yang pasif tanpa memikul seluruh beban sendiri ataupun bersikap terlalu dominan.",
+          "rekomendasi_sekolah": "Rancang tugas kelompok berbasis peran eksplisit (misal: koordinator, periset, desainer, presenter) lengkap dengan evaluasi kontribusi individu agar kolaborasi berjalan adil.",
+          "strategi_untuk_siswa": "Saat memulai kerja tim, langsung buat papan pembagian tugas kecil (siapa mengerjakan apa dan kapan tenggatnya). Gunakan metode 'jigsaw' di mana tiap anggota menguasai satu sub-bab lalu menyatukannya menjadi ringkasan tim.",
+          "tanda_ketidakcocokan": "Merasa kesepian dan kehilangan energi pada tugas individu yang panjang, atau sebaliknya menjadi sangat frustrasi jika masuk ke kelompok yang tidak terkoordinasi dengan baik.",
+          "hindari_hal_ini": "Menilai kemampuan anak semata-mata dari ujian tertulis individu tanpa memberi ruang unjuk kerja proyek tim, atau membiarkan anak terjebak mengerjakan seluruh tugas kelompok sendirian.",
+          "alat_dan_media_rekomendasi": [
+            "Papan kolaborasi proyek (Trello / Notion Team / Canva Whiteboard)",
+            "Presentasi kolaboratif (Google Slides / Canva)",
+            "Checklist pembagian peran tim",
+            "Forum diskusi kelompok terstruktur"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Collaborative learning rendah namun diwajibkan mengikuti tugas tim, segera usulkan pembagian sub-tugas yang jelas sejak hari pertama sehingga kamu tetap bisa mengerjakan porsi bagianmu secara tenang dan mandiri sebelum digabungkan."
         },
         "Mentored learning": {
-          "deskripsi_profil": "Anak membutuhkan pendampingan personal secara berkala (one-on-one) dari ahli, guru, atau tutor.",
-          "insight_untuk_orangtua": "Menyewa jasa guru les privat atau mentor khusus akan jauh lebih efektif bagi anak ini dibandingkan mendaftarkannya ke bimbingan belajar kelas besar.",
-          "rekomendasi_sekolah": "Berikan sesi konsultasi atau umpan balik individual (feedback session) secara berkala."
+          "label_id": "Pendampingan Personal (Mentoring 1-on-1)",
+          "deskripsi_profil": "Peserta menyerap ilmu secara eksponensial ketika mendapatkan perhatian personal, dialog mendalam, dan umpan balik khusus satu-lawan-satu dari figur yang lebih berpengalaman. Hubungan kepercayaan dengan mentor menjadi katalis utama keberaniannya bertanya dan memperbaiki kesalahan.",
+          "pemicu_motivasi": "Sesi bimbingan personal, umpan balik konstruktif yang spesifik, dan kedekatan intelektual dengan mentor.",
+          "pematah_semangat": "Kelas besar yang impersonal di mana siswa hanya menjadi angka, serta kritik umum tanpa arahan perbaikan personal.",
+          "insight_untuk_orangtua": "Dari sisi efektivitas biaya, menginvestasikan dana pada guru les privat atau mentor 1-on-1 (meski hanya 1–2 kali seminggu) jauh lebih berdampak bagi anak ini dibandingkan mendaftarkannya ke bimbingan belajar kelas besar.",
+          "rekomendasi_sekolah": "Jadwalkan sesi check-in singkat 5–10 menit secara berkala untuk memberikan umpan balik personal atas tugasnya. Catatan tulisan tangan spesifik pada lembar tugas sangat bermakna baginya.",
+          "strategi_untuk_siswa": "Manfaatkan jam konsultasi guru/dosen secara proaktif. Sebelum bertemu mentor, siapkan 3 pertanyaan paling spesifik tentang bagian yang belum paham agar waktu konsultasi menghasilkan terobosan maksimal.",
+          "tanda_ketidakcocokan": "Menarik diri atau malu bertanya di kelas besar, memendam kebingungan terlalu lama hingga tertinggal materi, dan merosot prestasinya jika merasa tidak 'dilihat' oleh pengajar.",
+          "hindari_hal_ini": "Memasukkan anak ke kelas tambahan berkapasitas besar lalu menyalahkannya jika nilainya tidak naik, atau hanya memberi komentar singkat 'bagus/kurang' tanpa penjelasan spesifik.",
+          "alat_dan_media_rekomendasi": [
+            "Sesi les privat / mentoring 1-on-1 (tatap muka atau daring)",
+            "Jurnal konsultasi berisi daftar pertanyaan & catatan evaluasi mentor",
+            "Platform umpan balik tugas terperinci (Google Docs Comment)",
+            "Program kakak asuh akademik / pembimbing khusus"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Mentored learning rendah namun kamu sedang dibimbing secara privat, komunikasikan secara sopan agar tutor tidak terlalu intens mengawasi setiap detik—minta waktu jeda untuk mencoba menyelesaikan soal sendiri sebelum dibahas."
         }
       }
     },
-    
+
     "Aktivitas_Utama": {
-      "deskripsi": "Mengukur jenis aktivitas proses belajar-mengajar yang paling efektif memicu pemahaman kognitif siswa.",
+      "label_tampilan": "Aktivitas Kognitif Utama",
+      "deskripsi": "Mengukur format aktivitas belajar-mengajar yang paling tajam memicu pemahaman mendalam, daya ingat, dan keterlibatan mental peserta.",
       "sub_dimensi": {
         "Lecture-based": {
-          "deskripsi_profil": "Pemahaman anak maksimal saat mendengarkan ceramah terstruktur dan penjelasan lisan formal.",
-          "insight_untuk_orangtua": "Sediakan lingkungan rumah yang tenang. Anak ini auditori dan visual; mereka sangat pandai mencatat dan menyimak penjelasan.",
-          "rekomendasi_sekolah": "Metode konvensional dengan presentasi PowerPoint yang sistematis sangat efektif untuk siswa ini."
+          "label_id": "Penjelasan Terstruktur & Paparan Lisan",
+          "deskripsi_profil": "Peserta memiliki kapasitas menyimak dan mengorganisasi informasi verbal-auditori yang kuat. Penjelasan lisan yang runtut, berlogika rapi, dan dilengkapi kerangka visual teratur memungkinkannya membangun peta konsep secara cepat di dalam pikiran.",
+          "pemicu_motivasi": "Paparan sistematis dari awal hingga akhir, alur logika jelas, dan suasana belajar yang tenang.",
+          "pematah_semangat": "Suasana kelas yang gaduh, penjelasan melompat-lompat tanpa kerangka, atau diskusi tanpa simpulan akhir.",
+          "insight_untuk_orangtua": "Pastikan ruang belajar rumah minim kebisingan latar. Ajak anak mengulang materi dengan mendengarkan penjelasan terstruktur (seperti video kuliah singkat atau podcast edukatif) sembari membuat catatan poin utama.",
+          "rekomendasi_sekolah": "Presentasi sistematis dengan slide poin-poin bersih, penekanan konsep kunci secara verbal, dan rangkuman di akhir sesi sangat efektif mendongkrak pemahamannya.",
+          "strategi_untuk_siswa": "Jangan menyalin kata per kata saat menyimak ceramah; tangkap struktur gagasan besarnya (Judul → 3 Poin Utama → Contoh), lalu buat ringkasan 5 kalimat di bagian bawah catatan dalam 24 jam.",
+          "tanda_ketidakcocokan": "Merasa lelah mental di kelas yang terlalu ramai atau tidak terarah, dan bingung menangkap inti pelajaran jika aktivitas kelas hanya berisi permainan tanpa rangkuman konsep.",
+          "hindari_hal_ini": "Memaksa anak belajar sambil dikelilingi suara televisi/keramaian atau mengabaikan pentingnya kesimpulan materi di akhir sesi.",
+          "alat_dan_media_rekomendasi": [
+            "Video pembelajaran & kuliah daring terstruktur",
+            "Audiobook & podcast edukatif",
+            "Slide presentasi ringkas (PDF handouts)",
+            "Aplikasi pencatat rapi (OneNote / GoodNotes / buku bergaris)"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Lecture-based rendah namun harus menyimak ceramah panjang di kelas/kuliah, ubah posisi pasif menjadi aktif: ubah penjelasan dosen menjadi sketsa diagram/mind-map, catat 1 pertanyaan kritis setiap 15 menit, dan hindari duduk di barisan paling belakang."
         },
         "Discussion-based": {
-          "deskripsi_profil": "Anak sangat terpancing untuk berpikir saat dihadapkan pada pertukaran gagasan, tanya-jawab, atau debat.",
-          "insight_untuk_orangtua": "Sering-seringlah ajak anak berdiskusi atau berdebat ringan tentang isu berita saat makan malam untuk melatih daya kritisnya.",
-          "rekomendasi_sekolah": "Gunakan metode socratic (tanya-jawab kritis) di kelas. Jangan paksa mereka hanya diam mendengarkan."
+          "label_id": "Diskusi, Dialog & Pertukaran Gagasan",
+          "deskripsi_profil": "Pemahaman peserta baru benar-benar terkunci ketika sebuah konsep diuji lewat tanya-jawab, adu argumen sehat, dan pertukaran perspektif. Mengutarakan pikiran secara lisan membantunya menyusun struktur logika dan mendeteksi celah pemahamannya sendiri.",
+          "pemicu_motivasi": "Forum tanya-jawab terbuka, debat konstruktif, dan pengajar yang mengundang sudut pandang siswa.",
+          "pematah_semangat": "Komunikasi satu arah yang melarang interupsi atau suasana kaku di mana siswa hanya diminta diam mencatat.",
+          "insight_untuk_orangtua": "Jadikan momen santai (seperti makan malam atau perjalanan di kendaraan) sebagai ruang obrolan kritis tentang berita, film, atau topik pelajaran. Mintalah pendapatnya dengan pertanyaan terbuka 'Menurut kamu kenapa bisa begitu?'",
+          "rekomendasi_sekolah": "Terapkan metode Socratic questioning (pertanyaan pemantik berantai), debat kelas ringan, atau seminar kecil agar energi verbal siswa tersalurkan menjadi daya analisis tajam.",
+          "strategi_untuk_siswa": "Saat belajar sendiri, praktikkan 'Self-Debate': baca satu konsep lalu ucapkan keras-keras pro-kontra atau contoh kebalikannya seolah sedang menjelaskan di depan panel diskusi.",
+          "tanda_ketidakcocokan": "Sering dianggap 'cerewet' atau suka menyela di kelas pasif, cepat mengantuk saat membaca teks panjang tanpa dialog, dan tampak pasif jika pendapatnya pernah dipotong secara kasar.",
+          "hindari_hal_ini": "Membungkam rasa ingin tahu verbal anak dengan kalimat 'sudah ikuti saja, tidak usah banyak debat' saat ia sedang mencoba memahami logika sebuah aturan.",
+          "alat_dan_media_rekomendasi": [
+            "Klub debat, forum kajian, atau kelompok diskusi",
+            "Perekam suara (Voice Memo) untuk melatih merangkum materi secara lisan",
+            "Kartu pertanyaan pemantik kritis",
+            "Video diskusi panel atau wawancara ahli"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Discussion-based rendah namun dinilai berdasarkan keaktifan bicara di kelas, tulis 1–2 poin gagasan di kertas terlebih dahulu sebelum angkat tangan, atau ajukan pertanyaan klarifikasi singkat daripada memaksakan diri berdebat panjang."
         },
         "Problem-Based Learning": {
-          "deskripsi_profil": "Rasa ingin tahu anak bangkit ketika ditantang untuk memecahkan sebuah masalah dunia nyata yang rumit.",
-          "insight_untuk_orangtua": "Jangan langsung berikan jawaban saat anak bertanya. Tantang mereka dengan: 'Menurut kamu, bagaimana cara kita menyelesaikan masalah ini?'",
-          "rekomendasi_sekolah": "Berikan studi kelayakan atau studi masalah nyata sebagai pemicu (trigger) sebelum mengajarkan teorinya."
+          "label_id": "Pemecahan Masalah Nyata",
+          "deskripsi_profil": "Otak peserta langsung menyala ketika disodori teka-teki, kendala nyata, atau persoalan kompleks yang menuntut jalan keluar. Ia memahami teori jauh lebih cepat saat melihat langsung bagaimana teori tersebut dipakai untuk mengurai masalah.",
+          "pemicu_motivasi": "Tantangan nyata yang belum ada jawabannya, soal analitis tingkat tinggi, dan misi pemecahan kendala.",
+          "pematah_semangat": "Hafalan definisi mentah tanpa konteks masalah atau latihan soal repetitif yang terlalu mudah.",
+          "insight_untuk_orangtua": "Saat anak bertanya atau menghadapi kesulitan, tahan keinginan untuk langsung memberi jawaban instan. Balikkan menjadi tantangan konstruktif: 'Menurut kamu, ada 2 cara apa saja yang bisa kita coba untuk bereskan ini?'",
+          "rekomendasi_sekolah": "Sajikan masalah pemicu (trigger problem) di awal pelajaran sebelum memperkenalkan rumus atau teori. Berikan soal berbasis HOTS (Higher Order Thinking Skills) dan studi pemecahan masalah.",
+          "strategi_untuk_siswa": "Balik alur belajarmu: sebelum membaca satu bab panjang, lihat dulu 3 soal cerita/masalah tersulit di akhir bab agar otakmu tahu 'masalah apa yang sedang dicari obatnya' saat membaca teori.",
+          "tanda_ketidakcocokan": "Cepat kehilangan fokus pada pelajaran berbasis hafalan murni, sering bertanya 'buat apa sih belajar rumus ini?', dan menurunkan usaha jika soal terasa terlalu mekanis.",
+          "hindari_hal_ini": "Menjejali anak dengan latihan hafalan berulang tanpa menunjukkan kegunaan praktisnya dalam memecahkan persoalan konkret.",
+          "alat_dan_media_rekomendasi": [
+            "Bank soal analitis / studi masalah (HOTS)",
+            "Diagram pemecahan masalah (Fishbone / Root-Cause Tree)",
+            "Platform tantangan logika & matematika (Brilliant.org / Kaggle mini)",
+            "Kompetisi pemecahan kasus & inovasi"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Problem-Based Learning rendah namun menghadapi soal cerita kompleks, pecah soal menjadi langkah kecil: garis bawahi data yang diketahui, tuliskan apa yang ditanyakan, lalu cocokkan satu per satu dengan rumus dasar yang sudah dipelajari."
         },
         "Project-Based Learning": {
-          "deskripsi_profil": "Anak paling menikmati belajar jika berujung pada pembuatan produk nyata (maket, video, laporan akhir).",
-          "insight_untuk_orangtua": "Sediakan alat peraga, bahan prakarya, atau perangkat digital di rumah. Biarkan mereka sibuk 'menciptakan' sesuatu.",
-          "rekomendasi_sekolah": "Evaluasi siswa ini melalui portofolio atau pameran karya (exhibition), bukan sekadar ujian pilihan ganda."
+          "label_id": "Berbasis Proyek & Penciptaan Karya",
+          "deskripsi_profil": "Peserta merasakan kepuasan kognitif tertinggi saat proses belajar berujung pada produk nyata—baik berupa maket, aplikasi, video, tulisan utuh, desain, maupun presentasi karya. Proses merancang dari nol hingga tuntas mengintegrasikan teori ke dalam memori jangka panjangnya.",
+          "pemicu_motivasi": "Menciptakan karya nyata yang bisa dilihat, dipamerkan, atau digunakan orang lain.",
+          "pematah_semangat": "Evaluasi yang semata-mata mengandalkan ujian pilihan ganda tanpa ruang berkarya.",
+          "insight_untuk_orangtua": "Sediakan 'pojok kreasi' sederhana di rumah (bahan prakarya, perangkat digital, atau papan ide). Ajak anak mengubah materi sekolah menjadi karya mini, misalnya infografis sejarah, poster sains, atau video ringkasan 1 menit.",
+          "rekomendasi_sekolah": "Optimalkan asesmen berbasis portofolio, proyek akhir lintas mata pelajaran, dan pameran karya (exhibition) agar potensi integratif siswa terlihat utuh.",
+          "strategi_untuk_siswa": "Ubah materi ujian menjadi 'Proyek Mini': misalnya rangkum satu semester pelajaran menjadi buku panduan visual (e-book mini), slide deck rapi, atau poster peta konsep besar untuk ditempel di dinding.",
+          "tanda_ketidakcocokan": "Nilai ujian pilihan ganda sering tidak mencerminkan kecerdasannya yang sebenarnya; tampak lesu saat hanya membaca buku teks, namun langsung berenergi ketika diminta membuat sesuatu.",
+          "hindari_hal_ini": "Menganggap kegiatan membuat proyek/karya sebagai 'buang-buang waktu' dibandingkan mengerjakan lembar soal pilihan ganda.",
+          "alat_dan_media_rekomendasi": [
+            "Aplikasi desain & presentasi karya (Canva / Figma / CapCut)",
+            "Portofolio digital pribadi (Notion / Google Sites)",
+            "Alat prakarya, kit elektronika, atau bahan maket",
+            "Papan perencanaan proyek (Kanban board)"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Project-Based Learning rendah namun mendapat tugas proyek besar, jangan langsung memikirkan hasil akhir yang rumit; buat kerangka sangat sederhana, pecah menjadi tugas harian berdurasi 30 menit, dan fokus pada kriteria penilaian minimum terlebih dahulu."
         },
         "Inquiry-Based Learning": {
-          "deskripsi_profil": "Anak menyukai investigasi mandiri dan proses mencari tahu jawaban atas rentetan pertanyaan kritis yang mengganjal.",
-          "insight_untuk_orangtua": "Fasilitasi sifat 'kepo' anak. Ajak mereka ke museum, perpustakaan, atau dorong mereka melakukan eksperimen sains kecil di rumah.",
-          "rekomendasi_sekolah": "Gunakan penugasan berbasis riset literatur mini atau observasi lapangan."
+          "label_id": "Investigasi & Riset Kritis",
+          "deskripsi_profil": "Peserta didorong oleh rasa ingin tahu investigatif yang dalam. Ia tidak mudah puas dengan jawaban permukaan; ia suka mengajukan rentetan pertanyaan 'mengapa' dan 'bagaimana buktinya', lalu menelusuri berbagai sumber untuk menyusun kesimpulan yang solid.",
+          "pemicu_motivasi": "Pertanyaan mendalam yang belum tuntas, kebebasan melakukan riset literatur, dan observasi ilmiah.",
+          "pematah_semangat": "Jawaban dogmatis ('pokoknya dari bukunya begitu') dan larangan mempertanyakan asumsi dasar.",
+          "insight_untuk_orangtua": "Pelihara sifat kritis dan 'kepo' anak sebagai aset intelektual. Ajak mengunjungi museum, pameran sains, perpustakaan, atau biasakan mencari jawaban bersama dari sumber tepercaya ketika muncul pertanyaan unik.",
+          "rekomendasi_sekolah": "Berikan penugasan berbasis riset mini, perbandingan dua sumber bacaan berbeda, atau laporan observasi lapangan yang menuntut pembuktian berbasis data.",
+          "strategi_untuk_siswa": "Gunakan teknik '5 Whys & Question Log': sediakan satu halaman khusus untuk menulis semua pertanyaan yang mengganjal saat membaca, lalu jadwalkan 20 menit riset terarah untuk menjawabnya agar fokus tetap terjaga.",
+          "tanda_ketidakcocokan": "Tampak skeptis atau tidak termotivasi saat hanya disuruh menyalin catatan dari papan tulis, atau malah tersesat dalam pencarian informasi tak berujung (rabbit hole) tanpa menyelesaikan tugas utama.",
+          "hindari_hal_ini": "Memarahi pertanyaan kritis anak karena dianggap menantang otoritas, atau melepasnya meriset tanpa batas waktu yang jelas.",
+          "alat_dan_media_rekomendasi": [
+            "Mesin pencari ilmiah & ensiklopedia (Google Scholar / Britannica)",
+            "Buku catatan riset & pertanyaan kritis",
+            "Dokumenter sains, sejarah, dan investigasi",
+            "Kit eksperimen sederhana & alat observasi"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Inquiry-Based Learning rendah namun diminta menyusun makalah riset, mulailah dari daftar pertanyaan pemandu yang diberikan guru dan batasi referensi pada 2–3 sumber utama yang paling jelas agar tidak kewalahan."
         },
         "Discovery Learning": {
-          "deskripsi_profil": "Anak benci diberi tahu jawaban akhir (spoiler). Mereka lebih suka menemukan pola atau rumus tersebut dengan usahanya sendiri.",
-          "insight_untuk_orangtua": "Biarkan anak melakukan 'trial and error'. Jangan memarahi jika mereka melakukan kesalahan saat mencoba hal baru.",
-          "rekomendasi_sekolah": "Sediakan fasilitas laboratorium eksplorasi dan kurangi pemberian rumus instan."
+          "label_id": "Penemuan Mandiri (Trial & Error)",
+          "deskripsi_profil": "Peserta memiliki kepuasan kognitif yang khas ketika berhasil menemukan pola, aturan, atau rumus dengan usahanya sendiri. Pemberian jawaban akhir terlalu cepat (spoiler) justru merampas momen 'aha!' yang menjadi kunci daya ingat jangka panjangnya.",
+          "pemicu_motivasi": "Ruang bereksperimen bebas, teka-teki pola, dan kebebasan mencoba lalu belajar dari kesalahan sendiri.",
+          "pematah_semangat": "Langsung diberi kunci jawaban/rumus instan atau dimarahi ketika percobaan pertama gagal.",
+          "insight_untuk_orangtua": "Ciptakan zona aman untuk salah (safe-to-fail zone) di rumah. Ketika anak mencoba merakit sesuatu atau mengerjakan soal dengan cara berbeda, biarkan ia bereksplorasi dulu sebelum memberi petunjuk halus.",
+          "rekomendasi_sekolah": "Kurangi pemberian rumus instan di menit pertama. Sediakan lembar eksplorasi pola atau aktivitas laboratorium terarah agar siswa menemukan prinsip dasarnya sendiri sebelum dikukuhkan secara formal.",
+          "strategi_untuk_siswa": "Saat belajar rumus atau konsep baru, tutup bagian pembahasannya terlebih dahulu. Coba tebak pola dari 2 contoh pertama selama 5 menit sebelum membuka penjelasan resmi—otakmu akan mengingatnya 2 kali lebih kuat.",
+          "tanda_ketidakcocokan": "Mudah jenuh saat didikte langkah demi langkah, dan kehilangan kepercayaan diri jika lingkungan terlalu cepat menghakimi kesalahan awal sebagai kegagalan.",
+          "hindari_hal_ini": "Terlalu cepat mengambil alih tugas anak saat melihatnya kesulitan sedikit, atau menuntut satu cara tunggal untuk mencapai jawaban yang benar.",
+          "alat_dan_media_rekomendasi": [
+            "Simulasi interaktif sains & matematika (PhET Interactive Simulations)",
+            "Permainan teka-teki pola, logika, dan coding visual",
+            "Lembar eksplorasi mandiri sebelum baca teori",
+            "Eksperimen laboratorium & bongkar-pasang perangkat"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Discovery Learning rendah namun pengajar menuntut siswa mencari pola sendiri, jangan ragu melihat contoh terpecahkan (worked example) dari buku referensi terlebih dahulu agar kamu memiliki peta jalan sebelum mencoba latihan."
         },
         "Case-Based Learning": {
-          "deskripsi_profil": "Anak lebih mudah mencerna pelajaran jika dikaitkan dengan profil tokoh nyata, sejarah, atau kasus bisnis riil.",
-          "insight_untuk_orangtua": "Belikan anak buku biografi tokoh, sejarah, atau dokumenter nyata sebagai bahan pelengkap belajarnya.",
-          "rekomendasi_sekolah": "Gunakan contoh kasus perusahaan atau kronologi sejarah nyata sebagai medium pengantar teori."
+          "label_id": "Studi Kasus & Konteks Dunia Nyata",
+          "deskripsi_profil": "Peserta mencerna konsep abstrak paling tajam ketika dibungkus dalam kisah nyata, kronologi sejarah, dilema bisnis, atau biografi tokoh. Cerita konkret menjadi 'jangkar memori' yang membuat teori rumit langsung masuk akal dan relevan.",
+          "pemicu_motivasi": "Kisah nyata, studi kasus perusahaan/sejarah, analisis keputusan tokoh, dan contoh terapan nyata.",
+          "pematah_semangat": "Teori murni yang terlalu abstrak tanpa contoh kejadian nyata di lapangan.",
+          "insight_untuk_orangtua": "Lengkapi bahan belajar anak dengan biografi tokoh inspiratif, dokumenter sejarah/sains, atau berita aktual yang berkaitan dengan pelajaran sekolahnya agar konsep terasa hidup.",
+          "rekomendasi_sekolah": "Awali penjelasan teori dengan satu kasus nyata (berita terkini, dilema etika, kasus ekonomi/sains), lalu ajak siswa membedah faktor penyebab dan dampaknya menggunakan teori pelajaran.",
+          "strategi_untuk_siswa": "Gunakan teknik '1 Teori = 1 Kasus Nyata': setiap selesai membaca satu konsep abstrak, cari satu kejadian nyata di berita, sejarah, atau kehidupan sehari-hari yang menjadi contoh konsep tersebut dan tuliskan di pinggir catatan.",
+          "tanda_ketidakcocokan": "Sulit mengingat definisi abstrak yang berdiri sendiri dan sering kesulitan menjawab soal teori jika tidak bisa membayangkan wujud nyatanya di kehidupan sehari-hari.",
+          "hindari_hal_ini": "Mengajarkan konsep murni berbasis simbol/definisi baku tanpa mengaitkannya dengan fenomena nyata yang dekat dengan dunia anak.",
+          "alat_dan_media_rekomendasi": [
+            "Buku biografi, sejarah populer, dan analisis kasus nyata",
+            "Kanal dokumenter edukatif & jurnalisme data",
+            "Kumpulan studi kasus (Harvard/mini case studies sesuai jenjang)",
+            "Catatan analogi & contoh kejadian aktual"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Case-Based Learning rendah namun ujian memakai narasi studi kasus panjang, gunakan stabilo untuk menandai hanya kata kunci konsep dan angka penting, lalu abaikan detail cerita tambahan agar tidak terkecoh."
         },
         "Experiential Learning": {
-          "deskripsi_profil": "Anak adalah pemelajar taktil/kinestetik. Mereka harus mengalami, menyentuh, atau mempraktikkan langsung agar paham.",
-          "insight_untuk_orangtua": "Anak ini akan kesulitan belajar jika hanya dikurung di kamar. Sering ajak mereka ke alam, workshop keterampilan, atau aktivitas fisik.",
-          "rekomendasi_sekolah": "Siswa ini sangat membutuhkan kegiatan praktikum, field trip, atau observasi alam."
+          "label_id": "Praktik Langsung & Pengalaman Kinestetik",
+          "deskripsi_profil": "Peserta adalah pemelajar berbasis pengalaman langsung (hands-on). Informasi berpindah dari memori jangka pendek ke jangka panjang paling efektif ketika melibatkan gerakan tubuh, sentuhan alat peraga, praktikum langsung, atau pengamatan nyata di lapangan.",
+          "pemicu_motivasi": "Praktikum laboratorium, kunjungan lapangan (field trip), workshop keterampilan, dan belajar sambil bergerak.",
+          "pematah_semangat": "Duduk diam menatap buku atau layar berjam-jam tanpa aktivitas fisik maupun praktik nyata.",
+          "insight_untuk_orangtua": "Jangan kurung anak duduk kaku di meja belajar selama 2 jam penuh. Gunakan sesi singkat diselingi gerak ringan, manfaatkan objek nyata di rumah sebagai alat peraga, dan jadwalkan kunjungan edukatif luar ruang.",
+          "rekomendasi_sekolah": "Perbanyak porsi praktikum, penggunaan alat peraga fisik, observasi lingkungan sekitar sekolah, dan aktivitas belajar yang melibatkan perpindahan posisi atau praktik langsung.",
+          "strategi_untuk_siswa": "Belajarlah sambil melibatkan gerak: berjalan pelan saat menghafal poin penting, gunakan papan tulis kecil berdiri, buat model fisik sederhana dari materi, dan terapkan teknik Pomodoro (25 menit fokus + 5 menit peregangan fisik).",
+          "tanda_ketidakcocokan": "Gelisah di kursi, sering mengetuk-ngetuk pena, mudah bosan dan mengantuk saat sesi duduk pasif berkepanjangan—yang sering keliru dilabeli sebagai 'tidak bisa fokus'.",
+          "hindari_hal_ini": "Memaksa anak duduk mematung tanpa jeda gerak, atau mencabut kegiatan ekstrakurikuler fisik/praktikum ketika nilai akademiknya menurun.",
+          "alat_dan_media_rekomendasi": [
+            "Alat peraga fisik, model 3D, dan kit praktikum",
+            "Papan tulis kecil (whiteboard) untuk belajar sambil berdiri",
+            "Workshop keterampilan, kunjungan museum/alam, dan magang mini",
+            "Timer Pomodoro dengan jeda peregangan fisik"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Experiential Learning rendah namun harus mengikuti praktikum lapangan atau laboratorium, baca prosedur tertulis dan tonton video demonstrasi praktikum terlebih dahulu sebelum memegang alat agar lebih tenang dan percaya diri."
         },
         "Simulation-Based": {
-          "deskripsi_profil": "Anak belajar paling optimal melalui gladi resik, bermain peran (role-play), atau simulasi lingkungan.",
-          "insight_untuk_orangtua": "Jika anak akan menghadapi ujian lisan atau presentasi, bantu mereka melakukan gladi resik (mock-up) di rumah.",
-          "rekomendasi_sekolah": "Gunakan software simulator atau permainan peran (drama sejarah) dalam kelas."
+          "label_id": "Simulasi, Role-Play & Gladi Resik",
+          "deskripsi_profil": "Peserta membangun penguasaan dan kepercayaan diri tertinggi melalui latihan tiruan yang menyerupai kondisi sebenarnya—seperti bermain peran (role-play), simulasi komputer, maupun try-out berwaktu. Mengalami skenario dalam ruang aman menghapus kecemasan saat menghadapi situasi riil.",
+          "pemicu_motivasi": "Gladi resik, simulasi skenario nyata, role-play, dan try-out dengan kondisi menyerupai ujian asli.",
+          "pematah_semangat": "Langsung diterjunkan ke ujian atau presentasi penting tanpa kesempatan latihan simulasi terlebih dahulu.",
+          "insight_untuk_orangtua": "Sebelum ujian lisan, wawancara, atau presentasi sekolah, luangkan waktu 15 menit menjadi 'audiens' gladi resik anak di rumah. Untuk ujian tulis, biasakan melakukan try-out menggunakan pengatur waktu nyata.",
+          "rekomendasi_sekolah": "Integrasikan simulasi peran (misal: sidang sejarah, simulasi pasar ekonomi, praktik wawancara), perangkat lunak simulator, dan latihan soal berwaktu sebelum asesmen sesungguhnya.",
+          "strategi_untuk_siswa": "Jangan hanya membaca ulang catatan menjelang ujian—lakukan 'Simulasi Penuh': kerjakan paket soal lengkap dengan timer ketat tanpa membuka buku, lalu evaluasi hasilnya untuk memetakan titik lemah.",
+          "tanda_ketidakcocokan": "Sering merasa gugup atau blank saat hari-H ujian/presentasi meski sebenarnya sudah membaca materi, karena belum pernah melatih skenario performanya secara nyata.",
+          "hindari_hal_ini": "Menganggap persiapan sudah cukup hanya karena anak sudah 'membaca buku sampai habis' tanpa diuji lewat simulasi kondisi nyata.",
+          "alat_dan_media_rekomendasi": [
+            "Try-out berwaktu & bank simulasi ujian (CBT)",
+            "Perangkat lunak simulator (PhET, lab virtual, simulasi bisnis)",
+            "Sesi gladi resik presentasi direkam kamera ponsel",
+            "Permainan peran (role-play) skenario bahasa atau sosial"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Simulation-Based rendah namun kelas menggunakan role-play atau drama simulasi, pilih peran di balik layar yang terstruktur (seperti penulis naskah skenario, pengamat, atau pencatat hasil) atau berlatih skrip singkat sebelumnya."
         },
         "Game-Based Learning": {
-          "deskripsi_profil": "Anak termotivasi oleh elemen kompetisi, perolehan poin, lencana, dan ritme permainan interaktif.",
-          "insight_untuk_orangtua": "Gunakan aplikasi belajar berformat permainan. Berikan reward kecil jika anak berhasil menuntaskan target belajarnya.",
-          "rekomendasi_sekolah": "Integrasikan kuis interaktif seperti Kahoot! atau Quizizz sebagai format ulangan harian."
+          "label_id": "Gamifikasi, Tantangan & Permainan Interaktif",
+          "deskripsi_profil": "Sistem dopamin dan keterlibatan peserta sangat responsif terhadap mekanisme permainan: skor langsung, kenaikan level, batas waktu seru, lencana pencapaian, dan tantangan bertahap. Elemen kompetitif yang sehat mengubah materi berat menjadi tantangan yang adiktif secara positif.",
+          "pemicu_motivasi": "Umpan balik skor instan, sistem level/poin, kompetisi sehat, dan kuis interaktif berirama cepat.",
+          "pematah_semangat": "Latihan soal monoton berhalaman-halaman tanpa umpan balik cepat atau variasi tantangan.",
+          "insight_untuk_orangtua": "Ubah rutinitas belajar harian menjadi sistem misi dan poin (misal: menyelesaikan 3 target belajar = 1 token waktu hobi/reward kecil). Manfaatkan aplikasi belajar berbasis gamifikasi untuk materi yang biasanya terasa membosankan.",
+          "rekomendasi_sekolah": "Sisipkan kuis interaktif seperti Kahoot!, Quizizz, papan klasemen progres (leaderboard berbasis peningkatan diri), atau permainan kartu edukasi sebagai pemanasan maupun evaluasi harian.",
+          "strategi_untuk_siswa": "Gamifikasi belajarmu sendiri: pasang tantangan 'Beat the Clock' (selesaikan 10 soal dalam 12 menit), gunakan aplikasi pelacak kebiasaan bergaya RPG (seperti Habitica atau Forest), dan catat rekor streak belajar harianmu.",
+          "tanda_ketidakcocokan": "Sangat cepat bosan pada buku teks monokrom dan tugas repetitif, serta sering tergoda beralih ke gim hiburan karena aktivitas belajar terasa lamban dan tanpa tantangan langsung.",
+          "hindari_hal_ini": "Memusuhi seluruh konsep permainan secara total alih-alih memanfaatkan mekanisme poin dan tantangannya untuk mendongkrak minat belajar.",
+          "alat_dan_media_rekomendasi": [
+            "Platform kuis gamifikasi (Quizizz / Kahoot! / Duolingo)",
+            "Aplikasi fokus & produktivitas bergaya gim (Forest / Habitica)",
+            "Permainan papan edukatif & kartu tantangan berwaktu",
+            "Sistem papan streak & poin target harian"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Game-Based Learning rendah namun kelas sering memakai kuis cepat berbatas waktu yang memicu tegang, ingatkan diri bahwa kuis tersebut hanyalah latihan pemanasan—fokus pada ketepatan jawaban sendiri daripada kecepatan papan skor."
         }
       }
     },
-    
+
     "Struktur_Pembelajaran": {
-      "deskripsi": "Mengukur kebutuhan anak terhadap kepastian, fleksibilitas, dan kebebasan alur belajar.",
+      "label_tampilan": "Kebutuhan Struktur Belajar",
+      "deskripsi": "Mengukur tingkat kebutuhan peserta terhadap kepastian aturan, kerangka jadwal, fleksibilitas prosedur, dan kebebasan berekspresi dalam alur belajar.",
       "sub_dimensi": {
         "Structured learning": {
-          "deskripsi_profil": "Anak membutuhkan silabus yang sangat kaku, jadwal terencana, dan pedoman yang baku tanpa kejutan.",
-          "insight_untuk_orangtua": "Bantu anak membuat papan jadwal harian (daily planner) yang detail. Perubahan mendadak bisa membuat mereka stres.",
-          "rekomendasi_sekolah": "Berikan pedoman tugas dan rubrik penilaian sedetail mungkin di awal kelas."
+          "label_id": "Terstruktur Ketat & Sistematis",
+          "deskripsi_profil": "Peserta bekerja pada efisiensi puncak ketika seluruh peta jalan belajar terdefinisi dengan jelas: silabus runtut, jadwal pasti, urutan langkah baku, dan rubrik penilaian transparan. Kepastian struktur mengurangi beban cemas sehingga seluruh energi kognitif tercurah pada kualitas pengerjaan.",
+          "pemicu_motivasi": "Jadwal harian yang pasti, daftar centang terurut, dan rubrik penilaian yang jelas sejak awal.",
+          "pematah_semangat": "Perubahan jadwal mendadak, tugas ambigu tanpa contoh format, atau lingkungan belajar yang kacau.",
+          "insight_untuk_orangtua": "Bantu anak menyusun papan jadwal harian/mingguan yang rapi dan konsisten di dinding kamar. Jika ada perubahan agenda keluarga yang memengaruhi jam belajar, beritahukan jauh-jauh hari agar tidak memicu stres.",
+          "rekomendasi_sekolah": "Sediakan silabus mingguan, daftar bab ujian yang pasti, dan rubrik penilaian terperinci sejak hari pertama tugas diberikan. Hindari mengubah aturan pengumpulan di menit terakhir.",
+          "strategi_untuk_siswa": "Terapkan metode 'Time-Blocking' mingguan: tentukan jam tetap untuk tiap mata pelajaran, pecah tugas besar menjadi daftar sub-tugas bernomor, dan selalu rapikan meja sebelum memulai sesi belajar.",
+          "tanda_ketidakcocokan": "Mudah gelisah, cemas, atau melambat drastis saat menghadapi proyek terbuka tanpa petunjuk format; sering kehilangan fokus jika jadwal harian berantakan.",
+          "hindari_hal_ini": "Mengubah rencana belajar secara mendadak atau memberi instruksi kabur seperti 'kerjakan saja sekreatif mungkin' tanpa batas kriteria yang jelas.",
+          "alat_dan_media_rekomendasi": [
+            "Daily & Weekly Planner cetak atau Google Calendar",
+            "Checklist tugas bertahap dengan tenggat waktu pasti",
+            "Folder arsip materi terklasifikasi per bab",
+            "Rubrik & kisi-kisi belajar terstruktur"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Structured learning rendah namun dihadapkan pada kurikulum atau jadwal yang sangat kaku, anggap aturan baku tersebut sebagai 'rel dasar' saja—selesaikan syarat minimalnya dengan cepat agar sisa waktumu bisa dipakai untuk bereksplorasi bebas."
         },
         "Guided learning": {
-          "deskripsi_profil": "Anak menyukai kebebasan dalam batas aman. Mereka butuh panduan umum, tapi dengan ruang bereksperimen.",
-          "insight_untuk_orangtua": "Berikan aturan utama yang jelas (misal: jam belajar wajib), namun bebaskan anak mengatur urutan mata pelajarannya.",
-          "rekomendasi_sekolah": "Terapkan sistem checkpoint mingguan, tapi biarkan siswa menentukan metode kerjanya."
+          "label_id": "Terpandu dengan Ruang Otonomi",
+          "deskripsi_profil": "Peserta berada di titik keseimbangan sehat antara struktur dan kebebasan. Ia menyukai adanya rambu-rambu utama, tujuan jelas, dan titik evaluasi berkala (checkpoint), namun tetap membutuhkan ruang bernapas untuk memilih cara atau urutan kerjanya sendiri di dalam koridor tersebut.",
+          "pemicu_motivasi": "Target jelas dengan titik pantau berkala, disertai kebebasan memilih cara pengerjaan di dalamnya.",
+          "pematah_semangat": "Aturan kaku hingga ke detail terkecil ataupun kebebasan total tanpa arahan tujuan sama sekali.",
+          "insight_untuk_orangtua": "Tetapkan aturan besar yang disepakati bersama (misal: durasi belajar 90 menit per hari dan tuntas sebelum pukul 21.00), tetapi bebaskan anak menentukan mata pelajaran mana yang dikerjakan duluan dan bagaimana gaya catatannya.",
+          "rekomendasi_sekolah": "Gunakan sistem milestone/checkpoint mingguan: tentukan target capaian setiap pekan dan kriteria utamanya, lalu biarkan siswa memilih pendekatan riset atau penyajiannya.",
+          "strategi_untuk_siswa": "Buat 'Kerangka 3 Prioritas Harian' setiap sore: tulis 3 target utama yang wajib selesai, lalu atur sendiri urutan pengerjaannya berdasarkan tingkat energimu saat itu.",
+          "tanda_ketidakcocokan": "Merasa terkekang dan kesal bila setiap gerak-geriknya diatur mendetail, tetapi juga cepat kehilangan arah bila dibiarkan berminggu-minggu tanpa umpan balik.",
+          "hindari_hal_ini": "Berayun ke dua ekstrem: terlalu mengekang (otoriter) atau terlalu melepas tanpa pernah mengecek kemajuan (permisif).",
+          "alat_dan_media_rekomendasi": [
+            "Papan target mingguan (Weekly Milestone Tracker)",
+            "Daftar 3 prioritas harian (Rule of Three)",
+            "Sesi evaluasi singkat 10 menit di akhir pekan",
+            "Panduan belajar berbentuk kerangka besar (outline)"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Guided learning rendah, perhatikan apakah kecenderunganmu lebih tinggi ke Structured (minta petunjuk lebih rinci dari guru) atau ke Open-ended (usulkan variasi format tugas yang lebih leluasa)."
         },
         "Semi-structured": {
-          "deskripsi_profil": "Anak tidak suka dikekang aturan mendetail. Mereka butuh kerangka kerja longgar yang bisa dinegosiasikan.",
-          "insight_untuk_orangtua": "Hindari sikap otoriter. Ajak anak berdiskusi untuk menentukan jam belajarnya sendiri.",
-          "rekomendasi_sekolah": "Berikan batas waktu pengumpulan tugas yang agak fleksibel atau opsi penugasan ganda."
+          "label_id": "Semi-Terstruktur & Fleksibel",
+          "deskripsi_profil": "Peserta menyukai kerangka kerja yang longgar, adaptif, dan dapat dinegosiasikan. Ia tetap menghargai garis besar tujuan belajar, tetapi kinerja kreatif dan daya tahan fokusnya jauh lebih tinggi saat diberi kelonggaran ritme waktu serta pilihan metode tugas.",
+          "pemicu_motivasi": "Pilihan opsi tugas (menu tugas), jadwal fleksibel, dan pendekatan dialogis dalam menetapkan aturan.",
+          "pematah_semangat": "Pendekatan otoriter, jadwal per-jam yang kaku, dan kewajiban mengikuti satu format tunggal.",
+          "insight_untuk_orangtua": "Hindari nada perintah satu arah. Ajak anak bernegosiasi menyusun kesepakatan belajar mingguan (misal: memilih sendiri hari fokus untuk pelajaran berat vs ringan) agar muncul rasa kepemilikan.",
+          "rekomendasi_sekolah": "Berikan opsi penugasan ganda (choice board) dan jendela pengumpulan yang fleksibel. Fokuskan penilaian pada kualitas pemahaman konsep daripada keseragaman format.",
+          "strategi_untuk_siswa": "Gunakan 'Menu Belajar Fleksibel' (bukan jadwal jam kaku): buat daftar target mingguan, lalu pilih tugas yang paling cocok dengan suasana hatimu hari itu agar momentum belajar tidak macet.",
+          "tanda_ketidakcocokan": "Sering menunda (prokrastinasi) sebagai bentuk perlawanan pasif terhadap aturan yang terlalu mengekang, namun mampu menyelesaikan tugas berkualitas tinggi saat diberi ruang negosiasi.",
+          "hindari_hal_ini": "Menerapkan jadwal ketat menit-demi-menit yang memicu konflik harian hanya karena urutan belajar anak tidak sama dengan keinginan orang tua.",
+          "alat_dan_media_rekomendasi": [
+            "Target berbasis mingguan (Weekly Sprint), bukan jadwal per jam",
+            "Choice Board / daftar opsi metode belajar",
+            "Aplikasi catatan fleksibel (Notion / Apple Notes)",
+            "Kesepakatan belajar bersama yang bisa ditinjau ulang"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Semi-structured rendah namun guru memberi kebebasan jadwal yang longgar, buatlah jadwal dan tenggat waktu buatan sendiri secara tertulis agar kebebasan tersebut tidak membuatmu bingung memulai."
         },
         "Open-ended learning": {
-          "deskripsi_profil": "Anak membutuhkan kebebasan berkreasi 100%. Mereka ingin mengatur format, topik, dan pendekatan tugasnya sendiri.",
-          "insight_untuk_orangtua": "Dukung sifat kreatif anak yang 'out of the box'. Jangan membatasi imajinasi mereka dengan aturan konvensional.",
-          "rekomendasi_sekolah": "Siswa ini sangat brilian jika diberikan tugas proyek akhir yang dibebaskan medianya (video, esai, podcast, karya seni)."
+          "label_id": "Terbuka & Kebebasan Kreatif Penuh",
+          "deskripsi_profil": "Peserta memiliki jiwa inovator dan pemikir divergen yang membutuhkan ruang kebebasan luas untuk menentukan topik, pendekatan, hingga format hasil akhir. Semakin sedikit batasan teknis yang mengikat, semakin orisinal dan memukau karya maupun pemecahan masalah yang dihasilkannya.",
+          "pemicu_motivasi": "Kebebasan memilih topik & media karya, tantangan terbuka tanpa satu jawaban tunggal, dan apresiasi atas orisinalitas.",
+          "pematah_semangat": "Template kaku, instruksi seragam, dan penilaian yang menghukum ide 'out of the box'.",
+          "insight_untuk_orangtua": "Lindungi imajinasi dan cara berpikir unik anak. Jangan cepat berkata 'biasanya bukan begitu caranya'—berikan ia kebebasan mengekspresikan pemahamannya lewat seni, video, kode, cerita, atau eksperimen bebas.",
+          "rekomendasi_sekolah": "Berikan proyek terbuka di mana siswa bebas memilih medium luaran (esai, podcast, video dokumenter, prototipe, karya visual) untuk membuktikan penguasaan kompetensi dasar.",
+          "strategi_untuk_siswa": "Untuk menjaga agar kebebasan kreatif tidak berujung menumpuk di akhir waktu, pasang 2 patokan saja: 'Tanggal Kunci Ide' (hari ke-3 sudah pilih 1 ide final) dan 'Tanggal Selesai Draf' (2 hari sebelum deadline).",
+          "tanda_ketidakcocokan": "Merasa tercekik di sistem hafalan konvensional, cepat kehilangan minat pada lembar kerja seragam, atau kadang terjebak memiliki terlalu banyak ide brilian tapi lupa menyelesaikan tahap akhir.",
+          "hindari_hal_ini": "Memaksa anak masuk ke cetakan seragam demi keseragaman semata, atau membiarkannya tanpa pengingat tenggat akhir sama sekali.",
+          "alat_dan_media_rekomendasi": [
+            "Kanvas bebas ide (Miro / MindMeister / buku sketsa polos)",
+            "Studio kreasi multimedia (video, audio, desain, coding)",
+            "Proyek independen & kompetisi kreativitas/inovasi",
+            "Jurnal ide & papan inspirasi (moodboard)"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Open-ended learning rendah namun mendapat tugas sangat bebas tanpa format, segera ajukan 2 pertanyaan ke guru: 'Apakah ada contoh tugas terbaik tahun lalu?' dan 'Apa 3 komponen utama yang dinilai?' agar kamu punya pegangan konkret."
         }
       }
     },
-    
+
     "Orientasi_Pembelajaran": {
-      "deskripsi": "Mengukur fokus utama atau motivasi psikologis yang ingin dicapai siswa dari proses belajar.",
+      "label_tampilan": "Orientasi Motivasi Belajar",
+      "deskripsi": "Mengukur dorongan psikologis terdalam dan tujuan akhir yang paling memicu semangat belajar peserta secara berkelanjutan.",
       "sub_dimensi": {
         "Knowledge-oriented": {
-          "deskripsi_profil": "Anak berfokus menyerap wawasan teoritis, konsep ilmu, dan sejarah sebanyak-banyaknya.",
-          "insight_untuk_orangtua": "Fasilitasi dengan ensiklopedia, langganan artikel sains, atau buku-buku berbobot.",
-          "rekomendasi_sekolah": "Arahkan siswa untuk mengikuti olimpiade sains atau program karya tulis ilmiah."
+          "label_id": "Berorientasi Wawasan & Kedalaman Konsep",
+          "deskripsi_profil": "Peserta digerakkan oleh haus akan ilmu pengetahuan, teori, sejarah, dan pemahaman bagaimana dunia bekerja. Memperoleh wawasan baru yang memperluas cakrawala berpikir merupakan hadiah psikologis terbesar baginya.",
+          "pemicu_motivasi": "Konsep besar yang mencerahkan, literatur bermutu, dan diskusi intelektual yang kaya wawasan.",
+          "pematah_semangat": "Materi dangkal yang dipotong-potong tanpa konteks atau belajar semata demi trik cepat ujian.",
+          "insight_untuk_orangtua": "Sediakan akses ke bacaan bermutu (ensiklopedia, majalah sains, buku populer berkualitas, langganan dokumenter). Hargai antusiasmenya saat menceritakan fakta atau teori baru yang baru saja ia baca.",
+          "rekomendasi_sekolah": "Arahkan siswa ke program karya tulis ilmiah (KIR), olimpiade sains/humaniora, klub literasi, atau berikan bacaan pengayaan di luar buku paket standar.",
+          "strategi_untuk_siswa": "Bangun 'Peta Hubungan Konsep' (Concept Map) yang menghubungkan satu bab dengan bab lain bahkan lintas mata pelajaran, lalu latih menerjemahkan wawasan teoritis menjadi poin singkat agar siap menghadapi soal ujian praktis.",
+          "tanda_ketidakcocokan": "Merasa kosong bila hanya diajarkan 'cara cepat menebak jawaban' tanpa dijelaskan dasar teorinya, dan kadang terlalu asyik membaca literatur luas hingga lupa melatih soal teknis ujian.",
+          "hindari_hal_ini": "Mematikan minat bacanya dengan komentar 'itu tidak keluar di ujian, tidak usah dibaca'.",
+          "alat_dan_media_rekomendasi": [
+            "Buku referensi populer, ensiklopedia, & artikel ilmiah populer",
+            "Kanal edukasi mendalam (TED-Ed, Kurzgesagt, dokumenter)",
+            "Peta konsep (Concept Mapping)",
+            "Klub Karya Ilmiah Remaja (KIR) & komunitas literasi"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Knowledge-oriented rendah namun harus mempelajari bab teori yang tebal, langsung cari 'manfaat praktisnya' atau ubah bacaan menjadi 5 poin ringkas saja agar tidak kewalahan oleh detail teoritis."
         },
         "Skill-oriented": {
-          "deskripsi_profil": "Anak hanya peduli pada penguasaan keterampilan (hard-skill) teknis yang bisa langsung digunakan untuk masa depan.",
-          "insight_untuk_orangtua": "Dukung anak mengambil kursus vokasi, coding, bahasa asing, atau desain grafis.",
-          "rekomendasi_sekolah": "Perbanyak sesi praktikum laboratorium atau magang vokasional."
+          "label_id": "Berorientasi Keterampilan Praktis (Hard-Skill)",
+          "deskripsi_profil": "Peserta berfokus pada penguasaan keahlian nyata yang langsung terpakai untuk masa depan, karier, atau kehidupan sehari-hari. Baginya, ukuran keberhasilan belajar bukan seberapa banyak yang dihafal, melainkan apa yang benar-benar bisa ia lakukan dan hasilkan.",
+          "pemicu_motivasi": "Penguasaan keahlian nyata (coding, bahasa, desain, teknik, komunikasi) yang langsung terasa manfaatnya.",
+          "pematah_semangat": "Teori panjang tanpa latihan praktik atau pelajaran yang tidak terlihat hubungannya dengan dunia nyata.",
+          "insight_untuk_orangtua": "Dukung anak mengambil kursus keterampilan nyata sesuai minatnya (pemrograman, desain grafis, bahasa asing, publik speaking, kuliner, robotik, atau bisnis mikro). Kaitkan mata pelajaran sekolah dengan keahlian profesi masa depan.",
+          "rekomendasi_sekolah": "Perbanyak porsi praktikum, proyek vokasional, sertifikasi kompetensi dasar, dan hadirkan praktisi industri agar siswa melihat jalur nyata dari kelas ke dunia kerja.",
+          "strategi_untuk_siswa": "Gunakan rasio belajar '30% Teori : 70% Latihan Praktik'. Setiap mempelajari konsep baru, langsung terapkan dalam latihan konkret atau bangun portofolio hasil praktikmu secara berkala.",
+          "tanda_ketidakcocokan": "Kehilangan motivasi pada pelajaran yang terasa terlalu abstrak atau terlalu banyak mencatat teori tanpa praktik langsung.",
+          "hindari_hal_ini": "Menganggap kursus keterampilan praktis sebagai pengganggu sekolah formal, padahal justru itulah mesin motivasi utamanya.",
+          "alat_dan_media_rekomendasi": [
+            "Kursus keterampilan & bootcamp vokasional (coding, desain, bahasa)",
+            "Portofolio proyek & sertifikasi kompetensi mikro",
+            "Latihan praktik langsung & magang singkat",
+            "Platform latihan interaktif berbasis skill"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Skill-oriented rendah namun wajib mengikuti ujian praktik teknis, pelajari dulu prinsip kerja di balik langkah-langkah tersebut agar gerakan praktikmu terasa masuk akal dan lebih mudah diingat."
         },
         "Problem-oriented": {
-          "deskripsi_profil": "Anak berorientasi pada penyelesaian masalah. Mereka ingin ilmu yang mereka pelajari bisa langsung mengatasi isu nyata.",
-          "insight_untuk_orangtua": "Ajak anak memecahkan masalah domestik rumah (misal: memperbaiki keran, merencanakan liburan) agar insting problem-solving nya terlatih.",
-          "rekomendasi_sekolah": "Tantang siswa dengan proyek pengabdian masyarakat atau penyelesaian isu lingkungan sekolah."
+          "label_id": "Berorientasi Solusi & Dampak Nyata",
+          "deskripsi_profil": "Peserta termotivasi secara mendalam ketika ilmu pengetahuan menjadi alat untuk memperbaiki keadaan atau menyelesaikan masalah di sekitarnya. Ia memiliki kepedulian pragmatis dan analitis untuk menghubungkan pelajaran dengan isu riil.",
+          "pemicu_motivasi": "Misi menyelesaikan persoalan nyata di keluarga, sekolah, komunitas, atau masyarakat luas.",
+          "pematah_semangat": "Tugas rutin tanpa tujuan bermakna atau belajar sekadar menggugurkan kewajiban administratif.",
+          "insight_untuk_orangtua": "Libatkan anak dalam memecahkan persoalan nyata sehari-hari di rumah (merencanakan anggaran liburan, mencari solusi penghematan listrik, merapikan sistem penyimpanan) agar naluri pemecah masalahnya terasah.",
+          "rekomendasi_sekolah": "Arahkan pada proyek sosial (service learning), lomba inovasi lingkungan, atau studi penyelesaian isu nyata di sekitar sekolah/kampus.",
+          "strategi_untuk_siswa": "Mulai setiap sesi belajar dengan menuliskan 1 kalimat relevansi: 'Masalah nyata apa yang bisa dipecahkan kalau aku menguasai materi ini?' Fokuslah pada studi kasus dan aplikasi lapangan.",
+          "tanda_ketidakcocokan": "Merasa sinis atau apatis terhadap tugas yang dianggap tidak berguna bagi kehidupan nyata, dan menurun performanya pada latihan mekanis tanpa makna.",
+          "hindari_hal_ini": "Menjawab pertanyaan kritis anak tentang manfaat pelajaran dengan kalimat 'nanti juga kamu tahu sendiri' atau 'yang penting nilai bagus'.",
+          "alat_dan_media_rekomendasi": [
+            "Kerangka kerja Design Thinking (Empathize → Prototype)",
+            "Kompetisi inovasi sosial, bisnis, atau lingkungan",
+            "Proyek pengabdian masyarakat & pemecahan isu lokal",
+            "Artikel analisis kebijakan & solusi teknologi"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Problem-oriented rendah namun menghadapi tugas berbasis penyelesaian isu kompleks, mulailah dari contoh solusi yang sudah ada di literatur lalu modifikasi sedikit demi sedikit daripada memaksakan diri merancang dari nol."
         },
         "Mastery-oriented": {
-          "deskripsi_profil": "Anak perfeksionis secara kognitif. Ia ingin menguasai suatu materi secara mendalam hingga ke akar-akarnya.",
-          "insight_untuk_orangtua": "Jangan memaksa anak terburu-buru berpindah bab materi jika ia merasa belum paham sepenuhnya. Sabar dan hargai ketekunannya.",
-          "rekomendasi_sekolah": "Siswa ini unggul dalam pemahaman esai mendalam. Hindari mengejar deadline silabus yang terlalu cepat."
+          "label_id": "Berorientasi Penguasaan Mendalam (Mastery)",
+          "deskripsi_profil": "Peserta memiliki standar ketuntasan intelektual yang sangat tinggi. Ia tidak nyaman dengan pemahaman 'setengah matang' dan memiliki dorongan kuat untuk menaklukkan suatu materi hingga ke detail dan akar logikanya dengan sempurna.",
+          "pemicu_motivasi": "Waktu cukup untuk mendalami satu topik hingga tuntas, umpan balik substansial, dan rasa peningkatan kompetensi diri.",
+          "pematah_semangat": "Target kejar tayang yang dangkal, dipaksa pindah bab sebelum paham tuntas, atau budaya 'yang penting selesai cepat'.",
+          "insight_untuk_orangtua": "Hargai ketekunan dan kedalaman berpikirnya. Jangan tergesa-gesa menyuruhnya pindah materi saat ia sedang mendalami satu konsep, namun bantu ia mengenali kapan sebuah tugas sudah 'cukup baik untuk dikumpulkan' agar tidak terjebak perfeksionisme berlebihan.",
+          "rekomendasi_sekolah": "Siswa ini bersinar pada evaluasi esai mendalam, analisis komprehensif, dan pendalaman topik khusus. Berikan ruang revisi tugas agar dorongan penguasaannya tersalurkan secara sehat.",
+          "strategi_untuk_siswa": "Terapkan prinsip 'Done First, Refine Later': selesaikan dulu seluruh kerangka tugas hingga 80% tuntas agar aman dari tenggat waktu, baru gunakan sisa waktumu untuk menyempurnakan detail sampai puas.",
+          "tanda_ketidakcocokan": "Mudah stres saat dikejar tenggat waktu sangat sempit, kadang terlambat mengumpulkan tugas bukan karena malas melainkan karena terlalu lama menyempurnakan detail (perfectionism paralysis).",
+          "hindari_hal_ini": "Menghakimi kelambatannya sebagai 'kurang pintar' tanpa melihat kedalaman kualitas pemahamannya, atau memicu tekanan perfeksionisme tambahan.",
+          "alat_dan_media_rekomendasi": [
+            "Buku teks utama & sumber pendalaman konsep",
+            "Jurnal evaluasi kesalahan (Error Log) untuk perbaikan tuntas",
+            "Timer batas penyempurnaan (mencegah over-polishing)",
+            "Sesi bedah soal mendalam & esai analitis"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Mastery-oriented rendah namun harus menaklukkan materi sulit yang menuntut ketelitian tinggi, gunakan teknik pengulangan bertahap (spaced repetition) singkat selama 3–4 hari berturut-turut daripada memaksa paham tuntas dalam satu malam."
         },
         "Performance-oriented": {
-          "deskripsi_profil": "Motivasi terbesar anak adalah mengejar nilai A, rangking, prestasi, atau pengakuan eksternal (extrinsic motivation).",
-          "insight_untuk_orangtua": "Anak ini sangat kompetitif. Namun, awasi level stresnya karena mereka rentan depresi jika mengalami kegagalan akademik ringan.",
-          "rekomendasi_sekolah": "Berikan reward yang jelas atas prestasinya, namun bimbing mereka agar tidak memandang remeh proses belajar."
+          "label_id": "Berorientasi Prestasi, Nilai & Pengakuan",
+          "deskripsi_profil": "Peserta memiliki daya juang kompetitif yang kuat dan sangat termotivasi oleh indikator keberhasilan yang terukur—seperti nilai A, peringkat kelas, beasiswa, sertifikat, atau apresiasi publik. Target eksternal yang jelas menjadi bahan bakar kedisiplinannya.",
+          "pemicu_motivasi": "Target nilai/peringkat jelas, apresiasi atas pencapaian, kompetisi berprestasi, dan pengakuan konkret.",
+          "pematah_semangat": "Usaha keras yang tidak diapresiasi, kriteria penilaian tidak transparan, atau ketakutan gagal di depan orang lain.",
+          "insight_untuk_orangtua": "Apresiasi prestasinya secara sehat, tetapi perhatikan kesehatan emosionalnya. Anak tipe ini rentan mengalami tekanan mental, cemas berlebih, atau merasa tidak berharga saat mendapat nilai di bawah ekspektasi. Puji juga kerja keras dan ketahanannya bangkit dari kesalahan, bukan hanya angka rapor.",
+          "rekomendasi_sekolah": "Berikan sistem umpan balik nilai yang transparan, target prestasi terukur, dan ruang kompetisi akademik; namun dampingi agar ia tidak memilih cara instan atau menghindari tantangan sulit hanya demi menjaga citra nilai sempurna.",
+          "strategi_untuk_siswa": "Ubah orientasi kompetisimu dari 'mengalahkan orang lain' menjadi 'mengalahkan rekor pribadimu sendiri' (personal best). Tetapkan target nilai yang realistis dan perlakukan nilai rendah sebagai data evaluasi, bukan cerminan harga dirimu.",
+          "tanda_ketidakcocokan": "Mudah cemas menjelang ujian, sangat terpukul oleh kegagalan akademik kecil, atau enggan mencoba hal baru yang belum pasti ia kuasai karena takut terlihat kurang mampu.",
+          "hindari_hal_ini": "Membanding-bandingkan peringkatnya dengan saudara atau teman lain, serta mengaitkan kasih sayang orang tua dengan tinggi-rendahnya nilai ujian.",
+          "alat_dan_media_rekomendasi": [
+            "Pelacak progres nilai & target pribadi (Personal Best Tracker)",
+            "Bank latihan soal sesuai kisi-kisi & standar ujian",
+            "Kompetisi akademik, lomba, & program beasiswa",
+            "Teknik relaksasi pernapasan untuk mengelola kecemasan ujian"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Performance-oriented rendah namun sedang menghadapi ujian seleksi penting (seperti UTBK, ujian nasional, atau sertifikasi), kaitkan ujian tersebut dengan tujuan personal yang benar-benar kamu pedulikan (jurusan impian/keterampilan masa depan), bukan sekadar mengejar angka."
         },
         "Exploration-oriented": {
-          "deskripsi_profil": "Anak didorong oleh rasa penasaran tanpa batas. Ia suka mempelajari hal baru meski tidak ditugaskan atau diujikan.",
-          "insight_untuk_orangtua": "Hargai minat anak yang suka melompat-lompat antar hobi. Berikan mereka ruang untuk memuaskan rasa ingin tahunya.",
-          "rekomendasi_sekolah": "Jangan menghukum siswa jika ia membaca materi di luar kurikulum; salurkan ketertarikannya pada klub ekstrakurikuler."
+          "label_id": "Berorientasi Eksplorasi & Rasa Penasaran Luas",
+          "deskripsi_profil": "Peserta digerakkan oleh rasa ingin tahu lintas bidang yang luas dan spontan. Ia menikmati sensasi menemukan hal-hal baru yang belum pernah ia pelajari sebelumnya—sering kali jauh di luar batasan kurikulum wajib—dan unggul dalam menghubungkan ide-ide tak terduga.",
+          "pemicu_motivasi": "Topik baru yang segar, lintas disiplin ilmu, kebebasan menjelajah minat beragam, dan kejutan intelektual.",
+          "pematah_semangat": "Rutinitas belajar yang monoton, pengulangan materi yang sama berkali-kali, atau larangan mempelajari topik di luar silabus.",
+          "insight_untuk_orangtua": "Jangan khawatir bila minat atau hobi anak tampak sering berpindah-pindah—itu fase alami tipe eksplorator untuk memetakan dunia. Berikan ruang 'jam eksplorasi bebas' setelah kewajiban inti selesai agar ia tidak bosan dengan sekolah.",
+          "rekomendasi_sekolah": "Salurkan rasa ingin tahunya melalui klub ekstrakurikuler beragam, topik lintas disiplin, atau izinkan ia menghubungkan minat pribadinya (misal: astronomi, musik, sejarah) ke dalam tugas pelajaran wajib.",
+          "strategi_untuk_siswa": "Gunakan aturan '80/20': fokuskan 80% waktu belajar pada materi wajib agar nilai tetap aman, lalu hadiahkan dirimu 20% waktu untuk menjelajahi topik bebas apa pun yang sedang membuatmu penasaran.",
+          "tanda_ketidakcocokan": "Mudah bersemangat di awal mempelajari hal baru tetapi cepat bosan di tahap pengulangan/penyelesaian akhir; rentan membuka banyak tab atau buku sekaligus tanpa menuntaskan satu pun.",
+          "hindari_hal_ini": "Menghukum anak saat membaca buku di luar kurikulum atau melabelinya 'tidak konsisten' tanpa membantunya membangun sistem penuntasan tugas sederhana.",
+          "alat_dan_media_rekomendasi": [
+            "Perpustakaan lintas topik, dokumenter, & kursus pengantar beragam bidang",
+            "Jurnal 'Parking Lot Ide' (untuk mencatat rasa penasaran tanpa mengganggu fokus tugas)",
+            "Klub ekstrakurikuler & proyek lintas disiplin",
+            "Variasi lokasi dan metode belajar agar tidak monoton"
+          ],
+          "jembatan_adaptasi_skor_rendah": "Jika skor Exploration-oriented rendah, fokus mendalam pada satu jalur utama sebenarnya adalah kekuatanmu—namun sesekali jadwalkan 1 kali sebulan membaca artikel ringan di luar bidang utamamu agar wawasan tetap segar."
         }
       }
     }
   },
 
+  "dinamika_lintas_dimensi": {
+    "sinergi_kekuatan": [
+      {
+        "id": "sin_riset_mandiri",
+        "syarat": [
+          { "sub_dimensi": "Self-directed", "min_skor": 61 },
+          { "sub_dimensi": "Inquiry-Based Learning", "min_skor": 61 }
+        ],
+        "judul": "Potensi Unggul Peneliti & Pemikir Independen",
+        "penjelasan": "Kombinasi kemandirian tinggi (Self-directed) dengan dorongan investigasi kritis (Inquiry-Based) menciptakan profil peneliti alami. Peserta mampu menemukan pertanyaan penting, menelusuri referensi secara mandiri, dan menarik kesimpulan mendalam tanpa harus terus-menerus diarahkan."
+      },
+      {
+        "id": "sin_problem_creator",
+        "syarat": [
+          { "sub_dimensi": "Self-directed", "min_skor": 61 },
+          { "sub_dimensi": "Problem-Based Learning", "min_skor": 61 }
+        ],
+        "judul": "Eksekutor Solusi Mandiri",
+        "penjelasan": "Pertemuan antara inisiatif mandiri dan ketertarikan pada pemecahan masalah membuat peserta tangguh menghadapi tantangan baru. Ia tidak mudah panik ketika menghadapi kendala tanpa panduan baku, melainkan tertantang mengurainya sendiri."
+      },
+      {
+        "id": "sin_akademik_terstruktur",
+        "syarat": [
+          { "sub_dimensi": "Teacher-directed", "min_skor": 61 },
+          { "sub_dimensi": "Structured learning", "min_skor": 61 }
+        ],
+        "judul": "Eksekutor Kurikulum Formal Berpresisi Tinggi",
+        "penjelasan": "Keselarasan antara penerimaan arahan pengajar dan kecintaan pada struktur membuat peserta sangat unggul di sistem pendidikan formal yang tertata. Ketika silabus dan instruksi jelas, konsistensi serta ketelitian hasil kerjanya sangat dapat diandalkan."
+      },
+      {
+        "id": "sin_kolaborasi_proyek",
+        "syarat": [
+          { "sub_dimensi": "Collaborative learning", "min_skor": 61 },
+          { "sub_dimensi": "Project-Based Learning", "min_skor": 61 }
+        ],
+        "judul": "Penggerak Proyek Tim & Kepemimpinan Karya",
+        "penjelasan": "Kekuatan kerja tim yang dipadukan dengan orientasi penciptaan karya nyata menjadikan peserta aset penting dalam proyek kelompok, organisasi, maupun kepanitiaan. Ia mampu menjembatani ide menjadi luaran konkret bersama orang lain."
+      },
+      {
+        "id": "sin_mentor_mastery",
+        "syarat": [
+          { "sub_dimensi": "Mentored learning", "min_skor": 61 },
+          { "sub_dimensi": "Mastery-oriented", "min_skor": 61 }
+        ],
+        "judul": "Calon Spesialis Mendalam di Bawah Bimbingan Ahli",
+        "penjelasan": "Dorongan menguasai materi hingga ke akar akan berakselerasi luar biasa bila dipasangkan dengan mentor yang tepat. Peserta ini mampu menyerap standar keahlian tingkat tinggi melalui umpan balik intensif satu-lawan-satu."
+      },
+      {
+        "id": "sin_kreatif_eksploratif",
+        "syarat": [
+          { "sub_dimensi": "Open-ended learning", "min_skor": 61 },
+          { "sub_dimensi": "Exploration-oriented", "min_skor": 61 }
+        ],
+        "judul": "Inovator Lintas Batas & Pemikir Divergen",
+        "penjelasan": "Kebutuhan kebebasan berkreasi yang bertemu rasa ingin tahu tanpa batas melahirkan daya inovasi tinggi. Peserta berpotensi menghasilkan ide segar yang sering luput dari pendekatan konvensional."
+      },
+      {
+        "id": "sin_dialog_sosial",
+        "syarat": [
+          { "sub_dimensi": "Peer learning", "min_skor": 61 },
+          { "sub_dimensi": "Discussion-based", "min_skor": 61 }
+        ],
+        "judul": "Komunikator Kognitif & Pemelajar Dialogis",
+        "penjelasan": "Interaksi teman sebaya yang dipadukan dengan ketajaman diskusi membuat peserta cepat menguasai konsep lewat percakapan aktif. Ia berpotensi menonjol dalam presentasi, debat, dan pembelajaran berbasis komunitas."
+      },
+      {
+        "id": "sin_vokasi_praktik",
+        "syarat": [
+          { "sub_dimensi": "Experiential Learning", "min_skor": 61 },
+          { "sub_dimensi": "Skill-oriented", "min_skor": 61 }
+        ],
+        "judul": "Praktisi Taktis & Cepat Kuasai Keahlian Nyata",
+        "penjelasan": "Belajar lewat praktik langsung yang searah dengan orientasi penguasaan hard-skill membuat peserta jauh lebih cepat menguasai keterampilan teknis dibandingkan rekan seusianya yang hanya mengandalkan buku."
+      },
+      {
+        "id": "sin_prestasi_simulasi",
+        "syarat": [
+          { "sub_dimensi": "Performance-oriented", "min_skor": 61 },
+          { "sub_dimensi": "Simulation-Based", "min_skor": 61 }
+        ],
+        "judul": "Performer Andal dalam Kondisi Ujian & Kompetisi",
+        "penjelasan": "Ambisi berprestasi yang ditopang kecocokan pada latihan simulasi dan gladi resik menciptakan ketangguhan performa. Semakin sering berlatih lewat try-out terukur, semakin tenang dan tajam hasilnya di hari penentuan."
+      },
+      {
+        "id": "sin_kasus_solusi",
+        "syarat": [
+          { "sub_dimensi": "Case-Based Learning", "min_skor": 61 },
+          { "sub_dimensi": "Problem-oriented", "min_skor": 61 }
+        ],
+        "judul": "Analis Kontekstual & Strategis Dunia Nyata",
+        "penjelasan": "Kemampuan membaca pola dari studi kasus nyata yang berpadu dengan dorongan menyelesaikan masalah menjadikan peserta sangat peka terhadap strategi, bisnis, sosial, maupun sains terapan."
+      }
+    ],
+    "potensi_gesekan": [
+      {
+        "id": "ges_arahan_vs_bebas",
+        "syarat": [
+          { "sub_dimensi": "Teacher-directed", "operator": ">=", "nilai": 61 },
+          { "sub_dimensi": "Open-ended learning", "operator": ">=", "nilai": 61 }
+        ],
+        "judul": "Paradoks 'Butuh Pijakan Awal, Tapi Ingin Bebas Berkreasi'",
+        "penjelasan_dinamika": "Peserta memiliki dua tarikan unik sekaligus: ia butuh penjelasan konsep dasar yang jelas dari guru di awal, tetapi setelah paham ia ingin dibebaskan berkreasi tanpa template kaku. Jika dilepas sejak menit pertama ia cemas, namun jika diatur sampai akhir ia merasa tercekik.",
+        "solusi_penyeimbang": "Gunakan pola 2 fase: berikan pengarahan sangat jelas di 20% awal tugas (tujuan & contoh dasar), lalu buka kebebasan format seluas-luasnya di 80% tahap pengerjaan."
+      },
+      {
+        "id": "ges_prestasi_vs_kaku",
+        "syarat": [
+          { "sub_dimensi": "Performance-oriented", "operator": ">=", "nilai": 65 },
+          { "sub_dimensi": "Structured learning", "operator": ">=", "nilai": 65 }
+        ],
+        "judul": "Risiko Kecemasan Tinggi Saat Soal di Luar Kisi-Kisi",
+        "penjelasan_dinamika": "Gabungan ambisi nilai tinggi dengan ketergantungan kuat pada struktur membuat peserta sangat rapi, namun rentan mengalami lonjakan stres atau panik bila menghadapi soal tak terduga atau aturan ujian yang berubah mendadak.",
+        "solusi_penyeimbang": "Biasakan melatih 'soal kejutan' dalam suasana santai tanpa nilai di rumah, dan tekankan bahwa kekeliruan saat latihan adalah bagian normal dari membangun ketahanan mental."
+      },
+      {
+        "id": "ges_mandiri_vs_nilai_rendah",
+        "syarat": [
+          { "sub_dimensi": "Self-directed", "operator": ">=", "nilai": 65 },
+          { "sub_dimensi": "Performance-oriented", "operator": "<=", "nilai": 40 }
+        ],
+        "judul": "Cerdas & Mandiri, Tetapi Berisiko Terlihat 'Cuek' Terhadap Rapor",
+        "penjelasan_dinamika": "Peserta sebenarnya memiliki kapasitas belajar mandiri yang tinggi, namun karena kurang termotivasi oleh angka ranking atau pujian nilai, ia bisa mengabaikan tugas administratif sekolah dan terkesan kurang berprestasi di atas kertas.",
+        "solusi_penyeimbang": "Jangan memotivasinya dengan ancaman nilai atau perbandingan ranking. Hubungkan syarat nilai sekolah sebagai 'tiket masuk' menuju kebebasan proyek, jurusan, atau bidang yang benar-benar ia minati."
+      },
+      {
+        "id": "ges_mastery_vs_longgar",
+        "syarat": [
+          { "sub_dimensi": "Mastery-oriented", "operator": ">=", "nilai": 65 },
+          { "sub_dimensi": "Structured learning", "operator": "<=", "nilai": 40 }
+        ],
+        "judul": "Risiko Perfeksionisme Tanpa Rem Waktu",
+        "penjelasan_dinamika": "Dorongan menguasai detail secara sempurna yang tidak diimbangi struktur jadwal ketat berisiko membuat peserta tenggelam terlalu dalam pada satu topik, sementara tenggat waktu mata pelajaran lain terlewat.",
+        "solusi_penyeimbang": "Pasang batas waktu lunak (soft deadline) untuk setiap tahap dan ajarkan prinsip 'selesai dulu sesuai syarat utama, baru perdalam detailnya di waktu luang'."
+      },
+      {
+        "id": "ges_eksplorasi_vs_struktur",
+        "syarat": [
+          { "sub_dimensi": "Exploration-oriented", "operator": ">=", "nilai": 65 },
+          { "sub_dimensi": "Structured learning", "operator": ">=", "nilai": 65 }
+        ],
+        "judul": "Tarik-Menarik Antara Rasa Penasaran Luas & Kebutuhan Keteraturan",
+        "penjelasan_dinamika": "Peserta ingin menjelajahi banyak topik menarik di luar silabus, tetapi di saat yang sama merasa tidak tenang jika jadwal hariannya berantakan.",
+        "solusi_penyeimbang": "Buat 'slot jadwal khusus eksplorasi' (misal 30 menit setiap sore atau hari Sabtu) secara resmi di dalam papan jadwalnya agar sisi rasa ingin tahu dan kebutuhan keteraturannya sama-sama terpuaskan."
+      },
+      {
+        "id": "ges_game_vs_ceramah_rendah",
+        "syarat": [
+          { "sub_dimensi": "Game-Based Learning", "operator": ">=", "nilai": 65 },
+          { "sub_dimensi": "Lecture-based", "operator": "<=", "nilai": 40 }
+        ],
+        "judul": "Kontras Tinggi terhadap Kelas Ceramah Konvensional",
+        "penjelasan_dinamika": "Otak peserta terbiasa dengan stimulasi interaktif dan umpan balik cepat, sehingga sangat rentan kehilangan fokus atau tampak gelisah saat harus duduk menyimak ceramah satu arah berdurasi panjang.",
+        "solusi_penyeimbang": "Ubah sesi menyimak kelas menjadi permainan kecil mandiri (misal: misi mencatat 5 kata kunci penting dan 1 pertanyaan jebakan) lalu lakukan review di rumah memakai aplikasi kuis interaktif."
+      },
+      {
+        "id": "ges_mandiri_vs_kolaboratif",
+        "syarat": [
+          { "sub_dimensi": "Self-directed", "operator": ">=", "nilai": 65 },
+          { "sub_dimensi": "Collaborative learning", "operator": ">=", "nilai": 65 }
+        ],
+        "judul": "Frustrasi Saat Ritme Kerja Tim Lebih Lambat dari Ritme Pribadi",
+        "penjelasan_dinamika": "Peserta menyukai kerja tim sekaligus sangat mandiri. Dalam kelompok yang kurang kompak, ia rawan mengambil alih seluruh pekerjaan sendirian demi menjaga kecepatan dan kualitas.",
+        "solusi_penyeimbang": "Latih keterampilan delegasi yang sehat: sepakati standar minimal dan batas waktu tiap anggota sejak awal, lalu fokus pada kualitas koordinasi daripada mengerjakan porsi orang lain."
+      },
+      {
+        "id": "ges_diskusi_vs_teacher",
+        "syarat": [
+          { "sub_dimensi": "Discussion-based", "operator": ">=", "nilai": 65 },
+          { "sub_dimensi": "Teacher-directed", "operator": ">=", "nilai": 65 }
+        ],
+        "judul": "Membutuhkan Pengajar yang Interaktif, Bukan Monolog",
+        "penjelasan_dinamika": "Peserta menghormati arahan guru tetapi belajar lewat dialog aktif. Jika guru hanya berceramah satu arah tanpa memberi ruang bertanya, pemahamannya tertahan meski ia patuh mendengarkan.",
+        "solusi_penyeimbang": "Dorong peserta duduk di barisan depan agar mudah melakukan kontak mata dan mengajukan pertanyaan singkat di sela penjelasan, serta lanjutkan dengan sesi tanya-jawab singkat di rumah."
+      }
+    ]
+  },
+
+  "ekosistem_belajar_by_struktur": {
+    "Structured learning": {
+      "suasana_ruang": "Meja belajar rapi, minim distraksi visual, dilengkapi papan jadwal dinding dan tempat arsip terlabel per mata pelajaran.",
+      "pola_jadwal": "Jam belajar tetap setiap hari (rutinitas stabil) dengan daftar centang urutan materi yang disiapkan sejak malam sebelumnya.",
+      "peran_pendamping": "Membantu menyusun struktur jadwal mingguan, memastikan kepastian tenggat, dan memberi pemberitahuan awal jika ada perubahan agenda."
+    },
+    "Guided learning": {
+      "suasana_ruang": "Area belajar nyaman dan tertata dengan papan target mingguan yang mudah terlihat, namun tetap memberi ruang personalisasi milik anak.",
+      "pola_jadwal": "Durasi belajar harian jelas dengan titik pantau (checkpoint) berkala, sementara urutan mata pelajaran dan gaya catatan dibebaskan ke peserta.",
+      "peran_pendamping": "Menjadi 'navigator' di awal dan akhir minggu: menyepakati target besar di awal pekan dan melakukan refleksi santai 10 menit di akhir pekan."
+    },
+    "Semi-structured": {
+      "suasana_ruang": "Ruang belajar fleksibel yang boleh berganti suasana sesekali (meja kamar, ruang keluarga, atau perpustakaan/kafe tenang) agar tidak jenuh.",
+      "pola_jadwal": "Berbasis target mingguan (bukan jadwal kaku per jam) sehingga peserta dapat menyesuaikan jam belajar dengan puncak energinya.",
+      "peran_pendamping": "Mitra negosiasi yang terbuka: mendiskusikan batas minimal kewajiban sambil menghargai cara dan waktu eksekusi pilihan peserta."
+    },
+    "Open-ended learning": {
+      "suasana_ruang": "Zona eksplorasi kreatif dengan papan ide (whiteboard/pinboard), alat kreasi atau perangkat digital, dan kebebasan menata ruang sendiri.",
+      "pola_jadwal": "Blok waktu eksplorasi yang leluasa disertai 2 jangkar wajib saja: batas pemilihan ide final dan pengingat tenggat akhir (H-2).",
+      "peran_pendamping": "Fasilitator ide dan penjaga tenggat ringan: mendukung eksperimen orisinal tanpa membatasi format, sembari mengingatkan batas waktu pengumpulan."
+    }
+  },
+
+  "rekomendasi_bimbel_by_sumber": {
+    "Teacher-directed": {
+      "format_utama": "Bimbingan belajar kelas kecil/reguler dengan pengajar yang komunikatif, modul cetak terstruktur, dan alur penjelasan sistematis.",
+      "format_alternatif": "Les privat dengan guru yang menyiapkan silabus dan latihan soal bertahap.",
+      "hindari_format": "Platform video mandiri murni tanpa jadwal kelas atau tanpa akses bertanya langsung ke pengajar.",
+      "alasan_investasi": "Peserta memperoleh pengembalian hasil tertinggi ketika ada figur pengajar aktif yang memandu alur konsep dari dasar sebelum mengerjakan latihan."
+    },
+    "Self-directed": {
+      "format_utama": "Langganan platform belajar daring berkualitas (bank soal adaptif, video on-demand, perpustakaan digital) ditambah sesi konsultasi insidental saat menemui kebuntuan.",
+      "format_alternatif": "Program pengayaan/riset mandiri atau klub proyek sesuai minat khusus.",
+      "hindari_format": "Bimbel kelas besar dengan jadwal padat dan materi pengulangan lambat yang tidak bisa dipercepat.",
+      "alasan_investasi": "Dana jauh lebih efisien dialihkan pada akses sumber belajar premium dan perangkat produktivitas dibandingkan membayar kelas rutin yang membuat anak bosan."
+    },
+    "Peer learning": {
+      "format_utama": "Kelompok belajar kecil (3–5 siswa) dengan dinamika diskusi aktif, klub mata pelajaran, atau kelas interaktif berbasis tanya-jawab.",
+      "format_alternatif": "Bimbel semi-privat bersama 1–2 teman akrab yang memiliki semangat belajar positif.",
+      "hindari_format": "Program belajar daring pasif sendirian tanpa komunitas atau rekan diskusi.",
+      "alasan_investasi": "Keberadaan rekan sebaya yang tepat langsung melipatgandakan motivasi, daya ingat, dan konsistensi hadir dalam sesi belajar."
+    },
+    "Collaborative learning": {
+      "format_utama": "Kelas proyek, bootcamp tim, klub karya ilmiah/debat, atau bimbel berbasis studi kasus kelompok dengan pembagian peran jelas.",
+      "format_alternatif": "Kelompok belajar terorganisasi dengan target proyek mingguan bersama.",
+      "hindari_format": "Program drilling soal individual yang sangat kompetitif dan minim interaksi kerja sama.",
+      "alasan_investasi": "Peserta paling terpacu dan konsisten ketika perkembangan belajarnya terhubung dengan kontribusi nyata dalam sebuah tim."
+    },
+    "Mentored learning": {
+      "format_utama": "Les privat 1-on-1 atau program mentoring personal berkala (baik tatap muka maupun daring) yang menyediakan umpan balik individual.",
+      "format_alternatif": "Kelas super-kecil (maksimal 3–4 siswa) di mana pengajar mengenal karakter tiap siswa secara dekat.",
+      "hindari_format": "Bimbingan belajar kelas besar (>15 siswa) dengan gaya ceramah massal yang minim interaksi personal.",
+      "alasan_investasi": "Satu jam pendampingan personal yang tepat sasaran menghasilkan lonjakan pemahaman setara beberapa kali pertemuan di kelas besar bagi profil ini."
+    }
+  },
+
+  "skrip_komunikasi": {
+    "by_sumber": {
+      "Teacher-directed": [
+        {
+          "situasi": "Saat memulai materi baru yang sulit",
+          "jangan_katakan": "Coba baca dan kerjakan sendiri dulu, masa begini saja harus ditungguin terus.",
+          "katakan_ini": "Yuk kita bedah contoh pertama bareng-bareng 10 menit dulu sampai kamu dapat polanya, habis itu baru kamu coba nomor berikutnya.",
+          "mengapa": "Memberi rasa aman di langkah awal langsung menurunkan kecemasan dan mempercepat kemandirian pengerjaan."
+        },
+        {
+          "situasi": "Saat anak bingung memahami instruksi tugas",
+          "jangan_katakan": "Baca lagi soalnya baik-baik, semuanya kan sudah tertulis di situ.",
+          "katakan_ini": "Bagian langkah ke berapa yang masih terasa samar? Mari kita urutkan dari tahap pertama dulu.",
+          "mengapa": "Fokus pada pemetaan langkah konkret memulihkan kejernihan berpikir tanpa membuatnya merasa dimarahi."
+        }
+      ],
+      "Self-directed": [
+        {
+          "situasi": "Saat mengingatkan waktu belajar",
+          "jangan_katakan": "Sekarang matikan semuanya, langsung belajar Matematika 1 jam sesuai jadwal yang sudah Ibu buat!",
+          "katakan_ini": "Untuk target minggu ini, materi mana yang rencananya mau kamu selesaikan duluan hari ini dan jam berapa kamu mulai?",
+          "mengapa": "Memberikan pilihan dan memegang kendali keputusan memicu komitmen internal yang jauh lebih kuat."
+        },
+        {
+          "situasi": "Saat melihatnya memakai metode belajar berbeda",
+          "jangan_katakan": "Jangan pakai cara itu, ikuti saja cara di buku catatan sekolah biar pasti benar.",
+          "katakan_ini": "Menarik cara kamu mempelajarinya. Coba tunjukkan ke saya bagaimana cara itu membantumu paham lebih cepat.",
+          "mengapa": "Menghargai inisiatif pribadinya menjaga kepercayaan diri intelektual sekaligus membuka ruang evaluasi sehat."
+        }
+      ],
+      "Peer learning": [
+        {
+          "situasi": "Saat anak belajar bersama teman atau lewat panggilan video",
+          "jangan_katakan": "Sudah jangan teleponan sama teman terus, kalau belajar itu harus diam sendiri di kamar!",
+          "katakan_ini": "Oke silakan diskusi sama temanmu 45 menit ya. Nanti setelah selesai, ceritakan ke saya 2 hal baru yang berhasil kalian pecahkan.",
+          "mengapa": "Memvalidasi kebutuhan interaksi sosial sambil tetap menjaga akuntabilitas hasil belajar."
+        },
+        {
+          "situasi": "Saat anak malas memulai belajar sendirian",
+          "jangan_katakan": "Kamu ini selalu bergantung sama teman, kapan bisa fokus sendirian?",
+          "katakan_ini": "Mau ajak temanmu sesi belajar bareng singkat 30 menit, atau mau latihan menjelaskan bab ini ke saya seolah saya teman sekelasmu?",
+          "mengapa": "Mengaktifkan mode dialog membuat otaknya langsung terpicu masuk ke alur fokus."
+        }
+      ],
+      "Collaborative learning": [
+        {
+          "situasi": "Saat ada konflik atau ketimpangan di kerja kelompok",
+          "jangan_katakan": "Makanya lebih enak kerja sendiri kan, tidak usah repot urus orang lain.",
+          "katakan_ini": "Tim yang hebat memang butuh pembagian peran jelas. Menurutmu, cara sopan apa yang bisa kamu usulkan supaya tiap anggota pegang tugas masing-masing?",
+          "mengapa": "Melatih keterampilan kepemimpinan dan negosiasi kolaboratif tanpa mematikan kecintaannya pada kerja tim."
+        },
+        {
+          "situasi": "Saat menghadapi tugas individu yang terasa berat",
+          "jangan_katakan": "Ini tugas individu, jadi jangan banyak cerita, selesaikan saja diam-diam.",
+          "katakan_ini": "Meskipun dikerjakan masing-masing, yuk kita anggap kita satu tim persiapan: saya bantu jadi pengingat waktu, kamu yang jadi eksekutornya.",
+          "mengapa": "Menciptakan rasa 'berjuang bersama' menghidupkan kembali energi produktifnya."
+        }
+      ],
+      "Mentored learning": [
+        {
+          "situasi": "Saat anak ragu bertanya di kelas",
+          "jangan_katakan": "Kenapa tidak tanya tadi di kelas? Kalau malu terus ya pasti tertinggal.",
+          "katakan_ini": "Catat dulu pertanyaan yang mengganjal di buku kecilmu ya. Nanti kita siapkan untuk kamu tanyakan langsung ke guru atau tutor secara personal.",
+          "mengapa": "Memberi jalur konsultasi 1-on-1 yang aman secara emosional membuatnya kembali berani menggali materi sulit."
+        },
+        {
+          "situasi": "Saat memberikan umpan balik tugas",
+          "jangan_katakan": "Lumayan bagus, tapi masih banyak yang kurang rapi.",
+          "katakan_ini": "Penjelasanmu di bagian awal sudah sangat tajam. Yuk kita duduk sebentar 5 menit untuk poles bagian kesimpulannya supaya makin kuat.",
+          "mengapa": "Umpan balik yang personal, hangat, dan spesifik menjadi pemicu lonjakan kualitas terbesar bagi tipe ini."
+        }
+      ]
+    },
+    "by_orientasi": {
+      "Knowledge-oriented": [
+        {
+          "situasi": "Saat anak asyik membaca topik di luar silabus",
+          "jangan_katakan": "Tutup buku itu, fokus saja sama yang keluar di ujian besok!",
+          "katakan_ini": "Keren wawasan barumu! Yuk simpan di slot baca sore, sekarang kita tuntaskan materi ujian 30 menit dulu lalu lanjut bahas topik itu lagi.",
+          "mengapa": "Melindungi rasa haus ilmunya sekaligus tetap menjaga prioritas akademik secara dewasa."
+        },
+        {
+          "situasi": "Saat memuji kemajuan belajar",
+          "jangan_katakan": "Bagus, yang penting nilaimu aman di atas KKM.",
+          "katakan_ini": "Saya senang melihat cara berpikirmu makin luas dan nyambung antar bab pada topik ini.",
+          "mengapa": "Apresiasi pada pertumbuhan wawasan menyentuh motivasi terdalamnya."
+        }
+      ],
+      "Skill-oriented": [
+        {
+          "situasi": "Saat anak bosan menghadapi bab teori",
+          "jangan_katakan": "Sudah hafalkan saja teorinya, nanti kalau sudah besar juga kepakai.",
+          "katakan_ini": "Teori ini adalah dasar yang dipakai para praktisi untuk membuat proyek nyata. Yuk cari tahu satu keterampilan praktis yang memakai konsep ini.",
+          "mengapa": "Menghubungkan teori ke kemampuan praktis langsung menghidupkan relevansi belajarnya."
+        },
+        {
+          "situasi": "Saat mendorong konsistensi latihan",
+          "jangan_katakan": "Belajar lagi biar pintar di kelas.",
+          "katakan_ini": "Semakin sering kamu melatih teknik ini, semakin cepat kamu benar-benar menguasai skill-nya sampai bisa dipakai bikin karya sendiri.",
+          "mengapa": "Menekankan penguasaan keahlian nyata lebih memicu komitmennya daripada sekadar label 'pintar'."
+        }
+      ],
+      "Problem-oriented": [
+        {
+          "situasi": "Saat anak mempertanyakan kegunaan pelajaran",
+          "jangan_katakan": "Tidak usah banyak protes, memang sudah kurikulumnya dari sekolah.",
+          "katakan_ini": "Pertanyaan bagus! Coba kita lihat, masalah nyata apa di kehidupan sehari-hari yang sebenarnya sedang coba dipecahkan oleh rumus atau materi ini?",
+          "mengapa": "Mengubah materi menjadi misi pemecahan masalah langsung memancing keterlibatan penuhnya."
+        },
+        {
+          "situasi": "Saat menghadapi soal sulit",
+          "jangan_katakan": "Hati-hati jangan sampai salah, nanti nilaimu turun.",
+          "katakan_ini": "Ini tantangan kasus yang seru. Menurutmu informasi kunci apa yang tersembunyi di soal ini untuk menemukan solusinya?",
+          "mengapa": "Membingkai soal sebagai tantangan pemecahan masalah mengurangi tekanan dan meningkatkan ketajaman analisis."
+        }
+      ],
+      "Mastery-oriented": [
+        {
+          "situasi": "Saat anak terjebak menyempurnakan detail terlalu lama",
+          "jangan_katakan": "Lama banget sih, yang penting cepat selesai biar bisa istirahat!",
+          "katakan_ini": "Ketelitianmu luar biasa. Yuk kita selesaikan dulu seluruh bagiannya sampai lengkap agar aman dari deadline, baru sisa waktunya kita pakai menyempurnakan detail.",
+          "mengapa": "Menghargai standar kualitas tingginya sambil melatih manajemen waktu yang sehat."
+        },
+        {
+          "situasi": "Saat ia frustrasi karena belum paham 100%",
+          "jangan_katakan": "Sudah tidak usah dipikirin dalam-dalam, hafalkan saja rumusnya.",
+          "katakan_ini": "Wajar kalau konsep sedalam ini butuh 2–3 kali putaran agar benar-benar matang. Bagian mana yang masih terasa bolong? Kita bedah pelan-pelan.",
+          "mengapa": "Memberi izin untuk berproses mendalam menjaga ketekunan tanpa memicu frustrasi perfeksionis."
+        }
+      ],
+      "Performance-oriented": [
+        {
+          "situasi": "Saat hasil ujian di bawah targetnya",
+          "jangan_katakan": "Kok bisa turun? Lihat temanmu bisa dapat nilai lebih tinggi!",
+          "katakan_ini": "Saya tahu kamu kecewa karena sudah berusaha keras. Nilai ini bukan penentu siapa dirimu—yuk kita lihat 2 pola soal yang bisa diperbaiki untuk mengalahkan skor pribadimu di ujian berikutnya.",
+          "mengapa": "Melindungi harga dirinya dari tekanan mental sekaligus mengarahkan daya kompetitifnya ke evaluasi konstruktif."
+        },
+        {
+          "situasi": "Saat merayakan nilai tinggi",
+          "jangan_katakan": "Nah gitu dong, pertahankan terus jangan sampai turun peringkat ya!",
+          "katakan_ini": "Selamat atas hasilnya! Saya paling bangga melihat strategi persiapan dan kedisiplinan yang kamu jalani selama dua minggu kemarin.",
+          "mengapa": "Memuji proses dan strategi mencegah timbulnya ketakutan gagal yang berlebihan di masa depan."
+        }
+      ],
+      "Exploration-oriented": [
+        {
+          "situasi": "Saat anak sering berpindah minat atau membuka banyak topik",
+          "jangan_katakan": "Kamu ini tidak pernah fokus, sebentar-sebentar ganti minat!",
+          "katakan_ini": "Rasa ingin tahumu keren banget. Yuk tulis ide barumu di 'daftar eksplorasi' dulu biar tidak hilang, lalu kita tuntaskan 1 target utama ini selama 20 menit.",
+          "mengapa": "Menghargai keingintahuannya sambil melatih teknik 'parking lot' agar tugas inti tetap selesai."
+        },
+        {
+          "situasi": "Saat menghadapi materi rutin yang terasa membosankan",
+          "jangan_katakan": "Mau bosan atau tidak, tetap harus dibaca sampai habis.",
+          "katakan_ini": "Biar tidak monoton, coba pilih satu sudut pandang unik dari bab ini yang ingin kamu kaitkan dengan hobi atau topik favoritmu.",
+          "mengapa": "Menambahkan unsur kebaruan dan koneksi lintas minat mengaktifkan kembali semangat belajarnya."
+        }
+      ]
+    }
+  },
+
+  "roadmap_30_hari": [
+    {
+      "minggu": "Minggu 1",
+      "judul": "Audit Ekosistem & Penataan Ruang Belajar",
+      "fokus": "Menyelaraskan lingkungan fisik dan peran pendamping dengan kebutuhan struktur ({struktur}) serta sumber kendali ({sumber}).",
+      "langkah_aksi": [
+        "Tata ulang meja/ruang belajar sesuai rekomendasi ekosistem profil {struktur}.",
+        "Diskusikan kesepakatan peran bersama orang tua/pendamping agar selaras dengan gaya {sumber} tanpa micromanaging maupun pembiaran.",
+        "Hentikan 1–2 kebiasaan lama yang masuk daftar 'Hindari Hal Ini' pada laporan profil dominan."
+      ]
+    },
+    {
+      "minggu": "Minggu 2",
+      "judul": "Eksperimen Aktivitas Kognitif Utama",
+      "fokus": "Menerapkan metode {aktivitas} pada 2 mata pelajaran yang selama ini terasa paling menantang.",
+      "langkah_aksi": [
+        "Ganti pola baca pasif dengan teknik mandiri yang direkomendasikan untuk profil {aktivitas}.",
+        "Mulai gunakan minimal 1 alat/media belajar utama ({media}) secara rutin selama 4 hari dalam pekan ini.",
+        "Catat perubahan tingkat fokus, kecepatan paham, dan energi emosional setelah sesi belajar."
+      ]
+    },
+    {
+      "minggu": "Minggu 3",
+      "judul": "Kalibrasi Motivasi & Latihan Jembatan Adaptasi",
+      "fokus": "Menyalakan mesin motivasi {orientasi} sekaligus melatih trik bertahan di zona hambatan ({hambatan}).",
+      "langkah_aksi": [
+        "Kaitkan setiap target belajar pekan ini dengan pemicu utama orientasi {orientasi}.",
+        "Praktikkan 2 skrip komunikasi baru di rumah saat memberi arahan, pujian, atau menghadapi kesulitan tugas.",
+        "Uji coba strategi jembatan adaptasi saat menghadapi guru/tugas yang menggunakan pendekatan {hambatan}."
+      ]
+    },
+    {
+      "minggu": "Minggu 4",
+      "judul": "Evaluasi Progres & Penguncian Kebiasaan",
+      "fokus": "Mengukur dampak perubahan selama 3 minggu dan menyusun ritme belajar permanen untuk satu semester ke depan.",
+      "langkah_aksi": [
+        "Lakukan sesi refleksi santai 20 menit menggunakan 4 pertanyaan refleksi di akhir laporan ini.",
+        "Bandingkan kemudahan memulai belajar, ketuntasan tugas, dan kenyamanan emosional dibanding sebelum menerapkan strategi.",
+        "Pertahankan 3 kebiasaan paling efektif, dan sesuaikan rencana les/bimbel atau kegiatan pengayaan sesuai evaluasi protokol aplikasi."
+      ]
+    }
+  ],
+
+  "protokol_aplikasi": [
+    {
+      "id": "prot_riset_mandiri",
+      "nama_program": "Program Riset Mandiri & Akselerasi Independen",
+      "deskripsi_cut_off": "Cut-off: Self-directed ≥ 70%",
+      "tipe_logika": "SINGLE",
+      "syarat": [
+        { "sub_dimensi": "Self-directed", "min_skor": 70 }
+      ],
+      "rekomendasi_memenuhi": "Direkomendasikan Kuat. Peserta memiliki kemandirian kognitif yang matang untuk mengelola proyek riset mandiri, kelas akselerasi, atau program pembelajaran berbasis otonomi tinggi.",
+      "rekomendasi_pertimbangan": "Dapat Dipertimbangkan dengan Pendampingan Ringan. Peserta mendekati ambang kesiapan; berikan proyek riset berskala kecil dengan checkpoint berkala terlebih dahulu.",
+      "rekomendasi_belum": "Belum Direkomendasikan sebagai Fokus Utama. Peserta akan berkembang jauh lebih optimal dalam program yang memiliki panduan terstruktur atau pendampingan aktif sebelum dilepas meriset sendiri."
+    },
+    {
+      "id": "prot_kelas_eksperimental",
+      "nama_program": "Kelas Eksperimental Terbuka & Kurikulum Fleksibel",
+      "deskripsi_cut_off": "Cut-off: Semi-structured atau Open-ended learning ≥ 65%",
+      "tipe_logika": "ANY",
+      "syarat": [
+        { "sub_dimensi": "Semi-structured", "min_skor": 65 },
+        { "sub_dimensi": "Open-ended learning", "min_skor": 65 }
+      ],
+      "rekomendasi_memenuhi": "Direkomendasikan Kuat. Peserta siap berkembang di ekosistem belajar terbuka, proyek lintas disiplin, atau sekolah dengan pendekatan kurikulum fleksibel dan kreatif.",
+      "rekomendasi_pertimbangan": "Dapat Dipertimbangkan Bertahap. Peserta cukup fleksibel, namun tetap membutuhkan kerangka panduan besar agar kebebasan belajar tetap terarah.",
+      "rekomendasi_belum": "Belum Direkomendasikan. Peserta membutuhkan kepastian struktur dan kejelasan rubrik yang lebih tinggi; kelas yang terlalu longgar justru berisiko memicu kecemasan atau kebingungan."
+    },
+    {
+      "id": "prot_pendampingan_privat",
+      "nama_program": "Program Pendampingan Privat Intensif (1-on-1 Mentoring)",
+      "deskripsi_cut_off": "Cut-off: Teacher-directed atau Mentored learning ≥ 70%",
+      "tipe_logika": "ANY",
+      "syarat": [
+        { "sub_dimensi": "Teacher-directed", "min_skor": 70 },
+        { "sub_dimensi": "Mentored learning", "min_skor": 70 }
+      ],
+      "rekomendasi_memenuhi": "Direkomendasikan Kuat. Investasi pada tutor privat atau sesi mentoring personal 1-on-1 akan memberikan lonjakan pemahaman paling signifikan bagi profil ini.",
+      "rekomendasi_pertimbangan": "Opsional untuk Materi Sulit. Pendampingan privat dapat digunakan secara selektif menjelang ujian penting atau pada mata pelajaran tertentu saja.",
+      "rekomendasi_belum": "Bukan Prioritas Utama. Peserta cenderung lebih nyaman dan efektif menggunakan sumber belajar mandiri atau kelompok diskusi dibandingkan les privat intensif."
+    },
+    {
+      "id": "prot_olimpiade_pengayaan",
+      "nama_program": "Program Olimpiade, KIR & Pengayaan Akademik Mendalam",
+      "deskripsi_cut_off": "Cut-off: Knowledge-oriented atau Mastery-oriented ≥ 75%",
+      "tipe_logika": "ANY",
+      "syarat": [
+        { "sub_dimensi": "Knowledge-oriented", "min_skor": 75 },
+        { "sub_dimensi": "Mastery-oriented", "min_skor": 75 }
+      ],
+      "rekomendasi_memenuhi": "Direkomendasikan Kuat. Dorongan pendalaman ilmu dan ketuntasan konsep peserta sangat selaras dengan tuntutan pembinaan olimpiade, karya ilmiah remaja, atau kelas pengayaan intensif.",
+      "rekomendasi_pertimbangan": "Dapat Dipertimbangkan Sesuai Minat Bidang. Jika peserta memiliki ketertarikan spesifik pada satu cabang ilmu, pembinaan pengayaan bertahap layak dicoba.",
+      "rekomendasi_belum": "Kurang Sesuai untuk Fokus Teori Murni. Arahkan energi kompetitif peserta ke lomba proyek nyata, keterampilan vokasional, atau pemecahan studi kasus terapan."
+    },
+    {
+      "id": "prot_kepemimpinan_tim",
+      "nama_program": "Program Kepemimpinan, Organisasi & Proyek Tim",
+      "deskripsi_cut_off": "Cut-off: Collaborative learning atau Peer learning ≥ 70%",
+      "tipe_logika": "ANY",
+      "syarat": [
+        { "sub_dimensi": "Collaborative learning", "min_skor": 70 },
+        { "sub_dimensi": "Peer learning", "min_skor": 70 }
+      ],
+      "rekomendasi_memenuhi": "Direkomendasikan Kuat. Peserta memiliki energi sosial-kolaboratif yang tinggi untuk menjadi penggerak kelompok belajar, tutor sebaya, atau pemimpin proyek organisasi siswa/mahasiswa.",
+      "rekomendasi_pertimbangan": "Dapat Dipertimbangkan dalam Tim Kecil. Peserta mampu berkolaborasi dengan baik pada kelompok berukuran kecil dengan pembagian peran yang jelas.",
+      "rekomendasi_belum": "Bukan Kanal Belajar Utama. Biarkan peserta berkontribusi dalam tim melalui peran kontributor individual yang fokus tanpa dipaksa memikul peran koordinator sosial."
+    }
+  ],
+
   "norma_kategori": [
     {
+      "min_skor": 81,
+      "max_skor": 100,
       "rentang_skor": "81% - 100%",
       "t_score": "T ≥ 63",
       "kategori": "Sangat Dominan",
-      "interpretasi": "Pendekatan ini merupakan gaya belajar bawaan anak. Anak akan berkinerja dan menyerap materi secara paling maksimal apabila difasilitasi dengan metode ini."
+      "warna": "#059669",
+      "interpretasi": "Pendekatan ini merupakan gaya belajar bawaan utama peserta. Penyerapan materi, ketahanan fokus, dan kinerja puncak akan muncul maksimal apabila ekosistem belajar memfasilitasi metode ini."
     },
     {
+      "min_skor": 61,
+      "max_skor": 80,
       "rentang_skor": "61% - 80%",
       "t_score": "55 ≤ T < 63",
       "kategori": "Dominan",
-      "interpretasi": "Anak merasa sangat nyaman dan menunjukkan efektivitas tinggi jika dihadapkan pada metode atau lingkungan pembelajaran ini."
+      "warna": "#0284c7",
+      "interpretasi": "Peserta merasa sangat nyaman dan menunjukkan efektivitas kognitif tinggi ketika berhadapan dengan metode atau lingkungan pembelajaran ini."
     },
     {
+      "min_skor": 41,
+      "max_skor": 60,
       "rentang_skor": "41% - 60%",
       "t_score": "45 ≤ T < 55",
       "kategori": "Moderat / Adaptif",
-      "interpretasi": "Anak cukup netral. Mereka dapat beradaptasi dan mengikuti metode ini dengan baik tanpa mengalami hambatan kognitif yang berarti."
+      "warna": "#d97706",
+      "interpretasi": "Peserta bersifat netral dan adaptif. Ia mampu mengikuti pendekatan ini dengan cukup baik tanpa hambatan mental yang berarti, meskipun bukan pemicu semangat utamanya."
     },
     {
+      "min_skor": 21,
+      "max_skor": 40,
       "rentang_skor": "21% - 40%",
       "t_score": "37 ≤ T < 45",
       "kategori": "Rendah",
-      "interpretasi": "Pendekatan ini kurang disukai oleh anak. Jika dipaksakan, anak membutuhkan usaha ekstra secara mental untuk dapat beradaptasi."
+      "warna": "#f97316",
+      "interpretasi": "Pendekatan ini kurang sesuai dengan preferensi alami peserta. Jika harus dijalani secara terus-menerus, peserta membutuhkan usaha mental ekstra dan strategi adaptasi khusus."
     },
     {
+      "min_skor": 0,
+      "max_skor": 20,
       "rentang_skor": "0% - 20%",
       "t_score": "T < 37",
       "kategori": "Sangat Rendah",
-      "interpretasi": "Lingkungan belajar ini sangat tidak cocok untuk anak. Anak rentan mengalami frustrasi, kehilangan motivasi, dan hasil yang kontra-produktif jika belajar menggunakan metode ini."
+      "warna": "#ef4444",
+      "interpretasi": "Zona gesekan tinggi. Lingkungan belajar ini sangat tidak selaras dengan cara kerja alami peserta dan berisiko memicu frustrasi, kehilangan motivasi, atau hasil kontra-produktif bila dipaksakan tanpa penyesuaian."
     }
   ],
-  "protokol_aplikasi": {
-    "program_riset_mandiri": "Rekomendasi cut-off: Sub-skor Self-Directed ≥ 70%.",
-    "kelas_eksperimental_terbuka": "Rekomendasi cut-off: Sub-skor Semi-Structured atau Open-Ended ≥ 65%."
+
+  "pertanyaan_refleksi": {
+    "umum": [
+      "Dari seluruh hasil di laporan ini, bagian mana yang paling membuatmu merasa 'nah, ini aku banget!'—dan pengalaman belajar apa yang langsung teringat saat membacanya?",
+      "Satu kebiasaan kecil apa di rumah atau di kelas yang paling ingin kamu ubah mulai minggu depan agar belajar terasa jauh lebih ringan dan menyenangkan?"
+    ],
+    "by_orientasi": {
+      "Knowledge-oriented": [
+        "Topik atau cabang ilmu apa yang saat ini paling membuatmu penasaran dan ingin kamu dalami lebih jauh di luar buku paket?",
+        "Bagaimana cara kita menyeimbangkan kecintaanmu mendalami wawasan luas dengan persiapan praktis menghadapi format soal ujian?"
+      ],
+      "Skill-oriented": [
+        "Keterampilan nyata (hard-skill) apa yang paling ingin kamu kuasai dalam 6 bulan ke depan sehingga bisa langsung kamu praktikkan?",
+        "Pelajaran sekolah mana yang selama ini terasa 'kurang terpakai', dan bagaimana kita bisa menghubungkannya dengan keahlian masa depanmu?"
+      ],
+      "Problem-oriented": [
+        "Masalah nyata apa di lingkungan sekitar atau keseharian kita yang menurutmu menarik untuk dicoba dicari solusinya bulan ini?",
+        "Apa yang paling membantu membuat tugas sekolah terasa lebih bermakna bagimu, bukan sekadar rutinitas menggugurkan kewajiban?"
+      ],
+      "Mastery-oriented": [
+        "Saat menghadapi materi yang belum kamu pahami 100%, dukungan seperti apa dari orang tua/guru yang paling membuatmu tenang dan tidak merasa diburu-buru?",
+        "Bagaimana tanda yang bisa kita sepakati bersama ketika sebuah tugas sudah 'cukup matang' untuk dikumpulkan agar kamu tidak kelelahan menyempurnakan detail?"
+      ],
+      "Performance-oriented": [
+        "Ketika hasil ujian tidak sesuai target yang kamu harapkan, kalimat atau sikap seperti apa dari orang sekitar yang paling membantu memulihkan semangatmu?",
+        "Di luar angka nilai dan peringkat, pencapaian belajar seperti apa yang membuatmu benar-benar bangga pada dirimu sendiri?"
+      ],
+      "Exploration-oriented": [
+        "Dari sekian banyak ide dan minat yang menarik perhatianmu akhir-akhir ini, 1 topik mana yang paling ingin kamu tuntaskan lebih dulu bulan ini?",
+        "Kapan waktu 'eksplorasi bebas' paling ideal dalam seminggu supaya rasa penasaranmu terpuaskan tanpa mengganggu tugas utama?"
+      ]
+    }
   }
 }
