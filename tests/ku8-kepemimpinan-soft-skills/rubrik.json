@@ -1,238 +1,1062 @@
 {
   "kode_tes": "KU8",
   "nama_tes": "APACA Leadership & Soft Skills Assessment (ALSA)",
+  "versi_rubrik": "2.0-Executive-Diagnostic",
   "psikolog_penanggung_jawab": {
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
-  "informasi_umum": "APACA Leadership & Soft Skills Assessment (ALSA) mengukur kompetensi manajerial, kecerdasan taktis, dan keterampilan interpersonal (soft skills) partisipan menggunakan metode Situational Judgment Test (SJT) berbasis skenario krisis dan dilema organisasi.",
+  "informasi_umum": "APACA Leadership & Soft Skills Assessment (ALSA) mengukur kompetensi manajerial, kecerdasan taktis, dan keterampilan interpersonal (soft skills) partisipan menggunakan metode Situational Judgment Test (SJT) berbasis 50 skenario krisis dan dilema organisasi nyata.",
   "norma_kategorisasi_global": [
     {
+      "kode_level": "ROLE_MODEL",
+      "min_t_score": 65,
+      "min_raw_score": 170,
       "rentang_t_score": "T ≥ 65",
-      "skor_mentah_total": "≥ 170",
+      "skor_mentah_total": "170 - 200",
       "kategori": "Role Model (Sangat Tinggi)",
-      "indikasi_kesiapan": "Sangat siap mengemban posisi puncak kepemimpinan (Ketua Umum, Presiden BEM, Manager) dan mengeksekusi keputusan strategis tanpa pengawasan.",
-      "rekomendasi_manajerial": "Diprioritaskan untuk posisi puncak kepemimpinan; berikan wewenang otonom penuh dalam mengelola program kerja krisis dan supervisi lini kepengurusan."
+      "indikasi_kesiapan": "Sangat siap mengemban posisi puncak kepemimpinan strategis dan mengeksekusi keputusan krusial di tengah krisis tanpa memerlukan pengawasan mikro.",
+      "implikasi_manajerial": "Memiliki kematangan judgment yang konsisten di atas rata-rata populasi. Mampu menjaga keseimbangan antara ketegasan target operasional dan stabilitas psikologis tim saat tekanan meningkat.",
+      "rekomendasi_penempatan": {
+        "sekolah_osis": "Sangat direkomendasikan sebagai Ketua Umum OSIS, Ketua MPK, atau Ketua Pelaksana (Project Officer) acara berskala besar lintas sekolah.",
+        "kampus_bem": "Sangat layak memimpin sebagai Presiden BEM, Ketua Himpunan/UKM, atau Komandan Lapangan kegiatan strategis tingkat universitas.",
+        "korporasi_profesional": "Siap masuk jalur percepatan karier (Fast-Track Management Trainee), posisi Supervisor Senior, Team Lead, atau Manajer Unit Bisnis."
+      }
     },
     {
+      "kode_level": "PROFICIENT",
+      "min_t_score": 55,
+      "min_raw_score": 145,
       "rentang_t_score": "55 ≤ T < 65",
-      "skor_mentah_total": "145 s/d 169",
+      "skor_mentah_total": "145 - 169",
       "kategori": "Proficient (Tinggi)",
-      "indikasi_kesiapan": "Menunjukkan judgment taktis yang matang dan kapasitas manajerial yang baik; siap untuk posisi penyelia (Ketua Divisi / Supervisor).",
-      "rekomendasi_manajerial": "Layak ditempatkan sebagai Koordinator Divisi utama; berikan pembimbingan minimal pada isu-isu lintas sektor yang sangat kompleks."
+      "indikasi_kesiapan": "Menunjukkan judgment taktis yang matang dan kapasitas manajerial yang andal; siap mengemban peran penyelia (supervisor) atau koordinator divisi utama.",
+      "implikasi_manajerial": "Mampu mengelola alur kerja tim secara mandiri dan meredam dinamika konflik harian dengan kepala dingin. Hanya membutuhkan arahan strategis pada situasi krisis lintas sektor yang sangat kompleks.",
+      "rekomendasi_penempatan": {
+        "sekolah_osis": "Ideal ditempatkan sebagai Wakil Ketua OSIS, Sekretaris Umum, Bendahara Umum, atau Koordinator Seksi Bidang strategis.",
+        "kampus_bem": "Layak menjabat sebagai Kepala Departemen/Biro di BEM/HIMA, Koordinator Divisi acara besar, atau Wakil Ketua Panitia.",
+        "korporasi_profesional": "Kandidat kuat untuk program Management Trainee (MT), Junior Supervisor, atau Koordinator Proyek dengan pengawasan berkala."
+      }
     },
     {
+      "kode_level": "CAPABLE",
+      "min_t_score": 45,
+      "min_raw_score": 120,
       "rentang_t_score": "45 ≤ T < 55",
-      "skor_mentah_total": "120 s/d 144",
+      "skor_mentah_total": "120 - 144",
       "kategori": "Capable (Sedang)",
-      "indikasi_kesiapan": "Memenuhi standar dasar kerja sama dan operasional harian, namun masih membutuhkan pendampingan saat berhadapan dengan krisis besar.",
-      "rekomendasi_manajerial": "Direkomendasikan untuk posisi staf senior atau ketua proyek berskala kecil-menengah; perlu diperkuat lewat coaching kepemimpinan."
+      "indikasi_kesiapan": "Memenuhi standar dasar kerja sama dan operasional harian, namun masih membutuhkan pendampingan terstruktur saat berhadapan dengan dilema krisis besar.",
+      "implikasi_manajerial": "Cenderung tampil stabil dalam rutinitas yang memiliki SOP jelas, tetapi kecekatan dan ketepatannya dapat menurun ketika menghadapi konflik emosional atau tenggat waktu yang saling bertabrakan.",
+      "rekomendasi_penempatan": {
+        "sekolah_osis": "Cocok sebagai anggota aktif Seksi Bidang OSIS atau Koordinator Sub-divisi kecil dengan pendampingan dari pengurus inti.",
+        "kampus_bem": "Direkomendasikan sebagai Staf Ahli/Staf Divisi senior atau penanggung jawab teknis kegiatan skala kecil-menengah.",
+        "korporasi_profesional": "Siap menjalankan peran Individual Contributor atau Staf Operasional; perlu program leadership coaching sebelum dipromosikan ke jenjang penyelia."
+      }
     },
     {
+      "kode_level": "DEVELOPING",
+      "min_t_score": 35,
+      "min_raw_score": 95,
       "rentang_t_score": "35 ≤ T < 45",
-      "skor_mentah_total": "95 s/d 119",
+      "skor_mentah_total": "95 - 119",
       "kategori": "Developing (Rendah)",
-      "indikasi_kesiapan": "Cenderung mengalami kesulitan dalam memprioritaskan tugas, beradaptasi dengan tim, atau mengendalikan gesekan konflik.",
-      "rekomendasi_manajerial": "Belum direkomendasikan untuk memimpin divisi; butuh intervensi pelatihan dasar soft skills dan pendampingan mentor (buddy system)."
+      "indikasi_kesiapan": "Masih mengalami hambatan dalam menyusun skala prioritas, menyesuaikan gaya komunikasi dengan tim, atau mengelola gesekan interpersonal di bawah tekanan.",
+      "implikasi_manajerial": "Keputusan yang diambil rentan bersifat reaktif, terlalu berhati-hati hingga menunda eksekusi, atau kurang mempertimbangkan dampak psikologis terhadap rekan kerja.",
+      "rekomendasi_penempatan": {
+        "sekolah_osis": "Sebaiknya fokus pada peran anggota kepanitiaan teknis terlebih dahulu sembari mengikuti pelatihan dasar kepemimpinan dan manajemen waktu.",
+        "kampus_bem": "Belum direkomendasikan memegang posisi struktural inti; cocok ditempatkan sebagai staf magang atau anggota tim pelaksana dengan sistem mentor (buddy system).",
+        "korporasi_profesional": "Membutuhkan pembekalan soft skills fundamental dan supervisi langsung yang jelas sebelum diberikan tanggung jawab koordinasi tim."
+      }
     },
     {
+      "kode_level": "NEEDS_INTERVENTION",
+      "min_t_score": 0,
+      "min_raw_score": 50,
       "rentang_t_score": "T < 35",
-      "skor_mentah_total": "< 95",
+      "skor_mentah_total": "50 - 94",
       "kategori": "Needs Intervention (Sangat Rendah)",
-      "indikasi_kesiapan": "Tindakan yang diambil berisiko merugikan operasional dan merusak dinamika hubungan tim secara signifikan.",
-      "rekomendasi_manajerial": "Perlu intervensi evaluasi mendasar; hindari pemberian wewenang keputusan kritis sampai diberikan pelatihan intensif."
+      "indikasi_kesiapan": "Pola respons situasional berisiko menghambat kelancaran operasional dan memicu gesekan hubungan tim apabila diberikan wewenang pengambilan keputusan kritis.",
+      "implikasi_manajerial": "Memerlukan intervensi pelatihan intensif dalam regulasi emosi, komunikasi asertif, dan pemahaman etika kerja kolaboratif sebelum masuk ke posisi struktural.",
+      "rekomendasi_penempatan": {
+        "sekolah_osis": "Perlu pembinaan intensif oleh pembina kesiswaan atau konselor sekolah melalui penugasan terstruktur berisiko rendah.",
+        "kampus_bem": "Disarankan mengikuti pelatihan pengembangan diri dan keorganisasian dasar sebelum terjun dalam kepanitiaan bertekanan tinggi.",
+        "korporasi_profesional": "Hindari penempatan pada peran yang menuntut keputusan otonom atau penanganan keluhan langsung; berikan pendampingan intensif."
+      }
     }
   ],
+  "arketipe_kepemimpinan": {
+    "DM_TM": {
+      "nama_arketipe": "The Strategic Executor",
+      "julukan": "Arsitek Keputusan & Eksekusi Presisi",
+      "filosofi_memimpin": "Memimpin dengan ketajaman logika, struktur prioritas yang ketat, dan orientasi tinggi pada ketuntasan target tanpa pemborosan sumber daya.",
+      "kekuatan_alami": "Sangat cepat membedah masalah kompleks menjadi langkah aksi terurut, disiplin pada tenggat waktu, dan mampu menjaga arah kerja tim tetap fokus di tengah kekacauan.",
+      "gaya_keputusan_krisis": "Mengunci variabel paling krusial terlebih dahulu, memangkas aktivitas tidak penting, lalu mengeksekusi solusi secara sistematis.",
+      "ekosistem_ideal": "Organisasi berbasis target yang terukur, budaya kerja meritokrasi, dan proyek dengan tenggat waktu ketat yang membutuhkan kejelasan struktur.",
+      "pemicu_burnout": "Birokrasi berbelit tanpa keputusan jelas, rapat panjang tanpa agenda konkret, serta rekan kerja yang lamban atau tidak menghargai tenggat waktu.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Teamwork & Conflict Resolution tinggi untuk menjaga kehangatan moral tim saat ritme kerja dipacu cepat."
+    },
+    "DM_TW": {
+      "nama_arketipe": "The Collaborative Strategist",
+      "julukan": "Perumus Solusi Berbasis Kekuatan Kolektif",
+      "filosofi_memimpin": "Keputusan terbaik lahir dari analisis data yang tajam yang dipadukan dengan perspektif nyata anggota tim di lapangan.",
+      "kekuatan_alami": "Mampu merumuskan arah strategis yang logis sekaligus membangun rasa memiliki (sense of ownership) dari seluruh anggota sehingga eksekusi berjalan tanpa resistensi.",
+      "gaya_keputusan_krisis": "Mengumpulkan masukan kunci secara cepat dari tim inti, menyaring fakta objektif, lalu mengumumkan keputusan yang adil dan dipahami bersama.",
+      "ekosistem_ideal": "Tim lintas divisi (cross-functional), organisasi modern dengan budaya diskusi terbuka, dan proyek kolaboratif jangka panjang.",
+      "pemicu_burnout": "Lingkungan kerja yang penuh politik internal, ego sektoral antar-divisi, atau budaya otoriter yang mematikan partisipasi tim.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Time Management tinggi untuk memastikan proses diskusi dan konsensus tidak mengorbankan ketepatan tenggat waktu."
+    },
+    "DM_SL": {
+      "nama_arketipe": "The Tactical Commander",
+      "julukan": "Pengarah Strategi & Kalibrator Tim",
+      "filosofi_memimpin": "Ketepatan strategi harus diimbangi dengan penempatan orang dan gaya arahan yang sesuai dengan tingkat kesiapan masing-masing anggota.",
+      "kekuatan_alami": "Tajam dalam membaca situasi kritis sekaligus luwes menyesuaikan pendekatan—tahu kapan harus memberi instruksi tegas dan kapan memberi otonomi penuh.",
+      "gaya_keputusan_krisis": "Menganalisis skenario terburuk secara objektif, membagi peran berdasarkan kompetensi tiap anggota, dan mengawal titik kritis secara proporsional.",
+      "ekosistem_ideal": "Organisasi dinamis yang menghadapi perubahan cepat, tim dengan tingkat senioritas beragam, serta peran kepemimpinan garis depan.",
+      "pemicu_burnout": "Aturan kaku yang membatasi ruang gerak penyesuaian gaya memimpin, atau tim yang pasif menunggu perintah pada setiap detail kecil.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Time Management atau Conflict Resolution untuk menjaga keteraturan administrasi dan keharmonisan jangka panjang."
+    },
+    "DM_CR": {
+      "nama_arketipe": "The Objective Arbiter",
+      "julukan": "Pemecah Kebuntuan & Negosiator Rasional",
+      "filosofi_memimpin": "Konflik dan krisis dapat diurai apabila emosi dipisahkan dari fakta dan setiap keputusan berpijak pada prinsip keadilan objektif.",
+      "kekuatan_alami": "Tetap tenang saat situasi memanas, jernih melihat akar sengketa, dan berani mengambil keputusan sulit yang tetap diterima berbagai pihak.",
+      "gaya_keputusan_krisis": "Meredam kepanikan terlebih dahulu, memetakan kepentingan semua pihak secara netral, lalu menetapkan jalan tengah yang paling rasional.",
+      "ekosistem_ideal": "Organisasi dengan banyak pemangku kepentingan (stakeholders), peran mediasi lintas unit, dan manajemen krisis eksternal.",
+      "pemicu_burnout": "Lingkungan kerja yang reaktif secara emosional terus-menerus tanpa kemauan menyelesaikan akar masalah secara sistematis.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Time Management tinggi agar energi besar dalam menyelesaikan masalah juga selaras dengan jadwal operasional harian."
+    },
+    "TM_DM": {
+      "nama_arketipe": "The Precision Driver",
+      "julukan": "Penggerak Efisiensi & Ketepatan Eksekusi",
+      "filosofi_memimpin": "Disiplin terhadap waktu, prioritas, dan akurasi analisis adalah fondasi utama yang mencegah organisasi terjebak dalam krisis yang tidak perlu.",
+      "kekuatan_alami": "Sangat andal dalam merancang alur kerja anti-macet, mengantisipasi hambatan sebelum terjadi, dan menjaga kualitas output tetap presisi.",
+      "gaya_keputusan_krisis": "Menghitung sisa waktu dan sumber daya secara realistis, menentukan prioritas darurat, lalu mengarahkan eksekusi cepat berbasis fakta.",
+      "ekosistem_ideal": "Manajemen operasional, manajemen proyek dengan banyak tenggat waktu, dan organisasi yang menghargai keteraturan sistem.",
+      "pemicu_burnout": "Perubahan rencana mendadak tanpa alasan logis, kebiasaan menunda pekerjaan di lingkungan tim, dan minimnya standar operasional.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Situational Leadership atau Teamwork untuk membantu anggota tim beradaptasi dengan standar ritme kerja yang tinggi."
+    },
+    "TM_TW": {
+      "nama_arketipe": "The Synchronized Coordinator",
+      "julukan": "Penyelaras Ritme & Alur Kerja Kolektif",
+      "filosofi_memimpin": "Tim yang hebat bergerak dalam satu ritme yang teratur, pembagian beban yang adil, dan komunikasi jadwal yang transparan.",
+      "kekuatan_alami": "Mampu menjaga kekompakan tim sekaligus memastikan setiap anggota tahu apa yang harus dikerjakan dan kapan harus selesai tanpa saling membebani.",
+      "gaya_keputusan_krisis": "Mengatur ulang pembagian beban kerja tim secara proporsional agar tidak ada satu pun anggota yang mengalami kelelahan ekstrem.",
+      "ekosistem_ideal": "Organisasi berbasis kepanitiaan, tim produksi kolaboratif, dan lingkungan kerja yang mengutamakan koordinasi lintas unit.",
+      "pemicu_burnout": "Anggota tim yang bekerja secara individualis tanpa memberi kabar progres, atau tumpang tindih tanggung jawab antar-divisi.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Decision Making tinggi untuk mengambil keputusan strategis berisiko saat menghadapi situasi di luar rencana."
+    },
+    "TM_SL": {
+      "nama_arketipe": "The Agile Orchestrator",
+      "julukan": "Pengatur Tempo & Kapasitas Anggota",
+      "filosofi_memimpin": "Pendelegasian yang efektif membutuhkan perpaduan antara jadwal yang jelas dan penyesuaian pendampingan sesuai kemampuan tiap individu.",
+      "kekuatan_alami": "Cermat membagi porsi tugas sesuai tingkat kesiapan anggota sehingga tenggat waktu tercapai sekaligus kompetensi tim ikut bertumbuh.",
+      "gaya_keputusan_krisis": "Menyusun ulang peta prioritas secara cepat dan menempatkan anggota paling siap di lini depan sembari memberi arahan terukur bagi anggota baru.",
+      "ekosistem_ideal": "Tim proyek yang dinamis, pengembangan kader organisasi, dan lingkungan kerja dengan siklus proyek cepat.",
+      "pemicu_burnout": "Beban administratif berulang yang menyita waktu pembinaan tim, atau ekspektasi hasil instan tanpa proses pendampingan yang memadai.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Conflict Resolution untuk menangani gesekan emosional yang mungkin muncul di tengah ritme kerja padat."
+    },
+    "TM_CR": {
+      "nama_arketipe": "The Steady Stabilizer",
+      "julukan": "Penjaga Keteraturan & Ketenangan Operasional",
+      "filosofi_memimpin": "Kejelasan sistem kerja dan komunikasi yang tenang mencegah konflik interpersonal merusak produktivitas dan tenggat waktu tim.",
+      "kekuatan_alami": "Mampu menjaga operasional tetap berjalan sesuai jadwal meskipun sedang terjadi perbedaan pendapat atau ketegangan di dalam tim.",
+      "gaya_keputusan_krisis": "Mendinginkan suasana terlebih dahulu, memisahkan urusan tensi pribadi dari kewajiban tenggat waktu, dan merapikan kembali alur kerja.",
+      "ekosistem_ideal": "Unit layanan, koordinasi lintas lembaga, dan organisasi yang membutuhkan stabilitas tinggi di tengah tekanan eksternal.",
+      "pemicu_burnout": "Drama interpersonal yang berlarut-larut hingga menghambat penyelesaian tugas utama organisasi.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Decision Making tinggi untuk mendorong terobosan strategis di luar rutinitas operasional."
+    },
+    "TW_DM": {
+      "nama_arketipe": "The Inclusive Architect",
+      "julukan": "Pembangun Sinergi & Arah Bersama",
+      "filosofi_memimpin": "Kekuatan sejati organisasi muncul ketika empati interpersonal dipadukan dengan arah keputusan yang rasional dan terukur.",
+      "kekuatan_alami": "Mudah membangun kepercayaan lintas divisi, peka terhadap kebutuhan tim, namun tetap mampu bersikap objektif saat harus menentukan pilihan.",
+      "gaya_keputusan_krisis": "Melibatkan anggota kunci untuk memetakan dampak keputusan terhadap tim, lalu mengambil langkah taktis yang melindungi keberlanjutan kerja sama.",
+      "ekosistem_ideal": "Organisasi kemahasiswaan, komunitas, perusahaan berbasis tim kreatif, dan manajemen perubahan budaya kerja.",
+      "pemicu_burnout": "Keputusan sepihak dari level atas yang mengabaikan kondisi lapangan, atau konflik terbuka yang memecah belah kekompakan tim.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Time Management tinggi untuk menjaga disiplin waktu dalam rapat dan eksekusi program."
+    },
+    "TW_TM": {
+      "nama_arketipe": "The Cohesive Harmonizer",
+      "julukan": "Perekat Tim & Penjaga Ritme Bersama",
+      "filosofi_memimpin": "Keberhasilan tim ditentukan oleh seberapa solid anggota saling menopang dan seberapa rapi jadwal kerja disepakati bersama.",
+      "kekuatan_alami": "Sangat suportif, rajin memastikan tidak ada rekan yang tertinggal beban kerja, dan konsisten menjaga alur koordinasi harian berjalan mulus.",
+      "gaya_keputusan_krisis": "Menggalang bantuan silang antar-anggota tim dan menyusun ulang pembagian tugas agar krisis dapat diselesaikan secara gotong royong.",
+      "ekosistem_ideal": "Tim operasional kolaboratif, kepanitiaan acara, dan unit kerja yang mengandalkan ketergantungan tugas antar-anggota.",
+      "pemicu_burnout": "Sikap egois atau lepas tangan dari rekan kerja, serta tenggat waktu mendadak yang merusak keseimbangan kerja tim.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Decision Making atau Conflict Resolution untuk mengambil sikap tegas saat ada anggota yang melanggar kesepakatan."
+    },
+    "TW_SL": {
+      "nama_arketipe": "The Empowering Mentor",
+      "julukan": "Penggerak Potensi & Kekompakan Tim",
+      "filosofi_memimpin": "Pemimpin hadir untuk menumbuhkan rasa percaya diri setiap anggota dan menciptakan iklim saling dukung agar tim mampu mandiri.",
+      "kekuatan_alami": "Hangat, peka terhadap kondisi psikologis anggota, dan terampil memberikan dorongan atau pendampingan yang pas sesuai kebutuhan tiap orang.",
+      "gaya_keputusan_krisis": "Menguatkan mental tim terlebih dahulu, membagi peran sesuai kekuatan masing-masing individu, dan mendampingi proses eksekusi secara dekat.",
+      "ekosistem_ideal": "Organisasi kaderisasi, pengembangan SDM, pendidikan, dan tim dengan banyak anggota baru yang sedang bertumbuh.",
+      "pemicu_burnout": "Budaya kerja yang terlalu kompetitif secara individual, atau tekanan target yang memaksa mengorbankan kesejahteraan anggota.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Decision Making dan Time Management untuk menjaga ketegasan target dan efisiensi waktu."
+    },
+    "TW_CR": {
+      "nama_arketipe": "The Diplomatic Unifier",
+      "julukan": "Jembatan Komunikasi & Penjaga Harmoni",
+      "filosofi_memimpin": "Hubungan kerja yang sehat adalah aset terpenting; setiap gesekan harus dikelola secara empatik demi menjaga keutuhan tim.",
+      "kekuatan_alami": "Sangat peka membaca ketegangan tersembunyi, mampu merangkul pihak-pihak yang berseberangan, dan menciptakan ruang aman untuk berdialog.",
+      "gaya_keputusan_krisis": "Memfasilitasi komunikasi terbuka antar-pihak yang terdampak, meredam ego masing-masing, dan merumuskan solusi kolaboratif.",
+      "ekosistem_ideal": "Hubungan masyarakat, kemitraan eksternal, pengelolaan komunitas, dan organisasi dengan dinamika anggota yang beragam.",
+      "pemicu_burnout": "Konflik destruktif yang terus berulang akibat pihak-pihak yang menolak berdialog secara sehat.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Decision Making dan Time Management agar proses mediasi tetap berujung pada keputusan cepat dan terukur."
+    },
+    "SL_DM": {
+      "nama_arketipe": "The Adaptive Navigator",
+      "julukan": "Pemimpin Kontekstual & Pengambil Arah Taktis",
+      "filosofi_memimpin": "Tidak ada satu gaya memimpin untuk semua situasi; pemimpin harus membaca kesiapan tim sekaligus ketajaman data sebelum bergerak.",
+      "kekuatan_alami": "Sangat luwes berganti peran dari pengarah langsung menjadi fasilitator strategis, didukung kemampuan analisis masalah yang tajam.",
+      "gaya_keputusan_krisis": "Menilai tingkat kesiapan tim menghadapi krisis tersebut, mengambil alih keputusan taktis bila tim belum siap, atau memberi otonomi jika tim kompeten.",
+      "ekosistem_ideal": "Organisasi dalam masa transisi, kepemimpinan proyek lintas level, dan peran manajerial yang menuntut kelincahan tinggi.",
+      "pemicu_burnout": "Struktur organisasi yang terlalu kaku dan mengharuskan perlakuan seragam untuk semua anggota tanpa melihat kapabilitas.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Time Management tinggi untuk mengawal detail jadwal operasional sehari-hari."
+    },
+    "SL_TM": {
+      "nama_arketipe": "The Structured Coach",
+      "julukan": "Pembina Kinerja & Pengelola Prioritas",
+      "filosofi_memimpin": "Pertumbuhan anggota tim berjalan optimal ketika pendelegasian disesuaikan dengan kapabilitas mereka dan ditopang jadwal kerja yang jelas.",
+      "kekuatan_alami": "Terampil memecah proyek besar menjadi tahapan kerja yang sesuai dengan level keterampilan tiap anggota sehingga target selesai tepat waktu.",
+      "gaya_keputusan_krisis": "Mengatur ulang prioritas kerja tim dan menyesuaikan tingkat pengawasan secara langsung pada titik-titik yang paling rawan terlambat.",
+      "ekosistem_ideal": "Manajemen tim operasional, program inkubasi/pelatihan, dan divisi proyek dengan tenggat waktu berjenjang.",
+      "pemicu_burnout": "Perubahan prioritas mendadak dari atasan yang mengacaukan rencana pembinaan dan distribusi tugas anggota.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Conflict Resolution untuk mengelola dinamika emosional saat anggota berada di bawah tekanan tenggat waktu."
+    },
+    "SL_TW": {
+      "nama_arketipe": "The Servant Catalyst",
+      "julukan": "Penggerak Kemandirian & Sinergi Anggota",
+      "filosofi_memimpin": "Kepemimpinan adalah seni melayani kebutuhan tumbuh anggota agar seluruh tim bergerak selaras sebagai satu kesatuan yang tangguh.",
+      "kekuatan_alami": "Mampu membangun kedekatan psikologis dengan anggota sekaligus mendorong mereka naik level dari sekadar pelaksana menjadi kontributor mandiri.",
+      "gaya_keputusan_krisis": "Menjaga ketenangan kolektif tim, membagi tugas berdasarkan kenyamanan dan keahlian anggota, serta memfasilitasi saling bantu antar-rekan.",
+      "ekosistem_ideal": "Organisasi relawan, BEM/OSIS, lembaga pendidikan, dan tim kreatif yang bertumpu pada motivasi intrinsik anggota.",
+      "pemicu_burnout": "Lingkungan kerja transaksional yang dingin atau konflik kekuasaan yang merusak rasa saling percaya di dalam tim.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Decision Making tinggi untuk membantu mengeksekusi keputusan tidak populer saat situasi darurat."
+    },
+    "SL_CR": {
+      "nama_arketipe": "The Empathetic Mediator",
+      "julukan": "Penyelaras Karakter & Pereda Gesekan",
+      "filosofi_memimpin": "Setiap anggota memiliki karakter dan tingkat kematangan berbeda; pemimpin hadir untuk menjembatani perbedaan tersebut menjadi kekuatan.",
+      "kekuatan_alami": "Cermat membaca akar kesalahpahaman antar-individu yang berbeda gaya kerja dan mampu menyesuaikan pendekatan komunikasi untuk meredakannya.",
+      "gaya_keputusan_krisis": "Menangani ketegangan antar-anggota secara personal sesuai karakter masing-masing sehingga konflik tidak meluas mengganggu kinerja tim.",
+      "ekosistem_ideal": "Tim multikultural atau lintas generasi, peran HR/pengembangan SDM, dan koordinasi antar-divisi dengan kepentingan berbeda.",
+      "pemicu_burnout": "Tekanan waktu ekstrem yang tidak menyisakan ruang untuk dialog empatik atau pembinaan personal.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Time Management dan Decision Making untuk memastikan ketegasan batas waktu dan target."
+    },
+    "CR_DM": {
+      "nama_arketipe": "The Principled Negotiator",
+      "julukan": "Penengah Krisis & Perumus Solusi Adil",
+      "filosofi_memimpin": "Di balik setiap konflik selalu ada kepentingan yang perlu dipetakan secara jernih agar lahir keputusan yang adil dan berkelanjutan.",
+      "kekuatan_alami": "Tidak menghindar dari konfrontasi sulit, mampu mengurai benang kusut perselisihan secara logis, dan merumuskan kesepakatan menang-menang.",
+      "gaya_keputusan_krisis": "Menghadapi sumber ketegangan secara langsung dengan kepala dingin, menganalisis opsi solusi secara objektif, dan mengunci komitmen bersama.",
+      "ekosistem_ideal": "Negosiasi kemitraan, penyelesaian sengketa internal, manajemen krisis organisasi, dan peran kepemimpinan strategis.",
+      "pemicu_burnout": "Pihak-pihak yang bersikap manipulatif atau menolak transparansi fakta saat mencari jalan keluar masalah.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Time Management tinggi untuk menjaga ritme eksekusi pasca-kesepakatan tercapai."
+    },
+    "CR_TM": {
+      "nama_arketipe": "The Composed Resolver",
+      "julukan": "Penjaga Ketenangan & Ketepatan Alur",
+      "filosofi_memimpin": "Penyelesaian masalah yang efektif membutuhkan kontrol emosi yang stabil dan pengelolaan waktu yang disiplin agar operasional tidak lumpuh.",
+      "kekuatan_alami": "Mampu meredam gejolak emosional secara efisien tanpa membiarkan proses diskusi berlarut-larut hingga melewati tenggat waktu.",
+      "gaya_keputusan_krisis": "Menetapkan batas waktu penyelesaian masalah, memfasilitasi titik temu cepat, dan segera mengembalikan tim ke jalur jadwal kerja.",
+      "ekosistem_ideal": "Operasional bertekanan tinggi, penanganan keluhan pelanggan/anggota, dan manajemen acara langsung di lapangan.",
+      "pemicu_burnout": "Ketidakteraturan jadwal yang terus-menerus memicu gesekan berulang antar-bagian.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Situational Leadership untuk membantu pembinaan jangka panjang anggota yang kerap memicu masalah."
+    },
+    "CR_TW": {
+      "nama_arketipe": "The Peacemaking Connector",
+      "julukan": "Pemulih Relasi & Penguat Soliditas",
+      "filosofi_memimpin": "Keutuhan hubungan antar-manusia adalah kunci ketahanan organisasi; konflik adalah pintu masuk untuk membangun pemahaman yang lebih dalam.",
+      "kekuatan_alami": "Hangat, sabar mendengarkan berbagai sudut pandang, dan terampil memulihkan kepercayaan tim setelah terjadi gesekan atau salah paham.",
+      "gaya_keputusan_krisis": "Mengutamakan dialog yang memanusiakan semua pihak, memastikan tidak ada anggota yang merasa dikucilkan, lalu membangun kembali komitmen tim.",
+      "ekosistem_ideal": "Organisasi sosial, komunitas, tim pelayanan, dan unit kerja yang mengutamakan kohesi dan loyalitas anggota.",
+      "pemicu_burnout": "Budaya kerja yang keras dan saling menyalahkan saat terjadi kegagalan proyek.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Decision Making dan Time Management agar empati yang tinggi tetap diimbangi ketegasan eksekusi."
+    },
+    "CR_SL": {
+      "nama_arketipe": "The Restorative Leader",
+      "julukan": "Pembina Kematangan & Mediator Adaptif",
+      "filosofi_memimpin": "Konflik sering kali lahir dari ketidaksesuaian antara ekspektasi peran dan tingkat kematangan individu; pemimpin hadir untuk menyelaraskannya.",
+      "kekuatan_alami": "Peka membaca tingkat kesiapan emosional tiap pihak yang bertikai dan mampu menyesuaikan gaya mediasi agar kedua pihak merasa dipahami.",
+      "gaya_keputusan_krisis": "Meredakan ketegangan dengan pendekatan personal yang disesuaikan karakter tiap individu, lalu menata ulang kejelasan peran mereka.",
+      "ekosistem_ideal": "Pengembangan organisasi, bimbingan anggota/karyawan, serta kepemimpinan tim lintas karakter.",
+      "pemicu_burnout": "Situasi darurat teknis yang menuntut perintah satu arah secara cepat tanpa ruang penjelasan personal.",
+      "rekan_duet_ideal": "Pendamping dengan kekuatan Decision Making tinggi untuk mengambil keputusan taktis cepat pada aspek non-interpersonal."
+    },
+    "BALANCED": {
+      "nama_arketipe": "The Versatile All-Rounder",
+      "julukan": "Pemimpin Generalis dengan Keseimbangan Multidimensi",
+      "filosofi_memimpin": "Kepemimpinan yang berkelanjutan bertumpu pada keseimbangan antara ketajaman analisis, keteraturan kerja, empati tim, keluwesan gaya, dan kedewasaan mengelola konflik.",
+      "kekuatan_alami": "Tidak memiliki titik lemah ekstrem; mampu mengisi berbagai peran kepemimpinan secara adaptif sesuai kebutuhan organisasi saat itu.",
+      "gaya_keputusan_krisis": "Menimbang aspek logika, jadwal, dan dampak psikologis tim secara proporsional sebelum mengeksekusi tindakan.",
+      "ekosistem_ideal": "Posisi koordinator umum, manajemen proyek terpadu, dan organisasi yang membutuhkan figur serba bisa.",
+      "pemicu_burnout": "Terlalu sering diminta menjadi 'penambal' berbagai kekosongan peran hingga kehilangan fokus pada pengembangan spesialisasi unggulan.",
+      "rekan_duet_ideal": "Pendamping spesialis teknis yang mendalam pada satu bidang spesifik untuk menciptakan kombinasi generalis-spesialis."
+    }
+  },
+  "dinamika_lintas_dimensi": {
+    "indeks_keseimbangan": {
+      "BALANCED_ALL_ROUNDER": {
+        "label": "Balanced All-Rounder (Profil Kompetensi Merata)",
+        "batas_maks_selisih": 5,
+        "deskripsi": "Selisih antara dimensi terkuat dan terlemah Anda sangat tipis (≤ 5 poin). Anda memiliki fondasi kepemimpinan yang stabil dan seimbang sehingga tidak mudah terjebak pada satu gaya kerja yang ekstrem."
+      },
+      "MODERATE_DIFFERENTIATED": {
+        "label": "Differentiated Profile (Profil Terdiferensiasi Moderat)",
+        "batas_maks_selisih": 10,
+        "deskripsi": "Terdapat variasi alami sebesar 6–10 poin antara kompetensi unggulan dan area pengembangan Anda. Anda memiliki ciri khas kekuatan yang jelas namun tetap ditopang oleh dimensi pendukung yang memadai."
+      },
+      "SPIKY_SPECIALIST": {
+        "label": "Spiky Specialist (Profil Spesialis Tajam dengan Celah Kontras)",
+        "batas_maks_selisih": 40,
+        "deskripsi": "Terdapat kesenjangan yang cukup lebar (≥ 11 poin) antara dimensi terkuat dan dimensi terlemah Anda. Kekuatan utama Anda sangat menonjol, tetapi celah pada dimensi terendah berpotensi menjadi penghambat (bottleneck) efektivitas kepemimpinan jika tidak dikalibrasi."
+      }
+    },
+    "matriks_kesenjangan": {
+      "DM_TM": "Ketajaman analisis keputusan Anda jauh melampaui kerapian manajemen waktu. Risiko utamanya: Anda mampu merumuskan strategi tepat, namun eksekusi di lapangan bisa terlambat atau menumpuk di akhir tenggat waktu karena kurangnya penjadwalan bertahap.",
+      "DM_TW": "Kapasitas analisis objektif Anda jauh lebih dominan dibandingkan kepekaan sinergi tim. Risiko utamanya: keputusan Anda yang logis berpotensi terasa dingin atau sepihak jika tidak dibarengi komunikasi yang melibatkan perspektif anggota.",
+      "DM_SL": "Anda sangat kuat dalam membedah masalah secara rasional, namun masih perlu mengasah keluwesan menyesuaikan gaya arahan. Risiko utamanya: Anda cenderung menerapkan standar cara berpikir Anda sendiri kepada anggota yang sebenarnya masih butuh bimbingan dasar.",
+      "DM_CR": "Ketegasan Anda dalam mengambil keputusan belum diimbangi keterampilan meredam gesekan emosional. Risiko utamanya: keputusan strategis yang Anda ambil dapat memicu resistensi atau konflik tersembunyi karena penyampaiannya kurang diplomatis.",
+      "TM_DM": "Kedisiplinan Anda menjaga jadwal dan keteraturan jauh lebih tinggi daripada keberanian mengambil keputusan di tengah situasi ambigu. Risiko utamanya: Anda sangat rapi menjalankan rutinitas, tetapi rentan ragu saat SOP tidak lagi relevan di tengah krisis.",
+      "TM_TW": "Fokus Anda pada ketepatan waktu dan efisiensi kerja jauh lebih menonjol dibanding fleksibilitas kolaborasi tim. Risiko utamanya: rekan kerja dapat mempersepsikan Anda terlalu kaku pada jadwal dan kurang peka terhadap beban emosional anggota.",
+      "TM_SL": "Keteraturan sistem kerja Anda sangat kuat, namun variasi gaya pendampingan anggota masih tertinggal. Risiko utamanya: Anda cenderung membagi tugas berdasarkan jadwal semata tanpa mempertimbangkan kesiapan mental dan kompetensi tiap individu.",
+      "TM_CR": "Anda sangat disiplin menjaga alur kerja tetap sesuai tenggat, tetapi cenderung kurang nyaman menghadapi konflik terbuka. Risiko utamanya: Anda berpotensi memilih mengabaikan gesekan antar-anggota demi menjaga jadwal tetap jalan, padahal masalah yang dipendam dapat meledak kemudian.",
+      "TW_DM": "Kepekaan sosial dan semangat kebersamaan Anda jauh melampaui ketegasan analisis keputusan. Risiko utamanya: saat krisis menuntut keputusan cepat yang tidak populer, Anda berisiko terlalu lama mencari kompromi demi menjaga perasaan semua orang.",
+      "TW_TM": "Kehangatan kolaborasi Anda sangat tinggi, namun disiplin manajemen waktu dan skala prioritas masih tertinggal. Risiko utamanya: energi dan waktu Anda mudah habis untuk membantu banyak orang atau berdiskusi panjang sehingga tenggat waktu utama terancam.",
+      "TW_SL": "Anda sangat kooperatif sebagai bagian dari tim, namun masih perlu mengasah ketegasan mengubah gaya kepemimpinan saat berada di posisi komando. Risiko utamanya: sulit menjaga jarak profesional antara peran sebagai teman akrab dan peran sebagai pengarah kinerja.",
+      "TW_CR": "Anda sangat menyukai keharmonisan kelompok, tetapi masih ragu menghadapi konfrontasi konstruktif. Risiko utamanya: ketika terjadi perbedaan prinsip yang tajam di dalam tim, Anda cenderung menghindari konflik alih-alih memfasilitasi penyelesaian hingga tuntas.",
+      "SL_DM": "Keluwesan Anda menyesuaikan pendekatan terhadap karakter anggota lebih menonjol dibanding ketajaman analisis masalah kompleks. Risiko utamanya: Anda mahir menggerakkan orang, namun tetap memerlukan data dan kerangka analisis yang kuat agar arah gerak tim tidak meleset.",
+      "SL_TM": "Kemampuan Anda membaca kesiapan anggota sangat baik, tetapi struktur manajemen waktu dan prioritas masih perlu diperkuat. Risiko utamanya: pendampingan personal yang intensif terhadap anggota dapat menyita alokasi waktu untuk pekerjaan strategis Anda sendiri.",
+      "SL_TW": "Anda cakap mengarahkan individu sesuai kapabilitasnya, namun perlu lebih mendorong ikatan kolaborasi horizontal antar-anggota. Risiko utamanya: hubungan kerja berpotensi terbangun kuat secara vertikal (pemimpin ke anggota), tetapi kurang cair antar-sesama anggota.",
+      "SL_CR": "Anda luwes menyesuaikan gaya memimpin pada kondisi normal, namun keterampilan mediasi saat terjadi konflik panas masih tertinggal. Risiko utamanya: gaya kepemimpinan yang adaptif dapat berubah menjadi defensif atau menghindar ketika menghadapi gesekan emosional tinggi.",
+      "CR_DM": "Ketenangan Anda dalam meredakan konflik jauh lebih kuat dibanding keberanian mengambil keputusan strategis berisiko. Risiko utamanya: Anda mahir mendamaikan pihak yang berselisih, tetapi berisiko menunda keputusan final jika masih ada pihak yang belum sepenuhnya sepakat.",
+      "CR_TM": "Kematangan Anda mengelola gesekan interpersonal sangat baik, namun ketegasan disiplin waktu masih tertinggal. Risiko utamanya: proses dialog dan mediasi yang terlalu akomodatif dapat menggeser jadwal eksekusi program kerja tim.",
+      "CR_TW": "Anda tangguh menghadapi perselisihan secara kepala dingin, namun perlu lebih aktif membangun kohesi tim di luar situasi masalah. Risiko utamanya: Anda tampil kuat sebagai 'pemadam kebakaran' saat konflik muncul, tetapi kurang hadir dalam membangun keakraban tim sehari-hari.",
+      "CR_SL": "Kemampuan Anda menjaga objektivitas saat konflik sangat menonjol, namun variasi gaya pendampingan harian masih perlu diperluas. Risiko utamanya: anggota tim yang membutuhkan dorongan motivasi rutin mungkin merasa kurang mendapat perhatian di luar momen penyelesaian masalah."
+    }
+  },
   "dimensi_utama": {
     "Decision_Making": {
       "kode": "DM",
       "nama": "Pengambilan Keputusan (Decision Making)",
-      "fokus_pengukuran": "Kemampuan menganalisis masalah, mengurai data ambigu di bawah tekanan krisis, serta memilih solusi paling taktis, objektif, dan berisiko terukur.",
+      "fokus_pengukuran": "Kemampuan menganalisis akar masalah, mengurai informasi ambigu di bawah tekanan krisis, serta memilih solusi paling taktis, objektif, dan berisiko terukur.",
       "kategori_skor": {
         "Sangat_Tinggi": {
           "rentang_skor": "35 - 40",
           "kategori": "Role Model",
-          "deskripsi_perilaku": "Sangat tajam menganalisis akar masalah di tengah krisis. Mampu memisahkan fakta objektif dari persepsi emosional, menimbang dampak jangka panjang, dan berani mengambil keputusan sulit secara cepat dan tepat.",
-          "saran_pengembangan": "Pertahankan objektivitas dan bagikan metode kerangka berpikir taktis ini kepada calon-calon pemimpin muda di lingkungan organisasi."
+          "deskripsi_perilaku": "Sangat tajam membedah akar masalah di tengah situasi krisis. Mampu memisahkan fakta objektif dari bias emosional, menimbang dampak jangka pendek maupun jangka panjang, serta berani mengeksekusi keputusan sulit secara cepat dan presisi.",
+          "indikator_perilaku": [
+            "Tetap jernih dan terstruktur dalam menyusun opsi solusi ketika tim mengalami kepanikan.",
+            "Berani mengambil keputusan berbasis data meskipun opsi tersebut tidak populer di mata sebagian anggota.",
+            "Selalu menyiapkan rencana cadangan (contingency plan) untuk memitigasi risiko utama."
+          ],
+          "risiko_titik_buta": "Kecepatan berpikir dan keyakinan tinggi pada analisis pribadi berisiko membuat Anda kurang sabar mendengar proses berpikir anggota yang lebih lambat, sehingga keputusan terkesan diputuskan sepihak.",
+          "efek_domino_tim": "Tim merasa aman dan memiliki arah yang pasti saat krisis, namun anggota junior berpotensi menjadi pasif dan terlalu bergantung pada keputusan Anda.",
+          "saran_pengembangan": "Pertahankan ketajaman objektivitas Anda, sembari membiasakan diri menjelaskan alasan di balik setiap keputusan (decision rationale) agar anggota memahami kerangka berpikir Anda.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Biasakan menuliskan 2–3 pertimbangan utama sebelum mengumumkan keputusan penting di forum tim.",
+            "hari_31_60": "Terapkan aturan 'tanya sebelum putuskan': minta perspektif minimal 2 anggota lapangan sebelum mengunci keputusan operasional.",
+            "hari_61_90": "Bimbing satu anggota potensial untuk memimpin analisis studi kasus dan mengambil keputusan pada proyek berskala kecil."
+          },
+          "pertanyaan_refleksi": [
+            "Apakah kecepatan saya mengambil keputusan selama ini sudah disertai penjelasan yang membuat tim paham 'mengapa' pilihan itu diambil?",
+            "Kapan terakhir kali saya mengubah keputusan awal karena masukan objektif dari anggota tim?"
+          ],
+          "toolkit_rekomendasi": [
+            "Decision Matrix (Weighted Scoring Model)",
+            "Pre-Mortem Risk Analysis",
+            "Second-Order Thinking Framework"
+          ]
         },
         "Tinggi": {
           "rentang_skor": "29 - 34",
           "kategori": "Proficient",
-          "deskripsi_perilaku": "Mampu membuat keputusan yang fungsional dan logis dalam sebagian besar situasi operasional. Cermat memperhitungkan risiko dan mampu menyusun langkah mitigasi masalah.",
-          "saran_pengembangan": "Tingkatkan keberanian mengambil risiko terukur pada situasi yang memiliki tingkat ketidakpastian tinggi tanpa data yang lengkap."
+          "deskripsi_perilaku": "Mampu merumuskan keputusan yang logis, fungsional, dan terukur dalam sebagian besar situasi operasional. Cermat memperhitungkan konsekuensi dan mampu menyusun langkah mitigasi masalah secara sistematis.",
+          "indikator_perilaku": [
+            "Mengumpulkan fakta yang relevan terlebih dahulu sebelum menyimpulkan penyebab masalah.",
+            "Mampu membandingkan untung-rugi dari beberapa alternatif tindakan secara rasional.",
+            "Konsisten bertanggung jawab atas dampak keputusan yang telah ditetapkan."
+          ],
+          "risiko_titik_buta": "Pada situasi dengan tingkat ketidakpastian tinggi dan data yang minim, Anda terkadang masih mencari tambahan informasi terlalu lama sebelum berani bertindak.",
+          "efek_domino_tim": "Operasional tim berjalan stabil dan minim kesalahan fatal, meski pada momen darurat kecepatan respons masih bisa ditingkatkan.",
+          "saran_pengembangan": "Latih keberanian mengambil keputusan cepat berbasis aturan 70% informasi—bertindak saat 70% data kritis sudah terkumpul tanpa menunggu 100% kepastian.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Tetapkan batas waktu maksimal (time-boxing) untuk setiap proses diskusi pengambilan keputusan harian.",
+            "hari_31_60": "Latih simulasi pengambilan keputusan cepat pada skenario darurat dengan informasi terbatas.",
+            "hari_61_90": "Evaluasi hasil keputusan-keputusan cepat yang telah diambil untuk meningkatkan akurasi intuisi taktis Anda."
+          },
+          "pertanyaan_refleksi": [
+            "Keputusan mana minggu ini yang tertunda bukan karena kurang data, melainkan karena saya ingin menghindari risiko ketidakpastian?",
+            "Bagaimana cara saya membedakan antara kehati-hatian yang sehat dan penundaan keputusan?"
+          ],
+          "toolkit_rekomendasi": [
+            "70% Information Rule (Jeff Bezos Decision Framework)",
+            "Cost-Benefit & Risk Matrix",
+            "OODA Loop (Observe, Orient, Decide, Act)"
+          ]
         },
         "Sedang": {
           "rentang_skor": "23 - 28",
           "kategori": "Capable",
-          "deskripsi_perilaku": "Cukup mampu mengambil keputusan pada situasi rutin yang memiliki aturan jelas, namun cenderung ragu-ragu atau membutuhkan waktu lama saat dihadapkan pada dilema krisis mendadak.",
-          "saran_pengembangan": "Latihlah simulasi studi kasus krisis (case analysis) dan minta umpan balik dari mentor mengenai kecekatan proses pengambilan keputusan."
+          "deskripsi_perilaku": "Cukup mampu mengambil keputusan pada situasi rutin yang memiliki panduan atau SOP jelas, namun cenderung ragu-ragu dan membutuhkan waktu lebih lama saat dihadapkan pada dilema krisis mendadak.",
+          "indikator_perilaku": [
+            "Mampu menyelesaikan masalah teknis harian sesuai prosedur yang berlaku.",
+            "Cenderung mencari persetujuan berulang kali dari atasan atau rekan senior saat muncul situasi abu-abu.",
+            "Terkadang terjebak mempertimbangkan terlalu banyak opini sehingga keputusan menjadi kurang tegas."
+          ],
+          "risiko_titik_buta": "Keraguan di momen krusial berisiko membuat peluang solusi terlewat dan membiarkan masalah kecil berkembang menjadi krisis operasional.",
+          "efek_domino_tim": "Anggota tim dapat merasa bingung mengenai prioritas tindakan ketika muncul gangguan mendadak di luar rutinitas.",
+          "saran_pengembangan": "Gunakan kerangka analisis terstruktur untuk memetakan masalah secara cepat dan biasakan mengambil inisiatif keputusan pada lingkup tanggung jawab Anda.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Setiap kali menemui masalah, wajibkan diri menyiapkan 2 opsi solusi beserta rekomendasi pribadi sebelum berkonsultasi dengan pimpinan.",
+            "hari_31_60": "Ambil alih pengambilan keputusan penuh untuk satu sub-kegiatan atau alur kerja rutin tanpa meminta validasi berulang.",
+            "hari_61_90": "Lakukan tinjauan pasca-kegiatan (after-action review) untuk mengevaluasi ketepatan keputusan yang telah dibuat."
+          },
+          "pertanyaan_refleksi": [
+            "Apa ketakutan terbesar saya ketika harus mengambil keputusan tanpa jaminan persetujuan orang lain?",
+            "Masalah rutin apa yang sebenarnya bisa saya putuskan sendiri hari ini?"
+          ],
+          "toolkit_rekomendasi": [
+            "5 Whys Root Cause Analysis",
+            "Pros-Cons-Mitigation Worksheet",
+            "One-Way vs. Two-Way Door Decisions"
+          ]
         },
         "Rendah": {
           "rentang_skor": "17 - 22",
           "kategori": "Developing",
-          "deskripsi_perilaku": "Cenderung impulsif atau sebaliknya terlalu pasif saat harus mengambil keputusan. Rentan membiarkan masalah berlarut-larut atau melimpahkan tanggung jawab keputusan ke pihak lain.",
-          "saran_pengembangan": "Gunakan lembar analisis dampak risiko (Risk Impact Sheet) sebelum memutuskan masalah dan hindari mengambil keputusan saat emosi tidak stabil."
+          "deskripsi_perilaku": "Cenderung bersikap impulsif mengikuti tekanan sesaat atau sebaliknya terlalu pasif menghindar ketika harus mengambil keputusan. Rentan membiarkan masalah berlarut-larut atau melimpahkan tanggung jawab ke pihak lain.",
+          "indikator_perilaku": [
+            "Mudah terpengaruh oleh kepanikan suasana sekitar saat menentukan tindakan.",
+            "Sering menunda keputusan sulit dengan harapan masalah akan selesai dengan sendirinya.",
+            "Kesulitan memilah mana informasi fakta dan mana yang sekadar asumsi."
+          ],
+          "risiko_titik_buta": "Keputusan yang reaktif atau penundaan berkepanjangan dapat merusak kredibilitas Anda di hadapan tim maupun pimpinan.",
+          "efek_domino_tim": "Tim kehilangan pegangan saat situasi tidak menentu dan cenderung bekerja tanpa koordinasi yang jelas.",
+          "saran_pengembangan": "Terapkan jeda berpikir terstruktur sebelum bertindak dan gunakan lembar evaluasi dampak risiko sederhana sebelum memutuskan masalah.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Terapkan aturan 'Jeda 10 Menit' pada setiap situasi emosional sebelum mengeluarkan keputusan atau pernyataan resmi.",
+            "hari_31_60": "Gunakan daftar periksa 3 pertanyaan (Apa faktanya? Apa risikonya? Siapa terdampak?) sebelum memutuskan masalah operasional.",
+            "hari_61_90": "Diskusikan pola pengambilan keputusan Anda setiap dua minggu sekali bersama mentor atau atasan langsung."
+          },
+          "pertanyaan_refleksi": [
+            "Dalam situasi seperti apa saya paling sering mengambil keputusan terburu-buru atau justru menghindar?",
+            "Fakta objektif apa yang sering saya lewatkan saat sedang tertekan?"
+          ],
+          "toolkit_rekomendasi": [
+            "STOP-Think-Act Protocol",
+            "Simple Risk Impact Checklist",
+            "Fact vs. Assumption T-Chart"
+          ]
         },
         "Sangat_Rendah": {
           "rentang_skor": "10 - 16",
           "kategori": "Needs Intervention",
-          "deskripsi_perilaku": "Sering kali mengambil tindakan emosional yang memicu masalah baru atau menghindari penuh proses pembuatan keputusan yang merugikan operasional tim.",
-          "saran_pengembangan": "Wajib mendiskusikan setiap keputusan operasional dengan pimpinan langsung sebelum mengeksekusinya di lapangan."
+          "deskripsi_perilaku": "Sangat rentan mengambil tindakan emosional yang memicu masalah baru atau menghindari penuh tanggung jawab pengambilan keputusan hingga merugikan operasional tim.",
+          "indikator_perilaku": [
+            "Bertindak berdasarkan dorongan emosi sesaat tanpa mempertimbangkan konsekuensi lanjutan.",
+            "Menolak mengambil sikap saat terjadi dilema di dalam lingkup tugasnya.",
+            "Sulit mengidentifikasi penyebab utama ketika terjadi kegagalan kerja."
+          ],
+          "risiko_titik_buta": "Ketidakstabilan dalam merespons masalah dapat memicu krisis operasional berulang dan menurunkan rasa aman psikologis rekan kerja.",
+          "efek_domino_tim": "Operasional terhambat dan rekan satu tim terpaksa mengambil alih beban keputusan yang seharusnya menjadi porsi Anda.",
+          "saran_pengembangan": "Wajib melakukan konsultasi terstruktur dengan pimpinan atau mentor sebelum mengeksekusi keputusan penting, sembari melatih regulasi emosi dasar.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Buat kesepakatan dengan atasan mengenai batasan keputusan mana yang boleh dieksekusi mandiri dan mana yang wajib dikonsultasikan.",
+            "hari_31_60": "Catat setiap masalah harian beserta opsi solusinya dalam jurnal kerja untuk dibahas bersama mentor.",
+            "hari_61_90": "Latih pengambilan keputusan terpandu pada tugas-tugas berisiko rendah secara bertahap."
+          },
+          "pertanyaan_refleksi": [
+            "Emosi apa yang paling sering menguasai saya saat menghadapi masalah mendadak?",
+            "Siapa mentor atau rekan senior yang bisa menjadi mitra diskusi objektif sebelum saya bertindak?"
+          ],
+          "toolkit_rekomendasi": [
+            "Decision Escalation Matrix",
+            "Guided Problem-Solving Log",
+            "Emotional Pause & Reframe Technique"
+          ]
         }
       }
     },
     "Time_Management": {
       "kode": "TM",
       "nama": "Manajemen Waktu & Skala Prioritas (Time Management)",
-      "fokus_pengukuran": "Keterampilan menentukan prioritas kerja (Eisenhower Matrix), mendelegasikan tugas secara efektif, serta mengelola tenggat waktu yang bentrok secara efisien.",
+      "fokus_pengukuran": "Keterampilan menyusun skala prioritas kerja, mendelegasikan tugas secara proporsional, serta mengendalikan tenggat waktu yang saling bertabrakan secara efisien.",
       "kategori_skor": {
         "Sangat_Tinggi": {
           "rentang_skor": "35 - 40",
           "kategori": "Role Model",
-          "deskripsi_perilaku": "Sangat mahir mengelola alur kerja yang kompleks. Mampu membedakan tugas penting dan mendesak secara intuitif, mahir mendelegasikan porsi kerja, dan selalu menjaga ketepatan tenggat waktu tanpa mengorbankan kualitas.",
-          "saran_pengembangan": "Jadilah arsitek alur kerja (workflow architect) bagi tim untuk membantu menyusun sistem manajemen proyek yang efisien."
+          "deskripsi_perilaku": "Sangat mahir mengelola alur kerja yang kompleks. Mampu membedakan tugas penting dan mendesak secara intuitif, terampil mendelegasikan porsi kerja, dan selalu menjaga ketepatan tenggat waktu tanpa mengorbankan kualitas.",
+          "indikator_perilaku": [
+            "Memiliki sistem pemetaan prioritas yang jelas sehingga jarang terjebak dalam mode 'panik kejar tayang'.",
+            "Mampu menyaring permintaan mendadak dan menegosiasikan ulang jadwal secara realistis.",
+            "Efektif mendelegasikan tugas operasional rutin agar fokus pada pekerjaan bernilai strategis."
+          ],
+          "risiko_titik_buta": "Standar disiplin waktu yang sangat tinggi berisiko memicu ketidaksabaran terhadap anggota tim yang memiliki ritme kerja lebih lambat atau gaya kerja lebih fleksibel.",
+          "efek_domino_tim": "Alur kerja tim sangat teratur dan dapat diprediksi, namun anggota bisa merasa tertekan jika tidak diberi ruang komunikasi saat mengalami hambatan teknis.",
+          "saran_pengembangan": "Manfaatkan keunggulan Anda sebagai arsitek alur kerja tim, sembari menyisakan ruang penyangga (buffer time) untuk dinamika manusiawi di dalam kelompok.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Bagikan templat perencanaan mingguan Anda kepada tim agar seluruh anggota memiliki visibilitas jadwal yang sama.",
+            "hari_31_60": "Sisipkan 15% buffer time dalam jadwal proyek tim untuk mengantisipasi hambatan tak terduga tanpa memicu stres.",
+            "hari_61_90": "Lakukan audit beban kerja tim secara berkala untuk memastikan efisiensi tidak berubah menjadi kelelahan kronis."
+          },
+          "pertanyaan_refleksi": [
+            "Apakah ketepatan waktu yang saya capai selama ini juga diikuti oleh kenyamanan ritme kerja anggota tim saya?",
+            "Tugas strategis jangka panjang apa yang bisa saya kerjakan jika saya mendelegasikan 20% tugas rutin minggu ini?"
+          ],
+          "toolkit_rekomendasi": [
+            "Eisenhower Priority Matrix",
+            "Critical Path Method (CPM)",
+            "Capacity & Buffer Planning"
+          ]
         },
         "Tinggi": {
           "rentang_skor": "29 - 34",
           "kategori": "Proficient",
-          "deskripsi_perilaku": "Memiliki perencanaan jam kerja yang rapi dan terstruktur. Jarang terlewat dari tenggat waktu utama serta mampu mengatur ulang jadwal saat terjadi perubahan rencana.",
-          "saran_pengembangan": "Tingkatkan efisiensi rapat dan delegasi tugas rutin agar memiliki lebih banyak ruang untuk perencanaan strategis jangka panjang."
+          "deskripsi_perilaku": "Memiliki perencanaan kerja yang rapi dan terstruktur. Jarang melewati tenggat waktu utama serta mampu mengatur ulang jadwal secara adaptif ketika terjadi perubahan rencana.",
+          "indikator_perilaku": [
+            "Menyusun daftar target harian dan mingguan secara konsisten.",
+            "Mampu mengantisipasi potensi benturan jadwal beberapa hari sebelum tenggat waktu tiba.",
+            "Menjaga fokus kerja dengan meminimalkan distraksi pada jam produktif."
+          ],
+          "risiko_titik_buta": "Terkadang masih mengerjakan sendiri tugas-tugas detail karena merasa lebih cepat menyelesaikannya sendiri daripada melatih anggota tim.",
+          "efek_domino_tim": "Tim memiliki panutan kerja yang disiplin, meski potensi kemandirian anggota dalam mengelola jadwal masih bisa didorong lebih jauh.",
+          "saran_pengembangan": "Tingkatkan porsi delegasi tugas terstruktur dan pangkas durasi rapat koordinasi agar lebih banyak waktu tersedia untuk perencanaan strategis.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Identifikasi 3 tugas rutin mingguan yang dapat didelegasikan beserta panduan singkat pengerjaannya.",
+            "hari_31_60": "Terapkan aturan agenda ketat dan batas waktu 30 menit untuk rapat koordinasi operasional.",
+            "hari_61_90": "Gunakan alat pelacakan progres bersama (shared tracker) agar pemantauan tidak bergantung pada pengecekan manual."
+          },
+          "pertanyaan_refleksi": [
+            "Pekerjaan apa yang terus saya kerjakan sendiri padahal anggota tim sebenarnya mampu melakukannya dengan sedikit arahan?",
+            "Berapa jam dalam seminggu yang habis untuk rapat yang sebenarnya bisa diganti laporan singkat?"
+          ],
+          "toolkit_rekomendasi": [
+            "RACI Responsibility Matrix",
+            "Time-Blocking Calendar Method",
+            "80/20 Pareto Workload Audit"
+          ]
         },
         "Sedang": {
           "rentang_skor": "23 - 28",
           "kategori": "Capable",
-          "deskripsi_perilaku": "Mampu menyelesaikan tugas sesuai jadwal jika tidak ada gangguan berlebih. Namun, mudah kewalahan jika beberapa pekerjaan mendesak datang pada waktu yang bersamaan.",
-          "saran_pengembangan": "Biasakan menggunakan alat bantu manajemen waktu (seperti Trello, Gantt Chart, atau kalender digital) untuk memantau beban kerja secara visual."
+          "deskripsi_perilaku": "Mampu menyelesaikan tugas sesuai jadwal apabila situasi berjalan normal tanpa gangguan berlebih, namun mulai kewalahan ketika beberapa pekerjaan mendesak datang secara bersamaan.",
+          "indikator_perilaku": [
+            "Menyelesaikan tanggung jawab utama tepat waktu pada beban kerja standar.",
+            "Cenderung menerima permintaan tambahan tanpa menghitung ulang kapasitas waktu yang tersisa.",
+            "Terkadang kesulitan membedakan antara tugas yang sekadar ramai/mendesak dan tugas yang benar-benar berdampak tinggi."
+          ],
+          "risiko_titik_buta": "Kebiasaan mengatakan 'ya' pada semua permintaan mendadak dapat memicu penumpukan pekerjaan di akhir pekan dan menurunkan kualitas hasil.",
+          "efek_domino_tim": "Koordinasi jadwal tim berjalan cukup baik di awal proyek, namun berisiko menjadi terburu-buru menjelang hari pelaksanaan.",
+          "saran_pengembangan": "Biasakan memvisualisasikan seluruh beban kerja dalam satu papan pantau dan latih ketegasan dalam menegosiasikan prioritas tugas.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Kategorikan seluruh tugas mingguan ke dalam 4 kuadran Eisenhower setiap Senin pagi.",
+            "hari_31_60": "Latih kalimat negosiasi prioritas saat menerima tugas mendadak (misal: 'Tugas mana yang boleh saya geser agar ini dikerjakan lebih dulu?').",
+            "hari_61_90": "Terapkan evaluasi mingguan setiap Jumat sore untuk melihat kebocoran waktu terbesar dalam seminggu."
+          },
+          "pertanyaan_refleksi": [
+            "Aktivitas 'mendesak tapi tidak penting' apa yang paling sering mencuri jam produktif saya?",
+            "Seberapa sering saya mengestimasi waktu pengerjaan tugas terlalu optimistis?"
+          ],
+          "toolkit_rekomendasi": [
+            "Kanban Board (To-Do, Doing, Done)",
+            "Eisenhower Matrix",
+            "Pomodoro Deep-Work Cycles"
+          ]
         },
         "Rendah": {
           "rentang_skor": "17 - 22",
           "kategori": "Developing",
-          "deskripsi_perilaku": "Sering kali terjebak dalam kondisi penundaan tugas (procrastination) atau mengerjakan semua hal sendirian tanpa delegasi, sehingga rentan mengalami kelelahan (burnout).",
-          "saran_pengembangan": "Pelajari teknik pembagian tugas dan berlatihlah memercayakan pekerjaan operasional kecil kepada anggota tim."
+          "deskripsi_perilaku": "Sering terjebak dalam pola penundaan tugas (procrastination) atau mengerjakan banyak hal sendirian tanpa delegasi yang jelas, sehingga rentan mengalami kelelahan dan keterlambatan.",
+          "indikator_perilaku": [
+            "Baru memacu kecepatan kerja secara ekstrem ketika tenggat waktu sudah sangat dekat.",
+            "Sulit menolak gangguan kecil saat sedang mengerjakan tugas prioritas.",
+            "Enggan membagi tugas kepada tim karena khawatir hasilnya tidak sesuai standar."
+          ],
+          "risiko_titik_buta": "Pola kerja 'sistem kebut' menguras energi mental secara drastis dan menciptakan efek domino keterlambatan bagi divisi lain yang bergantung pada output Anda.",
+          "efek_domino_tim": "Rekan kerja sering harus menunggu penyelesaian tugas Anda sebelum mereka dapat melanjutkan bagian pekerjaan mereka.",
+          "saran_pengembangan": "Pecah tugas besar menjadi target-target kecil harian dan berlatihlah mendelegasikan porsi kerja operasional kepada anggota tim.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Gunakan aturan '15 Menit Pertama' untuk memulai tugas berat yang paling sering ditunda setiap pagi.",
+            "hari_31_60": "Tetapkan tenggat waktu internal (self-deadline) 2 hari lebih awal dari tenggat waktu resmi.",
+            "hari_61_90": "Delegasikan minimal satu paket tugas per minggu dengan instruksi langkah kerja yang jelas."
+          },
+          "pertanyaan_refleksi": [
+            "Apa pemicu utama saya menunda pekerjaan: rasa bosan, perfeksionisme, atau tidak tahu harus mulai dari mana?",
+            "Siapa saja di tim yang jadwalnya terhambat ketika saya terlambat menyerahkan bagian saya?"
+          ],
+          "toolkit_rekomendasi": [
+            "Task Chunking (Micro-Deadlines)",
+            "Daily Top-3 Priority Rule",
+            "Delegation Brief Template"
+          ]
         },
         "Sangat_Rendah": {
           "rentang_skor": "10 - 16",
           "kategori": "Needs Intervention",
-          "deskripsi_perilaku": "Manajemen waktu buruk, sering mengalami keterlambatan tenggat waktu yang merugikan divisi lain, serta tidak memiliki skala prioritas kerja yang jelas.",
-          "saran_pengembangan": "Perlu pendampingan harian untuk menetapkan target harian (daily checklist) yang diverifikasi oleh atasan langsung."
+          "deskripsi_perilaku": "Manajemen waktu dan skala prioritas belum terbentuk secara sistematis. Sering mengalami keterlambatan tenggat waktu, lupa komitmen jadwal, atau kehilangan kendali atas beban kerja harian.",
+          "indikator_perilaku": [
+            "Bekerja secara reaktif mengikuti hal apa pun yang muncul di depan mata tanpa rencana harian.",
+            "Sering melewatkan batas waktu yang telah disepakati bersama tim.",
+            "Mudah panik dan kewalahan ketika menghadapi lebih dari dua tugas sekaligus."
+          ],
+          "risiko_titik_buta": "Ketidakteraturan jadwal secara konsisten dapat merusak kepercayaan tim dan menghambat kelayakan Anda untuk memegang peran koordinasi.",
+          "efek_domino_tim": "Tim mengalami ketidakpastian alur kerja dan sering harus melakukan pekerjaan darurat untuk menutup keterlambatan Anda.",
+          "saran_pengembangan": "Bangun disiplin daftar periksa harian (daily checklist) sederhana yang dipantau secara berkala oleh pimpinan atau rekan pendamping.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Wajib menuliskan maksimal 3 target wajib selesai setiap pagi dan melaporkannya kepada koordinator.",
+            "hari_31_60": "Gunakan pengingat kalender digital dengan notifikasi H-2 dan H-1 untuk seluruh jadwal komitmen.",
+            "hari_61_90": "Evaluasi konsistensi ketepatan waktu mingguan bersama mentor hingga mencapai tingkat ketepatan di atas 85%."
+          },
+          "pertanyaan_refleksi": [
+            "Sistem pencatatan jadwal sederhana apa yang paling realistis saya buka setiap pagi dan sore?",
+            "Gangguan apa di sekitar saya yang paling sering membuat saya lupa pada target utama hari itu?"
+          ],
+          "toolkit_rekomendasi": [
+            "Daily Must-Do 3 Checklist",
+            "Digital Calendar Alert System",
+            "Buddy Accountability Check-in"
+          ]
         }
       }
     },
     "Teamwork": {
       "kode": "TW",
       "nama": "Kerja Sama & Sinergi Tim (Teamwork)",
-      "fokus_pengukuran": "Kapasitas berkolaborasi, menyeimbangkan beban kerja, menunjukkan empati interpersonal, serta menekan ego sektoral demi tercapainya tujuan bersama.",
+      "fokus_pengukuran": "Kapasitas berkolaborasi lintas bagian, menyeimbangkan beban kerja kolektif, menunjukkan empati interpersonal, serta menekan ego sektoral demi tujuan bersama.",
       "kategori_skor": {
         "Sangat_Tinggi": {
           "rentang_skor": "35 - 40",
           "kategori": "Role Model",
-          "deskripsi_perilaku": "Sangat ulung dalam membangun sinergi lintas divisi. Mampu menciptakan iklim kerja yang inklusif, peka terhadap beban emosional rekan tim, dan selalu mendahulukan kepentingan kelompok di atas kepentingan pribadi.",
-          "saran_pengembangan": "Arahkan energi kolaborasi ini untuk membangun jejaring kemitraan eksternal yang lebih luas bagi organisasi."
+          "deskripsi_perilaku": "Sangat ulung dalam membangun sinergi lintas divisi. Mampu menciptakan iklim kerja yang inklusif, peka terhadap beban emosional rekan tim, dan konsisten mendahulukan keberhasilan bersama di atas ego pribadi maupun sektoral.",
+          "indikator_perilaku": [
+            "Proaktif menawarkan bantuan ketika melihat divisi atau rekan lain mengalami kelebihan beban kerja.",
+            "Mampu merangkul anggota dengan latar belakang dan karakter berbeda agar merasa dihargai.",
+            "Berbagi informasi dan kredit keberhasilan secara terbuka kepada seluruh tim."
+          ],
+          "risiko_titik_buta": "Keinginan kuat untuk selalu membantu dan menjaga kekompakan berisiko membuat Anda mengambil alih beban kerja rekan yang kurang bertanggung jawab (over-helping).",
+          "efek_domino_tim": "Menciptakan rasa aman psikologis (psychological safety) dan loyalitas tinggi di dalam tim, meski batas akuntabilitas individu tetap perlu dijaga.",
+          "saran_pengembangan": "Arahkan kekuatan kolaborasi Anda untuk membangun jejaring kemitraan strategis lintas organisasi, sembari tetap menjaga batas porsi tanggung jawab masing-masing.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Latih pendekatan 'memberdayakan bukan mengambil alih' saat membantu rekan yang kesulitan.",
+            "hari_31_60": "Inisiasi proyek kolaborasi lintas divisi untuk memecahkan hambatan komunikasi yang selama ini terjadi.",
+            "hari_61_90": "Bangun kemitraan eksternal baru yang memperluas dampak dan sumber daya organisasi."
+          },
+          "pertanyaan_refleksi": [
+            "Kapan bantuan yang saya berikan justru membuat rekan tim tidak belajar mandiri?",
+            "Bagaimana cara saya menjaga keseimbangan antara empati tim dan ketegasan standar kinerja?"
+          ],
+          "toolkit_rekomendasi": [
+            "Psychological Safety Check-in",
+            "Cross-Functional Synergy Map",
+            "Coaching vs. Rescuing Boundary Guide"
+          ]
         },
         "Tinggi": {
           "rentang_skor": "29 - 34",
           "kategori": "Proficient",
-          "deskripsi_perilaku": "Pekerja tim yang kooperatif dan dapat diandalkan. Komunikasi interpersonalnya hangat, bersedia membantu rekan yang kesulitan, dan berkontribusi aktif dalam diskusi kelompok.",
-          "saran_pengembangan": "Dorong anggota tim yang lebih pasif untuk ikut bersuara agar kolaborasi kelompok menjadi lebih merata."
+          "deskripsi_perilaku": "Pekerja tim yang kooperatif, hangat, dan sangat dapat diandalkan. Komunikasi interpersonalnya terbuka, bersedia membantu rekan yang kesulitan, serta berkontribusi aktif dalam forum kelompok.",
+          "indikator_perilaku": [
+            "Responsif dan komunikatif dalam menyampaikan perkembangan tugas kepada tim.",
+            "Menghargai perbedaan ide dalam diskusi tanpa bersikap defensif.",
+            "Menjaga komitmen kontribusi kelompok secara konsisten."
+          ],
+          "risiko_titik_buta": "Terkadang lebih banyak berinteraksi dengan anggota yang sudah vokal dan aktif, sehingga anggota yang pendiam kurang terajak berkontribusi optimal.",
+          "efek_domino_tim": "Suasana kerja terasa suportif dan produktif, dengan alur koordinasi harian yang lancar.",
+          "saran_pengembangan": "Gunakan posisi positif Anda di tim untuk secara aktif memancing pendapat anggota yang lebih pasif agar suara kelompok semakin merata.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Dalam setiap rapat tim, ajak minimal satu anggota yang pendiam untuk menyampaikan pandangannya.",
+            "hari_31_60": "Lakukan sesi apresiasi spesifik (peer recognition) atas kontribusi rekan kerja setiap akhir pekan.",
+            "hari_61_90": "Fasilitasi sesi berbagi pengetahuan (knowledge sharing) antar-anggota divisi."
+          },
+          "pertanyaan_refleksi": [
+            "Siapa anggota tim yang paling jarang bersuara dalam diskusi, dan bagaimana saya bisa membuka ruang baginya?",
+            "Informasi apa yang saya miliki hari ini yang akan sangat membantu kelancaran kerja divisi lain?"
+          ],
+          "toolkit_rekomendasi": [
+            "Round-Robin Brainstorming Technique",
+            "Team Working Agreement Canvas",
+            "SBI Feedback Model (Situation-Behavior-Impact)"
+          ]
         },
         "Sedang": {
           "rentang_skor": "23 - 28",
           "kategori": "Capable",
-          "deskripsi_perilaku": "Dapat bekerja dalam tim dengan cukup baik, namun sesekali masih berfokus pada batas deskripsi kerja divisinya sendiri dan enggan terlibat pada tugas di luar tanggung jawabnya.",
-          "saran_pengembangan": "Ikuti kegiatan bantuan silang divisi (cross-functional project) untuk memperluas pemahaman dinamika antar-unit kerja."
+          "deskripsi_perilaku": "Dapat bekerja sama dalam tim dengan cukup baik, namun sesekali masih berfokus pada batas deskripsi kerja divisinya sendiri dan kurang terdorong terlibat pada tugas lintas bagian.",
+          "indikator_perilaku": [
+            "Menyelesaikan porsi tugas kelompok yang menjadi bagiannya dengan baik.",
+            "Cenderung menunggu diminta secara eksplisit sebelum membantu rekan dari bagian lain.",
+            "Sesekali masih mempertahankan sudut pandang divisinya saat terjadi perbedaan prioritas."
+          ],
+          "risiko_titik_buta": "Pola pikir 'yang penting tugas saya beres' dapat memicu sekat antar-divisi (silo mentality) saat proyek membutuhkan kelincahan lintas unit.",
+          "efek_domino_tim": "Tim berjalan fungsional secara terpisah-pisah, namun sinergi ekstra saat menghadapi lonjakan beban kerja belum maksimal.",
+          "saran_pengembangan": "Perluas perspektif Anda dari keberhasilan individu/divisi menuju keberhasilan organisasi secara menyeluruh melalui keterlibatan lintas fungsi.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Biasakan menanyakan 'Apa yang bisa divisi kami bantu?' pada rapat koordinasi lintas bagian.",
+            "hari_31_60": "Ambil bagian dalam satu gugus tugas lintas divisi (cross-functional task force).",
+            "hari_61_90": "Petakan ketergantungan kerja (workflow handoff) antara tugas Anda dengan rekan sebelum dan sesudah alur Anda."
+          },
+          "pertanyaan_refleksi": [
+            "Di titik mana pekerjaan saya paling sering bersinggungan dengan divisi lain, dan seberapa mulus komunikasi kami?",
+            "Kapan terakhir kali saya menawarkan bantuan di luar deskripsi tugas tertulis saya?"
+          ],
+          "toolkit_rekomendasi": [
+            "Workflow Handoff Mapping",
+            "Cross-Divisional Check-in Protocol",
+            "Shared Goal Alignment Canvas"
+          ]
         },
         "Rendah": {
           "rentang_skor": "17 - 22",
           "kategori": "Developing",
-          "deskripsi_perilaku": "Cenderung bekerja individualis, kurang peka terhadap kondisi emosional tim, atau sering kali memicu salah paham karena gaya komunikasi yang kaku.",
-          "saran_pengembangan": "Tingkatkan keterampilan mendengarkan aktif (active listening) dan luangkan waktu untuk kegiatan peningkatan ikatan tim (team bonding)."
+          "deskripsi_perilaku": "Cenderung bekerja secara individualis, kurang peka terhadap dinamika emosional rekan kerja, atau kerap memicu kesalahpahaman karena gaya komunikasi yang kaku dan kurang terbuka.",
+          "indikator_perilaku": [
+            "Lebih nyaman bekerja sendirian daripada berkoordinasi secara intensif dengan kelompok.",
+            "Kurang memberikan pembaruan (update) progres hingga ditanya oleh koordinator.",
+            "Mudah merasa terganggu oleh perbedaan gaya kerja rekan satu tim."
+          ],
+          "risiko_titik_buta": "Kurangnya transparansi komunikasi dapat membuat rekan tim menganggap Anda tidak peduli atau sulit diajak bekerja sama.",
+          "efek_domino_tim": "Terjadi miskomunikasi berulang dan rekan tim kesulitan menyinkronkan jadwal mereka dengan progres kerja Anda.",
+          "saran_pengembangan": "Latih keterampilan mendengarkan aktif (active listening) dan bangun kebiasaan komunikasi progres secara singkat namun rutin.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Kirimkan pembaruan progres singkat 3 poin (Selesai, Sedang Dikerjakan, Hambatan) setiap dua hari sekali di grup tim.",
+            "hari_31_60": "Praktikkan teknik merangkum ucapan rekan sebelum menyampaikan sanggahan dalam diskusi.",
+            "hari_61_90": "Lakukan diskusi empat mata (1-on-1) santai dengan rekan kerja lintas bagian untuk membangun pemahaman peran."
+          },
+          "pertanyaan_refleksi": [
+            "Apa yang membuat saya lebih memilih bekerja sendiri daripada meminta masukan rekan tim?",
+            "Bagaimana kesan rekan kerja terhadap cara saya menyampaikan kritik atau ketidaksetujuan?"
+          ],
+          "toolkit_rekomendasi": [
+            "Active Listening 3R (Receive, Reflect, Respond)",
+            "Asynchronous Status Update Template",
+            "Empathy Mapping for Teammates"
+          ]
         },
         "Sangat_Rendah": {
           "rentang_skor": "10 - 16",
           "kategori": "Needs Intervention",
-          "deskripsi_perilaku": "Sering bersikap egois, enggan berkolaborasi, atau menunjukkan perilaku yang merusak kekompakan kelompok (toxic team behavior).",
-          "saran_pengembangan": "Diperlukan konseling interpersonal untuk memperbaiki cara berkomunikasi dan penyesuaian etika berorganisasi."
+          "deskripsi_perilaku": "Menunjukkan resistensi tinggi terhadap kerja kolaboratif, cenderung mengutamakan kepentingan pribadi, atau menampilkan pola komunikasi yang merusak kekompakan dan semangat tim.",
+          "indikator_perilaku": [
+            "Sering menolak penyesuaian tugas demi kepentingan bersama kelompok.",
+            "Menunjukkan sikap defensif, menyalahkan pihak lain, atau menarik diri dari koordinasi tim.",
+            "Sulit menerima umpan balik konstruktif dari rekan sejawat."
+          ],
+          "risiko_titik_buta": "Perilaku non-kooperatif akan mengisolasi Anda dari dukungan tim dan menghambat efektivitas organisasi secara keseluruhan.",
+          "efek_domino_tim": "Menurunkan moral kelompok secara signifikan dan memicu ketegangan interpersonal yang menguras energi pimpinan.",
+          "saran_pengembangan": "Diperlukan pembinaan interpersonal intensif untuk memperbaiki pola komunikasi asertif dan pemahaman norma kerja sama organisasi.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Sepakati aturan dasar komunikasi dan komitmen kehadiran koordinasi bersama mentor/pimpinan.",
+            "hari_31_60": "Fokus pada penyelesaian tugas kolaboratif berpasangan (pair-work) dengan rekan senior yang suportif.",
+            "hari_61_90": "Lakukan evaluasi umpan balik 360 derajat sederhana bersama pembina mengenai perubahan cara berkomunikasi."
+          },
+          "pertanyaan_refleksi": [
+            "Situasi kerja sama seperti apa yang paling memicu rasa frustrasi atau sikap defensif saya?",
+            "Perilaku komunikasi apa yang perlu saya hentikan agar rekan tim merasa nyaman berdiskusi dengan saya?"
+          ],
+          "toolkit_rekomendasi": [
+            "Non-Violent Communication (NVC) Basics",
+            "Team Code of Conduct Agreement",
+            "Guided Peer Feedback Session"
+          ]
         }
       }
     },
     "Situational_Leadership": {
       "kode": "SL",
       "nama": "Kepemimpinan Situasional (Situational Leadership)",
-      "fokus_pengukuran": "Keluwesan dalam menyesuaikan gaya kepemimpinan (Directing, Coaching, Supporting, Delegating) berbasis tingkat kematangan, kompetensi, dan motivasi bawahan.",
+      "fokus_pengukuran": "Keluwesan dalam menyesuaikan gaya kepemimpinan (Directing, Coaching, Supporting, Delegating) berdasarkan tingkat kompetensi dan komitmen/motivasi anggota.",
       "kategori_skor": {
         "Sangat_Tinggi": {
           "rentang_skor": "35 - 40",
           "kategori": "Role Model",
-          "deskripsi_perilaku": "Sangat fleksibel dan tepat membaca tingkat kesiapan anggota. Mampu memberikan instruksi rinci bagi anggota baru, memotivasi anggota yang ragu, dan memberi otonomi penuh bagi pakar senior tanpa micromanagement.",
-          "saran_pengembangan": "Kembangkan program kaderisasi kepemimpinan formal (mentorship program) untuk mencetak calon-calon pengurus baru."
+          "deskripsi_perilaku": "Sangat tajam dan fleksibel membaca tingkat kesiapan setiap anggota tim. Mampu memberikan instruksi teknis rinci bagi pemula yang antusias, membimbing anggota yang kehilangan arah, mendukung anggota kompeten yang ragu, serta memberi otonomi penuh bagi pakar senior tanpa micromanagement.",
+          "indikator_perilaku": [
+            "Tidak menerapkan satu gaya komunikasi seragam untuk seluruh anggota tim.",
+            "Mampu mendeteksi sejak dini kapan anggota butuh arahan teknis vs. kapan butuh dukungan moral.",
+            "Berhasil mencetak kader-kader penerus yang mandiri melalui pendelegasian bertahap."
+          ],
+          "risiko_titik_buta": "Keluwesan mengubah gaya pendekatan terkadang dapat disalahartikan oleh anggota sebagai ketidakkonsistenan sikap jika alasan di balik perbedaan perlakuan tidak dikomunikasikan secara transparan.",
+          "efek_domino_tim": "Setiap anggota merasa dipahami secara personal dan bertumbuh cepat sesuai fase kematangannya masing-masing.",
+          "saran_pengembangan": "Bangun sistem kaderisasi kepemimpinan formal di organisasi agar metode pembinaan situasional Anda dapat diwariskan kepada para koordinator divisi.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Komunikasikan secara terbuka kepada anggota alasan di balik tingkat pengawasan atau otonomi yang Anda berikan.",
+            "hari_31_60": "Susun matriks pemetaan kesiapan anggota tim (Kompetensi vs. Motivasi) untuk seluruh anggota inti.",
+            "hari_61_90": "Latih para koordinator divisi di bawah Anda menggunakan kerangka Kepemimpinan Situasional."
+          },
+          "pertanyaan_refleksi": [
+            "Apakah anggota tim saya memahami bahwa perbedaan cara saya mendampingi mereka didasarkan pada fase kebutuhan tugas mereka?",
+            "Siapa anggota tim yang bulan ini sudah siap naik kelas dari gaya 'Supporting' menuju 'Delegating' penuh?"
+          ],
+          "toolkit_rekomendasi": [
+            "Hersey-Blanchard Situational Leadership II (SLII)",
+            "Skill-Will Matrix",
+            "Leadership Succession & Mentoring Blueprint"
+          ]
         },
         "Tinggi": {
           "rentang_skor": "29 - 34",
           "kategori": "Proficient",
-          "deskripsi_perilaku": "Mampu membedakan kebutuhan pendekatan kepemimpinan secara umum. Tahu kapan harus mengawasi secara dekat dan kapan memberikan kepercayaan tugas kepada anggota.",
-          "saran_pengembangan": "Perdalam pemahaman membaca indikator motivasi terselubung anggota agar pendampingan menjadi lebih personal."
+          "deskripsi_perilaku": "Mampu membedakan kebutuhan pendekatan kepemimpinan secara umum dengan baik. Tahu kapan harus memberikan pendampingan dekat dan kapan memberikan kepercayaan penuh kepada anggota yang sudah berpengalaman.",
+          "indikator_perilaku": [
+            "Memberikan penjelasan langkah kerja yang jelas saat menugaskan anggota baru.",
+            "Menghindari pengawasan berlebihan terhadap rekan yang sudah terbukti kompeten.",
+            "Peka saat semangat kerja anggota mulai menurun dan berupaya memotivasinya."
+          ],
+          "risiko_titik_buta": "Cenderung lebih mudah menyesuaikan gaya pada aspek keterampilan teknis dibanding membaca fluktuasi motivasi terselubung anggota senior.",
+          "efek_domino_tim": "Hubungan kerja dengan berbagai level anggota berjalan harmonis dan produktif.",
+          "saran_pengembangan": "Perdalam kepekaan membaca indikator penurunan motivasi terselubung pada anggota kompeten agar pendampingan menjadi semakin presisi.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Lakukan sesi check-in 15 menit khusus untuk menanyakan hambatan motivasi dan kenyamanan kerja anggota kunci.",
+            "hari_31_60": "Bedakan gaya pengarahan Anda secara sadar pada 4 kuadran (Directing, Coaching, Supporting, Delegating) setiap memberi tugas baru.",
+            "hari_61_90": "Minta umpan balik langsung dari 3 anggota tim mengenai gaya arahan mana yang paling membantu kinerja mereka."
+          },
+          "pertanyaan_refleksi": [
+            "Anggota mana di tim saya yang terlihat kompeten secara teknis namun sebenarnya sedang mengalami kejenuhan motivasi?",
+            "Dalam situasi tertekan, gaya memimpin apa yang paling sering muncul secara otomatis pada diri saya?"
+          ],
+          "toolkit_rekomendasi": [
+            "4-Quadrant Situational Diagnosis",
+            "1-on-1 Coaching Conversation Guide",
+            "Delegation Levels (7 Levels of Delegation)"
+          ]
         },
         "Sedang": {
           "rentang_skor": "23 - 28",
           "kategori": "Capable",
-          "deskripsi_perilaku": "Cenderung mengandalkan satu atau dua gaya kepemimpinan bawaan saja (misalnya selalu mengarahkan), sehingga kurang efektif saat menghadapi anggota yang memiliki karakteristik berbeda.",
-          "saran_pengembangan": "Pelajari kerangka kepemimpinan situasional Hersey-Blanchard secara mendalam untuk memperkaya variasi pendekatan gaya memimpin."
+          "deskripsi_perilaku": "Cenderung mengandalkan satu atau dua gaya kepemimpinan bawaan yang paling nyaman (misalnya selalu mengarahkan atau selalu membebaskan), sehingga kurang optimal saat menghadapi anggota dengan tingkat kesiapan yang berbeda.",
+          "indikator_perilaku": [
+            "Memiliki gaya komunikasi memimpin yang konsisten namun kurang variatif.",
+            "Efektif memimpin anggota yang karakternya mirip dengan gaya kerja Anda sendiri.",
+            "Terkadang bingung harus bersikap seperti apa ketika menghadapi anggota yang kompeten namun kurang termotivasi."
+          ],
+          "risiko_titik_buta": "Menggunakan satu gaya untuk semua orang berisiko membuat anggota baru kewalahan atau membuat anggota senior merasa tidak dipercaya.",
+          "efek_domino_tim": "Sebagian anggota berkembang pesat, sementara sebagian lainnya berjalan di tempat karena pendekatan yang kurang pas.",
+          "saran_pengembangan": "Pelajari dan praktikkan variasi 4 gaya kepemimpinan situasional agar Anda memiliki 'perangkat pendekatan' yang lebih lengkap.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Identifikasi gaya memimpin bawaan Anda (apakah cenderung terlalu mengatur atau terlalu membebaskan).",
+            "hari_31_60": "Sebelum mendelegasikan tugas, nilai dulu dua hal: 'Apakah dia bisa?' dan 'Apakah dia yakin/mau?'",
+            "hari_61_90": "Latih gaya kepemimpinan yang paling jarang Anda gunakan pada satu proyek pendampingan anggota."
+          },
+          "pertanyaan_refleksi": [
+            "Gaya memimpin apa yang menjadi 'zona nyaman' saya, dan anggota tipe apa yang paling sulit saya tangani dengan gaya tersebut?",
+            "Kapan terakhir kali saya menyesuaikan cara memberi instruksi berdasarkan pengalaman anggota yang menerima tugas?"
+          ],
+          "toolkit_rekomendasi": [
+            "Skill-Will Assessment Grid",
+            "GROW Coaching Model",
+            "Structured Onboarding Checklist for New Members"
+          ]
         },
         "Rendah": {
           "rentang_skor": "17 - 22",
           "kategori": "Developing",
-          "deskripsi_perilaku": "Sering melakukan kesalahan pendekatan: mengatur terlalu mikro (micromanage) anggota yang sudah ahli, atau sebaliknya melepas penuh anggota baru yang belum memiliki keterampilan.",
-          "saran_pengembangan": "Sebelum memberikan tugas, lakukan pemetaan sederhana mengenai tingkat kompetensi dan motivasi anggota yang bersangkutan."
+          "deskripsi_perilaku": "Sering melakukan ketidaksesuaian pendekatan: melakukan pengawasan terlalu mikro (micromanagement) terhadap anggota yang sudah ahli, atau sebaliknya melepas penuh anggota baru tanpa bekal instruksi yang memadai.",
+          "indikator_perilaku": [
+            "Kesulitan memercayai hasil kerja anggota sehingga sering mengoreksi detail kecil secara berlebihan.",
+            "Atau sebaliknya, memberikan tugas umum tanpa panduan lalu kecewa ketika hasilnya tidak sesuai harapan.",
+            "Kurang melakukan pengecekan kesiapan sebelum membagi peran."
+          ],
+          "risiko_titik_buta": "Micromanagement mematikan inisiatif anggota senior, sedangkan pelepasan tanpa arahan membuat anggota baru mengalami kebingungan dan gagal eksekusi.",
+          "efek_domino_tim": "Tim mengalami frustrasi peran; anggota merasa kurang diberdayakan atau justru merasa dibiarkan berjuang sendirian.",
+          "saran_pengembangan": "Biasakan melakukan pemetaan sederhana atas kemampuan dan kesiapan anggota sebelum menentukan tingkat pengawasan Anda.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Untuk anggota baru, wajibkan sesi briefing 10 menit berisi contoh hasil akhir yang diharapkan (Definition of Done).",
+            "hari_31_60": "Untuk anggota senior, sepakati titik cek (checkpoint) di awal dan akhir tanpa intervensi di tengah proses.",
+            "hari_61_90": "Evaluasi hasil pendelegasian Anda bersama mentor untuk mengkalibrasi tingkat kontrol dan kepercayaan."
+          },
+          "pertanyaan_refleksi": [
+            "Apakah saya lebih sering mengawasi secara berlebihan atau justru melepas anggota tanpa panduan yang cukup?",
+            "Apa standar 'selesai dengan baik' yang sering saya simpan di kepala tanpa pernah saya jelaskan secara eksplisit kepada tim?"
+          ],
+          "toolkit_rekomendasi": [
+            "Definition of Done (DoD) Briefing Card",
+            "Anti-Micromanagement Checkpoint Agreement",
+            "Task Readiness Diagnostic"
+          ]
         },
         "Sangat_Rendah": {
           "rentang_skor": "10 - 16",
           "kategori": "Needs Intervention",
-          "deskripsi_perilaku": "Gagal menjalankan peran pimpinan; bersikap otoriter kaku atau benar-benar lepas tangan terhadap perkembangan anggota timnya.",
-          "saran_pengembangan": "Perlu pendampingan intensif dari pimpinan senior dalam merancang alur pendelegasian dan arahan kerja."
+          "deskripsi_perilaku": "Mengalami kesulitan mendasar dalam menjalankan peran pengarah tim; cenderung bersikap otoriter kaku tanpa empati atau justru lepas tangan sepenuhnya terhadap perkembangan dan kinerja anggota.",
+          "indikator_perilaku": [
+            "Menuntut hasil instan tanpa memberikan bimbingan atau sumber daya yang dibutuhkan anggota.",
+            "Tidak memantau perkembangan tugas anggota hingga terjadi kegagalan di akhir waktu.",
+            "Menunjukkan ketidaksabaran tinggi ketika anggota melakukan kesalahan belajar."
+          ],
+          "risiko_titik_buta": "Pola kepemimpinan yang ekstrem (otoriter atau permisif total) memicu tingginya tingkat demotivasi dan pengunduran diri anggota tim.",
+          "efek_domino_tim": "Tim kehilangan arah kepemimpinan yang sehat dan rentan mengalami disfungsi koordinasi.",
+          "saran_pengembangan": "Perlu pendampingan intensif dari pimpinan senior dalam menyusun alur pengarahan kerja dan komunikasi pembinaan dasar.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Gunakan templat pembagian tugas tertulis standar (Siapa, Apa, Kapan, Standar Hasil) untuk setiap penugasan.",
+            "hari_31_60": "Lakukan pendampingan bayangan (shadowing) dengan pemimpin senior saat memimpin rapat koordinasi.",
+            "hari_61_90": "Terapkan jadwal evaluasi progres mingguan yang terstruktur bersama anggota tim."
+          },
+          "pertanyaan_refleksi": [
+            "Bagaimana perasaan saya jika dipimpin dengan cara yang selama ini saya terapkan kepada anggota?",
+            "Dukungan apa yang paling saya butuhkan untuk belajar membimbing anggota secara sabar dan terstruktur?"
+          ],
+          "toolkit_rekomendasi": [
+            "5W1H Task Assignment Sheet",
+            "Weekly Progress Check-in Protocol",
+            "Leadership Shadowing & Mentoring Log"
+          ]
         }
       }
     },
     "Conflict_Resolution": {
       "kode": "CR",
       "nama": "Resolusi Konflik & Komunikasi Konstruktif (Conflict Resolution)",
-      "fokus_pengukuran": "Kemampuan mengelola perselisihan antarpribadi maupun antar-divisi secara tenang, obyektif, dan berorientasi pada penyelesaian menang-menang (win-win solution).",
+      "fokus_pengukuran": "Kemampuan mengelola perselisihan antarpribadi maupun antar-divisi secara tenang, objektif, asertif, dan berorientasi pada solusi menang-menang (win-win solution).",
       "kategori_skor": {
         "Sangat_Tinggi": {
           "rentang_skor": "35 - 40",
           "kategori": "Role Model",
-          "deskripsi_perilaku": "Mediator yang sangat tangguh. Mampu meredakan ketegangan tinggi, memisahkan konflik pribadi dari masalah profesional, dan memfasilitasi solusi win-win yang diterima dengan lapang dada oleh semua pihak.",
-          "saran_pengembangan": "Berperan sebagai mediator utama organisasi dalam menyelesaikan potensi gesekan strategis lintas pemangku kepentingan."
+          "deskripsi_perilaku": "Mediator yang sangat tangguh dan dewasa secara emosional. Mampu meredakan ketegangan tinggi, memisahkan gesekan pribadi dari substansi masalah profesional, serta memfasilitasi kesepakatan win-win yang diterima dengan lapang dada oleh semua pihak.",
+          "indikator_perilaku": [
+            "Mampu mendengarkan kedua belah pihak yang bertikai secara netral tanpa menghakimi.",
+            "Mengubah perdebatan emosional menjadi diskusi pencarian solusi yang konstruktif.",
+            "Berani mengangkat isu sensitif secara elegan sebelum membesar menjadi perpecahan tim."
+          ],
+          "risiko_titik_buta": "Kemampuan tinggi meredam dan memediasi konflik berisiko membuat Anda terlalu banyak menyerap beban emosional orang lain (emotional exhaustion) atau terlalu sering menjadi penengah urusan yang seharusnya diselesaikan langsung oleh pihak terkait.",
+          "efek_domino_tim": "Konflik di tim tidak pernah berlarut-larut menjadi dendam tersembunyi, melainkan menjadi sarana perbaikan sistem kerja.",
+          "saran_pengembangan": "Berperanlah sebagai mediator strategis pada isu lintas pemangku kepentingan, sembari melatih anggota tim untuk mampu menyelesaikan gesekan kecil secara mandiri.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Dorong pihak yang berselisih pada masalah ringan untuk berdialog berdua terlebih dahulu sebelum melibatkan Anda sebagai mediator.",
+            "hari_31_60": "Dokumentasikan kesepakatan hasil mediasi konflik besar menjadi aturan main tim agar kasus serupa tidak berulang.",
+            "hari_61_90": "Ajarkan teknik komunikasi asertif dan penyelesaian konflik dasar kepada anggota tim."
+          },
+          "pertanyaan_refleksi": [
+            "Konflik seperti apa yang sebaiknya saya fasilitasi langsung, dan mana yang perlu saya dorong agar diselesaikan mandiri oleh rekan terkait?",
+            "Bagaimana cara saya menjaga batas energi emosional setelah menangani ketegangan tim?"
+          ],
+          "toolkit_rekomendasi": [
+            "Interest-Based Relational (IBR) Approach",
+            "Thomas-Kilmann Conflict Mode Instrument",
+            "Conflict-to-System-Improvement Protocol"
+          ]
         },
         "Tinggi": {
           "rentang_skor": "29 - 34",
           "kategori": "Proficient",
-          "deskripsi_perilaku": "Mampu menangani perbedaan pendapat secara kepala dingin. Tidak takut menghadapi perselisihan dan berusaha mencari titik tengah yang adil bagi pihak yang berlawanan.",
-          "saran_pengembangan": "Tingkatkan keterampilan negosiasi taktis untuk mengantisipasi konflik kepentingan yang melibatkan pihak luar/eksternal."
+          "deskripsi_perilaku": "Mampu menangani perbedaan pendapat dan gesekan kerja dengan kepala dingin. Tidak menghindar dari perselisihan serta berusaha mencari titik tengah yang adil bagi pihak-pihak yang berlawanan.",
+          "indikator_perilaku": [
+            "Menyampaikan ketidaksetujuan secara asertif tanpa menyerang pribadi lawan bicara.",
+            "Fokus mencari jalan keluar masa depan daripada memperpanjang pencarian pihak yang salah.",
+            "Mampu menjaga profesionalitas hubungan setelah terjadi perdebatan keras."
+          ],
+          "risiko_titik_buta": "Pada konflik kepentingan yang melibatkan pihak eksternal atau hierarki yang lebih tinggi, gaya komunikasi terkadang menjadi lebih berhati-hati sehingga negosiasi memakan waktu lebih lama.",
+          "efek_domino_tim": "Perbedaan pendapat dalam rapat dapat dikelola secara sehat dan menghasilkan keputusan yang lebih matang.",
+          "saran_pengembangan": "Perkuat keterampilan negosiasi taktis berbasis kepentingan (principled negotiation) untuk menghadapi situasi konflik lintas hierarki atau eksternal.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Siapkan daftar kepentingan utama vs. area fleksibel (BATNA) sebelum memasuki diskusi atau negosiasi alot.",
+            "hari_31_60": "Latih penggunaan kalimat 'I-Statements' saat memberikan teguran atau umpan balik korektif.",
+            "hari_61_90": "Pimpin satu sesi evaluasi retrospektif tim untuk membahas hambatan komunikasi secara terbuka."
+          },
+          "pertanyaan_refleksi": [
+            "Dalam situasi negosiasi atau konflik dengan pihak senior, apa yang membuat saya menahan pandangan objektif saya?",
+            "Bagaimana cara saya memastikan kompromi yang dicapai benar-benar menyelesaikan akar masalah, bukan sekadar meredakan suasana sesaat?"
+          ],
+          "toolkit_rekomendasi": [
+            "Principled Negotiation (Getting to Yes)",
+            "DESC Assertive Communication Script",
+            "BATNA Preparation Sheet"
+          ]
         },
         "Sedang": {
           "rentang_skor": "23 - 28",
           "kategori": "Capable",
-          "deskripsi_perilaku": "Mampu menyelesaikan konflik sederhana, namun cenderung merasa canggung atau berusaha menghindar jika perselisihan sudah melibatkan emosi yang intens atau pihak senior.",
-          "saran_pengembangan": "Latihlah teknik komunikasi asertif dan jangan menunda penyelesaian konflik kecil sebelum membesar."
+          "deskripsi_perilaku": "Mampu menyelesaikan perbedaan pendapat sederhana secara baik, namun cenderung merasa canggung atau berusaha menghindar apabila perselisihan sudah melibatkan emosi intens atau pihak yang lebih senior.",
+          "indikator_perilaku": [
+            "Kooperatif dalam menyelesaikan kesalahpahaman teknis sehari-hari.",
+            "Cenderung menunda pembicaraan sulit demi menjaga suasana tetap terasa nyaman.",
+            "Terkadang memilih mengalah di depan forum namun masih menyimpan ketidakpuasan setelah rapat selesai."
+          ],
+          "risiko_titik_buta": "Menunda penyelesaian gesekan kecil demi menjaga harmoni semu dapat membuat masalah menumpuk hingga meledak pada momen krisis.",
+          "efek_domino_tim": "Suasana tim tampak tenang di permukaan, namun isu-isu krusial berisiko tidak dibahas secara tuntas.",
+          "saran_pengembangan": "Latih komunikasi asertif dan biasakan menyelesaikan perbedaan ekspektasi sejak dini sebelum berkembang menjadi konflik emosional.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Terapkan aturan '24 Jam': bahas kesalahpahaman kerja maksimal dalam 24 jam secara empat mata sebelum meluas.",
+            "hari_31_60": "Gunakan struktur kalimat objektif (Fakta - Dampak - Harapan) saat menyampaikan keberatan.",
+            "hari_61_90": "Latih keberanian menyampaikan pendapat berbeda secara santun dalam forum rapat tim."
+          },
+          "pertanyaan_refleksi": [
+            "Percakapan sulit apa di tim yang selama ini saya tunda karena khawatir merusak hubungan baik?",
+            "Apa kerugian bagi tim jika saya terus memilih diam saat melihat ketidaksesuaian kerja?"
+          ],
+          "toolkit_rekomendasi": [
+            "SBI-R Feedback Framework",
+            "Crucial Conversations Preparation Guide",
+            "24-Hour Issue Resolution Rule"
+          ]
         },
         "Rendah": {
           "rentang_skor": "17 - 22",
           "kategori": "Developing",
-          "deskripsi_perilaku": "Cenderung memilih cara paksakan kehendak (win-lose) atau menghindar penuh dari perselisihan (avoiding), yang justru memicu kekecewaan terselubung di dalam tim.",
-          "saran_pengembangan": "Pelajari model penanganan konflik Thomas-Kilmann untuk memahami kapan harus berkompromi, mengakomodasi, atau berkolaborasi."
+          "deskripsi_perilaku": "Cenderung merespons perselisihan dengan dua kutub ekstrem: memaksakan kehendak agar menang (win-lose) atau menghindar penuh dari konflik (avoiding), yang keduanya berisiko memicu kekecewaan terselubung di dalam tim.",
+          "indikator_perilaku": [
+            "Mudah terpancing nada bicara tinggi atau bersikap defensif saat dikritik.",
+            "Atau sebaliknya, memutus komunikasi dan menarik diri ketika terjadi ketegangan.",
+            "Sulit memisahkan antara kritik terhadap ide kerja dengan serangan terhadap harga diri pribadi."
+          ],
+          "risiko_titik_buta": "Pola menghindar atau memaksakan kehendak merusak kepercayaan tim dan membuat rekan kerja enggan menyampaikan masukan jujur kepada Anda.",
+          "efek_domino_tim": "Terbentuk kelompok-kelompok kecil di dalam tim dan komunikasi terbuka menjadi terhambat.",
+          "saran_pengembangan": "Pelajari pemetaan gaya penanganan konflik agar Anda mampu memilih strategi kolaborasi atau kompromi secara sadar sesuai konteks.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Kenali pemicu fisik emosi Anda saat berdebat dan minta jeda waktu 5 menit sebelum melanjutkan diskusi.",
+            "hari_31_60": "Latih pertanyaan eksplorasi ('Bantu saya memahami sudut pandangmu...') sebelum mempertahankan argumen pribadi.",
+            "hari_61_90": "Lakukan evaluasi pola penanganan konflik bersama mentor setelah menghadapi situasi gesekan di tim."
+          },
+          "pertanyaan_refleksi": [
+            "Saat menghadapi pertentangan pendapat, apakah reaksi otomatis saya cenderung 'menyerang balik' atau 'menarik diri'?",
+            "Bagaimana cara saya memisahkan antara kritik terhadap hasil kerja dengan penilaian terhadap diri saya pribadi?"
+          ],
+          "toolkit_rekomendasi": [
+            "Thomas-Kilmann 5 Conflict Modes",
+            "De-escalation & Cooling-Off Protocol",
+            "Curiosity-First Inquiry Prompts"
+          ]
         },
         "Sangat_Rendah": {
           "rentang_skor": "10 - 16",
           "kategori": "Needs Intervention",
-          "deskripsi_perilaku": "Respon terhadap konflik bersifat destruktif: memihak secara subjektif, menunjukkan emosi meledak-ledak, atau memperkeruh ketegangan tim.",
-          "saran_pengembangan": "Perlu pelatihan regulasi emosi diri dan hindari keterlibatan langsung sebagai pengambil keputusan dalam situasi konflik."
+          "deskripsi_perilaku": "Respons terhadap konflik bersifat destruktif bagi dinamika kelompok: mudah menunjukkan ledakan emosi, memihak secara subjektif, atau memperkeruh ketegangan antar-anggota tim.",
+          "indikator_perilaku": [
+            "Merespons perbedaan pendapat dengan nada konfrontatif atau emosional.",
+            "Sering membawa masalah interpersonal ke dalam keputusan operasional kerja.",
+            "Sulit menerima titik tengah apabila keinginan pribadinya tidak terpenuhi."
+          ],
+          "risiko_titik_buta": "Ketidakmampuan mengelola konflik secara sehat dapat menimbulkan perpecahan serius di dalam tim dan menurunkan reputasi profesional Anda.",
+          "efek_domino_tim": "Menciptakan iklim kerja yang penuh ketegangan dan menguras energi seluruh anggota kelompok.",
+          "saran_pengembangan": "Memerlukan pelatihan regulasi emosi diri yang terstruktur serta pendampingan pihak ketiga saat terlibat dalam situasi konflik tim.",
+          "rencana_aksi_30_60_90": {
+            "hari_1_30": "Hindari membalas pesan atau berdebat secara langsung dalam kondisi emosi tinggi; wajibkan jeda pendinginan minimal 1 jam.",
+            "hari_31_60": "Libatkan mediator netral (pimpinan/pembina) setiap kali terjadi perselisihan kerja lintas bagian.",
+            "hari_61_90": "Ikuti pelatihan regulasi emosi dan komunikasi asertif terpandu bersama konselor atau mentor."
+          },
+          "pertanyaan_refleksi": [
+            "Kerugian nyata apa saja yang pernah terjadi pada hubungan kerja saya akibat reaksi emosional di masa lalu?",
+            "Langkah darurat apa yang harus langsung saya lakukan saat merasakan emosi mulai memuncak di tengah rapat?"
+          ],
+          "toolkit_rekomendasi": [
+            "Emotional Regulation & Time-Out Rule",
+            "Third-Party Mediation Protocol",
+            "Assertive vs. Aggressive Behavior Checklist"
+          ]
         }
       }
     }
   },
-  "panduan_interpretasi_manajerial": {
-    "penggunaan_sekolah_osis": "Gunakan skor ALSA untuk menyeleksi Pengurus Harian OSIS/MPK, menentukan Ketua Panitia kegiatan besar sekolah, serta menyusun rencana pembinaan kepemimpinan kesiswaan.",
-    "penggunaan_kampus_bem": "Gunakan skor sebagai rujukan objektif dalam Rekrutmen Terbuka (Oprec) pengurus BEM/HIMA/UKM, penentuan Komandan Lapangan/Project Officer, serta pemetaan kader potensial.",
-    "penggunaan_bisnis_corporate": "Gunakan skor sebagai indikator kesiapan manajerial kandidat Management Trainee (MT), pertimbangan promosi ke jenjang Supervisor/Manager, serta penyusunan modul pemetaan bakat (Talent Mapping)."
+  "panduan_metodologi_dan_audit": {
+    "penjelasan_t_score": "T-Score merupakan skor standar psikometri dengan nilai rata-rata populasi (Mean) = 50 dan Simpangan Baku (SD) = 10. Skor T ≥ 55 menunjukkan kompetensi di atas rata-rata kelompok normatif, sedangkan rentang 45–54 menunjukkan kapasitas fungsional standar.",
+    "interpretasi_distribusi_sjt": {
+      "poin_4": "Respons Taktis Optimal: Menunjukkan kematangan judgment tertinggi yang mempertimbangkan akar masalah, efektivitas eksekusi, dan dampak psikologis tim secara seimbang.",
+      "poin_3": "Respons Fungsional Aman: Pilihan tindakan yang logis dan dapat diterima secara operasional, namun belum memaksimalkan potensi sinergi atau mitigasi risiko jangka panjang.",
+      "poin_2": "Respons Kurang Taktis: Cenderung bersifat kompromi pasif, terlalu berhati-hati, atau hanya menyelesaikan gejala permukaan masalah.",
+      "poin_1": "Respons Reaktif/Berisiko: Tindakan impulsif, menghindar, atau sepihak yang berpotensi memicu masalah operasional dan ketegangan tim."
+    },
+    "catatan_validitas": "Laporan ini disusun secara otomatis berdasarkan algoritma pemetaan psikometri APACA ALSA dari 50 skenario Situational Judgment Test (SJT). Hasil asesmen menggambarkan kecenderungan perilaku situasional saat ini dan dapat berkembang melalui latihan terarah serta pengalaman kepemimpinan."
   }
 }
