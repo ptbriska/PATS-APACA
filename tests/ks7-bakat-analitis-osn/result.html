@@ -98,6 +98,42 @@
       background: #047857;
     }
 
+    /* Indikator Mode Demo Rahasia (Hanya tampil di Control Bar saat ?demo=1/2/3) */
+    .demo-mode-strip {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      background-color: rgba(217, 119, 6, 0.16);
+      border: 1px solid #d97706;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 0.78rem;
+      color: #fef3c7;
+    }
+
+    .demo-mode-strip strong {
+      color: #fbbf24;
+      letter-spacing: 0.4px;
+    }
+
+    .demo-switch-link {
+      color: #f8fafc;
+      text-decoration: none;
+      background-color: #334155;
+      border: 1px solid #475569;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .demo-switch-link.active {
+      background-color: #d97706;
+      border-color: #fbbf24;
+      color: #ffffff;
+    }
+
     /* Main Executive Report Container */
     .report-wrapper {
       padding: 28px 16px 48px;
@@ -1089,6 +1125,15 @@
   <div class="control-bar no-print">
     <div class="control-bar-inner">
       <a href="../../index.html" class="btn-nav-back">&larr; Kembali ke Portal PATS</a>
+
+      <!-- Strip Indikator Mode Uji Demo (Otomatis tersembunyi pada mode normal & saat cetak PDF) -->
+      <div id="demo-mode-strip" class="demo-mode-strip">
+        <span><strong>MODE DEMO AKTIF</strong> (Tidak kirim ke Spreadsheet):</span>
+        <a href="?demo=1" id="demo-link-1" class="demo-switch-link">Hijau (Recommended)</a>
+        <a href="?demo=2" id="demo-link-2" class="demo-switch-link">Kuning (Optional)</a>
+        <a href="?demo=3" id="demo-link-3" class="demo-switch-link">Merah (Not Rec)</a>
+      </div>
+
       <button onclick="PATS_PDF.exportToPDF('report-paper', 'Laporan_Eksekutif_KS7_OST_Skrining_OSN.pdf')" class="btn-export-pdf">
         Cetak / Unduh PDF Laporan Resmi
       </button>
@@ -1443,6 +1488,19 @@
   <script src="scoring.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", async () => {
+      // 0. Deteksi Link Rahasia Uji Demo (?demo=1 | ?demo=2 | ?demo=3)
+      const urlParams = new URLSearchParams(window.location.search);
+      const demoParam = urlParams.get("demo");
+      const isDemoMode = demoParam === "1" || demoParam === "2" || demoParam === "3";
+      const demoVariant = isDemoMode ? demoParam : null;
+
+      if (isDemoMode) {
+        const demoStrip = document.getElementById("demo-mode-strip");
+        if (demoStrip) demoStrip.style.display = "inline-flex";
+        const activeLink = document.getElementById(`demo-link-${demoVariant}`);
+        if (activeLink) activeLink.classList.add("active");
+      }
+
       // 1. Render Kop Organisasi
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -1454,10 +1512,12 @@
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 2. Ambil Sesi Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
-        ? PATS_AUTH.getSession()
-        : null;
+      // 2. Ambil Sesi Peserta (atau Biodata Dummy saat Mode Demo)
+      const user = isDemoMode
+        ? getDemoUser(demoVariant)
+        : ((typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+            ? PATS_AUTH.getSession()
+            : null);
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -1467,7 +1527,7 @@
 
       // 3. Muat Data Soal & Rubrik
       const rawAnswers = sessionStorage.getItem("pats_answers_KS7");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -1478,6 +1538,11 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
 
+        // Inject jawaban dummy realistis berdasarkan struktur q.id & q.kategori soal.json
+        if (isDemoMode) {
+          answers = generateDemoAnswers(soalData, demoVariant);
+        }
+
         // 4. Evaluasi Komprehensif via Engine KS7_Scoring v2.0
         const result = KS7_Scoring.evaluate(answers, soalData, rubrikData);
 
@@ -1486,8 +1551,11 @@
           return;
         }
 
-        if (user && typeof KS7_Scoring.sendRekapToGAS === "function") {
+        // Proteksi Keras: Jangan pernah kirim data ke Google Apps Script saat Mode Demo aktif
+        if (!isDemoMode && user && typeof KS7_Scoring.sendRekapToGAS === "function") {
           KS7_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info(`[KS7 DEMO MODE ?demo=${demoVariant}] Data dummy dimuat. Submit ke Google Spreadsheet dinonaktifkan.`);
         }
 
         // 5. Render Metadata & Validitas Konsistensi
@@ -1594,6 +1662,73 @@
         alert("Terjadi kesalahan saat memuat data laporan OST KS7.");
       }
     });
+
+    /**
+     * Helper Uji Demo: Biodata Dummy Peserta (?demo=1 | ?demo=2 | ?demo=3)
+     */
+    function getDemoUser(variant) {
+      const profiles = {
+        "1": {
+          nama_lengkap: "Nadia Putri Pratama (Demo Hijau)",
+          kode_akses: "DEMO-KS7-REC01",
+          asal_instansi: "SMA Negeri 1 Makassar (Simulasi)"
+        },
+        "2": {
+          nama_lengkap: "Raka Mahendra Wijaya (Demo Kuning)",
+          kode_akses: "DEMO-KS7-OPT02",
+          asal_instansi: "SMP Negeri 5 Makassar (Simulasi)"
+        },
+        "3": {
+          nama_lengkap: "Dimas Arya Saputra (Demo Merah)",
+          kode_akses: "DEMO-KS7-NOT03",
+          asal_instansi: "SMA Harapan Bangsa (Simulasi)"
+        }
+      };
+      return profiles[variant] || profiles["1"];
+    }
+
+    /**
+     * Helper Uji Demo: Bangkitkan 30 Jawaban Dummy Sesuai q.id & q.kategori pada soal.json
+     */
+    function generateDemoAnswers(soalData, variant) {
+      // Pasangan nilai [Item A, Item B] per parameter P01 - P15 (Skala 1 - 5)
+      const presets = {
+        // ?demo=1 -> SOST ~82.7% (RECOMMENDED FOR OTM, ARK_01 + 1 friksi Cepat-Ceroboh)
+        "1": {
+          P01: [4, 5], P02: [5, 4], P03: [3, 2], P04: [5, 4], P05: [4, 5],
+          P06: [4, 4], P07: [5, 5], P08: [4, 3], P09: [5, 4], P10: [5, 4],
+          P11: [4, 3], P12: [4, 4], P13: [4, 5], P14: [4, 4], P15: [4, 4]
+        },
+        // ?demo=2 -> SOST ~66.0% (OPTIONAL OTM, ARK_06 + friksi Ambisi-Panik & Minat-Stamina)
+        "2": {
+          P01: [3, 4], P02: [4, 4], P03: [3, 4], P04: [4, 4], P05: [3, 3],
+          P06: [3, 2], P07: [3, 3], P08: [4, 5], P09: [4, 4], P10: [3, 4],
+          P11: [2, 2], P12: [3, 3], P13: [4, 4], P14: [2, 3], P15: [2, 3]
+        },
+        // ?demo=3 -> SOST ~43.3% (NOT RECOMMENDED, ARK_08 + Jalur Alternatif Non-OSN)
+        "3": {
+          P01: [2, 2], P02: [3, 2], P03: [3, 2], P04: [2, 2], P05: [2, 1],
+          P06: [2, 2], P07: [2, 2], P08: [3, 3], P09: [3, 2], P10: [2, 3],
+          P11: [1, 2], P12: [2, 1], P13: [3, 3], P14: [2, 2], P15: [2, 2]
+        }
+      };
+
+      const selectedPreset = presets[variant] || presets["1"];
+      const dummyAnswers = {};
+      const paramCounter = {};
+
+      if (soalData && Array.isArray(soalData.questions)) {
+        soalData.questions.forEach(q => {
+          const kat = q.kategori;
+          const idx = paramCounter[kat] || 0;
+          const pair = selectedPreset[kat] || [3, 3];
+          dummyAnswers[q.id] = pair[idx % pair.length];
+          paramCounter[kat] = idx + 1;
+        });
+      }
+
+      return dummyAnswers;
+    }
 
     function renderPillars(pillarDetails) {
       const container = document.getElementById("pillars-container");
