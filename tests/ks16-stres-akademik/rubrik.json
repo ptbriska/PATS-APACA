@@ -1,164 +1,839 @@
 {
   "kode_tes": "KS16",
   "nama_tes": "APACA Academic Stress & Burnout Inventory (AASBI)",
+  "versi_rubrik": "2.0-Premium",
   "psikolog_penanggung_jawab": {
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
-  "informasi_umum": "APACA Academic Stress & Burnout Inventory (AASBI) mengukur tingkat keletihan emosional, kecemasan evaluasi, cynicism (sikap apatis), dan persepsi beban tekanan akademik pada peserta didik. Hasil instrumen ini berfungsi sebagai alat skrining (screening tool) awal untuk mencegah kelelahan mental ekstrem, penarikan diri, psikosomatis, dan risiko putus sekolah (dropout).",
+  "informasi_umum": "APACA Academic Stress & Burnout Inventory (AASBI) merupakan instrumen skrining psikometrik yang dirancang untuk memetakan tingkat keletihan emosional, kecemasan evaluasi akademik, kejenuhan atau sikap apatis (cynicism), serta persepsi beban tekanan eksternal pada peserta didik. Instrumen ini membantu siswa, orang tua, dan institusi pendidikan mendeteksi dini kelelahan mental sebelum berkembang menjadi gejala psikosomatis, penurunan prestasi drastis, atau risiko penarikan diri dari sekolah/kampus.",
+  "catatan_etika_skrining": "Laporan ini menggambarkan dinamika kondisi psikologis akademik berdasarkan persepsi dan pengalaman peserta dalam rentang 2 hingga 4 minggu terakhir. Hasil asesmen ini berfungsi sebagai peta skrining awal dan panduan intervensi edukatif, bukan merupakan diagnosis klinis tunggal maupun label permanen terhadap kapasitas individu.",
+  "indikator_validitas": {
+    "valid_konsisten": {
+      "status": "VALID & KONSISTEN",
+      "badge_class": "valid-good",
+      "deskripsi": "Pola jawaban menunjukkan variasi respons yang wajar serta konsistensi yang baik antara butir pernyataan positif (favorable) dan negatif (unfavorable). Profil hasil layak dijadikan acuan analisa dan rekomendasi."
+    },
+    "valid_perhatian": {
+      "status": "VALID DENGAN CATATAN",
+      "badge_class": "valid-warn",
+      "deskripsi": "Seluruh butir terisi lengkap, namun terdeteksi kecenderungan memilih jawaban ekstrem atau terdapat ketimpangan konsistensi pada beberapa butir. Disarankan melakukan konfirmasi singkat melalui dialog personal."
+    },
+    "invalid_careless": {
+      "status": "INVALID (CARELESS RESPONDING)",
+      "badge_class": "valid-error",
+      "deskripsi": "Terdeteksi pola jawaban seragam pada seluruh butir pernyataan sehingga hasil tidak merepresentasikan kondisi psikologis peserta secara akurat. Diperlukan pengisian ulang dalam suasana yang kondusif."
+    }
+  },
   "norma_kategorisasi_global": [
     {
+      "level_key": "normal",
       "rentang_skor_persen": "0% - 25%",
       "t_score": "T < 40",
       "kategori": "Normal (Resiliensi Tinggi)",
       "label_status": "NORMAL / RESILIENSI TINGGI",
+      "fase_burnout": 1,
+      "nama_fase": "Zona Resilien (Eustress)",
       "is_red_flag": false,
-      "deskripsi_kondisi": "Siswa memiliki stamina mental yang sangat sehat dan mampu memandang beban tugas maupun ujian sebagai tantangan positif (eustress) yang mendewasakan.",
-      "dampak_akademik": "Fokus belajar stabil, fungsi kognitif bekerja optimal, memiliki kestabilan emosi saat ujian, dan menikmati kehidupan sosial di sekolah/kampus.",
-      "tindakan_lanjutan": "Pertahankan rutinitas koping sehat dan berikan kebebasan eksplorasi akademik secara mandiri."
+      "deskripsi_kondisi": "Peserta memiliki ketahanan mental yang sangat baik dan mampu memaknai tuntutan belajar, tugas, maupun evaluasi ujian sebagai tantangan konstruktif (eustress) yang mendorong pertumbuhan kapasitas diri.",
+      "dampak_akademik": "Fokus belajar stabil, daya serap memori kerja optimal, regulasi emosi saat ujian terjaga dengan baik, dan relasi sosial di lingkungan sekolah/kampus berjalan suportif.",
+      "tindakan_lanjutan": "Pertahankan rutinitas pemulihan energi yang sudah efektif, beri ruang eksplorasi minat akademik mandiri, dan jaga keseimbangan waktu belajar dengan istirahat.",
+      "proyeksi_jika_dibiarkan": "Stabilitas akademik cenderung tetap terjaga, namun tetap perlu mewaspadai kelelahan mendadak saat transisi semester atau menjelang ujian besar jika porsi istirahat mulai tergeser.",
+      "proyeksi_jika_ditangani": "Dengan perawatan ritme belajar yang konsisten, peserta berpotensi mencapai performa puncak yang berkelanjutan tanpa mengorbankan kesehatan mental."
     },
     {
+      "level_key": "mild",
       "rentang_skor_persen": "26% - 50%",
       "t_score": "40 ≤ T < 50",
-      "kategori": "Stres Ringan (Mild)",
+      "kategori": "Stres Ringan (Mild / Adaptif)",
       "label_status": "STRES RINGAN / ADAPTIF",
+      "fase_burnout": 2,
+      "nama_fase": "Fase Stres Kompensatif",
       "is_red_flag": false,
-      "deskripsi_kondisi": "Siswa merasakan keletihan berkala pada momen-momen tertentu (seperti pekan ujian atau tenggat tugas bersamaan), namun masih memiliki mekanisme koping yang efektif untuk memulihkan diri.",
-      "dampak_akademik": "Performa belajar relatif stabil. Terkadang muncul rasa cemas atau lelah fisik ringan, namun tidak mengganggu fungsi harian secara dominan.",
-      "tindakan_lanjutan": "Edukasi pentingnya manajemen waktu, kebersihan tidur (sleep hygiene), dan jeda istirahat berkala."
+      "deskripsi_kondisi": "Peserta mulai merasakan ketegangan atau keletihan secara berkala terutama pada periode padat seperti pekan ujian atau penumpukan tenggat tugas, namun masih memiliki kapasitas koping yang cukup efektif untuk kembali pulih.",
+      "dampak_akademik": "Performa belajar secara umum masih terkendali. Sesekali muncul rasa gelisah, penundaan ringan, atau rasa lelah fisik di akhir pekan, tetapi belum mengganggu fungsi keseharian secara dominan.",
+      "tindakan_lanjutan": "Perkuat strategi manajemen waktu, disiplin kebersihan tidur (sleep hygiene), serta biasakan jeda pemulihan terstruktur sebelum beban tugas menumpuk.",
+      "proyeksi_jika_dibiarkan": "Beban kelelahan kecil yang tidak tuntas dipulihkan dapat terakumulasi dalam 2–3 bulan mendatang dan menggeser peserta ke fase stres sedang saat intensitas kurikulum meningkat.",
+      "proyeksi_jika_ditangani": "Penyesuaian sederhana pada jadwal istirahat dan teknik belajar dalam 2 minggu sudah cukup efektif mengembalikan stamina mental ke zona resilien."
     },
     {
+      "level_key": "moderate",
       "rentang_skor_persen": "51% - 75%",
       "t_score": "50 ≤ T < 60",
-      "kategori": "Stres Sedang (Moderate)",
+      "kategori": "Stres Sedang (Moderate / Rentan)",
       "label_status": "STRES SEDANG / KERENTANAN MENTAL",
+      "fase_burnout": 3,
+      "nama_fase": "Fase Penumpukan Kronis",
       "is_red_flag": false,
-      "deskripsi_kondisi": "Siswa mengalami penumpukan beban emosional dan fisik secara berkelanjutan. Motivasi belajar mulai menurun, disertai rasa cemas yang mengganggu konsentrasi harian.",
-      "dampak_akademik": "Siswa mulai sering menunda tugas (prokrastinasi), merasa panik saat ujian, sering mengeluh sakit fisik tanpa penyebab medis jelas (psikosomatis), dan mengalami penurunan nilai.",
-      "tindakan_lanjutan": "Diperlukan pendampingan oleh Konselor Sekolah/Guru BK untuk restrukturisasi beban belajar dan latihan teknik relaksasi."
+      "deskripsi_kondisi": "Peserta mengalami akumulasi beban emosional dan kelelahan mental yang berlangsung cukup konsisten. Cadangan energi koping mulai menipis, ditandai dengan menurunnya dorongan belajar dan meningkatnya kecemasan harian.",
+      "dampak_akademik": "Mulai terlihat pola penundaan tugas (prokrastinasi) akibat rasa kewalahan, mudah panik saat menghadapi evaluasi, keluhan fisik berulang tanpa sebab medis jelas (psikosomatis), serta fluktuasi hingga penurunan nilai akademik.",
+      "tindakan_lanjutan": "Diperlukan pendampingan aktif dari Konselor Sekolah/Guru BK bersama orang tua untuk menata ulang beban belajar, melatih teknik regulasi emosi, dan memangkas sumber tekanan non-esensial.",
+      "proyeksi_jika_dibiarkan": "Tanpa intervensi dalam 1–3 bulan ke depan, penumpukan kelelahan ini berisiko tinggi bereskalasi menjadi kejenuhan berat (burnout), penarikan diri sosial, dan penurunan performa akademik yang tajam.",
+      "proyeksi_jika_ditangani": "Melalui penataan ulang prioritas belajar, dukungan emosional dari keluarga, dan latihan koping terarah selama 2–4 minggu, tekanan dapat diturunkan secara signifikan sebelum menyentuh fase krisis."
     },
     {
+      "level_key": "severe",
       "rentang_skor_persen": "76% - 100%",
       "t_score": "T ≥ 60",
       "kategori": "Stres Berat (Severe Burnout)",
       "label_status": "STRES BERAT / SEVERE BURNOUT",
+      "fase_burnout": 4,
+      "nama_fase": "Fase Burnout Kritis",
       "is_red_flag": true,
-      "deskripsi_kondisi": "Siswa berada pada tahap kelelahan emosional ekstrem, merasa tidak berdaya (learned helplessness), kehilangan makna studi, dan menarik diri secara total dari lingkungan sosial akademis.",
-      "dampak_akademik": "Berisiko tinggi mengalami 'blank' saat ujian, membolos, penurunan prestasi drastis, hingga muncul ketakutan hebat (school refusal) dan risiko dropout.",
-      "tindakan_lanjutan": "WAJIB AKTIVASI PROTOKOL RED FLAG: Konseling tatap muka dalam waktu maksimal 2×24 jam dan rujukan ke Profesional Kesehatan Mental (Psikolog Klinis/Psikiater)."
+      "deskripsi_kondisi": "Peserta berada pada kondisi kelelahan emosional dan psikologis tingkat tinggi, disertai perasaan tidak berdaya (learned helplessness), memudarnya makna proses belajar, serta dorongan kuat untuk menarik diri dari lingkungan akademik.",
+      "dampak_akademik": "Risiko tinggi mengalami pikiran kosong ('blank') saat ujian, kehilangan konsentrasi ekstrem, penghindaran kelas atau membolos, penurunan prestasi signifikan, keluhan psikosomatis persisten, hingga penolakan sekolah (school refusal).",
+      "tindakan_lanjutan": "WAJIB AKTIVASI PROTOKOL RED FLAG: Lakukan sesi konseling tatap muka yang aman dalam maksimal 2×24 jam, kurangi sementara beban target non-kritis, dan evaluasi kebutuhan rujukan ke Psikolog Klinis atau Psikiater.",
+      "proyeksi_jika_dibiarkan": "Jika tidak segera diintervensi, kondisi ini berisiko menimbulkan gangguan kecemasan atau depresif yang lebih mendalam, gangguan tidur kronis, serta ancaman putus studi (dropout).",
+      "proyeksi_jika_ditangani": "Dengan pendampingan profesional yang empatik, pengurangan beban akademik sementara, dan dukungan tanpa syarat dari keluarga, pemulihan energi mental dan rasa aman belajar dapat dibangun kembali secara bertahap."
     }
   ],
+  "tahapan_burnout_meter": [
+    {
+      "fase": 1,
+      "judul": "Zona Resilien",
+      "rentang": "0% - 25%",
+      "ringkasan": "Tekanan berfungsi sebagai stimulasi positif; energi cepat pulih."
+    },
+    {
+      "fase": 2,
+      "judul": "Stres Kompensatif",
+      "rentang": "26% - 50%",
+      "ringkasan": "Lelah muncul di momen padat, tetapi tubuh dan pikiran masih mampu beradaptasi."
+    },
+    {
+      "fase": 3,
+      "judul": "Penumpukan Kronis",
+      "rentang": "51% - 75%",
+      "ringkasan": "Cadangan energi menipis; mulai muncul cemas menetap, prokrastinasi, dan kejenuhan."
+    },
+    {
+      "fase": 4,
+      "judul": "Burnout Kritis",
+      "rentang": "76% - 100%",
+      "ringkasan": "Kelelahan ekstrem, kehilangan makna studi, dan risiko penarikan diri tinggi."
+    }
+  ],
+  "protokol_red_flag_krisis": {
+    "kriteria_pemicu": "Indeks Stres Akademik Global > 75% (Stres Berat / Severe Burnout)",
+    "peringatan_sistem": "WARNING: INDIKASI SEVERE ACADEMIC BURNOUT DETECTED",
+    "prosedur_darurat_2x24_jam": [
+      "1. Pendampingan Awal (Maksimal 2×24 Jam): Konselor Sekolah / Guru BK atau pendamping dewasa terpercaya wajib menjadwalkan percakapan personal tatap muka yang tenang dan privat bersama peserta.",
+      "2. Ruang Aman Tanpa Penghakiman: Fokus penuh pada validasi rasa lelah dan tekanan batin peserta. Hindari memberi ceramah, teguran atas penurunan nilai, atau tuntutan tambahan pada tahap ini.",
+      "3. Evaluasi Kebutuhan Rujukan Profesional: Jika ditemukan keluhan sulit tidur berkepanjangan, gejala psikosomatis berat, keputusasaan mendalam, atau pikiran melukai diri, segera fasilitasi rujukan ke Psikolog Klinis atau Psikiater.",
+      "4. Penyelarasan dengan Orang Tua & Sekolah: Lakukan dialog kolaboratif bersama orang tua dan wali kelas untuk memberikan jeda penyesuaian tugas sementara hingga stabilitas emosi peserta membaik."
+    ],
+    "localized_risk_warning": {
+      "judul": "CATATAN PERHATIAN KHUSUS (LOCALIZED HIGH RISK)",
+      "deskripsi": "Meskipun Indeks Stres Global berada di bawah batas Red Flag, terdeteksi satu atau lebih dimensi spesifik yang telah menyentuh level kritis (≥ 75%). Kondisi ini menandakan adanya 'titik kebocoran energi' yang tersembunyi dan perlu segera ditangani sebelum merembet ke aspek akademik lainnya."
+    }
+  },
+  "tipologi_profil_stres": {
+    "perfeksionis_tertekan": {
+      "kode_tipe": "T1",
+      "nama_tipe": "Perfeksionis Tertekan (Anxious Achiever)",
+      "tagline": "Masih sangat peduli pada hasil belajar, tetapi tersiksa oleh rasa takut gagal dan standar yang terlalu tinggi.",
+      "dinamika_batin": "Peserta sebenarnya masih memiliki motivasi dan kepedulian tinggi terhadap masa depan akademiknya. Namun, besarnya rasa takut melakukan kesalahan atau mengecewakan ekspektasi membuat setiap ujian terasa seperti ancaman harga diri. Energi mental habis bukan karena malas, melainkan karena kewaspadaan berlebih yang terus menyala.",
+      "jebakan_pola_pikir": [
+        "Menganggap nilai yang kurang sempurna sebagai kegagalan total diri sendiri (all-or-nothing thinking).",
+        "Menunda memulai tugas bukan karena tidak peduli, melainkan karena takut hasilnya tidak cukup sempurna.",
+        "Sulit merasa puas meski sudah bekerja keras karena standar target terus bergeser naik."
+      ],
+      "fokus_utama_penanganan": "Menurunkan ketegangan sistem saraf saat evaluasi, memisahkan harga diri personal dari angka nilai, dan melatih target progresif berbasis proses (bukan kesempurnaan instan).",
+      "pertanyaan_refleksi": [
+        "Jika nilai pada satu mata pelajaran turun sedikit di bawah targetmu, hal terburuk apa yang sebenarnya kamu takutkan terjadi pada dirimu?",
+        "Standar tinggi yang selama ini kamu kejar, seberapa besar berasal dari keinginanmu sendiri dan seberapa besar karena takut mengecewakan orang lain?",
+        "Apa satu pencapaian kecil dalam dua minggu terakhir yang sebenarnya patut kamu apresiasi, terlepas dari angkanya?"
+      ]
+    },
+    "kelelahan_struktural": {
+      "kode_tipe": "T2",
+      "nama_tipe": "Kelelahan Struktural (Overworked Learner)",
+      "tagline": "Minat dan kesadaran belajar masih terjaga, tetapi baterai fisik dan mental sudah kehabisan daya akibat ritme yang terlalu padat.",
+      "dinamika_batin": "Akar utama tekanan peserta bukan pada hilangnya minat studi atau sikap apatis, melainkan ketimpangan kronis antara beban aktivitas (kelas, tugas, les, organisasi) dengan waktu pemulihan. Ibarat ponsel yang dipakai terus-menerus dengan layar terang tanpa pernah diisi daya penuh, performanya mulai melambat meski niat belajarnya masih ada.",
+      "jebakan_pola_pikir": [
+        "Merasa bersalah setiap kali beristirahat atau menganggap tidur cukup sebagai kemewahan yang bisa ditunda.",
+        "Berusaha menambal rasa lelah dengan begadang lebih lama, yang justru membuat daya serap belajar makin turun keesokan harinya.",
+        "Mengatakan 'ya' pada terlalu banyak tuntutan kegiatan tanpa mengukur sisa kapasitas energi harian."
+      ],
+      "fokus_utama_penanganan": "Audit jadwal dan pemangkasan kegiatan non-esensial, pemulihan kualitas tidur selama 14 hari pertama, serta penerapan jeda istirahat terjadwal sebelum energi benar-benar habis.",
+      "pertanyaan_refleksi": [
+        "Dari seluruh aktivitas mingguanmu saat ini, kegiatan mana yang paling banyak menyedot tenaga tetapi sebenarnya dampaknya paling kecil bagi tujuan utamamu?",
+        "Kapan terakhir kali kamu benar-benar beristirahat tanpa membuka gawai dan tanpa dihantui rasa bersalah tentang tugas?",
+        "Perubahan kecil apa pada jam tidur atau jadwal belajar yang bisa langsung kamu terapkan mulai malam ini?"
+      ]
+    },
+    "disengaged_burnout": {
+      "kode_tipe": "T3",
+      "nama_tipe": "Burnout & Penarikan Diri (Disengaged Burnout)",
+      "tagline": "Kelelahan emosional yang menumpuk mulai memicu rasa mati rasa, kehilangan makna belajar, dan dorongan menjauh dari lingkungan akademik.",
+      "dinamika_batin": "Ketika rasa lelah berlangsung terlalu lama tanpa pemulihan yang memadai, otak secara alami mengaktifkan mekanisme pertahanan diri berupa sikap apatis atau 'mati rasa' (cynicism) agar tidak lagi merasa terbebani. Peserta mungkin terlihat seperti tidak peduli atau malas dari luar, padahal di balik itu terdapat kelelahan mental yang sangat dalam.",
+      "jebakan_pola_pikir": [
+        "Merasa bahwa sekeras apa pun berusaha, hasilnya tetap tidak akan mengubah keadaan (learned helplessness).",
+        "Menganggap sekolah atau kuliah hanyalah rutinitas tanpa arti yang menguras hidup.",
+        "Memilih mengisolasi diri karena merasa tidak ada guru, teman, atau anggota keluarga yang benar-benar memahami kondisinya."
+      ],
+      "fokus_utama_penanganan": "Validasi emosional tanpa penghakiman, pemulihan energi dasar terlebih dahulu sebelum mengejar target nilai, serta membangun kembali rasa kendali melalui target mikro yang mudah dicapai.",
+      "pertanyaan_refleksi": [
+        "Kira-kira sejak momen atau kejadian apa kamu mulai merasa bahwa usaha belajarmu terasa hambar atau sia-sia?",
+        "Di luar angka rapor atau IPK, hal atau keterampilan apa yang sebenarnya masih membuatmu sedikit penasaran atau senang mempelajarinya?",
+        "Siapa satu orang yang paling membuatmu merasa aman jika kamu ingin bercerita jujur tentang rasa lelahmu tanpa takut diceramahi?"
+      ]
+    },
+    "tekanan_eksternal_dominan": {
+      "kode_tipe": "T4",
+      "nama_tipe": "Tekanan Eksternal Dominan (Environment-Driven Stress)",
+      "tagline": "Sumber stres paling besar datang dari kuatnya beban ekspektasi orang tua, persaingan kaku, atau tuntutan lingkungan sekitar.",
+      "dinamika_batin": "Secara internal peserta sebenarnya masih memiliki ketahanan yang cukup baik dalam menyerap materi pelajaran. Namun, atmosfer perbandingan sosial, target kaku dari keluarga, atau kompetisi lingkungan belajar menciptakan rasa tercekik. Peserta belajar lebih banyak untuk memenuhi standar luar dibanding menikmati proses penguasaan ilmu.",
+      "jebakan_pola_pikir": [
+        "Mengukur keberhasilan diri semata-mata dari peringkat atau perbandingan dengan teman maupun saudara.",
+        "Memendam rasa tertekan sendiri karena takut dianggap tidak berbakti atau lemah jika jujur pada orang tua.",
+        "Merasa setiap penurunan kecil akan menghilangkan kasih sayang, kebanggaan, atau penerimaan dari lingkungan."
+      ],
+      "fokus_utama_penanganan": "Penyelarasan ekspektasi antara peserta, orang tua, dan sekolah; melatih komunikasi asertif yang sopan; serta menggeser tolok ukur keberhasilan ke perkembangan pribadi (personal best).",
+      "pertanyaan_refleksi": [
+        "Ekspektasi dari siapa yang paling sering terlintas di kepalamu setiap kali kamu merasa tertekan soal nilai?",
+        "Jika kamu bisa menyampaikan satu pesan jujur kepada orang tua atau lingkunganmu tentang dukungan seperti apa yang kamu butuhkan, apa yang ingin kamu katakan?",
+        "Apa perbedaan antara target yang kamu inginkan untuk masa depanmu sendiri dengan target yang selama ini dibebankan orang lain padamu?"
+      ]
+    },
+    "beban_multi_arah": {
+      "kode_tipe": "T5",
+      "nama_tipe": "Beban Multi-Arah (Compounded Stress)",
+      "tagline": "Tekanan muncul bersamaan dari berbagai sisi—cemas, lelah, jenuh, dan tuntutan lingkungan saling menguatkan satu sama lain.",
+      "dinamika_batin": "Peserta sedang menghadapi efek domino: tekanan eksternal dan jadwal padat menguras energi emosional, rasa lelah membuat persiapan belajar tidak optimal sehingga memicu kecemasan ujian, lalu kecemasan yang berulang perlahan mengikis motivasi belajar. Karena banyak sisi tertekan serentak, penanganan tidak bisa hanya lewat satu tips belajar tunggal.",
+      "jebakan_pola_pikir": [
+        "Merasa semua masalah harus diselesaikan sekaligus hari ini juga, sehingga akhirnya justru membeku dan tidak melakukan apa-apa.",
+        "Menyalahkan diri sendiri sebagai 'tidak mampu' padahal beban yang dipikul memang melampaui kapasitas normal.",
+        "Menunggu sampai kondisi benar-benar ambruk baru berani meminta bantuan."
+      ],
+      "fokus_utama_penanganan": "Stabilisasi bertahap mulai dari menurunkan tekanan paling mendesak (triase beban), melibatkan dukungan kolaboratif (orang tua + konselor), serta membangun ulang kebiasaan dasar secara perlahan.",
+      "pertanyaan_refleksi": [
+        "Dari empat hal ini—cemas ujian, badan/pikiran lelah, bosan/hilang minat, atau tekanan orang sekitar—mana SATU hal yang paling terasa menyesakkan minggu ini?",
+        "Beban mana yang sebenarnya bisa kamu tunda, sederhanakan, atau minta bantuannya kepada orang lain dalam 7 hari ke depan?",
+        "Dukungan konkret apa yang paling kamu butuhkan dari rumah atau sekolah agar kamu bisa bernapas lebih lega?"
+      ]
+    },
+    "resilien_seimbang": {
+      "kode_tipe": "T6",
+      "nama_tipe": "Resilien & Seimbang (Thriving Learner)",
+      "tagline": "Kapasitas regulasi emosi, stamina belajar, makna studi, dan dukungan lingkungan berada dalam keseimbangan yang sehat.",
+      "dinamika_batin": "Peserta memiliki fondasi kesejahteraan akademik yang kokoh. Tantangan belajar maupun jadwal evaluasi masih dapat dikelola tanpa mengganggu kestabilan emosi atau merusak makna belajar. Lingkungan sekitar juga cenderung dipersepsikan cukup suportif untuk bertumbuh.",
+      "jebakan_pola_pikir": [
+        "Merasa kondisi selalu kuat sehingga lalai menjaga batas istirahat saat memasuki musim ujian berat atau jenjang pendidikan baru.",
+        "Terlalu cepat mengambil banyak tanggung jawab tambahan (organisasi, lomba, proyek) tanpa mengevaluasi ulang sisa waktu pemulihan."
+      ],
+      "fokus_utama_penanganan": "Pemeliharaan kebiasaan protektif yang sudah berjalan baik, pengayaan tantangan akademik sesuai minat, dan deteksi dini rutin saat memasuki fase transisi kurikulum.",
+      "pertanyaan_refleksi": [
+        "Kebiasaan atau dukungan lingkungan apa yang paling berperan membuatmu tetap tenang dan bertenaga menjalani studi sejauh ini?",
+        "Di momen seperti apa kamu biasanya mulai merasa agak kewalahan, dan bagaimana cara kamu menjaga agar itu tidak berlarut?",
+        "Keterampilan atau target pengembangan diri baru apa yang ingin kamu eksplorasi selagi kondisi mentalmu berada dalam performa prima?"
+      ]
+    }
+  },
+  "analisa_arah_tekanan": {
+    "eksternal_reaktif": {
+      "judul": "Dominan Eksternal-Reaktif",
+      "ringkasan": "Beban persepsi dari luar (ekspektasi orang tua, kompetisi lingkungan, atau tuntutan instansi) jauh lebih tinggi dibanding ketegangan internal peserta.",
+      "penjelasan": "Pola ini menunjukkan bahwa secara pribadi peserta sebenarnya belum mengalami keruntuhan regulasi diri yang parah, tetapi terus-menerus menerima sinyal tekanan dari lingkungan. Jika iklim komunikasi di rumah atau sekolah tidak disesuaikan, tekanan eksternal ini perlahan akan berubah menjadi kecemasan internal.",
+      "arahan_strategis": "Prioritaskan dialog penyelarasan target dengan orang tua/wali serta bantu peserta membangun batas psikologis yang sehat agar tidak terseret perbandingan sosial."
+    },
+    "internal_perfeksionistik": {
+      "judul": "Dominan Internal-Perfeksionistik",
+      "ringkasan": "Ketegangan internal (kecemasan ujian dan kelelahan batin) jauh melampaui tekanan yang sebenarnya diberikan oleh lingkungan sekitar.",
+      "penjelasan": "Lingkungan keluarga atau sekolah kemungkinan tidak menuntut secara ekstrem, namun peserta membawa 'pengkritik dalam diri' (inner critic) yang sangat keras. Peserta cenderung menekan dirinya sendiri melebihi ekspektasi orang lain.",
+      "arahan_strategis": "Fokus pada restrukturisasi pola pikir perfeksionis, latihan self-compassion, dan afirmasi bahwa kesalahan belajar adalah bagian wajar dari proses penguasaan materi."
+    },
+    "saling_menguatkan": {
+      "judul": "Saling Menguatkan (Internal & Eksternal Tinggi)",
+      "ringkasan": "Tekanan dari lingkungan dan ketegangan internal sama-sama tinggi sehingga membentuk lingkaran umpan balik yang cepat menguras energi.",
+      "penjelasan": "Ekspektasi tinggi dari luar bertemu dengan kecemasan dan kelelahan di dalam diri. Setiap tuntutan baru langsung memperbesar kepanikan internal, sementara kelelahan internal membuat peserta merasa semakin jauh dari standar lingkungan.",
+      "arahan_strategis": "Intervensi harus dilakukan di dua sisi sekaligus: melonggarkan tekanan eksternal untuk memberi ruang napas, sembari membekali peserta dengan teknik relaksasi dan manajemen energi."
+    },
+    "harmonis_seimbang": {
+      "judul": "Seimbang & Terkendali",
+      "ringkasan": "Tuntutan dari lingkungan sekitar dan kapasitas pengelolaan internal peserta berada dalam proporsi yang sehat.",
+      "penjelasan": "Tidak terdapat kesenjangan tajam antara dorongan eksternal dengan kesiapan mental internal. Peserta mampu merespons ekspektasi lingkungan secara proporsional tanpa kehilangan kendali emosional.",
+      "arahan_strategis": "Pertahankan komunikasi terbuka antara peserta, orang tua, dan pendidik agar keselarasan ini tetap terjaga saat tingkat kesulitan materi meningkat."
+    }
+  },
+  "narasi_faktor_protektif": {
+    "Academic Anxiety": {
+      "label_kekuatan": "Ketenangan dalam Menghadapi Evaluasi",
+      "penjelasan": "Dibanding aspek lainnya, kemampuan peserta menjaga kejernihan pikiran saat menghadapi ujian dan penilaian merupakan titik terkuatnya. Modal ini sangat berharga karena menunjukkan peserta memiliki kapasitas regulasi kognitif yang baik ketika berhadapan dengan situasi terukur."
+    },
+    "Emotional Exhaustion": {
+      "label_kekuatan": "Ketahanan Stamina Fisik & Emosional",
+      "penjelasan": "Cadangan energi fisik dan daya pulih peserta menjadi modal terkuat saat ini. Artinya, selama beban pikiran atau tekanan lingkungan ditata ulang, peserta masih memiliki tenaga yang cukup untuk segera menerapkan strategi perbaikan."
+    },
+    "Burnout (Cynicism)": {
+      "label_kekuatan": "Makna Belajar & Keterikatan Akademik yang Masih Utuh",
+      "penjelasan": "Meskipun merasakan tekanan di area lain, peserta belum kehilangan kepedulian dan keyakinan terhadap manfaat belajar. Keterikatan akademik yang masih menyala ini adalah jangkar pemulihan paling kuat untuk bangkit lebih cepat."
+    },
+    "Pressure Source": {
+      "label_kekuatan": "Iklim Lingkungan yang Relatif Suportif",
+      "penjelasan": "Tekanan dari orang tua maupun lingkungan sekitar bukan merupakan sumber beban terberat saat ini. Kondisi lingkungan yang relatif kondusif ini bisa dimanfaatkan sebagai sistem pendukung utama (support system) selama masa pemulihan."
+    }
+  },
   "rubrik_dimensi_utama": {
     "Academic Anxiety": {
       "judul_dimensi": "Academic Anxiety (Kecemasan Akademik)",
-      "deskripsi": "Mengukur reaksi kognitif dan somatik (fisik) terhadap evaluasi belajar, kepanikan ujian, serta rasa cemas akan masa depan.",
+      "deskripsi": "Mengukur intensitas reaksi kognitif (pikiran khawatir, takut gagal) dan reaksi somatik (jantung berdebar, tegang fisik) terhadap tugas evaluasi, ujian, serta bayangan masa depan akademik.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Kecemasan Evaluasi Ekstrem",
-          "interpretasi": "Siswa sering mengalami panik mendadak, jantung berdebar, atau pikiran 'blank' di ruang ujian akibat ketakutan berlebih akan kegagalan.",
-          "saran_pengembangan": "Latih teknik pernapasan dalam (deep breathing), desensitisasi sistematis, dan pemetaan ulang ekspektasi diri."
+          "interpretasi": "Peserta mengalami aktivasi respons cemas yang kuat setiap kali berhadapan dengan situasi penilaian. Ketakutan akan kegagalan atau hasil buruk sering mengambil alih kapasitas memori kerja sehingga materi yang sebenarnya sudah dipelajari mendadak sulit diingat saat ujian berlangsung.",
+          "tanda_keseharian": [
+            "Jantung berdebar, tangan dingin/berkeringat, atau perut mulas menjelang ujian maupun saat menunggu pengumuman nilai.",
+            "Sering mengalami pikiran kosong ('blank') di awal ujian padahal sudah belajar cukup lama sebelumnya.",
+            "Pikiran dipenuhi skenario terburuk ('bagaimana kalau gagal?') hingga sulit tidur nyenyak sebelum hari penilaian."
+          ],
+          "dampak_jangka_menengah": "Jika berlangsung terus-menerus, peserta cenderung mulai menghindari tantangan akademik, kehilangan kepercayaan diri pada kemampuan intelektualnya sendiri, dan mengalami kelelahan saraf akibat kewaspadaan berlebihan.",
+          "saran_pengembangan": "Latih teknik pernapasan dalam (deep breathing), desensitisasi sistematis melalui simulasi ujian ringan, serta pemetaan ulang ekspektasi diri secara realistis.",
+          "langkah_praktis": [
+            "Lakukan latihan pernapasan 4-4-6 selama 2 menit tepat sebelum membuka lembar soal atau memulai belajar materi sulit.",
+            "Ganti pola belajar sistem kebut semalam dengan simulasi latihan soal singkat 15 menit secara rutin agar otak terbiasa dengan suasana ujian.",
+            "Tuliskan satu kekhawatiran terbesar di kertas lalu jawab dengan dua bukti nyata pencapaianmu sebelumnya untuk meredam pikiran katastrofik."
+          ]
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Kecemasan Situasional",
-          "interpretasi": "Merasa tegang dan gelisah sebelum ujian besar, namun ketegangan mereda begitu ujian mulai berjalan.",
-          "saran_pengembangan": "Persiapkan strategi penyusunan ringkasan materi lebih awal untuk membangun rasa aman."
+          "interpretasi": "Peserta merasakan ketegangan dan kegelisahan yang cukup terasa pada momen evaluasi besar atau mata pelajaran tertentu yang dianggap sulit. Ketegangan ini biasanya mereda setelah ujian mulai berjalan, namun cukup menguras fokus di tahap persiapan.",
+          "tanda_keseharian": [
+            "Merasa gelisah dan kurang percaya diri 1–2 hari sebelum ujian, lalu kembali tenang setelah soal selesai dikerjakan.",
+            "Sering mengecek ulang jawaban secara berlebihan karena ragu dengan keputusan sendiri.",
+            "Mudah terganggu konsentrasinya jika melihat teman sekitar tampak lebih siap atau selesai lebih cepat."
+          ],
+          "dampak_jangka_menengah": "Masih dapat dikelola dengan baik, namun berpotensi meningkat menjadi kecemasan berat apabila menghadapi ujian berisiko tinggi (seperti seleksi masuk jenjang berikutnya) tanpa persiapan strategi relaksasi.",
+          "saran_pengembangan": "Persiapkan ringkasan materi bertahap jauh sebelum hari ujian untuk membangun rasa kendali dan ketenangan.",
+          "langkah_praktis": [
+            "Susun peta materi prioritas 7 hari sebelum ujian agar otak memiliki rasa kepastian atas apa yang sudah dan belum dikuasai.",
+            "Hindari diskusi materi yang memicu panik bersama teman tepat 30 menit sebelum masuk ruang ujian.",
+            "Gunakan teknik 'kerjakan yang paling mudah dulu' selama 5 menit pertama ujian untuk membangun momentum percaya diri."
+          ]
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Ketenangan Evaluasi Baik",
-          "interpretasi": "Siswa mampu mengontrol emosi dan mempertahankan kejernihan berpikir saat diuji.",
-          "saran_pengembangan": "Pertahankan kepercayaan diri dan bagikan strategi ketenangan ini kepada rekan sekelas."
+          "interpretasi": "Peserta mampu menjaga kestabilan emosi dan kejernihan berpikir saat diuji. Tekanan evaluasi tidak memicu kepanikan fisik maupun mental yang menghambat pengambilan keputusan di ruang kelas.",
+          "tanda_keseharian": [
+            "Tetap mampu membaca soal dengan runtut dan tenang meskipun waktu pengerjaan terbatas.",
+            "Mampu memandang nilai yang kurang optimal sebagai umpan balik belajar, bukan ancaman terhadap diri.",
+            "Kualitas tidur dan nafsu makan relatif stabil meskipun sedang memasuki pekan ujian."
+          ],
+          "dampak_jangka_menengah": "Menjadi modal penting untuk performa konsisten pada ujian berdurasi panjang dan situasi seleksi kompetitif di masa depan.",
+          "saran_pengembangan": "Pertahankan pola persiapan belajar yang teratur dan jaga ketenangan evaluasi ini sebagai kekuatan utama.",
+          "langkah_praktis": [
+            "Pertahankan rutinitas pra-ujian yang selama ini terbukti membuatmu nyaman dan fokus.",
+            "Pastikan ketenangan ini tetap diiringi target latihan yang terukur agar tidak terlena pada materi yang belum dikuasai."
+          ]
         }
       }
     },
     "Emotional Exhaustion": {
       "judul_dimensi": "Emotional Exhaustion (Kelelahan Emosional)",
-      "deskripsi": "Mengukur tingkat terkurasnya energi psikologis dan stamina fisik akibat tuntutan rutinitas akademik yang padat.",
+      "deskripsi": "Mengukur tingkat terkurasnya cadangan energi psikologis, daya konsentrasi, serta stamina fisik akibat intensitas dan durasi tuntutan rutinitas akademik.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Keletihan Emosional Berat",
-          "interpretasi": "Siswa bangun tidur dalam kondisi tidak bertenaga, sering pusing/mual saat hendak sekolah, dan merasa habis daya kognitif.",
-          "saran_pengembangan": "Jadwalkan jeda istirahat total (digital detox), perbaiki pola tidur, dan batasi aktivitas kurikuler berlebih."
+          "interpretasi": "Cadangan energi mental dan fisik peserta berada pada titik sangat rendah. Beban harian terasa jauh lebih berat daripada kapasitas pemulihan yang tersedia, sehingga waktu tidur biasa sering kali belum cukup untuk membuat tubuh dan pikiran kembali segar.",
+          "tanda_keseharian": [
+            "Bangun tidur di pagi hari sudah merasa lelah, berat, atau tidak bertenaga sebelum aktivitas sekolah/kampus dimulai.",
+            "Sering mengeluh sakit kepala tegang, pegal leher/bahu, mual, atau mengantuk berat saat jam belajar.",
+            "Mudah tersulut emosi, sensitif terhadap teguran ringan, atau merasa 'habis baterai' menjelang sore."
+          ],
+          "dampak_jangka_menengah": "Kelelahan kronis menurunkan fungsi memori jangka pendek dan daya tahan tubuh, serta menjadi pintu masuk paling cepat menuju hilangnya minat belajar (burnout).",
+          "saran_pengembangan": "Jadwalkan jeda istirahat total (digital detox), perbaiki struktur tidur secara konsisten, dan pangkas aktivitas tambahan yang melampaui kapasitas fisik.",
+          "langkah_praktis": [
+            "Terapkan batas tegas berhenti belajar (hard stop) minimal 60 menit sebelum jam tidur tanpa menatap layar gawai.",
+            "Lakukan evaluasi jadwal mingguan bersama orang tua untuk mengurangi sementara 1–2 kegiatan tambahan non-wajib selama 2 minggu.",
+            "Sisipkan jeda istirahat aktif 10 menit (jalan kaki ringan, peregangan, minum air) setiap 45–50 menit sesi belajar."
+          ]
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Keletihan Fluktuatif",
-          "interpretasi": "Lelah pada akhir pekan atau akhir semester, namun dapat pulih setelah istirahat singkat.",
-          "saran_pengembangan": "Seimbangkan porsi antara waktu belajar mandiri, olahraga, dan hobi pribadi."
+          "interpretasi": "Peserta merasakan penurunan energi yang nyata pada hari-hari sibuk, akhir pekan, atau menjelang akhir semester. Meskipun masih bisa pulih setelah libur singkat, jeda istirahat harian saat ini belum sepenuhnya seimbang dengan beban aktivitas.",
+          "tanda_keseharian": [
+            "Energi terasa tajam di awal pekan, lalu merosot tajam mulai hari Kamis atau Jumat.",
+            "Membutuhkan waktu lebih lama untuk memahami bacaan yang biasanya cepat dicerna.",
+            "Cenderung menebus kurang tidur hari kerja dengan tidur sangat lama di akhir pekan."
+          ],
+          "dampak_jangka_menengah": "Apabila kebiasaan begadang dan penumpukan tugas terus berulang, fase fluktuatif ini mudah bergeser menjadi kelelahan kronis saat beban kurikulum naik.",
+          "saran_pengembangan": "Seimbangkan porsi antara belajar mandiri, aktivitas fisik ringan, dan hobi yang benar-benar memulihkan suasana hati.",
+          "langkah_praktis": [
+            "Jaga jam bangun tidur tetap konsisten (selisih maksimal 1 jam antara hari sekolah dan akhir pekan).",
+            "Gunakan metode belajar blok terukur (Pomodoro 25/5 atau 40/10) daripada belajar maraton berjam-jam tanpa jeda.",
+            "Jadwalkan minimal 30 menit aktivitas non-layar yang menyenangkan setiap sore sebagai pelepas penat."
+          ]
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Stamina Emosional Prima",
-          "interpretasi": "Memiliki ketahanan fisik dan psikologis yang tinggi dalam menjalani rutinitas harian.",
-          "saran_pengembangan": "Jaga konsistensi ritme tidur dan kebiasaan hidup sehat."
+          "interpretasi": "Peserta memiliki daya tahan fisik dan psikologis yang sangat baik dalam menjalani jadwal akademik harian. Energi yang terpakai selama belajar mampu dipulihkan kembali secara efektif.",
+          "tanda_keseharian": [
+            "Bangun pagi dengan kondisi relatif bugar dan siap memulai rutinitas kelas.",
+            "Masih memiliki sisa tenaga dan suasana hati yang baik untuk berinteraksi dengan keluarga atau menekuni hobi di luar jam belajar.",
+            "Jarang mengalami keluhan fisik akibat kelelahan pikiran."
+          ],
+          "dampak_jangka_menengah": "Mendukung konsistensi daya serap belajar dan kestabilan emosi sepanjang semester.",
+          "saran_pengembangan": "Pertahankan ritme tidur, asupan nutrisi, dan kebiasaan istirahat yang sudah terbukti efektif.",
+          "langkah_praktis": [
+            "Pertahankan pola tidur minimal 7–8 jam per malam terutama saat mendekati masa ujian.",
+            "Tetap jaga batasan waktu layar sebelum tidur agar kualitas tidur dalam (deep sleep) tidak menurun."
+          ]
         }
       }
     },
     "Burnout (Cynicism)": {
       "judul_dimensi": "Burnout / Cynicism (Kejenuhan & Sikap Apatis)",
-      "deskripsi": "Mengukur hilangnya makna belajar, hilangnya minat pada studi, penarikan diri dari lingkungan, serta menurunnya keyakinan diri.",
+      "deskripsi": "Mengukur tingkat jarak emosional terhadap studi, memudarnya makna dan kebanggaan belajar, kecenderungan sinis terhadap tugas, serta dorongan menarik diri dari lingkungan akademik.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Depersonalisasi & Apatis Total",
-          "interpretasi": "Siswa menganggap sekolah sekadar formalitas menyiksa, merasa usahanya sia-sia, dan sengaja mengisolasi diri dari teman/guru.",
-          "saran_pengembangan": "Diperlukan intervensi pemulihan makna (meaning-making) dan validasi emosional tanpa menghakimi."
+          "interpretasi": "Peserta mengalami keterputusan makna yang mendalam terhadap proses belajar. Aktivitas sekolah atau kuliah terasa seperti kewajiban kosong yang menyiksa, disertai perasaan bahwa usaha sekeras apa pun tidak akan membawa perubahan berarti, sehingga muncul dorongan menjauh dari teman maupun pengajar.",
+          "tanda_keseharian": [
+            "Sering merasa 'buat apa juga belajar keras?' atau mengerjakan tugas sekadar menggugurkan kewajiban.",
+            "Menghindari percakapan tentang pelajaran, prestasi, atau rencana masa depan pendidikan.",
+            "Menarik diri dari kerja kelompok, organisasi, atau interaksi aktif di dalam kelas."
+          ],
+          "dampak_jangka_menengah": "Berisiko tinggi memicu prokrastinasi kronis, penurunan prestasi tajam, konflik dengan guru atau orang tua akibat dianggap 'malas', hingga keengganan hadir di kelas.",
+          "saran_pengembangan": "Diperlukan pendampingan pemulihan makna (meaning-making), validasi emosional tanpa label negatif, serta pembangunan kembali rasa kendali melalui target kecil.",
+          "langkah_praktis": [
+            "Hentikan sementara obrolan yang memaksa target besar; mulailah dari satu target mikro berdurasi 10 menit per hari agar otak kembali merasakan pengalaman berhasil.",
+            "Temukan minimal satu topik, hobi, atau proyek kreatif yang terhubung dengan minat pribadi peserta agar belajar tidak terasa murni paksaan.",
+            "Jadwalkan sesi ngobrol santai bersama konselor atau mentor yang fokus mendengarkan perspektif peserta tanpa menghakimi."
+          ]
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Kejenuhan Ringan (Academic Fatigue)",
-          "interpretasi": "Mulai merasa bosan dengan rutinitas kelas yang monoton, namun masih memiliki keinginan untuk lulus dengan baik.",
-          "saran_pengembangan": "Ubah variasi metode belajar (misal: gunakan media interaktif atau belajar bersama teman)."
+          "interpretasi": "Peserta mulai merasakan kebosanan terhadap rutinitas kelas yang monoton dan sesekali mempertanyakan relevansi tugas-tugas harian. Meskipun demikian, keinginan dasar untuk menuntaskan studi dengan baik masih terjaga.",
+          "tanda_keseharian": [
+            "Mudah bosan saat mengikuti metode belajar satu arah dan sering menunda tugas yang dianggap kurang menarik.",
+            "Semangat belajar naik-turun drastis tergantung pada mata pelajaran atau gaya mengajar guru/dosen.",
+            "Sesekali merasa kehilangan alasan kuat mengapa harus berusaha lebih dari sekadar batas lulus."
+          ],
+          "dampak_jangka_menengah": "Jika rutinitas belajar tetap kaku dan tanpa variasi penyegaran, kejenuhan ringan ini dapat berkembang menjadi sikap apatis yang lebih menetap.",
+          "saran_pengembangan": "Variasikan metode belajar, hubungkan materi dengan contoh dunia nyata, dan bangun ritme belajar kolaboratif yang menyenangkan.",
+          "langkah_praktis": [
+            "Ubah suasana atau cara belajar (misal: membuat mind-map visual, belajar lewat video interaktif, atau diskusi kelompok kecil).",
+            "Kaitkan minimal dua mata pelajaran dengan cita-cita, profesi, atau isu nyata yang diminati peserta.",
+            "Berikan hadiah kecil (micro-reward) setelah menyelesaikan tugas yang paling membosankan."
+          ]
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Keterikatan Akademik Tinggi (Engaged)",
-          "interpretasi": "Memiliki kebanggaan belajar, melihat manfaat studi bagi masa depan, dan aktif berinteraksi.",
-          "saran_pengembangan": "Fasilitasi dengan target-target tantangan baru yang menginspirasi."
+          "interpretasi": "Peserta memiliki rasa keterikatan yang sehat terhadap studinya, melihat manfaat nyata dari proses belajar bagi masa depan, serta tetap aktif terlibat dalam interaksi sosial di lingkungan belajar.",
+          "tanda_keseharian": [
+            "Memiliki rasa ingin tahu terhadap materi baru dan merasa puas saat berhasil memecahkan soal yang menantang.",
+            "Tetap mau terlibat dalam diskusi kelas atau kerja sama dengan teman sebaya.",
+            "Melihat tugas sebagai bagian dari latihan keterampilan, bukan hukuman."
+          ],
+          "dampak_jangka_menengah": "Keterikatan yang kuat menjadi tameng psikologis utama yang melindungi peserta dari kelelahan mental berkepanjangan.",
+          "saran_pengembangan": "Fasilitasi dengan tantangan pengembangan diri yang selaras dengan minat agar semangat belajar tetap bertumbuh.",
+          "langkah_praktis": [
+            "Eksplorasi proyek belajar mandiri, kompetisi positif, atau komunitas minat sesuai bidang yang disukai.",
+            "Tetap jaga keseimbangan beban agar antusiasme tinggi tidak berujung kelelahan fisik."
+          ]
         }
       }
     },
     "Pressure Source": {
       "judul_dimensi": "Pressure Source (Sumber Tekanan Eksternal)",
-      "deskripsi": "Mengukur besarnya persepsi tekanan dari ekspektasi orang tua, persaingan kaku teman sebaya, serta tuntutan beasiswa/sekolah.",
+      "deskripsi": "Mengukur seberapa besar peserta merasakan himpitan dari ekspektasi orang tua, iklim perbandingan atau persaingan kaku teman sebaya, serta tuntutan target sekolah/beasiswa.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Tekanan Lingkungan Sangat Tinggi",
-          "interpretasi": "Siswa merasa terbebani oleh ketakutan mengecewakan orang tua atau takut tersingkir dari persaingan kelas yang kaku.",
-          "saran_pengembangan": "Lakukan mediasi antara pihak sekolah, konselor, dan orang tua untuk menyelaraskan ekspektasi."
+          "interpretasi": "Peserta merasakan beban psikologis yang kuat dari ekspektasi pihak luar. Ketakutan akan mengecewakan orang tua, dibandingkan dengan orang lain, atau tertinggal dalam persaingan kaku menjadi sumber ketegangan harian yang nyata.",
+          "tanda_keseharian": [
+            "Merasa cemas atau takut saat harus menunjukkan hasil nilai atau rapor kepada orang tua.",
+            "Sering membandingkan capaian diri dengan teman atau saudara lalu merasa selalu kurang.",
+            "Merasa ruang gerak dan pilihan belajar banyak ditentukan oleh tuntutan luar dibanding kenyamanan diri."
+          ],
+          "dampak_jangka_menengah": "Tekanan eksternal yang tidak diselaraskan dapat merusak keterbukaan komunikasi keluarga, mendorong peserta menyembunyikan masalah belajar, dan memicu kecemasan kronis.",
+          "saran_pengembangan": "Lakukan penyelarasan ekspektasi bersama orang tua dan pihak sekolah, serta latih peserta menyampaikan batasan secara asertif dan santun.",
+          "langkah_praktis": [
+            "Gunakan laporan hasil tes ini sebagai bahan dialog terbuka bersama orang tua mengenai ekspektasi target yang realistis dan suportif.",
+            "Kurangi paparan lingkungan atau media sosial yang memicu perbandingan prestasi secara tidak sehat.",
+            "Latih peserta membedakan antara 'masukan yang membangun' dan 'tuntutan perbandingan' dengan fokus pada peningkatan skor pribadi."
+          ]
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Tekanan Lingkungan Moderat",
-          "interpretasi": "Merasakan dorongan persaingan kelas sebagai motivasi, tetapi sesekali merasa cemas jika nilainya di bawah target.",
-          "saran_pengembangan": "Fokus pada pencapaian target pribadi (personal progress) dibanding membandingkan diri dengan orang lain."
+          "interpretasi": "Peserta merasakan dorongan target dari keluarga maupun persaingan positif di kelas. Pada kadar tertentu hal ini memacu motivasi, tetapi sesekali menimbulkan rasa tegang apabila hasil yang dicapai belum sesuai harapan sekitar.",
+          "tanda_keseharian": [
+            "Terdorong belajar lebih giat melihat teman berprestasi, tetapi sempat merasa minder saat nilai turun.",
+            "Sesekali merasa sungkan bercerita tentang kesulitan belajar karena tidak ingin membuat orang tua khawatir.",
+            "Sensitif terhadap komentar terkait peringkat atau perbandingan hasil ujian."
+          ],
+          "dampak_jangka_menengah": "Berpotensi menjadi pendorong sehat jika komunikasi tetap hangat, namun bisa berubah menjadi beban berat saat memasuki tahun-tahun penentuan kelulusan.",
+          "saran_pengembangan": "Arahkan fokus pada pertumbuhan pribadi (personal progress) dibanding kompetisi semata, dan jaga dialog rutin yang santai di rumah.",
+          "langkah_praktis": [
+            "Buat kesepakatan target belajar berbasis usaha dan kemajuan pribadi dibandingkan peringkat orang lain.",
+            "Biasakan sesi obrolan mingguan di rumah mengenai hal menarik di sekolah tanpa langsung membahas angka nilai."
+          ]
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Dukungan Lingkungan Kondusif",
-          "interpretasi": "Mendapat dukungan emosional yang hangat dari keluarga dan sekolah tanpa paksaan target kaku.",
-          "saran_pengembangan": "Pertahankan iklim komunikasi yang terbuka dan saling mendukung."
+          "interpretasi": "Peserta mempersepsikan lingkungan keluarga, pertemanan, dan sekolah sebagai ruang yang suportif, hangat, dan tidak memaksakan standar target secara kaku.",
+          "tanda_keseharian": [
+            "Merasa nyaman bercerita secara terbuka kepada orang tua atau guru ketika menghadapi kesulitan belajar.",
+            "Hubungan pertemanan di kelas terasa kolaboratif dan saling membantu, bukan saling menjatuhkan.",
+            "Merasa diterima apa adanya terlepas dari naik-turunnya angka evaluasi."
+          ],
+          "dampak_jangka_menengah": "Iklim psikologis yang aman ini menjadi fondasi ketahanan mental jangka panjang bagi perkembangan kemandirian peserta.",
+          "saran_pengembangan": "Pertahankan keterbukaan komunikasi dan iklim saling menghargai yang sudah terbangun.",
+          "langkah_praktis": [
+            "Terus jaga kebiasaan berbagi cerita tentang pengalaman belajar harian bersama keluarga.",
+            "Libatkan lingkungan suportif ini sebagai tempat diskusi sehat ketika peserta ingin menentukan target tantangan baru."
+          ]
         }
       }
     }
   },
-  "protokol_red_flag_krisis": {
-    "kriteria_pemicu": "Indeks Stres Akademik Global > 75% (Stres Berat / Severe Burnout)",
-    "peringatan_sistem": "⚠️ WARNING: INDIKASI SEVERE ACADEMIC BURNOUT DETECTED",
-    "prosedur_darurat_2x24_jam": [
-      "1. Pendampingan Awal: Konselor Sekolah / Guru BK wajib menjadwalkan sesi tatap muka secara pribadi dengan siswa dalam rentang 2×24 jam.",
-      "2. Kerahasiaan & Keamanan: Ciptakan ruang aman tanpa penghakiman. Hindari memberi teguran terkait penurunan nilai.",
-      "3. Evaluasi Kebutuhan Rujukan: Jika ditemukan gejala depresif berat atau gangguan psikosomatis kronis, segera fasilitasi rujukan ke Psikolog Klinis / Psikiater.",
-      "4. Edukasi Orang Tua: Lakukan dialog emosional bersama orang tua untuk mengistirahatkan sementara beban target akademik anak."
-    ]
+  "matriks_dampak_akademik": {
+    "fokus_memori": {
+      "nama_area": "Fokus & Memori Kerja",
+      "dimensi_terkait": ["Emotional Exhaustion", "Academic Anxiety"],
+      "level": {
+        "Rendah": "Daya serap materi dan rentang konsentrasi bekerja stabil; otak mampu mengolah informasi kompleks secara efisien.",
+        "Moderat": "Konsentrasi mulai mudah terpecah pada jam belajar sore atau saat materi terasa padat; butuh pengulangan ekstra untuk menghafal.",
+        "Tinggi": "Risiko tinggi mengalami kabut pikiran (brain fog), mudah lupa terhadap materi yang baru dibaca, dan butuh usaha jauh lebih besar untuk tetap fokus."
+      }
+    },
+    "stabilitas_ujian": {
+      "nama_area": "Stabilitas Performa Saat Ujian",
+      "dimensi_terkait": ["Academic Anxiety"],
+      "level": {
+        "Rendah": "Mampu menampilkan penguasaan materi secara akurat di ruang ujian tanpa terganggu ketegangan fisik maupun kepanikan.",
+        "Moderat": "Sempat tegang di awal pengerjaan atau pada soal tak terduga, tetapi umumnya mampu menguasai keadaan kembali.",
+        "Tinggi": "Rentan mengalami blank mendadak, terburu-buru, atau hasil ujian jauh di bawah kemampuan belajar harian akibat kecemasan evaluasi."
+      }
+    },
+    "disiplin_prokrastinasi": {
+      "nama_area": "Disiplin & Risiko Prokrastinasi",
+      "dimensi_terkait": ["Burnout (Cynicism)", "Emotional Exhaustion"],
+      "level": {
+        "Rendah": "Alur penyelesaian tugas relatif terjaga; peserta mampu memulai pekerjaan sesuai jadwal tanpa penundaan berarti.",
+        "Moderat": "Mulai muncul kecenderungan menunda tugas yang dianggap berat atau membosankan hingga mendekati batas waktu.",
+        "Tinggi": "Risiko tinggi mengalami penundaan kronis (emotional procrastination) bukan karena lupa, melainkan karena pikiran merasa terlalu lelah dan terbebani untuk memulai."
+      }
+    },
+    "keterlibatan_sosial": {
+      "nama_area": "Keterlibatan Sosial & Iklim Belajar",
+      "dimensi_terkait": ["Burnout (Cynicism)", "Pressure Source"],
+      "level": {
+        "Rendah": "Relasi dengan teman, guru, dan keluarga terasa aman serta mendukung kolaborasi belajar.",
+        "Moderat": "Sesekali menarik diri saat lelah atau merasa canggung membicarakan capaian akademik di lingkungan kompetitif.",
+        "Tinggi": "Berisiko menarik diri dari pergaulan kelas, enggan bertanya pada guru, serta memendam kesulitan belajar sendirian."
+      }
+    }
   },
   "panduan_intervensi_dan_koping": {
     "untuk_siswa": {
-      "efisiensi_studi": "Gunakan teknik Pomodoro (25 menit belajar, 5 menit istirahat total) untuk mencegah penumpukan kelelahan.",
-      "kebersihan_mental": "Hentikan aktivitas belajar minimal 1 jam sebelum tidur agar pikiran rileks dan kualitas tidur terjaga.",
-      "reframing_kognitif": "Pisahkan antara 'harga diri Anda sebagai manusia' dengan 'angka nilai di atas kertas'."
+      "efisiensi_studi": "Gunakan teknik Pomodoro (25 menit belajar fokus, 5 menit istirahat total tanpa layar) untuk mencegah kelelahan kognitif.",
+      "kebersihan_mental": "Hentikan seluruh aktivitas belajar dan paparan gawai minimal 1 jam sebelum tidur agar pemulihan otak berjalan optimal.",
+      "reframing_kognitif": "Latih pemisahan yang jelas antara 'nilai dirimu sebagai manusia' dengan 'angka evaluasi di atas kertas'."
     },
     "untuk_orang_tua": {
-      "dukungan_emosional": "Berikan penerimaan tanpa syarat (unconditional support). Hindari membandingkan capaian anak dengan saudara atau teman.",
-      "komunikasi_terbuka": "Ganti pertanyaan 'Berapa nilaimu?' menjadi 'Bagaimana perasaanmu di sekolah hari ini?'",
-      "ruang_pemulihan": "Beri anak waktu untuk beristirahat tanpa dibebani les tambahan saat weekend jika ia menunjukkan tanda kelelahan."
+      "dukungan_emosional": "Berikan penerimaan tanpa syarat (unconditional support) dan hindari membandingkan capaian anak dengan saudara maupun teman sebaya.",
+      "komunikasi_terbuka": "Ganti pertanyaan otomatis 'Berapa nilaimu hari ini?' menjadi 'Bagaimana perasaanmu menjalani kegiatan hari ini?'",
+      "ruang_pemulihan": "Berikan hak istirahat yang utuh di akhir pekan tanpa tambahan beban les apabila anak menunjukkan tanda kelelahan."
     },
     "untuk_sekolah_dan_guru": {
-      "penyesuaian_beban": "Berikan koordinasi antar guru mata pelajaran agar jadwal pengumpulan tugas tidak menumpuk di hari yang sama.",
-      "iklim_inklusi": "Apresiasi proses usaha dan perkembangan siswa, bukan hanya hasil akhir angka nilai.",
-      "akses_konseling": "Sediakan akses mudah dan aman bagi siswa yang membutuhkan sesi curhat tanpa stikmatisasi negatif."
+      "penyesuaian_beban": "Lakukan koordinasi lintas mata pelajaran agar tenggat proyek dan ulangan tidak menumpuk di minggu yang sama.",
+      "iklim_inklusi": "Berikan apresiasi nyata terhadap proses usaha dan kemajuan individual siswa, bukan semata-mata peringkat teratas.",
+      "akses_konseling": "Pastikan layanan konseling terasa aman, rahasia, dan bebas stigma sehingga siswa berani mencari bantuan lebih awal."
+    },
+    "per_level_global": {
+      "normal": {
+        "untuk_siswa": [
+          { "judul": "Jaga Ritme Protektif", "isi": "Pertahankan pola tidur, jadwal istirahat, dan cara belajar teratur yang selama ini terbukti membuatmu tetap tenang." },
+          { "judul": "Eksplorasi Terukur", "isi": "Manfaatkan kondisi mental yang prima untuk mendalami minat khusus atau proyek kreatif tanpa menumpuk komitmen berlebihan." },
+          { "judul": "Deteksi Dini Mandiri", "isi": "Kenali tanda awal saat kamu mulai merasa lelah di musim ujian agar bisa langsung memberi jeda istirahat sebelum menumpuk." }
+        ],
+        "untuk_orang_tua": [
+          { "judul": "Apresiasi Kemandirian", "isi": "Berikan pengakuan atas kemampuan anak mengelola ritme belajarnya sendiri dan pertahankan iklim diskusi yang hangat di rumah." },
+          { "judul": "Jaga Keseimbangan Jadwal", "isi": "Meski anak tampak kuat dan berprestasi, tetap pastikan ia memiliki waktu luang bebas target setiap minggu." },
+          { "judul": "Dukung Eksplorasi Minat", "isi": "Fasilitasi rasa ingin tahu anak di bidang yang ia sukai sebagai sumber kebanggaan belajar jangka panjang." }
+        ],
+        "untuk_sekolah_dan_guru": [
+          { "judul": "Pengayaan Positif", "isi": "Berikan ruang tantangan yang bermakna (proyek kolaboratif, mentoring sebaya) sesuai minat tanpa membebani secara administratif." },
+          { "judul": "Role Model Kesejahteraan", "isi": "Libatkan siswa dalam membangun iklim kelas yang saling mendukung dan tidak memupuk persaingan tidak sehat." },
+          { "judul": "Pemantauan Berkala", "isi": "Tetap lakukan pengecekan kesejahteraan ringan menjelang transisi semester atau ujian akhir." }
+        ]
+      },
+      "mild": {
+        "untuk_siswa": [
+          { "judul": "Pecah Tugas Lebih Awal", "isi": "Hindari menumpuk tugas di malam terakhir; cicil 20–30 menit per hari agar ketegangan menjelang tenggat jauh berkurang." },
+          { "judul": "Disiplin Kebersihan Tidur", "isi": "Pastikan durasi tidur 7–8 jam dan hentikan belajar minimal 60 menit sebelum tidur agar ingatan terkonsolidasi optimal." },
+          { "judul": "Jeda Mikro Terjadwal", "isi": "Gunakan ritme 25–40 menit fokus diikuti 5–10 menit istirahat menjauh dari layar setiap kali belajar mandiri." }
+        ],
+        "untuk_orang_tua": [
+          { "judul": "Tanyakan Rasa, Bukan Hanya Hasil", "isi": "Buka percakapan harian dengan menanyakan bagian mana dari harinya yang paling melelahkan dan apa yang membuatnya senang." },
+          { "judul": "Bantu Atur Prioritas Rumah", "isi": "Dampingi anak menyusun jadwal mingguan yang realistis, termasuk slot istirahat yang tidak boleh diganggu." },
+          { "judul": "Hindari Penambahan Beban Mendadak", "isi": "Evaluasi ulang efektivitas les tambahan apabila anak mulai sering mengeluh mengantuk atau jenuh di sore hari." }
+        ],
+        "untuk_sekolah_dan_guru": [
+          { "judul": "Edukasi Manajemen Waktu", "isi": "Berikan bimbingan praktis cara menyusun ringkasan materi dan membagi proyek panjang ke dalam tahapan kecil." },
+          { "judul": "Kejelasan Ekspektasi Tugas", "isi": "Sampaikan rubrik penilaian dan jadwal pengumpulan lebih awal agar siswa dapat merencanakan energi belajarnya." },
+          { "judul": "Ruang Refleksi Ringan", "isi": "Sisipkan sesi check-in singkat di kelas menjelang pekan ujian untuk membantu siswa menormalkan rasa gugup." }
+        ]
+      },
+      "moderate": {
+        "untuk_siswa": [
+          { "judul": "Pangkas Beban Non-Esensial", "isi": "Fokuskan energimu pada tugas inti terlebih dahulu; tunda atau kurangi sementara kegiatan tambahan hingga stamina mental pulih." },
+          { "judul": "Gunakan Teknik Regulasi Cepat", "isi": "Praktikkan pernapasan terstruktur (Box Breathing / Physiological Sigh) setiap kali pikiran mulai terasa penuh atau panik." },
+          { "judul": "Jangan Pendam Sendirian", "isi": "Ceritakan secara jujur bagian mana yang paling memberatkanmu kepada orang tua, wali kelas, atau Guru BK dalam minggu ini." }
+        ],
+        "untuk_orang_tua": [
+          { "judul": "Turunkan Tekanan Target Sementara", "isi": "Fokuskan dukungan 2–4 minggu ke depan pada pemulihan kesehatan emosi dan tidur anak dibanding mengejar lonjakan angka rapor." },
+          { "judul": "Validasi Tanpa Menghakimi", "isi": "Akui bahwa rasa lelah dan cemas anak adalah nyata; hindari respons seperti 'baru segitu saja sudah capek'." },
+          { "judul": "Bangun Sinergi dengan Konselor", "isi": "Koordinasikan kondisi anak bersama Guru BK atau konselor agar dukungan di rumah dan sekolah berjalan searah." }
+        ],
+        "untuk_sekolah_dan_guru": [
+          { "judul": "Sesi Konseling Pendampingan", "isi": "Jadwalkan sesi konseling individual bersama Guru BK untuk memetakan sumber stres spesifik dan menyusun rencana koping." },
+          { "judul": "Fleksibilitas & Penataan Beban", "isi": "Koordinasikan antar guru untuk membantu penjadwalan ulang tugas yang menumpuk agar siswa tidak kewalahan." },
+          { "judul": "Umpan Balik Berbasis Proses", "isi": "Tekankan apresiasi pada keberanian siswa bertahan dan mencoba kembali, bukan hanya mengoreksi kesalahan hasil akhir." }
+        ]
+      },
+      "severe": {
+        "untuk_siswa": [
+          { "judul": "Prioritaskan Keselamatan & Istirahat", "isi": "Saat ini kesehatan mental dan fisikmu adalah prioritas nomor satu—jauh lebih penting daripada kesempurnaan nilai apa pun." },
+          { "judul": "Terima Bantuan Profesional", "isi": "Izinkan dirimu didampingi oleh Konselor atau Psikolog; meminta bantuan pada fase burnout adalah langkah berani, bukan kelemahan." },
+          { "judul": "Jalani Satu Hari Sekaligus", "isi": "Hentikan memikirkan target jangka panjang yang terasa menakutkan; fokus saja pada rutinitas dasar makan, tidur, dan satu tugas kecil." }
+        ],
+        "untuk_orang_tua": [
+          { "judul": "Hadirkan Rasa Aman Tanpa Syarat", "isi": "Sampaikan secara tegas dan hangat bahwa kasih sayang keluarga tidak bergantung pada nilai, peringkat, atau prestasi akademik." },
+          { "judul": "Istirahatkan Tuntutan Tambahan", "isi": "Hentikan sementara seluruh les tambahan, target kompetisi, atau komentar evaluasi nilai hingga kondisi emosi anak stabil." },
+          { "judul": "Fasilitasi Rujukan Profesional", "isi": "Segera dampingi anak menemui Konselor Sekolah dalam 2×24 jam dan pertimbangkan konsultasi dengan Psikolog Klinis." }
+        ],
+        "untuk_sekolah_dan_guru": [
+          { "judul": "Aktivasi Protokol 2×24 Jam", "isi": "Segera lakukan pertemuan privat yang empatik, jaga kerahasiaan data asesmen, dan pastikan siswa merasa terlindungi." },
+          { "judul": "Akomodasi Akademik Sementara", "isi": "Berikan penyesuaian tenggat tugas atau skema evaluasi bertahap bersama wali kelas agar tekanan tidak semakin memicu krisis." },
+          { "judul": "Pendampingan Rujukan & Monitoring", "isi": "Fasilitasi komunikasi suportif dengan orang tua, rekomendasi rujukan psikolog klinis bila diperlukan, serta pemantauan berkala." }
+        ]
+      }
     }
+  },
+  "toolkit_micro_interventions": {
+    "Academic Anxiety": [
+      {
+        "nama_teknik": "Physiological Sigh (Reset Saraf Cepat)",
+        "durasi": "1 - 2 Menit",
+        "tujuan": "Menurunkan detak jantung dan respons panik sistem saraf simpatik secara instan sebelum ujian atau saat pikiran mulai blank.",
+        "langkah": [
+          "Tarik napas panjang melalui hidung hingga paru terasa hampir penuh.",
+          "Tambahkan satu tarikan napas pendek kedua melalui hidung untuk membuka kantung udara paru secara maksimal.",
+          "Hembuskan perlahan dan panjang melalui mulut (durasi hembusan 2x lebih lama dari tarikan).",
+          "Ulangi 3 hingga 5 siklus sampai bahu terasa rileks dan kepala kembali jernih."
+        ]
+      },
+      {
+        "nama_teknik": "Worst-Case Reality Check (Uji Realitas Kekhawatiran)",
+        "durasi": "5 Menit",
+        "tujuan": "Memutus lingkaran pikiran katastrofik ('kalau gagal, masa depanku hancur') dengan logika yang tenang dan membumi.",
+        "langkah": [
+          "Tuliskan satu skenario terburuk yang paling membuatmu cemas saat ini.",
+          "Tanyakan: 'Jika hal itu benar-benar terjadi, apa langkah perbaikan nyata yang masih bisa kulakukan?'",
+          "Tuliskan skenario paling realistis (bukan terbaik, bukan terburuk) yang paling mungkin terjadi berdasarkan usahamu.",
+          "Tutup dengan menentukan 1 aksi persiapan kecil berdurasi 15 menit yang berada dalam kendalimu hari ini."
+        ]
+      }
+    ],
+    "Emotional Exhaustion": [
+      {
+        "nama_teknik": "Protokol Reset Tidur 3-2-1",
+        "durasi": "Diterapkan Setiap Malam",
+        "tujuan": "Memulihkan kualitas tidur dalam (deep sleep) agar energi kognitif dan fisik benar-benar terisi kembali saat bangun pagi.",
+        "langkah": [
+          "3 jam sebelum tidur: hindari makanan berat serta minuman berkafein (kopi, teh pekat, minuman energi).",
+          "2 jam sebelum tidur: hentikan pengerjaan tugas berat atau hafalan intensif; cukup rapikan jadwal besok.",
+          "1 jam sebelum tidur: matikan notifikasi dan jauhkan layar ponsel/laptop; ganti dengan mandi air hangat, peregangan ringan, atau membaca bacaan santai."
+        ]
+      },
+      {
+        "nama_teknik": "Audit Energi 3 Ember (Hijau - Kuning - Merah)",
+        "durasi": "5 Menit",
+        "tujuan": "Menghentikan kebocoran energi harian dengan memetakan aktivitas yang mengisi daya vs yang menguras daya.",
+        "langkah": [
+          "Daftar 3 aktivitas rutin yang paling cepat menguras energimu (Ember Merah).",
+          "Daftar 3 aktivitas singkat (10–20 menit) yang terbukti membuat tubuh/pikiranmu lebih lega (Ember Hijau).",
+          "Setiap kali kamu selesai menjalani aktivitas Ember Merah, wajib selipkan minimal 1 aktivitas Ember Hijau sebelum lanjut ke tugas berikutnya."
+        ]
+      }
+    ],
+    "Burnout (Cynicism)": [
+      {
+        "nama_teknik": "Aturan Micro-Goal 10 Menit",
+        "durasi": "10 Menit",
+        "tujuan": "Mengatasi rasa malas/mati rasa dan menumbuhkan kembali pengalaman berhasil (sense of mastery) tanpa membebani otak.",
+        "langkah": [
+          "Pilih satu tugas yang paling kamu hindari, lalu pecah hingga bagian terkecilnya (misal: cukup buka dokumen dan tulis 3 poin kerangka).",
+          "Pasang timer selama tepat 10 menit dan berjanji pada diri sendiri bahwa kamu boleh berhenti begitu bunyi alarm.",
+          "Setelah 10 menit selesai, apresiasi dirimu karena berhasil memulai; jika energi mulai muncul, boleh lanjut 10 menit lagi, jika tidak, berhenti tanpa rasa bersalah."
+        ]
+      },
+      {
+        "nama_teknik": "Latihan Re-Koneksi Makna (Why Behind the What)",
+        "durasi": "5 Menit",
+        "tujuan": "Menggeser persepsi belajar dari 'kewajiban menyiksa' menjadi 'alat bantu untuk hal yang kamu pedulikan'.",
+        "langkah": [
+          "Tuliskan satu hal atau kebebasan hidup yang ingin kamu miliki 3–5 tahun dari sekarang.",
+          "Pilih satu keterampilan dari studimu saat ini (misal: kemampuan menganalisa, menulis, atau bekerja tim) yang bisa mendukung tujuan tersebut.",
+          "Tempelkan kalimat singkat pengingat itu di meja belajar agar fokusmu kembali pada manfaat untuk dirimu sendiri."
+        ]
+      }
+    ],
+    "Pressure Source": [
+      {
+        "nama_teknik": "Skrip Dialog Asertif (I-Statement)",
+        "durasi": "3 - 5 Menit",
+        "tujuan": "Menyampaikan beban tekanan kepada orang tua atau pengajar secara jujur dan sopan tanpa memicu pertengkaran atau kesan membangkang.",
+        "langkah": [
+          "Gunakan pola: 'Aku merasa [emosi] ketika [situasi spesifik], karena [dampaknya pada belajarku]. Saat ini aku butuh [dukungan konkret].'",
+          "Contoh: 'Bu/Pak, aku merasa cukup tegang minggu ini karena jadwal ujian dan les berbarengan, sehingga fokusku justru menurun. Bolehkah akhir pekan ini aku istirahat dulu tanpa tambahan les agar Senin bisa fokus lagi?'",
+          "Pilih waktu bicara saat suasana rumah sedang santai, bukan ketika emosi sedang memuncak."
+        ]
+      },
+      {
+        "nama_teknik": "Lingkaran Kendali & Pemisahan Ekspektasi",
+        "durasi": "5 Menit",
+        "tujuan": "Meredakan rasa tercekik akibat perbandingan sosial dan standar kaku dari lingkungan sekitar.",
+        "langkah": [
+          "Gambar dua lingkaran: 'Dalam Kendaliku' (jam belajarku, usahaku, istirahatku) dan 'Di Luar Kendaliku' (komentar orang lain, nilai teman, reaksi awal orang lain).",
+          "Pindahkan seluruh kekhawatiran tentang perbandingan nilai ke lingkaran luar.",
+          "Tentukan satu tolok ukur personal minggu ini: cukup menjadi sedikit lebih rapi atau paham daripada dirimu minggu lalu."
+        ]
+      }
+    ]
+  },
+  "panduan_komunikasi_orang_tua": [
+    {
+      "konteks": "Saat anak mendapat nilai di bawah ekspektasi",
+      "hindari": "\"Kenapa nilaimu cuma segini? Lihat temanmu/kakakmu bisa dapat lebih tinggi!\"",
+      "mengapa_memicu_stres": "Memicu rasa malu, merusak rasa aman emosional, dan membuat anak menyamakan cinta orang tua dengan angka rapor.",
+      "katakan_ini": "\"Ibu/Ayah lihat kamu kelihatan kecewa dengan hasil ini. Bagian materi mana yang menurutmu paling sulit kemarin? Yuk kita cari cara bantuannya pelan-pelan.\""
+    },
+    {
+      "konteks": "Saat anak mengeluh lelah atau tampak jenuh belajar",
+      "hindari": "\"Baru sekolah begitu saja sudah capek, belum merasakan kerja keras di luar sana!\"",
+      "mengapa_memicu_stres": "Menyangkal rasa lelah anak sehingga ia merasa tidak dimengerti dan memilih memendam tekanan sendirian.",
+      "katakan_ini": "\"Kedengarannya minggu ini memang padat banget ya buat kamu. Kamu mau istirahat dulu malam ini atau mau cerita apa yang paling bikin berat?\""
+    },
+    {
+      "konteks": "Menyambut anak pulang sekolah atau selesai ujian",
+      "hindari": "\"Tadi ulangannya bisa jawab semua tidak? Harus dapat di atas 90 ya!\"",
+      "mengapa_memicu_stres": "Mengubah rumah dari tempat pemulihan menjadi ruang evaluasi kedua yang terus memicu adrenalin cemas.",
+      "katakan_ini": "\"Selamat sudah melewati ujian hari ini! Gimana perasaanmu sekarang? Istirahat dan makan dulu ya.\""
+    },
+    {
+      "konteks": "Saat anak menunda tugas (prokrastinasi)",
+      "hindari": "\"Kamu ini pemalas sekali, kerjaannya cuma main HP terus tidak peduli masa depan!\"",
+      "mengapa_memicu_stres": "Label negatif memperparah rasa kewalahan dan sikap apatis; sering kali prokrastinasi adalah gejala cemas atau lelah, bukan malas.",
+      "katakan_ini": "\"Ibu/Ayah lihat tugas ini kelihatan agak bikin kamu buntu buat mulai. Mau kita pecah bareng jadi bagian kecil dulu selama 15 menit?\""
+    }
+  ],
+  "roadmap_pemulihan_14_hari": {
+    "normal": {
+      "minggu_1": {
+        "judul": "Minggu 1: Penguatan Kebiasaan Protektif",
+        "fokus": "Mengunci rutinitas sehat agar ketahanan mental tetap stabil di tengah agenda padat.",
+        "aksi": [
+          "Hari 1–2: Catat jam tidur dan jam belajar yang paling membuatmu merasa produktif dan segar.",
+          "Hari 3–4: Terapkan batas waktu layar 45–60 menit sebelum tidur secara konsisten.",
+          "Hari 5–6: Alokasikan minimal 1 sesi olahraga ringan atau hobi non-akademik tanpa gangguan tugas.",
+          "Hari 7: Evaluasi ringan jadwal minggu depan agar tidak ada penumpukan tugas di satu hari."
+        ]
+      },
+      "minggu_2": {
+        "judul": "Minggu 2: Optimasi Belajar & Keseimbangan",
+        "fokus": "Meningkatkan kualitas belajar secara efisien sembari menjaga ruang istirahat.",
+        "aksi": [
+          "Hari 8–9: Coba satu teknik belajar aktif (seperti meringkas dengan bahasamu sendiri atau menjelaskan ulang materi).",
+          "Hari 10–11: Eksplorasi satu proyek atau topik tambahan sesuai minat pribadi.",
+          "Hari 12–13: Lakukan obrolan santai bersama keluarga atau mentor terkait target semester ini.",
+          "Hari 14: Review 2 minggu—pertahankan kebiasaan yang paling berdampak positif bagi fokusmu."
+        ]
+      }
+    },
+    "mild": {
+      "minggu_1": {
+        "judul": "Minggu 1: Merapikan Ritme & Mencegah Akumulasi",
+        "fokus": "Menurunkan ketegangan berkala melalui struktur jadwal dan istirahat yang lebih disiplin.",
+        "aksi": [
+          "Hari 1–2: Daftar seluruh tenggat tugas 2 minggu ke depan dan pecah tugas besar menjadi cicilan harian 25 menit.",
+          "Hari 3–4: Terapkan teknik Pomodoro (25 menit fokus, 5 menit istirahat menjauh dari gawai) saat belajar sore/malam.",
+          "Hari 5–6: Perbaiki jam tidur agar konsisten 7–8 jam dan hentikan belajar 1 jam sebelum tidur.",
+          "Hari 7: Ambil minimal setengah hari istirahat penuh di akhir pekan untuk hobi atau berkumpul bersama keluarga."
+        ]
+      },
+      "minggu_2": {
+        "judul": "Minggu 2: Membangun Ketahanan Pra-Ujian",
+        "fokus": "Menyiapkan alat koping sebelum memasuki pekan evaluasi yang lebih padat.",
+        "aksi": [
+          "Hari 8–9: Latih teknik Micro-Intervention yang direkomendasikan di laporan ini selama 3 menit setiap hari.",
+          "Hari 10–11: Buat ringkasan materi utama lebih awal pada mata pelajaran yang paling membuatmu gelisah.",
+          "Hari 12–13: Diskusikan jadwal kegiatan tambahan bersama orang tua agar proporsi istirahat tetap terjaga.",
+          "Hari 14: Cek ulang tingkat kelelahanmu (skala 1–10) dibanding hari pertama untuk melihat kemajuan."
+        ]
+      }
+    },
+    "moderate": {
+      "minggu_1": {
+        "judul": "Minggu 1: Stabilisasi & Pengurangan Beban",
+        "fokus": "Menghentikan kebocoran energi dan menurunkan ketegangan harian yang sudah menumpuk.",
+        "aksi": [
+          "Hari 1–2: Bagikan ringkasan laporan ini kepada orang tua atau Guru BK sebagai pembuka dialog yang tenang.",
+          "Hari 3–4: Lakukan pemangkasan sementara aktivitas non-prioritas selama 14 hari agar tubuh mendapat ruang pulih.",
+          "Hari 5–6: Wajibkan Protokol Reset Tidur (jauhkan layar 1 jam sebelum tidur) dan praktikkan teknik pernapasan 2x sehari.",
+          "Hari 7: Lakukan jeda digital detox minimal 4–6 jam dan nikmati aktivitas santai tanpa membahas target akademik."
+        ]
+      },
+      "minggu_2": {
+        "judul": "Minggu 2: Membangun Ulang Kendali Belajar",
+        "fokus": "Mengembalikan kepercayaan diri dan ritme belajar secara bertahap tanpa memicu kewalahan ulang.",
+        "aksi": [
+          "Hari 8–9: Mulai kerjakan tugas tertunda memakai aturan Micro-Goal 10 menit (fokus memulai, bukan langsung sempurna).",
+          "Hari 10–11: Jadwalkan 1 sesi konsultasi ringan bersama Guru BK/Konselor untuk meninjau strategi belajar dan ekspektasi.",
+          "Hari 12–13: Latih komunikasi asertif ketika merasa beban tugas terlalu padat dibanding memendamnya sendirian.",
+          "Hari 14: Lakukan evaluasi bersama orang tua apakah keluhan cemas, lelah fisik, dan penundaan mulai berkurang."
+        ]
+      }
+    },
+    "severe": {
+      "minggu_1": {
+        "judul": "Minggu 1: Proteksi Krisis & Pemulihan Dasar",
+        "fokus": "Menurunkan tekanan secepat mungkin dan menghadirkan pendampingan aman bagi peserta.",
+        "aksi": [
+          "Hari 1–2: Aktivasi Protokol 2×24 Jam—lakukan sesi tatap muka penuh empati bersama Guru BK/Konselor dan orang tua.",
+          "Hari 3–4: Hentikan sementara les tambahan, target kompetisi, serta evaluasi nilai harian untuk memberi ruang napas total.",
+          "Hari 5–6: Fokus pada kebutuhan biologis dasar (tidur teratur, makan bergizi, paparan sinar matahari pagi 10 menit, dan relaksasi).",
+          "Hari 7: Evaluasi bersama konselor terkait kebutuhan penjadwalan sesi rujukan ke Psikolog Klinis."
+        ]
+      },
+      "minggu_2": {
+        "judul": "Minggu 2: Transisi Lembut & Pendampingan Terarah",
+        "fokus": "Kembali beraktivitas secara bertahap dengan akomodasi beban dan pengawasan profesional.",
+        "aksi": [
+          "Hari 8–9: Koordinasikan skema keringanan/penjadwalan ulang tugas prioritas bersama wali kelas agar peserta tidak panik.",
+          "Hari 10–11: Mulai satu rutinitas ringan yang disukai peserta setiap hari (tanpa tekanan nilai) untuk menyalakan kembali rasa nyaman.",
+          "Hari 12–13: Lakukan sesi tindak lanjut bersama konselor/psikolog guna memantau kualitas tidur dan kestabilan suasana hati.",
+          "Hari 14: Review perkembangan bersama keluarga; lanjutkan pendampingan profesional hingga gejala burnout mereda secara stabil."
+        ]
+      }
+    }
+  },
+  "panduan_konsultasi_lanjutan": {
+    "tanda_perlu_profesional": [
+      "Keluhan cemas hebat, rasa sedih mendalam, atau kelelahan emosional menetap lebih dari 2 minggu meski beban tugas sudah dikurangi.",
+      "Gangguan tidur kronis (sulit tidur, sering terbangun karena panik, atau mimpi buruk terkait sekolah) dan perubahan pola makan yang drastis.",
+      "Keluhan fisik berulang tanpa temuan medis jelas (pusing berat, sesak napas, nyeri lambung, atau mual setiap kali hendak berangkat belajar).",
+      "Muncul penolakan kuat untuk masuk sekolah/kampus (school refusal), menarik diri total dari teman, atau penurunan drastis fungsi keseharian.",
+      "Muncul perasaan putus asa ekstrem, merasa diri tidak berharga, atau terlintas pikiran untuk menyakiti diri sendiri (segera hubungi profesional/layanan darurat)."
+    ],
+    "poin_diskusi_konseling": [
+      "Tunjukkan Bagian I & II laporan ini (Indeks Global, Tipologi Profil Stres, serta Pemicu Utama vs Faktor Protektif) sebagai peta awal sesi.",
+      "Bahas 2–3 contoh situasi keseharian terbaru yang paling menggambarkan keluhan peserta dalam 1 bulan terakhir.",
+      "Diskusikan langkah penyesuaian beban belajar atau komunikasi keluarga dari Bagian V yang paling realistis diterapkan segera.",
+      "Tentukan indikator keberhasilan pemulihan selama 2–4 minggu ke depan serta jadwal evaluasi ulang (re-assessment)."
+    ],
+    "pesan_penutup_psikolog": "Hasil asesmen bukanlah stempel kelemahan, melainkan cermin yang jujur agar kamu dan lingkungan sekitarmu dapat merawat kesehatan mental lebih dini. Setiap individu memiliki ritme pemulihan yang unik—dengan langkah kecil yang konsisten dan dukungan yang tepat, stamina belajar dan rasa tenang selalu dapat dibangun kembali."
   }
 }
