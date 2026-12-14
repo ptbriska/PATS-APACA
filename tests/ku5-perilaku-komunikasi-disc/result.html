@@ -600,7 +600,7 @@
   <div class="no-print" style="background-color: #0f172a; border-bottom: 1px solid #334155; padding: 14px 0; position: sticky; top: 0; z-index: 50;">
     <div class="container" style="display: flex; justify-content: space-between; align-items: center; max-width: 1020px; margin: 0 auto; padding: 0 16px;">
       <a href="../../index.html" class="btn-primary" style="width: auto; background-color: #334155; text-decoration: none; font-size: 0.85rem; padding: 9px 16px;">&larr; Kembali ke Portal</a>
-      <div style="color: #94a3b8; font-size: 0.8rem; font-weight: 600;">APACA Executive Psychometric Report • KU5</div>
+      <div id="topbar-status" style="color: #94a3b8; font-size: 0.8rem; font-weight: 600;">APACA Executive Psychometric Report • KU5</div>
       <button onclick="PATS_PDF.exportToPDF('report-paper', 'Laporan_Eksekutif_KU5_GBPI_DISC.pdf')" class="btn-primary" style="width: auto; background: linear-gradient(135deg, #4f46e5, #0284c7); font-size: 0.85rem; padding: 9px 18px; border: none; cursor: pointer;">Unduh Laporan PDF Lengkap</button>
     </div>
   </div>
@@ -985,7 +985,56 @@
   <script src="../../assets/js/pdf-exporter.js"></script>
   <script src="scoring.js"></script>
   <script>
+    /**
+     * Helper Mode Demo (?demo=1):
+     * Membangkitkan 24 blok jawaban dummy yang valid (Most !== Least) langsung dari struktur soal.json
+     * agar kompatibel penuh dengan kode opsi apa pun di soal.json tanpa mengubah scoring.js.
+     */
+    function buildDemoAnswersFromSoal(soalData) {
+      const demoAnswers = {};
+      if (!soalData || !Array.isArray(soalData.questions)) return demoAnswers;
+
+      // Pola 24 blok simulasi -> Menghasilkan profil DI/ID (D:+8, I:+5, C:-5, S:-8)
+      const targetPairs = [
+        ["D", "S"], ["D", "S"], ["D", "S"], ["D", "S"], ["D", "S"],
+        ["D", "C"], ["D", "C"], ["D", "C"], ["D", "C"], ["D", "I"],
+        ["I", "S"], ["I", "S"], ["I", "S"], ["I", "S"], ["I", "C"],
+        ["I", "C"], ["I", "C"], ["I", "D"], ["S", "C"], ["S", "I"],
+        ["S", "D"], ["C", "S"], ["C", "S"], ["C", "I"]
+      ];
+
+      const pickOptionCode = (options, targetDim, excludeCode = null) => {
+        if (!Array.isArray(options) || options.length === 0) return null;
+        const matched = options.find(o => o.dimension === targetDim && o.code !== excludeCode);
+        if (matched) return matched.code;
+        const fallback = options.find(o => o.code !== excludeCode);
+        return fallback ? fallback.code : null;
+      };
+
+      soalData.questions.forEach((q, idx) => {
+        const pair = targetPairs[idx % targetPairs.length];
+        const mostCode = pickOptionCode(q.options, pair[0]);
+        const leastCode = pickOptionCode(q.options, pair[1], mostCode);
+        if (mostCode && leastCode) {
+          demoAnswers[q.id] = { most: mostCode, least: leastCode };
+        }
+      });
+
+      return demoAnswers;
+    }
+
     document.addEventListener("DOMContentLoaded", async () => {
+      // 0. Deteksi Link Rahasia Mode Uji Demo (?demo=1)
+      const urlParams = new URLSearchParams(window.location.search);
+      const isDemoMode = urlParams.get("demo") === "1";
+
+      if (isDemoMode) {
+        const topbarStatus = document.getElementById("topbar-status");
+        if (topbarStatus) {
+          topbarStatus.innerHTML = `APACA Executive Psychometric Report • KU5 <span style="background:#f59e0b; color:#0f172a; padding:2px 8px; border-radius:999px; margin-left:6px; font-weight:800; font-size:0.72rem;">MODE DEMO • TIDAK KIRIM DATA</span>`;
+        }
+      }
+
       // 1. Kop Laporan Resmi
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -1001,8 +1050,19 @@
       const tglOptions = { day: 'numeric', month: 'long', year: 'numeric' };
       document.getElementById("r-tanggal").innerText = new Date().toLocaleDateString('id-ID', tglOptions);
 
-      // 2. Data Peserta dari Session
-      const user = typeof PATS_AUTH !== "undefined" ? PATS_AUTH.getSession() : null;
+      // 2. Data Peserta dari Session (atau Dummy saat Mode Demo ?demo=1)
+      let user = typeof PATS_AUTH !== "undefined" ? PATS_AUTH.getSession() : null;
+      if (isDemoMode) {
+        user = {
+          nama_lengkap: "Budi Santoso (Peserta Demo)",
+          kode_akses: "DEMO-KU5-001",
+          jenis_kelamin: "Laki-laki",
+          asal_instansi: "PT Simulasi Psikometri APACA",
+          asal_kabupaten: "Makassar",
+          asal_provinsi: "Sulawesi Selatan"
+        };
+      }
+
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
         document.getElementById("r-kode").innerText = user.kode_akses || user.kode_kegiatan || "-";
@@ -1020,7 +1080,7 @@
 
       // 3. Muat Data Jawaban, Soal, & Rubrik KU5
       const rawAnswers = sessionStorage.getItem("pats_answers_KU5");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -1031,6 +1091,11 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
 
+        // Jika ?demo=1 aktif, gunakan jawaban dummy otomatis tanpa menyentuh sessionStorage asli
+        if (isDemoMode) {
+          answers = buildDemoAnswersFromSoal(soalData);
+        }
+
         // 4. Jalankan Scoring Engine KU5 v2.0
         const result = KU5_Scoring.evaluate(answers, soalData, rubrikData);
 
@@ -1039,8 +1104,11 @@
           return;
         }
 
-        if (user && typeof KU5_Scoring.sendRekapToGAS === "function") {
+        // Kirim ke Google Apps Script HANYA jika bukan Mode Demo (?demo=1)
+        if (!isDemoMode && user && typeof KU5_Scoring.sendRekapToGAS === "function") {
           KU5_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info("[MODE DEMO ?demo=1] Render laporan berhasil. Pengiriman rekap ke Google Apps Script dinonaktifkan.");
         }
 
         const prof = result.profileDetail;
