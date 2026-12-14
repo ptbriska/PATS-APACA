@@ -1,173 +1,759 @@
 {
   "kode_tes": "KK2",
   "nama_resmi": "APACA Parenting Style Inventory (APSI)",
-  "versi": "Versi 1.0 / 2026",
+  "versi": "Versi 2.0 / 2026 (Edisi Analisa Mendalam)",
   "psikolog_pj": "Tim Asesmen APACA",
+  "sipp": "-",
+  "panduan_t_score": {
+    "ringkasan": "T-Score adalah skor standar psikometri dengan nilai rata-rata populasi sebesar T-50 dan simpangan baku 10. Skor ini memetakan kecenderungan perilaku Anda relatif terhadap norma orang tua pada umumnya, bukan penilaian mutlak 'benar' atau 'salah'.",
+    "rentang": [
+      {
+        "rentang": "T >= 55 (Dominan / Sangat Dominan)",
+        "makna": "Kecenderungan gaya pengasuhan ini muncul sangat kuat, konsisten, dan menjadi respons otomatis utama dalam keseharian bersama anak."
+      },
+      {
+        "rentang": "45 <= T < 55 (Sedang / Situasional)",
+        "makna": "Gaya ini muncul secara moderat atau situasional, biasanya aktif ketika Anda berada dalam kondisi tertentu seperti kelelahan, terburu-buru, atau menghadapi isu spesifik."
+      },
+      {
+        "rentang": "T < 45 (Rendah / Sangat Rendah)",
+        "makna": "Gaya ini jarang sekali digunakan. Pada dimensi negatif seperti Otoriter atau Pengabaian, skor rendah justru merupakan indikator faktor protektif yang sangat positif."
+      }
+    ]
+  },
+  "catatan_etika_klinis": {
+    "disclaimer": "Hasil asesmen APSI merupakan potret dinamis gaya pengasuhan Anda pada rentang waktu saat ini, bukan label permanen maupun vonis klinis. Pola asuh adalah keterampilan yang sangat plastis dan dapat dikalibrasi melalui kesadaran diri, latihan komunikasi, serta dukungan lingkungan keluarga.",
+    "indikasi_konseling": "Disarankan untuk menjadwalkan sesi konsultasi psikologi keluarga apabila Anda merasakan kelelahan pengasuhan (parental burnout) berkepanjangan, konflik harian yang berulang dengan anak atau pasangan, atau apabila hasil menunjukkan ketimpangan ekstrem pada sumbu Tuntutan dan Responsivitas.",
+    "kerahasiaan": "Dokumen ini bersifat rahasia dan ditujukan semata-mata untuk kepentingan refleksi pengembangan pengasuhan pribadi peserta asesmen."
+  },
+  "status_profil_respons": {
+    "terdiferensiasi_jelas": {
+      "label": "Profil Terdiferensiasi Jelas",
+      "badge_type": "success",
+      "narasi": "Pola jawaban Anda menunjukkan struktur preferensi pengasuhan yang konsisten dan terbaca tegas. Anda memiliki kompas pengasuhan yang jelas sehingga anak relatif mudah memprediksi respons dan ekspektasi Anda dalam keseharian."
+    },
+    "profil_seimbang": {
+      "label": "Profil Berimbang / Hibrida Ketat",
+      "badge_type": "info",
+      "narasi": "Dua kecenderungan pola asuh tertinggi Anda memiliki jarak skor yang sangat tipis atau sama kuat. Ini menandakan Anda beroperasi dengan dua mode pengasuhan bergantian tergantung konteks situasi, tingkat energi, atau pemicu perilaku anak."
+    },
+    "profil_transisi": {
+      "label": "Profil Transisi / Situasional",
+      "badge_type": "warning",
+      "narasi": "Seluruh dimensi skor Anda berada di rentang moderat tanpa lonjakan ekstrem. Secara psikologis, ini sering ditemukan pada orang tua yang sedang berada dalam fase penyesuaian gaya asuh, masih mencari ritme yang paling cocok dengan karakter anak, atau sangat fleksibel menyesuaikan situasi."
+    },
+    "fluktuatif_paradoks": {
+      "label": "Indikasi Pola Fluktuatif (Mood-Based)",
+      "badge_type": "danger",
+      "narasi": "Terdeteksi skor tinggi secara bersamaan pada dua kutub yang bertolak belakang (misalnya kendali ketat sekaligus pemakluman berlebih). Pola ini umumnya mencerminkan pengasuhan berbasis suasana hati: sangat keras saat lelah atau emosi memuncak, namun berubah serba menuruti saat merasa bersalah. Anak sering kebingungan membaca batas aturan yang sesungguhnya."
+    }
+  },
+  "kuadran_baumrind": {
+    "zona_optimal": {
+      "label": "Zona Seimbang Optimal (Tegas & Hangat)",
+      "status_singkat": "Tuntutan Tinggi & Responsivitas Tinggi",
+      "analisis": "Kedua sumbu pengasuhan Anda berada pada keseimbangan yang sangat sehat. Anda berhasil menyandingkan struktur aturan yang jelas dengan kehangatan emosional yang aman. Dalam literatur psikologi perkembangan, zona ini merupakan prediktor terkuat bagi lahirnya anak yang mandiri, tangguh menghadapi tekanan, sekaligus memiliki kelekatan emosional yang hangat dengan orang tua.",
+      "fokus_kalibrasi": "Pertahankan konsistensi di zona ini sambil mewaspadai kelelahan mental akibat terlalu sering bernegosiasi. Pastikan Anda tetap memiliki energi cadangan untuk merawat diri sendiri."
+    },
+    "surplus_kehangatan": {
+      "label": "Surplus Kehangatan, Defisit Struktur",
+      "status_singkat": "Responsivitas Lebih Tinggi dari Tuntutan",
+      "analisis": "Kehadiran cinta, penerimaan, dan kepekaan emosional Anda kepada anak sangat luar biasa, namun belum diimbangi oleh ketegasan batasan dan konsistensi aturan yang setara. Anak merasa sangat dicintai, tetapi rentan kehilangan panduan struktur untuk melatih disiplin diri, manajemen waktu, dan kemampuan menunda kepuasan.",
+      "fokus_kalibrasi": "Anda tidak perlu mengurangi kasih sayang; cukup tambahkan 'pagar pengaman' berupa jadwal rutin yang disepakati bersama dan keberanian menegakkan konsekuensi logis tanpa dihantui rasa bersalah."
+    },
+    "surplus_kontrol": {
+      "label": "Surplus Kontrol, Defisit Kehangatan",
+      "status_singkat": "Tuntutan Lebih Tinggi dari Responsivitas",
+      "analisis": "Anda memiliki standar disiplin, keteraturan, dan rasa tanggung jawab yang kuat terhadap masa depan anak, namun porsi validasi emosi dan kehangatan relasional masih tertinggal di belakangnya. Anak menangkap tuntutan dan koreksi Anda dengan jelas, tetapi berisiko kurang merasakan keamanan emosional untuk bercerita secara jujur ketika melakukan kesalahan.",
+      "fokus_kalibrasi": "Seimbangkan standar tinggi Anda dengan koneksi sebelum koreksi. Validasi perasaan anak terlebih dahulu selama beberapa menit sebelum masuk ke arahan perilaku atau evaluasi aturan."
+    },
+    "defisit_ganda": {
+      "label": "Zona Defisit Ganda (Risiko Kelelahan / Jarak Emosional)",
+      "status_singkat": "Tuntutan Rendah & Responsivitas Rendah",
+      "analisis": "Baik dimensi arahan/struktur maupun keterlibatan emosional berada di bawah rentang optimal. Pada banyak kasus, kondisi ini tidak selalu berarti kurangnya rasa cinta, melainkan sinyal kuat adanya kelelahan berat (burnout), tekanan pekerjaan/ekonomi, atau kebingungan peran yang menguras kapasitas kehadiran orang tua di rumah.",
+      "fokus_kalibrasi": "Mulailah dari langkah terkecil yang paling berdampak: hadirkan kembali 15 sampai 20 menit interaksi tanpa gawai setiap hari dan tetapkan dua aturan rumah mendasar sebagai jangkar keterlibatan Anda."
+    },
+    "transisi_moderat": {
+      "label": "Zona Moderat / Fleksibel",
+      "status_singkat": "Tuntutan & Responsivitas di Rentang Menengah",
+      "analisis": "Sumbu Tuntutan dan Responsivitas Anda berada pada titik tengah yang relatif seimbang namun belum sepenuhnya dominan. Anda cenderung fleksibel menyesuaikan pendekatan sesuai suasana rumah, tetapi berisiko terlihat kurang konsisten ketika menghadapi tantangan perilaku anak yang lebih kompleks.",
+      "fokus_kalibrasi": "Naikkan kedua sumbu secara bertahap dan beriringan: perjelas 3 sampai 5 kesepakatan inti keluarga sekaligus perbanyak momen apresiasi spesifik atas usaha harian anak."
+    }
+  },
+  "profil_hibrida": {
+    "Murni_Otoritatif": {
+      "label": "Profil Murni: Otoritatif Konsisten",
+      "dinamika": "Kecenderungan demokratis dan suportif Anda menonjol jauh di atas dimensi lainnya. Anda relatif stabil menjaga komunikasi dua arah bahkan ketika situasi sedang menantang.",
+      "pemicu_pergeseran": "Risiko utama bukan pada pergeseran gaya, melainkan kelelahan pribadi jika Anda merasa harus selalu menjadi orang tua yang sempurna dan sabar di setiap detik.",
+      "strategi_penyeimbang": "Izinkan diri Anda mengambil jeda sejenak saat lelah dengan mengomunikasikannya secara jujur kepada anak: 'Ibu butuh 10 menit untuk tenang dulu, setelah itu kita bahas bersama'."
+    },
+    "Murni_Otoriter": {
+      "label": "Profil Murni: Otoriter Dominan",
+      "dinamika": "Pendekatan kendali ketat dan kepatuhan menjadi strategi pengasuhan yang sangat dominan hampir di seluruh situasi rumah tangga. Fokus utama Anda adalah keteraturan, keamanan, dan hasil yang terukur.",
+      "pemicu_pergeseran": "Tekanan eksternal, rasa cemas akan masa depan anak, atau pengalaman diasuh dengan cara serupa di masa kecil sering memperkuat keyakinan bahwa ketegasan tanpa kompromi adalah satu-satunya jalan.",
+      "strategi_penyeimbang": "Latih 'aturan 3 banding 1': untuk setiap satu koreksi yang Anda berikan kepada anak, pastikan ada minimal tiga momen pujian, senyuman, atau percakapan santai tanpa tuntutan."
+    },
+    "Murni_Permisif": {
+      "label": "Profil Murni: Permisif Dominan",
+      "dinamika": "Kehangatan dan keinginan membahagiakan anak sangat kuat sehingga Anda hampir selalu menghindari konflik atau penolakan. Relasi terasa sangat akrab layaknya sahabat.",
+      "pemicu_pergeseran": "Ketakutan kehilangan kedekatan emosional dengan anak atau tidak tega melihat anak menangis membuat batasan aturan hampir selalu mencair.",
+      "strategi_penyeimbang": "Ingatkan diri Anda setiap hari bahwa anak membutuhkan pemimpin yang hangat, bukan sekadar teman bermain. Menolak permintaan anak yang tidak sehat tetap berjalan seiring dengan cinta."
+    },
+    "Murni_Pengabaian": {
+      "label": "Profil Murni: Pengabaian / Keterlibatan Minimal",
+      "dinamika": "Keterlibatan emosional dan pemantauan keseharian anak berada pada level yang sangat minimal. Anak dibiarkan mengurus sebagian besar kebutuhannya secara mandiri tanpa jangkar arahan.",
+      "pemicu_pergeseran": "Beban hidup yang berat, rutinitas kerja yang menyita waktu, stres emosional yang belum tertangani, atau keyakinan keliru bahwa anak akan tumbuh baik dengan sendirinya.",
+      "strategi_penyeimbang": "Audit ulang jadwal harian Anda untuk mengamankan slot waktu tak tergantikan bersama anak, serta pertimbangkan mencari dukungan pasangan, keluarga besar, atau konselor."
+    },
+    "Otoritatif_Otoriter": {
+      "label": "Hibrida: Pemandu Hangat dengan Mode Komandan Saat Tertekan",
+      "dinamika": "Di hari-hari normal, Anda sangat suportif, komunikatif, dan demokratis. Namun, karena skor Otoriter Anda berada di posisi kedua, Anda memiliki 'tombol tegas' yang cepat menyala menjadi instruktif dan kaku saat menghadapi situasi mendesak.",
+      "pemicu_pergeseran": "Tenggat waktu (seperti bersiap ke sekolah), beban kerja yang menumpuk, atau ketika anak mengulang kesalahan yang sudah beberapa kali didiskusikan.",
+      "strategi_penyeimbang": "Beri sinyal peringatan sebelum nada bicara naik, misalnya: 'Ayah mulai merasa lelah dan kesal, kita selesaikan tugas ini dalam 5 menit ya supaya Ayah tidak perlu mengulang dengan keras'."
+    },
+    "Otoritatif_Permisif": {
+      "label": "Hibrida: Pemandu Demokratis yang Mudah Luluh",
+      "dinamika": "Anda memadukan struktur demokratis dengan hati yang sangat lembut. Anda paham pentingnya aturan dan sering berdiskusi, namun pada momen tertentu empati tinggi membuat Anda mudah melonggarkan konsekuensi yang sudah disepakati.",
+      "pemicu_pergeseran": "Saat anak merajuk cukup lama, menunjukkan ekspresi sedih, atau ketika Anda merasa bersalah karena sibuk bekerja sepanjang hari.",
+      "strategi_penyeimbang": "Pisahkan antara memvalidasi perasaan dan membatalkan aturan. Anda boleh memeluk anak yang kecewa karena waktu gawai habis, tanpa perlu menambah durasi gawainya."
+    },
+    "Otoritatif_Pengabaian": {
+      "label": "Hibrida: Pemandu Berkualitas dengan Keterbatasan Energi/Waktu",
+      "dinamika": "Ketika Anda hadir bersama anak, kualitas interaksi Anda sangat baik, hangat, dan konstruktif. Namun adanya skor Pengabaian sebagai dimensi sekunder menandakan munculnya episode 'menarik diri' atau tidak sempat memantau anak secara konsisten.",
+      "pemicu_pergeseran": "Kelelahan kronis, kesibukan karier yang sangat menyita waktu, atau periode stres pribadi yang membuat Anda kehabisan kapasitas emosional di akhir hari.",
+      "strategi_penyeimbang": "Buat ritual keterhubungan singkat yang pasti terjadi setiap hari (misalnya 10 menit obrolan menjelang tidur) sehingga anak tetap merasakan kehadiran Anda meski jadwal padat."
+    },
+    "Otoriter_Otoritatif": {
+      "label": "Hibrida: Komandan Tegas yang Mulai Membuka Ruang Dialog",
+      "dinamika": "Naluri pertama Anda saat menghadapi masalah adalah mengendalikan situasi lewat aturan tegas. Namun skor Otoritatif yang membayangi menunjukkan Anda sebenarnya memiliki kesadaran dan kepedulian kuat untuk berdiskusi serta mendengarkan anak.",
+      "pemicu_pergeseran": "Saat situasi santai Anda mampu berdialog dengan sangat baik, tetapi begitu muncul risiko kesalahan atau nilai akademis menurun, mode komandan langsung mengambil alih.",
+      "strategi_penyeimbang": "Biasakan menunda reaksi koreksi selama 10 detik dan mulai dengan pertanyaan rasa ingin tahu ('Menurutmu apa yang membuat ini terjadi?') sebelum memberikan instruksi."
+    },
+    "Otoriter_Permisif": {
+      "label": "Hibrida Paradoks: Pola Rollercoaster (Keras lalu Luluh)",
+      "dinamika": "Ini adalah kombinasi kontras yang sangat penting disadari. Anda cenderung menahan emosi atau membiarkan perilaku anak (Permisif) hingga melewati ambang batas kesabaran, lalu meledak dengan larangan keras atau kemarahan (Otoriter)—dan sering diakhiri rasa bersalah yang memicu sikap memanjakan kembali.",
+      "pemicu_pergeseran": "Fluktuasi emosi harian, rasa bersalah pascamarah, serta ketiadaan kesepakatan aturan tertulis yang menjadi pegangan netral di rumah.",
+      "strategi_penyeimbang": "Hentikan siklus ekstrem ini dengan membuat aturan rumah yang ditulis bersama. Saat aturan dilanggar, jalankan konsekuensi dengan suara datar dan tenang jauh sebelum emosi Anda mendidih."
+    },
+    "Otoriter_Pengabaian": {
+      "label": "Hibrida: Kontrol Berjarak (Aturan Tinggi, Koneksi Rendah)",
+      "dinamika": "Interaksi dengan anak cenderung lebih banyak muncul ketika ada masalah, pelanggaran, atau tuntutan akademis, sementara di luar momen koreksi tercipta jarak emosional yang cukup dingin.",
+      "pemicu_pergeseran": "Kesibukan tinggi yang membuat fokus pengasuhan menyempit hanya pada target pencapaian dan ketertiban, bukan pada dinamika perasaan harian anak.",
+      "strategi_penyeimbang": "Bangun jembatan koneksi di saat tidak ada masalah. Mulai ajak anak mengobrol tentang hal-hal ringan yang ia sukai tanpa menyelipkan nasihat, evaluasi, atau pertanyaan tentang PR."
+    },
+    "Permisif_Otoritatif": {
+      "label": "Hibrida: Sahabat Hangat yang Sedang Membangun Ketegasan",
+      "dinamika": "Fondasi kasih sayang dan kelekatan Anda sangat kuat, ditambah modal kesadaran demokratis yang sudah cukup baik. Tantangan utamanya hanya terletak pada menjaga daya tahan saat menegakkan aturan sampai tuntas.",
+      "pemicu_pergeseran": "Ketika energi sedang penuh Anda mampu bersikap tegas dan rasional, tetapi saat lelah Anda memilih jalan tercepat dengan menuruti keinginan anak agar rumah cepat tenang.",
+      "strategi_penyeimbang": "Pilih hanya 2 hingga 3 aturan paling vital di rumah dan jadikan itu komitmen mutlak Anda. Jangan membuat terlalu banyak aturan kecil yang sulit Anda jaga sendiri."
+    },
+    "Permisif_Otoriter": {
+      "label": "Hibrida Paradoks: Serba Memaklumi hingga Meledak Tegas",
+      "dinamika": "Dalam keseharian Anda tampil sangat ramah, longgar, dan memanjakan anak. Namun karena batasan tidak ditegakkan sejak awal, tumpukan frustrasi sering membuat Anda mendadak berubah sangat keras dan memaksa kepatuhan seketika.",
+      "pemicu_pergeseran": "Perilaku anak yang semakin melewati batas di tempat umum atau saat Anda merasa kebaikan hati Anda tidak dihargai oleh anak.",
+      "strategi_penyeimbang": "Sampaikan batasan sejak peringatan pertama secara lembut namun tegas. Menegakkan aturan sejak dini jauh lebih penuh kasih dibanding membiarkan lalu memarahi di akhir."
+    },
+    "Permisif_Pengabaian": {
+      "label": "Hibrida: Kebebasan Tanpa Jangkar (Longgar & Minim Pengawasan)",
+      "dinamika": "Anak menikmati kebebasan yang sangat luas dengan minim larangan, sekaligus kurang mendapatkan pemantauan aktif atas aktivitas, pergaulan, maupun kebiasaan hariannya.",
+      "pemicu_pergeseran": "Keinginan memberikan kenyamanan materi atau kebebasan sebagai kompensasi atas keterbatasan waktu kebersamaan orang tua.",
+      "strategi_penyeimbang": "Gantikan kompensasi materi dengan kehadiran terstruktur. Tetapkan satu aktivitas rutin bersama setiap pekan dan mulai pantau lingkaran pertemanan serta konten digital anak secara hangat."
+    },
+    "Pengabaian_Otoritatif": {
+      "label": "Hibrida: Niat Baik Terhambat Keterbatasan Kehadiran",
+      "dinamika": "Secara prinsip Anda memahami cara mendidik anak yang sehat dan komunikatif, namun dalam praktik harian porsi kehadiran fisik maupun mental Anda masih sangat terbatas sehingga anak sering berjalan sendiri.",
+      "pemicu_pergeseran": "Tuntutan pekerjaan ekstrem, jarak domisili/LDR keluarga, atau krisis pribadi yang menyita fokus pengasuhan.",
+      "strategi_penyeimbang": "Manfaatkan modal pemahaman demokratis Anda melalui jadwal komunikasi yang pasti dan terukur, bahkan jika singkat. Anak butuh kepastian kapan ia bisa mengandalkan Anda."
+    },
+    "Pengabaian_Otoriter": {
+      "label": "Hibrida: Pengawasan Minimal dengan Intervensi Keras Sesekali",
+      "dinamika": "Anak jarang didampingi dalam proses harian, namun ketika muncul kesalahan besar atau laporan buruk dari sekolah, Anda merespons dengan teguran keras dan instruksi sepihak.",
+      "pemicu_pergeseran": "Rasa panik atau malu ketika masalah anak baru diketahui setelah terlanjur membesar akibat kurangnya komunikasi harian.",
+      "strategi_penyeimbang": "Geser peran dari 'pemadam kebakaran' saat krisis menjadi 'pendamping harian'. Cek kondisi anak 10 menit setiap malam sebelum masalah sempat membesar."
+    },
+    "Pengabaian_Permisif": {
+      "label": "Hibrida: Lepas Tangan dengan Pemakluman Berlebih",
+      "dinamika": "Keterlibatan dan struktur pengawasan sangat rendah, disertai kecenderungan membiarkan atau mengabulkan permintaan anak agar ia sibuk sendiri dan tidak menuntut banyak perhatian.",
+      "pemicu_pergeseran": "Kelelahan berat orang tua yang menjadikan gawai, uang saku, atau kebebasan tanpa batas sebagai jalan pintas meredakan kebutuhan perhatian anak.",
+      "strategi_penyeimbang": "Mulai ambil kembali peran kepemimpinan secara bertahap: kurangi penggunaan fasilitas sebagai pengganti perhatian, dan bangun minimal satu momen makan bersama tanpa gawai setiap hari."
+    }
+  },
   "rubrik_deskripsi": {
     "Otoritatif": {
       "judul": "Pola Asuh Otoritatif / Demokratis (Authoritative)",
-      "deskripsi": "Pola asuh Otoritatif ditandai oleh keseimbangan ideal antara Tuntutan Tinggi (Demandingness) dan Responsivitas Tinggi (Responsiveness)[cite: 6]. Anda menetapkan standar perilaku dan batasan yang tegas, namun senantiasa mengimbanginya dengan kehangatan emosional, komunikasi dua arah, serta validasi terhadap perasaan anak[cite: 6]. Anda mengutamakan penalaran rasional dan diskusi ketimbang hukuman sepihak[cite: 6].",
+      "arketipe": "Sang Pemandu Tegas & Hangat",
+      "tagline": "Menjaga batas dengan ketegasan, merawat hati dengan kehangatan.",
+      "deskripsi": "Pola asuh Otoritatif ditandai oleh keseimbangan ideal antara Tuntutan Tinggi (Demandingness) dan Responsivitas Tinggi (Responsiveness). Anda menetapkan standar perilaku dan batasan yang tegas serta konsisten, namun senantiasa mengimbanginya dengan kehangatan emosional, komunikasi dua arah, serta validasi terhadap perasaan anak. Anda mengutamakan penalaran rasional, dialog terbuka, dan konsekuensi yang mendidik ketimbang hukuman sepihak.",
       "dimensi_utama": {
-        "tuntutan_kontrol": "Tinggi (Memiliki standar & batasan yang jelas)[cite: 6]",
-        "responsivitas_dukungan": "Tinggi (Penuh kehangatan & responsif emosional)[cite: 6]"
-      },
-      "kelebihan": [
-        "Membangun rasa percaya diri, kemandirian, dan ketahanan emosional (resiliensi) anak yang tinggi.",
-        "Menciptakan iklim komunikasi keluarga yang terbuka, jujur, dan minim konflik destruktif.",
-        "Mendorong anak memiliki motivasi belajar intrinsik serta kesadaran moral yang kuat."
-      ],
-      "potensi_risiko": [
-        "Orang tua berisiko mengalami kelelahan mental (parental burnout) jika terlalu lama bernegosiasi pada setiap aturan kecil.",
-        "Anak dapat menjadi terlalu kritis dan menuntut penjelasan rasional pada segala situasi.",
-        "Potensi timbulnya rasa bersalah pada orang tua ketika situasi darurat menuntut ketegasan sepihak tanpa sempat berdiskusi."
-      ],
-      "dampak_pada_anak": {
-        "perkembangan_emosional": "Anak memiliki regulasi emosi yang matang, harga diri (self-esteem) positif, serta mampu mengelola stres dengan baik.",
-        "prestasi_akademis": "Menunjukkan performa akademis yang konsisten tinggi berkat dorongan rasa ingin tahu dan disiplin diri internal.",
-        "keterampilan_sosial": "Sangat terampil bersosialisasi, memiliki empati tinggi, cakap bernegosiasi, dan mudah diterima dalam kelompok sebaya.",
-        "perilaku_jangka_panjang": "Cenderung tumbuh menjadi dewasa yang bertanggung jawab, memiliki jiwa kepemimpinan, serta mampu mengambil keputusan secara mandiri."
+        "tuntutan_kontrol": "Tinggi — Memiliki standar perilaku, rutinitas, dan batasan yang jelas serta konsisten.",
+        "responsivitas_dukungan": "Tinggi — Penuh kehangatan, peka terhadap sinyal emosi anak, dan responsif memberi dukungan."
       },
       "sifat_orang_tua": {
-        "gaya_regulasi": "Konsisten, adil, rasional, dan memberikan alur konsekuensi yang dapat diprediksi oleh anak.",
-        "pendekatan_konflik": "Menggunakan pendekatan pemecahan masalah bersama (win-win problem solving) dan mendengarkan sudut pandang anak.",
-        "iklim_emosional": "Hangat, aman secara psikologis (*psychologically safe*), serta penuh penerimaan."
+        "gaya_regulasi": "Konsisten, adil, rasional, dan memberikan alur konsekuensi logis yang dapat diprediksi oleh anak.",
+        "pendekatan_konflik": "Menggunakan pemecahan masalah bersama (win-win problem solving) dengan tetap mendengarkan sudut pandang anak tanpa melepaskan otoritas.",
+        "iklim_emosional": "Hangat, aman secara psikologis, terbuka untuk dialog, serta penuh penerimaan tanpa syarat."
       },
-      "gaya_komunikasi": "Dua arah, interaktif, penuh empati, menghargai pendapat anak, dan transparan mengenai alasan di balik penerapan aturan.",
-      "rekomendasi": "Pertahankan pola komunikasi terbuka dan terus sesuaikan derajat otonomi anak seiring bertambahnya usia dan kedewasaan pemikirannya.",
+      "gaya_komunikasi": "Dua arah, interaktif, penuh empati, menghargai pendapat anak, dan transparan menjelaskan alasan logis di balik setiap aturan keluarga.",
+      "dampak_pada_anak": {
+        "perkembangan_emosional": "Anak mengembangkan regulasi emosi yang matang, harga diri (self-esteem) yang kokoh, serta ketahanan mental yang baik saat menghadapi kekecewaan.",
+        "prestasi_akademis": "Menunjukkan performa akademis yang stabil dan tinggi karena digerakkan oleh rasa ingin tahu serta disiplin internal, bukan sekadar rasa takut.",
+        "keterampilan_sosial": "Terampil bersosialisasi, memiliki empati tinggi, mampu bernegosiasi secara sehat, dan mudah membangun relasi positif dengan teman sebaya.",
+        "perilaku_jangka_panjang": "Cenderung tumbuh menjadi pribadi dewasa yang mandiri, bertanggung jawab, berjiwa kepemimpinan, dan mampu mengambil keputusan secara bijak."
+      },
+      "kacamata_batin_anak": [
+        {
+          "niat_orang_tua": "Menjelaskan alasan di balik aturan agar anak paham nilai tanggung jawab.",
+          "persepsi_batin_anak": "Orang tuaku menghargai pikiranku, meski aku tidak selalu boleh mendapatkan semua yang kumau.",
+          "jembatan_pemahaman": "Jaga agar penjelasan tetap singkat dan sesuai usia anak supaya tidak terdengar seperti ceramah panjang."
+        },
+        {
+          "niat_orang_tua": "Memberi ruang negosiasi dan pilihan terbatas agar anak belajar mengambil keputusan.",
+          "persepsi_batin_anak": "Aku punya kendali atas hidupku dan pendapatku aman untuk diutarakan di rumah ini.",
+          "jembatan_pemahaman": "Tegaskan sejak awal mana aturan yang bisa dinegosiasikan dan mana aturan keselamatan yang bersifat mutlak."
+        },
+        {
+          "niat_orang_tua": "Menerapkan konsekuensi logis sambil tetap memeluk atau menenangkan anak.",
+          "persepsi_batin_anak": "Walau aku berbuat salah, aku tetap dicintai; aku hanya perlu belajar memperbaiki tindakanku.",
+          "jembatan_pemahaman": "Pertahankan pemisahan tegas antara mengoreksi perilaku anak dan mencintai pribadi anak."
+        }
+      ],
+      "kelebihan": [
+        "Membangun rasa percaya diri, kemandirian, dan ketahanan emosional (resiliensi) anak yang tinggi.",
+        "Menciptakan iklim komunikasi keluarga yang jujur sehingga anak nyaman terbuka saat menghadapi masalah.",
+        "Menumbuhkan motivasi belajar intrinsik serta kesadaran moral yang tidak bergantung pada pengawasan semata.",
+        "Melatih keterampilan berpikir kritis dan pemecahan masalah sejak usia dini."
+      ],
+      "potensi_risiko": [
+        "Orang tua rentan mengalami kelelahan mental (parental burnout) jika terlalu lama bernegosiasi pada setiap aturan kecil.",
+        "Anak bisa tumbuh sangat kritis dan terus menuntut argumen rasional bahkan dalam situasi mendesak.",
+        "Munculnya rasa bersalah berlebihan pada orang tua ketika situasi darurat menuntut ketegasan cepat tanpa diskusi.",
+        "Risiko kehilangan ketegasan jika kompromi terlalu sering diberikan saat orang tua kehabisan energi."
+      ],
+      "pemicu_stres_burnout": {
+        "situasi_pemicu": "Jadwal harian yang padat sementara anak terus berdebat meminta penjelasan panjang, atau tekanan batin untuk selalu tampil sabar sempurna.",
+        "sinyal_bahaya": "Merasa sangat lelah setelah berbicara dengan anak, mulai memendam kejengkelan secara diam-diam, atau tiba-tiba membentak lalu sangat menyesal.",
+        "langkah_darurat": "Gunakan kalimat jeda yang sehat: 'Kita tidak sedang berdebat sekarang; untuk urusan keselamatan ini aturan tetap berlaku, dan nanti malam kita bisa bahas perasaanmu'."
+      },
+      "penyesuaian_fase_usia": {
+        "usia_dini": {
+          "fokus_risiko": "Penjelasan verbal yang terlalu panjang dan abstrak justru membuat balita kebingungan.",
+          "penyesuaian_kunci": "Gunakan kalimat pendek, konkret, dan tawarkan maksimal dua pilihan terarah ('Mau sikat gigi dulu atau pakai piyama dulu?')."
+        },
+        "usia_sekolah": {
+          "fokus_risiko": "Anak mulai rajin berargumen membandingkan aturan rumah dengan aturan teman sebayanya.",
+          "penyesuaian_kunci": "Libatkan anak menyusun jadwal belajar dan bermain dalam rapat keluarga bulanan, lalu tempel kesepakatannya di tempat terlihat."
+        },
+        "remaja": {
+          "fokus_risiko": "Remaja membutuhkan privasi lebih luas dan sensitif terhadap dialog yang terasa seperti interogasi.",
+          "penyesuaian_kunci": "Geser peran dari 'manajer harian' menjadi 'mentor dan konsultan'. Berikan kepercayaan bertahap seiring pembuktian tanggung jawabnya."
+        }
+      },
+      "dinamika_coparenting": {
+        "risiko_gesekan": "Bila pasangan cenderung Otoriter, Anda bisa dianggap terlalu lambat atau lembek; bila pasangan Permisif, Anda berisiko menanggung seluruh beban penegakan aturan sendirian.",
+        "prinsip_sinergi": "Sepakati aturan inti keluarga berdua di luar hadapan anak, hindari mengoreksi keputusan pasangan di depan anak, dan bagi peran antara pengingat struktur serta pendamping aktivitas santai."
+      },
+      "skrip_komunikasi": [
+        {
+          "situasi": "Anak menunda-nunda belajar atau mengerjakan tugas sekolah",
+          "alih_alih": "Sudah Ibu jelaskan berulang kali pentingnya belajar, kenapa masih main terus? Ayo diskusikan lagi sekarang!",
+          "coba_katakan": "Kelihatannya kamu masih ingin lanjut main ya. Tugasmu tetap perlu selesai malam ini—kamu pilih mulai jam 19.00 atau 19.15? Setelah selesai, sisa waktumu bebas.",
+          "alasan_psikologis": "Memvalidasi keinginan anak sekaligus mengunci batas waktu dengan pilihan terbatas sehingga menghindari debat panjang yang melelahkan."
+        },
+        {
+          "situasi": "Anak membantah atau meluapkan emosi saat keinginannya ditolak",
+          "alih_alih": "Jangan berteriak, coba jelaskan dulu baik-baik kenapa kamu marah sekarang juga!",
+          "coba_katakan": "Ayah lihat kamu kesal sekali karena rencananya batal. Tidak apa-apa merasa marah, tapi kita tidak berbicara dengan berteriak. Ambil napas dulu, kalau sudah tenang kita cari solusi bersama.",
+          "alasan_psikologis": "Menenangkan sistem saraf anak terlebih dahulu sebelum mengajak berdialog logis; diskusi tidak efektif saat emosi masih memuncak."
+        },
+        {
+          "situasi": "Anak melanggar batas waktu penggunaan gawai",
+          "alih_alih": "Kan kemarin kita sudah sepakat panjang lebar, kenapa kamu masih melanggar juga?",
+          "coba_katakan": "Waktu gawai sudah habis 5 menit lalu. Sesuai kesepakatan kita, gawainya disimpan sekarang ya, dan besok durasinya berkurang 5 menit agar tetap adil.",
+          "alasan_psikologis": "Menjalankan konsekuensi logis secara tenang tanpa ceramah berulang menjaga wibawa kesepakatan keluarga."
+        },
+        {
+          "situasi": "Anak mengalami kegagalan, nilai turun, atau berbuat salah",
+          "alih_alih": "Tidak apa-apa, lain kali pasti bisa kok, jangan sedih ya.",
+          "coba_katakan": "Ibu tahu kamu kecewa dengan hasil ini karena kamu sudah berusaha. Menurutmu bagian mana yang paling menantang, dan strategi apa yang mau kita coba ubah minggu depan?",
+          "alasan_psikologis": "Mendorong pola pikir bertumbuh (growth mindset) dan fokus pada evaluasi proses, bukan sekadar menghibur atau menghakimi hasil."
+        }
+      ],
+      "rekomendasi": "Pertahankan keseimbangan komunikasi terbuka dan ketegasan yang sudah sangat baik ini. Fokus pengembangan Anda selanjutnya adalah efisiensi energi pengasuhan: bedakan secara tajam antara aturan prinsipil yang tidak bisa ditawar dengan area fleksibel yang boleh dinegosiasikan, serta terus sesuaikan porsi otonomi seiring bertambahnya usia anak.",
       "strategi_intervensi": [
-        "Lakukan pertemuan keluarga berkala (*family meeting*) untuk mengevaluasi dan memperbarui aturan rumah bersama.",
-        "Berikan pujian yang berfokus pada usaha dan proses (*process-praise*) ketimbang sekadar hasil akhir.",
-        "Tetapkan batasan non-negosiasi khusus untuk isu keselamatan dan nilai moral inti."
+        "Lakukan pertemuan keluarga berkala (family meeting) selama 20 menit setiap dua pekan untuk mengevaluasi aturan rumah secara demokratis.",
+        "Gunakan pujian berbasis proses (process-praise) yang menyoroti usaha, strategi, dan ketekunan anak ketimbang sekadar memuji kepintaran atau hasil akhir.",
+        "Tetapkan daftar pendek berisi 3 hingga 5 batasan non-negosiasi (keselamatan, rasa hormat, nilai moral inti) agar tidak perlu berdebat pada isu krusial.",
+        "Jadwalkan waktu pemulihan energi pribadi (self-care) bagi orang tua agar kesabaran dan kestabilan emosi tetap terjaga."
+      ],
+      "roadmap_4_minggu": [
+        {
+          "minggu": "Minggu 1",
+          "tema": "Audit Energi & Batas Non-Negosiasi",
+          "target": "Mengurangi kelelahan negosiasi pada hal-hal kecil.",
+          "aksi_konkret": "Tuliskan 3 aturan inti yang tidak bisa ditawar dan 3 area kecil yang boleh diputuskan sendiri oleh anak (misal pilihan baju atau urutan belajar)."
+        },
+        {
+          "minggu": "Minggu 2",
+          "tema": "Efisiensi Dialog & Pilihan Terbatas",
+          "target": "Menjaga komunikasi tetap singkat, hangat, dan tegas.",
+          "aksi_konkret": "Latih menyampaikan arahan maksimal dalam 2 sampai 3 kalimat singkat disertai dua pilihan terarah tanpa ceramah panjang."
+        },
+        {
+          "minggu": "Minggu 3",
+          "tema": "Rapat Keluarga & Evaluasi Konsekuensi",
+          "target": "Melatih kepemilikan tanggung jawab anak.",
+          "aksi_konkret": "Adakan satu sesi family meeting santai untuk mengevaluasi rutinitas pekan ini dan minta anak mengusulkan satu perbaikan untuk dirinya sendiri."
+        },
+        {
+          "minggu": "Minggu 4",
+          "tema": "Apresiasi Proses & Perawatan Diri Orang Tua",
+          "target": "Memperkuat ikatan positif sekaligus mencegah burnout.",
+          "aksi_konkret": "Berikan minimal satu pujian spesifik atas usaha anak setiap hari dan sisihkan minimal 2 jam khusus untuk istirahat pribadi Anda."
+        }
+      ],
+      "pertanyaan_refleksi": [
+        "Aturan rumah mana yang paling sering memicu negosiasi panjang dan menguras energi saya, padahal sebenarnya bisa dibuat lebih sederhana?",
+        "Di momen seperti apa saya mulai merasa harus selalu sempurna sebagai orang tua hingga lupa merawat kelelahan diri sendiri?",
+        "Otonomi baru apa yang sebenarnya sudah siap dipercayakan kepada anak di usianya saat ini?"
       ],
       "interpretasi_t_score": {
-        "tinggi": "T >= 55: Mampu memadukan disiplin tegas dan kehangatan emosional secara efektif dalam pengasuhan harian[cite: 6].",
-        "sedang": "45 <= T < 55: Menerapkan pendekatan demokratis pada situasi tertentu, namun terkadang bergeser saat tegang[cite: 6].",
-        "rendah": "T < 45: Jarang menggunakan pendekatan penalaran dan kehangatan seimbang dalam mengarahkan anak[cite: 6]."
+        "tinggi": "T >= 55: Kekuatan utama Anda. Anda mampu memadukan disiplin tegas, kejelasan batas, dan kehangatan emosional secara sangat efektif dalam pengasuhan harian.",
+        "sedang": "45 <= T < 55: Anda sudah menerapkan pendekatan demokratis pada banyak situasi, namun konsistensinya terkadang bergeser ketika beban harian atau tekanan emosi meningkat.",
+        "rendah": "T < 45: Pendekatan dialogis yang menyeimbangkan ketegasan dan kehangatan masih jarang digunakan; ini merupakan area pertumbuhan paling strategis untuk mulai dibangun."
       }
     },
 
     "Otoriter": {
       "judul": "Pola Asuh Otoriter (Authoritarian)",
-      "deskripsi": "Pola asuh Otoriter ditandai oleh Tuntutan Tinggi (Demandingness) yang tidak diimbangi oleh Responsivitas (Responsiveness)[cite: 6]. Anda mengedepankan kepatuhan mutlak, kontrol yang ketat, aturan kaku, serta penerapan sanksi atau hukuman tanpa membuka ruang untuk diskusi dua arah[cite: 6]. Anda meyakini bahwa menghormati otoritas orang tua adalah kunci utama kedisiplinan anak[cite: 6].",
+      "arketipe": "Sang Komandan Protektif",
+      "tagline": "Niat melindungi lewat keteraturan, namun berisiko menutup ruang rasa.",
+      "deskripsi": "Pola asuh Otoriter ditandai oleh Tuntutan Tinggi (Demandingness) yang belum diimbangi oleh Responsivitas (Responsiveness) secara memadai. Anda mengedepankan kepatuhan, ketertiban, kontrol yang ketat, standar tinggi, serta penegakan aturan yang kaku dengan ruang diskusi dua arah yang terbatas. Di balik ketegasan tersebut, umumnya tersimpan rasa tanggung jawab besar dan keinginan kuat melindungi anak agar tumbuh disiplin serta siap menghadapi dunia nyata.",
       "dimensi_utama": {
-        "tuntutan_kontrol": "Sangat Tinggi (Aturan kaku & kontrol ketat)[cite: 6]",
-        "responsivitas_dukungan": "Rendah (Minim kehangatan & kepekaan emosional)[cite: 6]"
-      },
-      "kelebihan": [
-        "Menciptakan ketertiban harian dan kepatuhan anak terhadap petunjuk orang tua secara cepat.",
-        "Melatih anak untuk beroperasi secara patuh dalam lingkungan yang memiliki struktur dan hirarki kaku.",
-        "Menjauhkan anak dari risiko bahaya fisik langsung melalui pengawasan dan kontrol yang sangat ketat."
-      ],
-      "potensi_risiko": [
-        "Memicu rasa cemas, takut berbuat salah, dan rendahnya percaya diri pada anak.",
-        "Berisiko mendorong anak menjadi mahir berbohong demi menghindari hukuman keras.",
-        "Memicu ledakan pemberontakan ekstrem saat anak memasuki usia remaja dan mulai menuntut kebebasan."
-      ],
-      "dampak_pada_anak": {
-        "perkembangan_emosional": "Anak cenderung memiliki harga diri rendah, rentan mengalami kecemasan, serta memendam emosi kemarahan.",
-        "prestasi_akademis": "Dapat mencapai nilai baik karena takut sanksi, namun kurang memiliki kreativitas dan inisiatif mandiri.",
-        "keterampilan_sosial": "Cenderung pasif atau sebaliknya menunjukkan kecenderungan agresif saat berinteraksi dengan teman sebaya.",
-        "perilaku_jangka_panjang": "Kesulitan mengambil keputusan mandiri di masa dewasa dan sangat bergantung pada arahan otoritas luar."
+        "tuntutan_kontrol": "Sangat Tinggi — Standar ketat, aturan kaku, dan pengawasan perilaku yang sangat terstruktur.",
+        "responsivitas_dukungan": "Rendah — Minim ekspresi kehangatan emosional, validasi perasaan, dan ruang dialog dua arah."
       },
       "sifat_orang_tua": {
-        "gaya_regulasi": "Instruktif, dogmatis, menekankan sanksi/hukuman, dan minim toleransi terhadap kekeliruan.",
-        "pendekatan_konflik": "Menggunakan dorongan otoritas sepihak ('Lakukan karena Orang Tua yang Meminta') tanpa negosiasi.",
-        "iklim_emosional": "Tegang, dingin, sarat akan tekanan ekspektasi, dan kurang apresiasi."
+        "gaya_regulasi": "Instruktif, terpusat pada otoritas orang tua, menekankan sanksi atau teguran langsung, serta memiliki toleransi rendah terhadap kesalahan.",
+        "pendekatan_konflik": "Mengandalkan dorongan otoritas sepihak ('Lakukan karena orang tua yang meminta') dengan sedikit atau tanpa ruang negosiasi.",
+        "iklim_emosional": "Cenderung tegang, formal, sarat akan tekanan ekspektasi, dan lebih sering menyoroti koreksi dibanding apresiasi."
       },
-      "gaya_komunikasi": "Searah, dominan, bernada perintah atau teguran, serta jarang memvalidasi perasaan anak.",
-      "rekomendasi": "Mulai kurangi penggunaan sanksi fisik/verbal dan imbangi ketegasan aturan dengan mendengarkan serta memberikan kasih sayang tanpa syarat.",
+      "gaya_komunikasi": "Searah, dominan, bernada perintah, koreksi, atau peringatan, serta jarang berhenti sejenak untuk memvalidasi sudut pandang dan perasaan anak.",
+      "dampak_pada_anak": {
+        "perkembangan_emosional": "Anak rentan mengalami kecemasan, takut berbuat salah (perfeksionisme cemas), memiliki harga diri rapuh, serta memendam emosi kemarahan.",
+        "prestasi_akademis": "Sering mampu mencapai nilai akademis baik karena kepatuhan dan rasa takut terhadap sanksi, namun berisiko kurang berani bereksplorasi, berinisiatif, atau berpikir kreatif.",
+        "keterampilan_sosial": "Cenderung pasif dan mudah tunduk pada tekanan teman sebaya, atau sebaliknya meniru pola agresif dan mengontrol saat berinteraksi dengan orang lain.",
+        "perilaku_jangka_panjang": "Berisiko mengalami kesulitan mengambil keputusan mandiri di masa dewasa, sangat bergantung pada validasi otoritas luar, atau memicu jarak emosional dengan orang tua saat dewasa."
+      },
+      "kacamata_batin_anak": [
+        {
+          "niat_orang_tua": "Mengoreksi kesalahan anak dengan cepat agar ia menjadi pribadi yang tangguh dan sukses.",
+          "persepsi_batin_anak": "Aku tidak pernah cukup baik di mata orang tuaku; aku hanya disayangi kalau hasilnya sempurna dan patuh.",
+          "jembatan_pemahaman": "Sampaikan secara verbal bahwa kasih sayang Anda tidak pernah berkurang walau nilainya turun atau ia melakukan kesalahan."
+        },
+        {
+          "niat_orang_tua": "Menetapkan larangan ketat tanpa debat demi menjaga keselamatan dan masa depan anak.",
+          "persepsi_batin_anak": "Perasaanku tidak penting; lebih aman aku diam atau menyembunyikan masalah daripada dimarahi.",
+          "jembatan_pemahaman": "Jelaskan alasan di balik larangan dengan nada tenang agar anak belajar nilai keselamatan, bukan sekadar takut pada hukuman."
+        },
+        {
+          "niat_orang_tua": "Menuntut kepatuhan langsung sebagai bentuk rasa hormat kepada orang tua.",
+          "persepsi_batin_anak": "Rumah terasa seperti tempat ujian; aku patuh di depan, tapi menunggu kesempatan bebas di luar pengawasan.",
+          "jembatan_pemahaman": "Rasa hormat sejati lahir dari rasa aman dan dihargai, bukan dari rasa takut."
+        }
+      ],
+      "kelebihan": [
+        "Menciptakan ketertiban harian, struktur rutinitas, dan kepatuhan anak terhadap instruksi secara cepat.",
+        "Memiliki komitmen proteksi yang kuat dalam menjauhkan anak dari risiko bahaya fisik langsung.",
+        "Melatih anak beroperasi dengan disiplin tinggi di lingkungan yang memiliki aturan dan hierarki ketat.",
+        "Menanamkan keseriusan terhadap target, tanggung jawab, dan kesungguhan dalam bekerja."
+      ],
+      "potensi_risiko": [
+        "Memicu ketakutan berbuat salah yang mematikan rasa ingin tahu, keberanian mencoba, dan kreativitas anak.",
+        "Mendorong anak menjadi terampil berbohong atau menyembunyikan kebenaran demi menghindari kemarahan dan hukuman.",
+        "Memicu ledakan pemberontakan ekstrem saat anak memasuki usia remaja dan mulai menuntut kemandirian.",
+        "Menciptakan jarak emosional sehingga anak enggan menjadikan orang tua sebagai tempat curhat utama."
+      ],
+      "pemicu_stres_burnout": {
+        "situasi_pemicu": "Ketakutan berlebih bahwa anak akan gagal di masa depan, perilaku anak yang terlihat 'tidak rapi atau lamban', serta beban stres pekerjaan yang terbawa pulang.",
+        "sinyal_bahaya": "Nada suara otomatis meninggi saat mengoreksi hal kecil, munculnya pikiran 'anak ini membangkang', dan rasa frustrasi ketika anak tidak langsung patuh dalam hitungan detik.",
+        "langkah_darurat": "Terapkan jeda 10 detik: tarik napas panjang, turunkan volume suara dua tingkat, lalu tanyakan dalam hati: 'Apakah ini masalah keselamatan nyawa, atau sekadar perbedaan cara?'"
+      },
+      "penyesuaian_fase_usia": {
+        "usia_dini": {
+          "fokus_risiko": "Bentakan atau hukuman keras membuat balita mudah cemas, menarik diri, atau meniru perilaku memukul saat marah.",
+          "penyesuaian_kunci": "Turunkan standar kesempurnaan sesuai kapasitas motorik dan emosi balita; perbanyak pelukan fisik serta panduan lembut."
+        },
+        "usia_sekolah": {
+          "fokus_risiko": "Anak mulai menyembunyikan nilai jelek, menyalahkan orang lain, atau kehilangan kegembiraan belajar.",
+          "penyesuaian_kunci": "Berikan hak suara pada hal-hal harian dan mulai fokus menanyakan pengalaman menyenangkan di sekolah, bukan langsung menanyakan nilai ulangan."
+        },
+        "remaja": {
+          "fokus_risiko": "Kontrol sepihak menjadi pemicu konflik paling keras pada remaja, berisiko memicu pemberontakan diam-diam atau penutupan diri total.",
+          "penyesuaian_kunci": "Buka ruang negosiasi yang dewasa, hargai privasi yang wajar, dan ganti perintah mutlak menjadi kesepakatan berbasis kepercayaan serta tanggung jawab."
+        }
+      },
+      "dinamika_coparenting": {
+        "risiko_gesekan": "Sangat rawan terjebak pola 'Good Cop vs Bad Cop' apabila pasangan cenderung Permisif—Anda merasa pasangan terlalu memanjakan, sementara pasangan merasa Anda terlalu keras.",
+        "prinsip_sinergi": "Hargai kehangatan pasangan sebagai penyeimbang alami dan jadikan itu tim pelengkap, bukan lawan. Kompakkan aturan utama secara tertutup, dan biarkan kehangatan hadir dari kedua orang tua."
+      },
+      "skrip_komunikasi": [
+        {
+          "situasi": "Anak menunda-nunda belajar atau mengerjakan tugas sekolah",
+          "alih_alih": "Matikan sekarang juga! Kamu mau jadi apa nanti kalau malas begini? Kerjakan sampai selesai baru boleh bangun!",
+          "coba_katakan": "Ayah paham kamu sedang lelah setelah sekolah. Kita istirahat 15 menit dulu, setelah itu kita lihat bareng bagian tugas mana yang paling susah biar cepat selesai.",
+          "alasan_psikologis": "Mengubah tekanan menjadi kolaborasi menurunkan resistensi anak dan membuatnya merasa didukung, bukan dihakimi."
+        },
+        {
+          "situasi": "Anak tantrum, menangis keras, atau membantah",
+          "alih_alih": "Diam! Jangan berani menjawab orang tua, tidak ada alasan untuk menangis!",
+          "coba_katakan": "Ibu lihat kamu sedang sangat kesal. Ibu tidak suka caramu membentak, tapi Ibu mau dengar apa yang membuatmu marah setelah kamu bisa bicara lebih tenang.",
+          "alasan_psikologis": "Tetap menjaga batas rasa hormat tanpa mematikan hak anak untuk merasakan dan mengekspresikan emosinya secara aman."
+        },
+        {
+          "situasi": "Anak melanggar batas waktu penggunaan gawai",
+          "alih_alih": "Sudah dibilang jangan bandel! Sini gawainya, seminggu penuh tidak boleh pegang sama sekali!",
+          "coba_katakan": "Aturan kita jelas, jam 8 malam gawai selesai. Karena hari ini lewat waktu, tolong serahkan sekarang ya. Besok kita latihan lagi supaya tepat waktu tanpa perlu diingatkan.",
+          "alasan_psikologis": "Ketegasan yang tenang dan proporsional jauh lebih mendidik disiplin internal dibanding hukuman emosional yang berlebihan."
+        },
+        {
+          "situasi": "Anak mengalami kegagalan, nilai turun, atau berbuat salah",
+          "alih_alih": "Kenapa bisa dapat nilai segini? Kurang apa lagi fasilitas yang sudah orang tua kasih?",
+          "coba_katakan": "Nilai ini pasti membuatmu ikut sedih. Tidak apa-apa, satu nilai tidak menentukan masa depanmu. Yuk kita cari tahu bersama bagian mana yang belum kamu pahami.",
+          "alasan_psikologis": "Menghilangkan rasa takut gagal mendorong anak berani jujur saat kesulitan dan belajar memperbaiki kesalahan secara dewasa."
+        }
+      ],
+      "rekomendasi": "Kekuatan disiplin dan struktur yang Anda miliki adalah aset berharga—tugas Anda bukan membuang ketegasan, melainkan membungkusnya dengan kehangatan dan koneksi emosional. Mulailah menggeser pendekatan dari 'mengontrol perilaku lewat ketakutan' menuju 'mengarahkan karakter lewat kedekatan dan alasan logis'.",
       "strategi_intervensi": [
-        "Luangkan waktu minimal 15 menit sehari untuk beraktivitas bersama anak tanpa memberikan kritik atau koreksi.",
-        "Gantikan frasa perintah sepihak dengan penjelasan mengenai alasan logis di balik suatu aturan.",
-        "Belajar memvalidasi emosi anak dengan kalimat seperti: 'Ibu paham kamu kesal, tapi aturan ini dibuat untuk keselamatanmu'."
+        "Terapkan prinsip 'Koneksi Sebelum Koreksi': luangkan minimal 15 menit setiap hari untuk beraktivitas mengikuti minat anak tanpa satu pun kritik, perintah, atau koreksi.",
+        "Gantikan kalimat perintah sepihak dengan penjelasan singkat mengenai alasan logis di balik aturan agar anak memahami nilai, bukan sekadar takut sanksi.",
+        "Latih kalimat validasi emosi sebelum menegakkan aturan: 'Ayah paham kamu kecewa, namun aturan ini tetap berlaku demi kebaikanmu'.",
+        "Hentikan hukuman fisik maupun label verbal yang menyudutkan karakter anak; fokuskan teguran hanya pada perilaku spesifik dan cara memperbaikinya.",
+        "Biasakan meminta maaf secara tulus kepada anak apabila Anda sempat kehilangan kendali atau berbicara terlalu keras—ini justru meningkatkan wibawa Anda."
+      ],
+      "roadmap_4_minggu": [
+        {
+          "minggu": "Minggu 1",
+          "tema": "Puasa Kritik & 15 Menit Waktu Bebas Koreksi",
+          "target": "Mencairkan ketegangan iklim emosional di rumah.",
+          "aksi_konkret": "Luangkan 15 menit setiap hari bersama anak (bermain, mengobrol, atau makan camilan) dengan satu aturan bagi diri sendiri: nol koreksi, nol pertanyaan nilai sekolah."
+        },
+        {
+          "minggu": "Minggu 2",
+          "tema": "Validasi Emosi Sebelum Arahan",
+          "target": "Melatih anak merasa didengar sebelum diberi instruksi.",
+          "aksi_konkret": "Setiap kali hendak menegur, awali dulu dengan menamai perasaan anak ('Kamu lagi kesal ya...') lalu sampaikan batasan dengan volume suara rendah."
+        },
+        {
+          "minggu": "Minggu 3",
+          "tema": "Dari Perintah Menuju Pilihan Terarah",
+          "target": "Melatih inisiatif dan kemandirian keputusan anak.",
+          "aksi_konkret": "Ubah minimal 3 perintah harian menjadi pertanyaan atau dua pilihan ('Kamu mau mandi sekarang atau 10 menit lagi setelah beres mainan?')."
+        },
+        {
+          "minggu": "Minggu 4",
+          "tema": "Rasio Apresiasi 3:1",
+          "target": "Membangun ulang rasa percaya diri dan keterbukaan anak.",
+          "aksi_konkret": "Catat secara sadar untuk memberikan minimal 3 pujian tulus atas kebaikan atau usaha kecil anak untuk setiap 1 koreksi yang Anda sampaikan."
+        }
+      ],
+      "pertanyaan_refleksi": [
+        "Ketakutan terbesar apa tentang masa depan anak yang diam-diam mendorong saya untuk selalu bersikap ketat dan mengontrol?",
+        "Bagaimana pengalaman saya sendiri saat diasuh di masa kecil—pola mana yang ingin saya teruskan dan pola mana yang sebenarnya ingin saya hentikan?",
+        "Kapan terakhir kali anak saya bercerita tentang kesalahannya dengan tenang tanpa takut dimarahi?"
       ],
       "interpretasi_t_score": {
-        "tinggi": "T >= 55: Sangat dominan mengontrol dan menuntut kepatuhan kaku; perlu menambah porsi kehangatan emosional[cite: 6].",
-        "sedang": "45 <= T < 55: Terkadang bersikap kaku dan otoriter saat berada di bawah tekanan atau kelelahan[cite: 6].",
-        "rendah": "T < 45: Jarang memaksakan kehendak sepihak dan tidak mengandalkan rasa takut dalam mengasuh[cite: 6]."
+        "tinggi": "T >= 55: Kecenderungan mengontrol dan menuntut kepatuhan kaku tergolong dominan; prioritas utama Anda adalah memperluas porsi kehangatan emosional dan dialog dua arah.",
+        "sedang": "45 <= T < 55: Anda umumnya tidak kaku, namun sesekali bergeser ke pendekatan instruktif dan otoriter saat sedang lelah, terburu-buru, atau berada di bawah tekanan.",
+        "rendah": "T < 45: Faktor protektif yang sangat positif. Anda jarang memaksakan kehendak sepihak dan tidak mengandalkan rasa takut maupun hukuman keras dalam mendidik anak."
       }
     },
 
     "Permisif": {
       "judul": "Pola Asuh Permisif (Permissive / Indulgent)",
-      "deskripsi": "Pola asuh Permisif ditandai oleh Responsivitas Tinggi (Responsiveness) namun Tuntutan Rendah (Demandingness)[cite: 6]. Anda sangat hangat, penuh kasih sayang, dan responsif terhadap keinginan anak, namun enggan menetapkan batasan atau menegakkan aturan secara konsisten[cite: 6]. Anda cenderung memosisikan diri sebagai teman sebaya ketimbang figur otoritas[cite: 6].",
+      "arketipe": "Sang Sahabat Penuh Kasih",
+      "tagline": "Cinta dan kehangatan berlimpah, namun membutuhkan pagar batasan yang kokoh.",
+      "deskripsi": "Pola asuh Permisif ditandai oleh Responsivitas Tinggi (Responsiveness) namun Tuntutan Rendah (Demandingness). Anda adalah orang tua yang sangat hangat, penuh kasih sayang, menerima anak apa adanya, dan sangat responsif terhadap keinginan anak. Namun, Anda cenderung enggan menetapkan batasan yang tegas atau mudah melonggarkan aturan demi menghindari konflik dan tangisan, sehingga peran Anda kerap bergeser menjadi teman sebaya ketimbang figur pemimpin keluarga.",
       "dimensi_utama": {
-        "tuntutan_kontrol": "Rendah (Minim batasan, aturan, dan sanksi)[cite: 6]",
-        "responsivitas_dukungan": "Sangat Tinggi (Penuh kehangatan & serba menuruti)[cite: 6]"
-      },
-      "kelebihan": [
-        "Anak merasa sangat dicintai, diterima, dan memiliki ikatan emosional yang erat dengan orang tua.",
-        "Mendorong anak memiliki kebebasan berekspresi dan kreativitas tanpa rasa takut dituntut.",
-        "Menciptakan suasana rumah yang santai, terbuka, dan minim konflik ketegangan."
-      ],
-      "potensi_risiko": [
-        "Anak tumbuh menjadi pribadi yang kurang memiliki kedisiplinan diri dan daya juang (adversity quotient).",
-        "Anak kesulitan menerima penolakan atau batas sosial di luar rumah (sekolah/masyarakat).",
-        "Orang tua kehilangan wibawa kepemimpinan saat harus mengendalikan perilaku bahaya anak."
-      ],
-      "dampak_pada_anak": {
-        "perkembangan_emosional": "Cenderung memiliki kontrol diri (self-control) yang rendah, impulsif, dan mudah frustrasi jika keinginannya tertunda.",
-        "prestasi_akademis": "Rentan mengalami penurunan prestasi akibat kurangnya kebiasaan belajar yang terstruktur dan disiplin.",
-        "keterampilan_sosial": "Berisiko bersikap egosentris, menuntut perlakuan khusus dari teman, serta kurang menghargai batasan orang lain.",
-        "perilaku_jangka_panjang": "Rentan mengalami kesulitan mengelola keuangan, rutinitas kerja, dan komitmen masa depan secara mandiri."
+        "tuntutan_kontrol": "Rendah — Minim batasan yang konsisten, enggan menegakkan konsekuensi, dan mudah berkompromi.",
+        "responsivitas_dukungan": "Sangat Tinggi — Penuh kehangatan, penerimaan emosional besar, dan sangat akomodatif terhadap keinginan anak."
       },
       "sifat_orang_tua": {
-        "gaya_regulasi": "Inkonsisten, serba memaklumi, menghindari konfrontasi, dan mudah goyah oleh tangisan anak.",
-        "pendekatan_konflik": "Cenderung mengalah dan menuruti tuntutan anak demi menghentikan konflik emosional dengan cepat.",
-        "iklim_emosional": "Sangat hangat, manja, tidak terstruktur, dan serba bebas."
+        "gaya_regulasi": "Inkonsisten, serba memaklumi, cenderung menghindari konfrontasi emosional, dan mudah goyah ketika anak merengek atau menangis.",
+        "pendekatan_konflik": "Cenderung mengalah, membujuk dengan imbalan, atau menuruti permintaan anak demi menghentikan ketegangan dengan cepat.",
+        "iklim_emosional": "Sangat hangat, akrab, santai, dan penuh kasih, namun kurang terstruktur serta minim kejelasan batas."
       },
-      "gaya_komunikasi": "Sangat ramah, kompromistis, memanjakan, namun ragu-ragu dalam menyampaikan instruksi tegas.",
-      "rekomendasi": "Pelajari cara menetapkan batasan yang sehat (*healthy boundaries*) dan tegakkan konsekuensi secara konsisten tanpa merasa bersalah.",
+      "gaya_komunikasi": "Sangat ramah, lembut, kompromistis, dan suportif, namun kerap ragu-ragu atau menggunakan nada memohon saat menyampaikan instruksi yang tegas.",
+      "dampak_pada_anak": {
+        "perkembangan_emosional": "Anak merasa sangat dicintai, namun berisiko memiliki kontrol diri (self-control) yang rendah, impulsif, dan mudah frustrasi saat keinginannya tertunda.",
+        "prestasi_akademis": "Rentan mengalami penurunan konsistensi belajar akibat kurangnya rutinitas terstruktur, kebiasaan menunda tugas, dan minimnya latihan daya juang.",
+        "keterampilan_sosial": "Ekspresif dan kreatif, namun berisiko bersikap egosentris, kesulitan menerima penolakan teman, serta kurang terbiasa menghormati batasan orang lain.",
+        "perilaku_jangka_panjang": "Berpotensi menghadapi tantangan dalam manajemen waktu, pengelolaan keuangan, disiplin kerja, serta mempertahankan komitmen jangka panjang saat dewasa."
+      },
+      "kacamata_batin_anak": [
+        {
+          "niat_orang_tua": "Menuruti keinginan anak agar ia selalu bahagia dan tidak merasakan kekecewaan seperti masa kecil Anda.",
+          "persepsi_batin_anak": "Kalau aku terus merengek cukup lama, aturan bisa berubah; aku jadi bingung batas sebenarnya ada di mana.",
+          "jembatan_pemahaman": "Secara naluriah, anak justru merasa lebih aman secara psikologis ketika tahu orang tuanya cukup kuat memegang kendali batas."
+        },
+        {
+          "niat_orang_tua": "Menghindari hukuman dan konflik agar kedekatan emosional dengan anak tidak rusak.",
+          "persepsi_batin_anak": "Orang tuaku tidak kuat menghadapi kemarahanku; perasaan tidak nyaman itu terasa menakutkan dan harus segera dihilangkan.",
+          "jembatan_pemahaman": "Menemani anak melewati rasa kecewa dengan tenang justru melatih otot ketangguhan mentalnya."
+        },
+        {
+          "niat_orang_tua": "Membantu membereskan kesalahan atau tugas anak supaya ia tidak kesulitan.",
+          "persepsi_batin_anak": "Aku tidak perlu repot bertanggung jawab karena nanti pasti ada yang membereskannya untukku.",
+          "jembatan_pemahaman": "Biarkan anak mengalami konsekuensi alami yang aman agar ia merasakan kebanggaan saat mampu menuntaskan tanggung jawab sendiri."
+        }
+      ],
+      "kelebihan": [
+        "Anak merasakan cinta tanpa syarat, rasa diterima yang kuat, dan ikatan emosional yang sangat dekat dengan orang tua.",
+        "Mendorong kebebasan berekspresi, keberanian berpendapat, dan kreativitas anak tanpa rasa takut dihakimi.",
+        "Menciptakan suasana rumah yang hangat, santai, ramah, dan minim ketegangan otoriter.",
+        "Anak tumbuh dengan keterbukaan yang tinggi untuk berbagi cerita maupun perasaannya kepada orang tua."
+      ],
+      "potensi_risiko": [
+        "Anak kurang terlatih membangun kedisiplinan diri, kemampuan menunda kepuasan, dan daya juang (adversity quotient).",
+        "Anak mengalami guncangan adaptasi ketika menghadapi aturan ketat di sekolah atau norma sosial di luar rumah.",
+        "Orang tua perlahan kehilangan wibawa kepemimpinan saat harus mengendalikan perilaku berisiko tinggi.",
+        "Munculnya rasa lelah dan kesal terpendam pada orang tua karena merasa seluruh hidupnya dikendalikan oleh kemauan anak."
+      ],
+      "pemicu_stres_burnout": {
+        "situasi_pemicu": "Rasa bersalah karena sibuk bekerja, tidak tega melihat anak menangis, kelelahan untuk beradu argumen, atau trauma masa kecil dengan pengasuhan yang terlalu keras.",
+        "sinyal_bahaya": "Merasa seperti 'pelayan' di rumah sendiri, terus mengulang peringatan sampai 5 kali tanpa diindahkan anak, atau memendam kesal hingga akhirnya meledak marah.",
+        "langkah_darurat": "Ingatkan diri Anda pada mantra ini: 'Tangisan anak saat aturannya ditegakkan bukan tanda saya jahat; itu tanda ia sedang belajar mengelola kekecewaan, dan saya hadir menemaninya'."
+      },
+      "penyesuaian_fase_usia": {
+        "usia_dini": {
+          "fokus_risiko": "Balita menjadi sangat menuntut, sulit tidur teratur, dan menggunakan tantrum sebagai alat negosiasi utama.",
+          "penyesuaian_kunci": "Bangun rutinitas visual harian (makan, main, mandi, tidur) dan tetap tenang saat anak tantrum tanpa mengubah keputusan yang sudah Anda ucapkan."
+        },
+        "usia_sekolah": {
+          "fokus_risiko": "Ketergantungan gawai, kebiasaan menunda PR, dan ketergantungan pada orang tua untuk mengurus barang pribadinya.",
+          "penyesuaian_kunci": "Serahkan tanggung jawab yang sesuai usia (menyiapkan tas sekolah, merapikan kamar) dan terapkan aturan 'kewajiban dulu, baru hiburan'."
+        },
+        "remaja": {
+          "fokus_risiko": "Minimnya pagar batasan di usia remaja meningkatkan kerentanan terhadap pergaulan berisiko, jam pulang tak terkendali, dan lemahnya manajemen diri.",
+          "penyesuaian_kunci": "Pertegas kesepakatan jam pulang, etika digital, dan tanggung jawab finansial uang saku secara terbuka namun konsisten."
+        }
+      },
+      "dinamika_coparenting": {
+        "risiko_gesekan": "Bila pasangan bersikap tegas, anak dapat belajar melakukan 'adu domba' (meminta izin kepada Anda ketika pasangan menolak), yang memicu ketegangan rumah tangga.",
+        "prinsip_sinergi": "Biasakan merespons permintaan besar anak dengan kalimat: 'Ibu perlu diskusi dulu dengan Ayah sebelum menjawab'. Tunjukkan bahwa keputusan orang tua adalah satu suara."
+      },
+      "skrip_komunikasi": [
+        {
+          "situasi": "Anak menunda-nunda belajar atau mengerjakan tugas sekolah",
+          "alih_alih": "Sayang, ayo dong belajar sebentar saja, nanti kalau kamu mau belajar Ibu belikan mainan ya?",
+          "coba_katakan": "Ibu tahu mainnya sedang seru. Di rumah kita aturannya tugas selesai dulu baru lanjut main. Kamu mau kerjakan di meja belajar atau meja makan sekarang?",
+          "alasan_psikologis": "Menghentikan pola tawar-menawar dan suap imbalan; menempatkan aturan rumah sebagai standar objektif yang hangat namun kokoh."
+        },
+        {
+          "situasi": "Anak tantrum, menangis, atau merengek saat permintaannya ditolak",
+          "alih_alih": "Ya sudah deh, kali ini saja ya, asal jangan menangis lagi nanti dilihat orang.",
+          "coba_katakan": "Ayah paham kamu kecewa berat karena tidak jadi beli mainan itu. Tidak apa-apa menangis, Ayah peluk di sini. Tapi jawabannya tetap tidak untuk hari ini.",
+          "alasan_psikologis": "Mengajarkan bahwa emosi anak diterima penuh, sementara keputusan orang tua tetap stabil dan dapat diandalkan."
+        },
+        {
+          "situasi": "Anak melanggar batas waktu penggunaan gawai",
+          "alih_alih": "Lima menit lagi ya? Tadi kan sudah janji mau matikan, tolong dong sayang.",
+          "coba_katakan": "Alarm sudah berbunyi, artinya waktu gawai hari ini selesai. Kamu mau matikan sendiri sekarang atau Ibu bantu matikan?",
+          "alasan_psikologis": "Menggunakan kalimat pernyataan yang tegas bukan permohonan, serta memberi anak peran kecil untuk menutup aktivitas secara bermartabat."
+        },
+        {
+          "situasi": "Anak mengalami kegagalan, lupa membawa tugas, atau berbuat salah",
+          "alih_alih": "Jangan sedih ya, nanti Ibu saja yang bantu kerjakan dan antar ke sekolah biar kamu tidak ditegur guru.",
+          "coba_katakan": "Pasti rasanya tidak enak ya saat lupa membawa tugas. Ibu percaya kamu sanggup menghadapinya; hari ini terima dulu konsekuensi dari guru, dan nanti malam kita atur cara supaya besok tidak lupa lagi.",
+          "alasan_psikologis": "Menahan dorongan 'menyelamatkan' anak secara instan agar ia belajar tanggung jawab nyata dan tumbuh menjadi pribadi yang tangguh."
+        }
+      ],
+      "rekomendasi": "Modal kasih sayang dan kedekatan emosional Anda adalah pondasi emas yang diimpikan banyak keluarga. Langkah transformasi Anda bukanlah menjadi keras atau dingin, melainkan membangun 'batang penyangga' berupa batasan yang sehat (healthy boundaries) dan keberanian menegakkan konsekuensi logis secara konsisten tanpa merasa bersalah.",
       "strategi_intervensi": [
-        "Pahami bahwa menolak keinginan anak yang tidak sehat adalah bentuk kasih sayang yang hakiki.",
-        "Rancang jadwal rutinitas harian yang jelas (jam belajar, jam main gadget, jam tidur) dan patuhi bersama.",
-        "Terapkan teknik 'Konsekuensi Logis' ketika anak melanggar aturan, dan jangan mengambil alih tanggung jawabnya."
+        "Ubah pola pikir bahwa menolak permintaan anak yang tidak sehat adalah bentuk kasih sayang tertinggi untuk menyiapkan masa depannya.",
+        "Susun jadwal rutinitas harian yang jelas dan visual (jam belajar, jam gawai, jam tidur) bersama anak lalu patuhi secara konsisten.",
+        "Terapkan prinsip 'Tegas tapi Lembut' (Firm and Kind): katakan tidak dengan wajah tenang, suara hangat, namun tanpa mengubah keputusan saat anak merengek.",
+        "Berikan porsi tanggung jawab rumah tangga harian sesuai usia dan biarkan anak mengalami konsekuensi logis yang aman tanpa langsung diambil alih.",
+        "Hentikan kebiasaan memberi 'peringatan kosong' berkali-kali; sampaikan aturan sekali dengan jelas lalu dampingi anak langsung melakukannya."
+      ],
+      "roadmap_4_minggu": [
+        {
+          "minggu": "Minggu 1",
+          "tema": "Menetapkan 3 Jangkar Rutinitas Harian",
+          "target": "Menghadirkan struktur sederhana yang mudah diprediksi anak.",
+          "aksi_konkret": "Sepakati dan tempel 3 aturan utama yang paling krusial (misal jam tidur, durasi gawai, dan kewajiban merapikan mainan/tas sendiri)."
+        },
+        {
+          "minggu": "Minggu 2",
+          "tema": "Latihan 'Katakan Tidak dengan Pelukan'",
+          "target": "Memutus refleks luluh terhadap rengekan anak.",
+          "aksi_konkret": "Saat anak merengek menolak aturan, tahan keputusan Anda minimal 3 kali dalam seminggu sambil tetap memeluk atau memvalidasi kekecewaannya dengan tenang."
+        },
+        {
+          "minggu": "Minggu 3",
+          "tema": "Menerapkan Konsekuensi Logis & Tanggung Jawab",
+          "target": "Melatih kemandirian tanpa menyelamatkan anak secara instan.",
+          "aksi_konkret": "Berikan satu tugas harian tetap untuk anak dan terapkan prinsip 'kewajiban selesai dulu baru hiburan' (When-Then rule)."
+        },
+        {
+          "minggu": "Minggu 4",
+          "tema": "Konsistensi Satu Suara",
+          "target": "Menstabilkan wibawa kepemimpinan hangat orang tua.",
+          "aksi_konkret": "Evaluasi aturan mana yang paling sering dilanggar, perbaiki sistem pengingatnya (misal pakai timer), dan selaraskan kebijakan dengan pasangan atau pengasuh."
+        }
+      ],
+      "pertanyaan_refleksi": [
+        "Apa yang sebenarnya paling saya takutkan terjadi jika saya bersikap tegas dan membuat anak merasa kecewa sejenak?",
+        "Di situasi apa saya paling sering berkata 'ya sudah lah' padahal jauh di lubuk hati saya tahu hal itu kurang baik bagi anak?",
+        "Keterampilan hidup apa yang harus dikuasai anak sebelum ia dewasa, yang justru hanya bisa ia pelajari melalui batasan dan rasa tanggung jawab di rumah?"
       ],
       "interpretasi_t_score": {
-        "tinggi": "T >= 55: Sangat memanjakan dan minim batasan; berisiko membuat anak sulit mengendalikan diri[cite: 6].",
-        "sedang": "45 <= T < 55: Cukup hangat dan terkadang memberi kebebasan berlebih pada situasi-situasi tertentu[cite: 6].",
-        "rendah": "T < 45: Mampu membatasi dan tidak mudah menyerah pada tuntutan atau rengetan anak[cite: 6]."
+        "tinggi": "T >= 55: Sangat hangat namun cenderung memanjakan dan minim batasan; berisiko menghambat pembentukan kontrol diri dan kedisiplinan anak bila tidak segera diimbangi struktur.",
+        "sedang": "45 <= T < 55: Anda cukup hangat dan sesekali memberi kelonggaran berlebih pada situasi tertentu, terutama ketika merasa lelah atau tidak tega.",
+        "rendah": "T < 45: Anda mampu memegang batasan dengan baik dan tidak mudah goyah atau menyerah pada tuntutan serta rengekan anak."
       }
     },
 
     "Pengabaian": {
-      "judul": "Pola Asuh Pengabaian / Apatis (Neglectful / Uninvolved)",
-      "deskripsi": "Pola asuh Pengabaian ditandai oleh Tuntutan Rendah (Demandingness) sekaligus Responsivitas Rendah (Responsiveness)[cite: 6]. Anda cenderung tidak terlibat secara emosional maupun operasional dalam kehidupan anak, minim memberikan pengawasan, serta tidak menetapkan harapan atau aturan tumbuh kembang yang jelas[cite: 6].",
+      "judul": "Pola Asuh Pengabaian / Keterlibatan Minimal (Neglectful / Uninvolved)",
+      "arketipe": "Pengasuhan Jarak Jauh / Energi Terkuras",
+      "tagline": "Saat kehadiran fisik dan emosional perlu dipulihkan kembali menjadi jangkar anak.",
+      "deskripsi": "Pola asuh Pengabaian ditandai oleh Tuntutan Rendah (Demandingness) sekaligus Responsivitas Rendah (Responsiveness). Keterlibatan emosional, komunikasi bermakna, maupun pemantauan keseharian terhadap tumbuh kembang anak berada pada taraf yang sangat minim. Secara psikologis, pola ini sering kali bukan bersumber dari ketiadaan cinta, melainkan akibat kelelahan berat (burnout), tekanan pekerjaan atau finansial yang menyita perhatian, persoalan pribadi yang belum pulih, atau kebingungan mengenai cara terlibat secara aktif.",
       "dimensi_utama": {
-        "tuntutan_kontrol": "Sangat Rendah (Tidak ada aturan & pengawasan)[cite: 6]",
-        "responsivitas_dukungan": "Sangat Rendah (Acuh tak acuh & dingin emosional)[cite: 6]"
-      },
-      "kelebihan": [
-        "Mengabaikan paksaan pada anak sehingga anak terdorong belajar bertahan hidup mandiri lebih dini.",
-        "Memberikan ruang kebebasan mutlak tanpa tekanan ekspektasi orang tua."
-      ],
-      "potensi_risiko": [
-        "Anak merasa tidak dicintai, tidak berharga, dan ditolak oleh keluarga sendiri.",
-        "Sangat berisiko tinggi membuat anak terjerumus pada pergaulan bebas, penyalahgunaan zat, atau kenakalan remaja.",
-        "Merusak perkembangan emosional dan pembentukan karakter dasar anak secara signifikan."
-      ],
-      "dampak_pada_anak": {
-        "perkembangan_emosional": "Memiliki rasa hampa yang mendalam, kesepian ekstrem, kecemasan, dan kesulitan membina rasa percaya (*trust issue*).",
-        "prestasi_akademis": "Cenderung memiliki angka membolos yang tinggi dan risiko kegagalan akademis yang signifikan.",
-        "keterampilan_sosial": "Kesulitan membangun hubungan interpersonal yang sehat dan rentan menarik diri dari lingkungan.",
-        "perilaku_jangka_panjang": "Rentan mengalami gangguan kesehatan mental dan kesulitan beradaptasi dalam fungsi sosial masyarakat."
+        "tuntutan_kontrol": "Sangat Rendah — Minim aturan, rutinitas, pengawasan, serta ekspektasi tumbuh kembang yang terarah.",
+        "responsivitas_dukungan": "Sangat Rendah — Jarak emosional tinggi, respons pasif, dan minim kehadiran afektif dalam keseharian anak."
       },
       "sifat_orang_tua": {
-        "gaya_regulasi": "Tidak hadir (*absent*), acuh tak acuh, pasif, dan lepas tangan terhadap proses tumbuh kembang.",
-        "pendekatan_konflik": "Menghindar, membiarkan masalah berlarut-larut, atau menunjukkan kejengkolan saat terganggu.",
-        "iklim_emosional": "Dingin, terisolasi, hampa, dan minim interaksi bermakna."
+        "gaya_regulasi": "Cenderung tidak hadir (absent), pasif, lepas tangan terhadap rutinitas harian, dan hanya merespons pemenuhan kebutuhan fisik dasar.",
+        "pendekatan_konflik": "Menghindar dari pembahasan masalah, membiarkan konflik berlarut-larut, atau menunjukkan kejengkelan ketika rutinitas pribadi terganggu oleh kebutuhan anak.",
+        "iklim_emosional": "Cenderung dingin, terisolasi, hampa interaksi bermakna, sehingga anggota keluarga berjalan di dunianya masing-masing."
       },
-      "gaya_komunikasi": "Minimalis, pasif, jarak jauh, bernada acuh tak acuh, dan hanya terjadi untuk pemenuhan fisik mendasar.",
-      "rekomendasi": "Segera tingkatkan kehadiran emosional dan waktu berkualitas bersama anak. Jika kewalahan oleh beban pribadi/karir, pertimbangkan konseling parenting profesional.",
+      "gaya_komunikasi": "Minimalis, pasif, berjarak, bernada datar atau acuh, dan umumnya hanya berlangsung untuk urusan logistik harian yang paling mendasar.",
+      "dampak_pada_anak": {
+        "perkembangan_emosional": "Anak rentan merasakan kehampaan batin, kesepian mendalam, kecemasan, rendahnya rasa berharga, serta kesulitan membangun rasa percaya (trust issue) pada orang lain.",
+        "prestasi_akademis": "Berisiko tinggi mengalami penurunan motivasi belajar, kurangnya arahan studi, ketidakhadiran sekolah, hingga kegagalan akademis akibat tidak adanya pendampingan.",
+        "keterampilan_sosial": "Kesulitan membangun hubungan interpersonal yang sehat—dapat menarik diri secara ekstrem atau justru mencari validasi secara impulsif di lingkungan luar.",
+        "perilaku_jangka_panjang": "Rentan mengalami masalah regulasi emosi dan kesehatan mental di usia dewasa, serta berisiko mencari pelarian pada lingkungan pergaulan yang tidak sehat."
+      },
+      "kacamata_batin_anak": [
+        {
+          "niat_orang_tua": "Fokus bekerja keras memenuhi kebutuhan materi dan membiarkan anak mandiri agar tidak manja.",
+          "persepsi_batin_anak": "Aku tidak cukup penting untuk diperhatikan; kehadiran dan ceritaku hanya mengganggu kesibukan orang tuaku.",
+          "jembatan_pemahaman": "Bagi anak, kehadiran penuh perhatian selama 20 menit jauh lebih bermakna bagi kesehatan batinnya dibanding fasilitas materi tanpa interaksi."
+        },
+        {
+          "niat_orang_tua": "Tidak banyak mengatur atau memaksa agar anak bebas menentukan jalannya sendiri.",
+          "persepsi_batin_anak": "Tidak ada yang peduli aku pulang jam berapa, berteman dengan siapa, atau sedang kesulitan apa.",
+          "jembatan_pemahaman": "Pengawasan yang hangat adalah bukti kepedulian; anak membutuhkan kepastian bahwa ada orang dewasa yang menjaganya."
+        },
+        {
+          "niat_orang_tua": "Menarik diri saat sedang lelah atau stres agar tidak melampiaskan emosi kepada anak.",
+          "persepsi_batin_anak": "Orang tuaku marah atau tidak menyukaiku, makanya mereka diam dan menjauh.",
+          "jembatan_pemahaman": "Jelaskan secara singkat bahwa Anda sedang lelah, lalu janjikan waktu pasti kapan Anda akan kembali mengobrol dengannya."
+        }
+      ],
+      "kelebihan": [
+        "Anak sering terdorong belajar bertahan hidup dan mengurus kebutuhan teknis dirinya lebih dini.",
+        "Tidak memberikan tekanan ekspektasi berlebihan atau paksaan perfeksionis kepada anak.",
+        "Memberikan ruang kebebasan luas yang, jika segera diimbangi kehadiran hangat, dapat berkembang menjadi kemandirian sehat."
+      ],
+      "potensi_risiko": [
+        "Anak tumbuh dengan luka batin merasa tidak dicintai, tidak berharga, dan ditolak oleh keluarganya sendiri.",
+        "Risiko sangat tinggi terhadap keterpaparan pergaulan bebas, paparan digital tanpa filter, dan perilaku berisiko di usia remaja.",
+        "Hambatan signifikan pada pembentukan karakter dasar, kestabilan emosi, dan ketahanan mental anak.",
+        "Terputusnya ikatan keluarga jangka panjang sehingga anak memilih sepenuhnya menjauh saat beranjak dewasa."
+      ],
+      "pemicu_stres_burnout": {
+        "situasi_pemicu": "Kelelahan fisik dan mental kronis (parental burnout), konflik rumah tangga, tekanan finansial, depresi/kecemasan yang belum tertangani, atau jam kerja yang tidak menyisakan ruang keluarga.",
+        "sinyal_bahaya": "Merasa mati rasa terhadap aktivitas anak, refleks mengalihkan anak ke gawai setiap kali ia mendekat, dan tidak mengetahui nama teman dekat atau kesukaan anak saat ini.",
+        "langkah_darurat": "Akui kondisi kelelahan Anda tanpa menyalahkan diri secara destruktif. Cari dukungan (pasangan, keluarga, atau psikolog) untuk memulihkan energi Anda sekaligus mulai menyapa anak secara hangat malam ini."
+      },
+      "penyesuaian_fase_usia": {
+        "usia_dini": {
+          "fokus_risiko": "Fase emas pembentukan kelekatan aman (secure attachment); minimnya respons cepat dapat menghambat perkembangan bahasa, emosi, dan rasa aman dasar anak.",
+          "penyesuaian_kunci": "Prioritaskan kontak mata, sentuhan hangat, dan bermain lantai bersama minimal 20 menit sehari tanpa distraksi ponsel."
+        },
+        "usia_sekolah": {
+          "fokus_risiko": "Anak mudah tertinggal di sekolah, kecanduan layar, dan mulai mencari figur panutan di luar rumah.",
+          "penyesuaian_kunci": "Bangun ritual cek harian 15 menit setiap sore/malam: tanyakan tiga hal tentang harinya dan periksa agenda sekolah secara santai."
+        },
+        "remaja": {
+          "fokus_risiko": "Masa paling kritis terhadap pengaruh teman sebaya dan perilaku berisiko bila tidak ada jangkar komunikasi maupun pengawasan orang tua.",
+          "penyesuaian_kunci": "Mulai bangun ulang jembatan tanpa menghakimi—ajak makan berdua di luar, dengarkan dunianya lebih banyak daripada memberi nasihat, dan sepakati aturan keselamatan dasar."
+        }
+      },
+      "dinamika_coparenting": {
+        "risiko_gesekan": "Bila salah satu orang tua tidak terlibat, pasangan lainnya akan mengalami kelelahan ekstrem (solo parenting di dalam pernikahan) yang memicu konflik dingin maupun terbuka.",
+        "prinsip_sinergi": "Lakukan pembicaraan jujur mengenai pembagian peran pengasuhan yang konkret dan terukur (siapa mengantar, siapa mendampingi malam, siapa memantau sekolah) agar tanggung jawab tidak timpang."
+      },
+      "skrip_komunikasi": [
+        {
+          "situasi": "Anak menunda belajar atau mengalami kesulitan tugas sekolah",
+          "alih_alih": "Terserah kamu saja, itu kan sekolahmu sendiri, Ibu/Ayah lagi sibuk.",
+          "coba_katakan": "Ayah mau tahu nih, ada tugas yang bikin bingung hari ini? Yuk kita duduk bareng 15 menit sekarang, kamu tunjukkan mana yang perlu dibantu.",
+          "alasan_psikologis": "Kehadiran singkat yang terfokus mengirim sinyal kuat kepada anak bahwa pendidikannya dan dirinya penting bagi Anda."
+        },
+        {
+          "situasi": "Anak menangis, marah, atau datang meminta perhatian saat Anda sibuk",
+          "alih_alih": "Nanti saja, jangan mengganggu dulu. Main HP sana biar tenang.",
+          "coba_katakan": "Ibu lihat kamu butuh cerita sekarang. Tolong tunggu 10 menit sampai pekerjaan ini beres ya, setelah itu ponsel Ibu taruh dan kita ngobrol khusus berdua.",
+          "alasan_psikologis": "Menjaga batas kerja secara jujur sekaligus memberi kepastian waktu kehadiran—lalu pastikan Anda benar-benar menepati janji 10 menit tersebut."
+        },
+        {
+          "situasi": "Anak bermain gawai tanpa batas waktu atau pulang terlambat",
+          "alih_alih": "Ya sudah biarkan saja, yang penting di rumah dan tidak ribut.",
+          "coba_katakan": "Ayah peduli sekali dengan kesehatan dan keselamatanmu. Mulai hari ini kita buat kesepakatan jam istirahat gawai dan kabar saat di luar ya, supaya Ayah tenang tahu kamu aman.",
+          "alasan_psikologis": "Membingkai ulang aturan bukan sebagai kekangan, melainkan sebagai wujud kepedulian nyata orang tua."
+        },
+        {
+          "situasi": "Anak mengalami kegagalan, masalah di sekolah, atau terlihat murung",
+          "alih_alih": "Kok diam saja? Ya sudah nanti juga lewat sendiri.",
+          "coba_katakan": "Ibu perhatikan wajahmu murung dari tadi sore. Kamu tidak harus cerita sekarang kalau belum siap, tapi ingat Ibu ada di sini dan selalu mau mendengarkanmu.",
+          "alasan_psikologis": "Membuka pintu rasa aman secara perlahan sangat penting untuk memulihkan kepercayaan anak yang terbiasa memendam masalah sendiri."
+        }
+      ],
+      "rekomendasi": "Hasil ini adalah panggilan penuh kasih untuk berhenti sejenak dan menata ulang prioritas kehadiran Anda. Anak tidak menuntut orang tua yang sempurna atau hadir 24 jam penuh; mereka membutuhkan kehadiran emosional yang nyata, konsisten, dan dapat diandalkan. Jika Anda sedang mengalami kelelahan emosional atau beban hidup yang berat, sangat dianjurkan untuk merawat kesehatan mental diri Anda terlebih dahulu termasuk melalui konseling profesional.",
       "strategi_intervensi": [
-        "Jadwalkan Waktu Khusus (*Special Quality Time*) minimal 20 menit sehari khusus untuk mengobrol dengan anak tanpa gangguan gadget.",
-        "Tunjukkan ketertarikan aktif pada rutinitas anak (tanyakan kegiatan sekolahnya, teman-temannya, dan perasaannya hari ini).",
-        "Evaluasi dan atur kembali prioritas hidup/karir Anda untuk memberikan porsi kehadiran yang layak bagi anak."
+        "Jadwalkan Waktu Khusus (Special Quality Time) minimal 20 menit setiap hari bersama anak tanpa ponsel, televisi, atau gangguan pekerjaan.",
+        "Tunjukkan ketertarikan aktif setiap hari dengan menanyakan detail kecil dunia anak: siapa teman dekatnya, pelajaran apa yang disukai, dan apa yang membuatnya senang atau kesal hari ini.",
+        "Bangun minimal dua rutinitas jangkar keluarga (misalnya makan malam bersama tanpa gawai dan ritual sapaan sebelum tidur).",
+        "Evaluasi ulang beban kerja serta jadwal pribadi untuk mengalokasikan ruang pemulihan diri dan keterlibatan keluarga yang lebih manusiawi.",
+        "Pertimbangkan sesi konseling parenting atau psikologi individu bila Anda merasa kesulitan memulai kedekatan emosional akibat kelelahan kronis."
+      ],
+      "roadmap_4_minggu": [
+        {
+          "minggu": "Minggu 1",
+          "tema": "Pemulihan Kehadiran 15 Menit Tanpa Gawai",
+          "target": "Menghidupkan kembali sinyal 'Aku hadir untukmu' setiap hari.",
+          "aksi_konkret": "Pasang alarm harian untuk 15 menit interaksi penuh perhatian bersama anak—letakkan ponsel di ruangan lain dan fokus mendengarkan ceritanya."
+        },
+        {
+          "minggu": "Minggu 2",
+          "tema": "Mengenal Ulang Dunia Anak",
+          "target": "Membangun kembali jembatan keakraban emosional.",
+          "aksi_konkret": "Cari tahu 3 hal penting tentang anak pekan ini: hobi favorit terbarunya, nama 2 teman dekatnya, dan satu hal yang sedang membuatnya khawatir."
+        },
+        {
+          "minggu": "Minggu 3",
+          "tema": "Menghadirkan Dua Jangkar Struktur",
+          "target": "Memberikan rasa aman melalui keteraturan sederhana.",
+          "aksi_konkret": "Mulai terapkan dua rutinitas tetap: satu kali makan bersama tanpa gawai setiap hari dan satu kesepakatan jam istirahat malam yang dipantau hangat."
+        },
+        {
+          "minggu": "Minggu 4",
+          "tema": "Evaluasi Prioritas & Sistem Pendukung",
+          "target": "Menjaga keberlanjutan keterlibatan orang tua jangka panjang.",
+          "aksi_konkret": "Diskusikan pembagian jadwal dengan pasangan/keluarga, dan jadwalkan satu aktivitas rekreasi sederhana akhir pekan khusus bersama anak."
+        }
+      ],
+      "pertanyaan_refleksi": [
+        "Beban hidup, kelelahan, atau kekhawatiran pribadi apa yang selama ini paling banyak menyita energi saya hingga terasa sulit hadir penuh untuk anak?",
+        "Seandainya 10 tahun lagi anak saya mengingat masa kecilnya bersama saya, satu kenangan hangat apa yang paling ingin saya pastikan ada di ingatannya?",
+        "Satu langkah paling kecil dan realistis apa yang bisa saya mulai malam ini agar anak merasakan bahwa ia sangat penting bagi saya?"
       ],
       "interpretasi_t_score": {
-        "tinggi": "T >= 55: Sangat minim keterlibatan dan kehadiran emosional; membutuhkan intervensi kesadaran pengasuhan segera[cite: 6].",
-        "sedang": "45 <= T < 55: Terkadang acuh atau terdistraksi oleh kesibukan pribadi sehingga mengabaikan kebutuhan anak[cite: 6].",
-        "rendah": "T < 45: Sangat peduli, terlibat aktif, dan tidak membiarkan anak tumbuh tanpa pendampingan[cite: 6]."
+        "tinggi": "T >= 55: Keterlibatan dan kehadiran emosional berada pada tingkat yang sangat minim; sangat membutuhkan langkah pemulihan kehadiran pengasuhan dan evaluasi beban hidup orang tua segera.",
+        "sedang": "45 <= T < 55: Terkadang muncul momen terdistraksi oleh kesibukan atau kelelahan pribadi sehingga kebutuhan perhatian dan pengawasan anak sempat terlewat.",
+        "rendah": "T < 45: Faktor protektif yang sangat kuat. Anda sangat peduli, terlibat aktif, dan hadir secara konsisten mendampingi proses tumbuh kembang anak."
       }
     }
   }
