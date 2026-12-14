@@ -593,6 +593,49 @@
     .sign-space {
       height: 58px;
     }
+
+    /* Secret Demo Mode Bar (Only Visible when ?demo=1 & Hidden on Print/PDF) */
+    .demo-mode-bar {
+      background: #fef3c7;
+      border-bottom: 2px solid #f59e0b;
+      color: #92400e;
+      padding: 10px 0;
+      font-size: 0.82rem;
+    }
+
+    .demo-mode-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .demo-zone-switcher {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .demo-zone-btn {
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      border: 1px solid #d97706;
+      color: #92400e;
+      background: #ffffff;
+    }
+
+    .demo-zone-btn.active {
+      background: #d97706;
+      color: #ffffff;
+    }
   </style>
 </head>
 <body>
@@ -602,6 +645,22 @@
     <div class="container" style="display: flex; justify-content: space-between; align-items: center; max-width: 1020px; margin: 0 auto; padding: 0 16px;">
       <a href="../../index.html" class="btn-primary" style="width: auto; background-color: #334155; text-decoration: none; padding: 10px 18px; border-radius: 8px; font-size: 0.85rem;">&larr; Kembali ke Portal</a>
       <button onclick="PATS_PDF.exportToPDF('report-paper', 'Laporan_Eksekutif_KU3_APACA_ADLIT.pdf')" class="btn-primary" style="width: auto; background: linear-gradient(135deg, #4f46e5, #0891b2); border: none; padding: 10px 22px; border-radius: 8px; font-size: 0.85rem; font-weight: 700; cursor: pointer;">Cetak / Unduh Laporan PDF</button>
+    </div>
+  </div>
+
+  <!-- Secret Demo Mode Banner (Only shown when ?demo=1, Hidden on Print/PDF) -->
+  <div id="demo-mode-banner" class="demo-mode-bar no-print" style="display: none;">
+    <div class="demo-mode-inner">
+      <div>
+        <strong>MODE UJI DEMO AKTIF (?demo=1)</strong> — Menggunakan data dummy &amp; pengiriman ke Google Sheets <strong>DINONAKTIFKAN</strong>.
+      </div>
+      <div class="demo-zone-switcher">
+        <span style="font-weight: 700;">Uji Zona:</span>
+        <a href="?demo=1&zona=A" id="demo-btn-A" class="demo-zone-btn">Zone A (Bahaya)</a>
+        <a href="?demo=1&zona=B" id="demo-btn-B" class="demo-zone-btn">Zone B (Kerentanan)</a>
+        <a href="?demo=1&zona=C" id="demo-btn-C" class="demo-zone-btn">Zone C (Polos + Waspada)</a>
+        <a href="?demo=1&zona=D" id="demo-btn-D" class="demo-zone-btn">Zone D (Aman)</a>
+      </div>
     </div>
   </div>
 
@@ -935,7 +994,76 @@
   <script>
     Chart.register(ChartDataLabels);
 
+    /**
+     * Generator Jawaban Dummy untuk Mode Uji Demo (?demo=1)
+     * Membaca struktur soal.json secara dinamis (mendukung case_study & skala Likert)
+     */
+    function buildDemoAnswers(soalData, zoneKey) {
+      const presets = {
+        A: {
+          "Etika & Etiket Digital": [3, 2, 3, 2, 2],       // 12/20 (47%)
+          "Berpikir Kritis Informasi": [2, 2, 1, 2, 2],    // 9/20  (27%)
+          "Keamanan & Privasi": [2, 1, 2, 2, 1],           // 24/60 (20%) -> ILD ~27%
+          "Screening Adiksi Screen-Time": [3, 4, 3, 4, 3]  // 51/60 -> IRAD 51 (Zone A)
+        },
+        B: {
+          "Etika & Etiket Digital": [4, 3, 4, 3, 4],       // 18/20 (87%)
+          "Berpikir Kritis Informasi": [4, 4, 3, 4, 3],    // 18/20 (87%)
+          "Keamanan & Privasi": [3, 4, 3, 3, 4],           // 51/60 (80%) -> ILD ~83%
+          "Screening Adiksi Screen-Time": [3, 4, 3, 3, 4]  // 51/60 -> IRAD 51 (Zone B)
+        },
+        C: {
+          "Etika & Etiket Digital": [4, 3, 3, 4, 3],       // 17/20 (80%)
+          "Berpikir Kritis Informasi": [2, 2, 3, 2, 2],    // 11/20 (40%)
+          "Keamanan & Privasi": [2, 2, 1, 2, 2],           // 27/60 (27%) -> ILD ~40%
+          "Screening Adiksi Screen-Time": [2, 2, 3, 2, 2]  // 33/60 -> IRAD 33 (Zone C + Waspada)
+        },
+        D: {
+          "Etika & Etiket Digital": [4, 4, 3, 4, 4],       // 19/20 (93%)
+          "Berpikir Kritis Informasi": [4, 3, 4, 3, 4],    // 18/20 (87%)
+          "Keamanan & Privasi": [3, 4, 3, 4, 3],           // 51/60 (80%) -> ILD ~84%
+          "Screening Adiksi Screen-Time": [1, 2, 1, 2, 1]  // 21/60 -> IRAD 21 (Zone D)
+        }
+      };
+
+      const selectedPreset = presets[zoneKey] || presets.C;
+      const dimCounters = {};
+      const dummyAnswers = {};
+
+      (soalData.questions || []).forEach((qObj) => {
+        const dim = qObj.dimensi;
+        dimCounters[dim] = dimCounters[dim] || 0;
+        const pattern = selectedPreset[dim] || (qObj.id <= 25 ? [3, 2, 3, 2] : [2, 3, 2, 2]);
+        const targetPoint = pattern[dimCounters[dim] % pattern.length];
+        dimCounters[dim]++;
+
+        if (qObj.type === "case_study" && Array.isArray(qObj.options) && qObj.options.length > 0) {
+          const matchedOpt = qObj.options.reduce((best, curr) => {
+            return Math.abs((curr.point || 1) - targetPoint) < Math.abs((best.point || 1) - targetPoint) ? curr : best;
+          }, qObj.options[0]);
+          dummyAnswers[qObj.id] = matchedOpt.code;
+        } else {
+          dummyAnswers[qObj.id] = targetPoint;
+        }
+      });
+
+      return dummyAnswers;
+    }
+
     document.addEventListener("DOMContentLoaded", async () => {
+      // 0. Deteksi Link Rahasia Mode Uji Demo (?demo=1 & opsional &zona=A/B/C/D)
+      const urlParams = new URLSearchParams(window.location.search);
+      const isDemoMode = urlParams.get("demo") === "1";
+      const requestedZone = (urlParams.get("zona") || "C").toUpperCase();
+      const activeDemoZone = ["A", "B", "C", "D"].includes(requestedZone) ? requestedZone : "C";
+
+      if (isDemoMode) {
+        const demoBanner = document.getElementById("demo-mode-banner");
+        if (demoBanner) demoBanner.style.display = "block";
+        const activeBtn = document.getElementById(`demo-btn-${activeDemoZone}`);
+        if (activeBtn) activeBtn.classList.add("active");
+      }
+
       // 1. Kop Laporan & Tanggal Terbit
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -951,8 +1079,17 @@
       const bulanIndo = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
       document.getElementById("r-tanggal-cetak").innerText = `${now.getDate()} ${bulanIndo[now.getMonth()]} ${now.getFullYear()}`;
 
-      // 2. Data Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && PATS_AUTH.getSession) ? PATS_AUTH.getSession() : null;
+      // 2. Data Peserta (Gunakan data dummy jika Mode Demo aktif)
+      const user = isDemoMode ? {
+        nama_lengkap: `Peserta Simulasi (Demo Zona ${activeDemoZone})`,
+        kode_akses: `DEMO-KU3-${activeDemoZone}`,
+        kode_kegiatan: `DEMO-KU3-${activeDemoZone}`,
+        jenis_kelamin: "Laki-laki",
+        asal_instansi: "Simulasi Uji Coba APACA",
+        asal_kabupaten: "Kota Makassar",
+        asal_provinsi: "Sulawesi Selatan"
+      } : ((typeof PATS_AUTH !== "undefined" && PATS_AUTH.getSession) ? PATS_AUTH.getSession() : null);
+
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
         document.getElementById("r-kode").innerText = user.kode_akses || user.kode_kegiatan || "-";
@@ -970,7 +1107,7 @@
 
       // 3. Muat Data Jawaban, Soal, dan Rubrik KU3
       const rawAnswers = sessionStorage.getItem("pats_answers_KU3");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -980,6 +1117,11 @@
 
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
+
+        // Bangun jawaban dummy dari soal.json saat Mode Demo aktif (tanpa menyentuh sessionStorage)
+        if (isDemoMode) {
+          answers = buildDemoAnswers(soalData, activeDemoZone);
+        }
 
         // 4. Jalankan Scoring Engine KU3 (dengan parameter user untuk interpolasi nama)
         const result = KU3_Scoring.evaluate(answers, soalData, rubrikData, user);
@@ -1003,9 +1145,11 @@
           return;
         }
 
-        // Kirim Rekap ke GAS
-        if (user && typeof KU3_Scoring.sendRekapToGAS === "function") {
+        // Kirim Rekap ke GAS (Otomatis dilewati saat Mode Demo aktif)
+        if (!isDemoMode && user && typeof KU3_Scoring.sendRekapToGAS === "function") {
           KU3_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info(`MODE DEMO AKTIF (?demo=1&zona=${activeDemoZone}): Pengiriman data ke Google Apps Script dinonaktifkan.`);
         }
 
         // 5. Render Section I: Sintesis Psikolog
