@@ -554,6 +554,7 @@
     <div class="container" style="display: flex; justify-content: space-between; align-items: center; max-width: 1020px; margin: 0 auto; padding: 0 16px;">
       <a href="../../index.html" class="btn-primary" style="width: auto; background-color: #334155; text-decoration: none; font-size: 0.85rem; padding: 9px 16px; border-radius: 8px;">&larr; Kembali ke Portal</a>
       <div style="display: flex; align-items: center; gap: 12px;">
+        <span id="nav-demo-badge" style="display: none; background: rgba(245, 158, 11, 0.16); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.45); font-size: 0.74rem; font-weight: 700; padding: 5px 11px; border-radius: 999px; letter-spacing: 0.4px;">MODE DEMO (?demo=1) • Simulasi Tanpa Kirim GAS</span>
         <span style="color: #94a3b8; font-size: 0.78rem; display: none;" id="nav-version-tag">Executive Diagnostic v2.0</span>
         <button onclick="exportAlsaPDF()" class="btn-primary" style="width: auto; background: linear-gradient(135deg, #0284c7, #0369a1); font-size: 0.85rem; padding: 9px 18px; border-radius: 8px; font-weight: 700; cursor: pointer;">Cetak / Simpan PDF Lengkap</button>
       </div>
@@ -896,6 +897,73 @@
       return "pill-developing";
     }
 
+    // ========================================================================
+    // HELPER MODE DEMO (?demo=1) - Isolasi Penuh Tanpa Menyentuh GAS / Session Asli
+    // ========================================================================
+    function createDemoUserProfile() {
+      return {
+        is_demo: true,
+        nama_lengkap: "Bima Arya Pratama (Simulasi Demo)",
+        kode_akses: "DEMO-KU8-2026",
+        jenis_kelamin: "Laki-laki",
+        asal_instansi: "Universitas Hasanuddin / PT APACA Simulasi",
+        asal_kabupaten: "Kota Makassar",
+        asal_provinsi: "Sulawesi Selatan"
+      };
+    }
+
+    function buildFallbackDemoSoalData() {
+      const questions = [];
+      for (let i = 1; i <= 50; i++) {
+        questions.push({
+          id: i,
+          scenario: `Skenario Simulasi #${i}: Tim menghadapi tenggat waktu mendesak dengan perbedaan prioritas antar-divisi dan keterbatasan sumber daya.`,
+          options: [
+            { code: "A", points: 4, text: "Memetakan akar masalah berbasis data, menyelaraskan prioritas lintas divisi, dan mengeksekusi solusi terukur." },
+            { code: "B", points: 3, text: "Menjalankan langkah koordinasi standar sesuai prosedur agar pekerjaan tetap berjalan aman." },
+            { code: "C", points: 2, text: "Mengambil jalan tengah sementara agar diskusi tidak memanjang meski akar masalah belum tuntas." },
+            { code: "D", points: 1, text: "Menunda keputusan hingga kondisi mereda atau membiarkan tiap bagian berjalan sendiri." }
+          ]
+        });
+      }
+      return { questions };
+    }
+
+    function generateDemoAnswers(soalData) {
+      // Pola poin terkalibrasi per dimensi (10 soal/dimensi) untuk menguji seluruh fitur laporan:
+      // DM (1-10): 36 poin | TM (11-20): 32 poin | TW (21-30): 27 poin | SL (31-40): 25 poin | CR (41-50): 20 poin
+      const targetPointsPattern = [
+        4, 4, 3, 4, 4, 3, 4, 3, 4, 3, // 1-10: Decision Making (36)
+        3, 4, 3, 3, 4, 3, 3, 3, 3, 3, // 11-20: Time Management (32)
+        3, 3, 2, 3, 3, 2, 3, 3, 3, 2, // 21-30: Teamwork (27)
+        3, 2, 3, 2, 3, 2, 3, 2, 3, 2, // 31-40: Situational Leadership (25)
+        2, 1, 2, 3, 2, 1, 2, 3, 2, 2  // 41-50: Conflict Resolution (20)
+      ];
+
+      const demoAnswers = {};
+      const qList = (soalData && Array.isArray(soalData.questions)) ? soalData.questions : [];
+      const qMap = new Map(qList.map(q => [Number(q.id), q]));
+
+      for (let i = 1; i <= 50; i++) {
+        const desiredPts = targetPointsPattern[i - 1] || 3;
+        const qObj = qMap.get(i);
+
+        if (qObj && Array.isArray(qObj.options) && qObj.options.length > 0) {
+          const exactOpt = qObj.options.find(o => Number(o.points) === desiredPts);
+          const fallbackOpt = [...qObj.options].sort(
+            (a, b) => Math.abs(Number(a.points) - desiredPts) - Math.abs(Number(b.points) - desiredPts)
+          )[0];
+          const chosen = exactOpt || fallbackOpt;
+          demoAnswers[i] = String(chosen.code).trim();
+        } else {
+          const codeFallback = { 4: "A", 3: "B", 2: "C", 1: "D" };
+          demoAnswers[i] = codeFallback[desiredPts] || "B";
+        }
+      }
+
+      return demoAnswers;
+    }
+
     function exportAlsaPDF() {
       const namaEl = document.getElementById("r-nama");
       const rawName = (namaEl && namaEl.innerText && namaEl.innerText !== "-")
@@ -921,6 +989,15 @@
     }
 
     document.addEventListener("DOMContentLoaded", async () => {
+      // Deteksi Link Rahasia ?demo=1
+      const urlParams = new URLSearchParams(window.location.search);
+      const isDemoMode = urlParams.get("demo") === "1";
+
+      if (isDemoMode) {
+        const demoBadge = document.getElementById("nav-demo-badge");
+        if (demoBadge) demoBadge.style.display = "inline-block";
+      }
+
       // 1. Kop Laporan
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -932,10 +1009,14 @@
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 2. Data Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+      // 2. Data Peserta (Gunakan Dummy jika ?demo=1)
+      let user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
         ? PATS_AUTH.getSession()
         : null;
+
+      if (isDemoMode) {
+        user = createDemoUserProfile();
+      }
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -954,16 +1035,29 @@
 
       // 3. Muat Data Jawaban, Soal, dan Rubrik KU8
       const rawAnswers = sessionStorage.getItem("pats_answers_KU8");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
-          fetch("soal.json"),
+          fetch("soal.json").catch(() => null),
           fetch("rubrik.json")
         ]);
 
-        const soalData = await resSoal.json();
+        let soalData = null;
+        if (resSoal && resSoal.ok) {
+          soalData = await resSoal.json();
+        } else if (isDemoMode) {
+          soalData = buildFallbackDemoSoalData();
+        } else {
+          throw new Error("Gagal memuat soal.json");
+        }
+
         const rubrikData = await resRubrik.json();
+
+        // Jika Mode Demo aktif, isi 50 jawaban simulasi secara otomatis
+        if (isDemoMode) {
+          answers = generateDemoAnswers(soalData);
+        }
 
         // 4. Evaluasi Engine KU8 v2.0
         const result = KU8_Scoring.evaluate(answers, soalData, rubrikData);
@@ -973,8 +1067,11 @@
           return;
         }
 
-        if (user && typeof KU8_Scoring.sendRekapToGAS === "function") {
+        // Jangan pernah kirim data demo ke Google Apps Script Spreadsheet
+        if (!isDemoMode && user && typeof KU8_Scoring.sendRekapToGAS === "function") {
           KU8_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info("Mode Demo KU8 (?demo=1): Render laporan berhasil tanpa mengirim data ke Spreadsheet GAS.");
         }
 
         // 5. Render Bagian I: Hero Card, Arketipe, & Indeks Keseimbangan
