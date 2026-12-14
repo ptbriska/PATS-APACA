@@ -3,271 +3,1311 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Laporan Hasil Asesmen - KS16 APACA AASBI</title>
+  <title>Laporan Eksekutif Asesmen - KS16 APACA AASBI</title>
   <link rel="stylesheet" href="../../assets/css/style.css">
   <link rel="stylesheet" href="../../assets/css/print-pdf.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
   <style>
-    /* Clean White Modern Futurism Styling */
-    body { 
-      background-color: #ffffff !important; 
-      color: #0f172a; 
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    /* ========================================================================
+       APACA EXECUTIVE PSYCHOMETRIC REPORT - CLEAN MODERN FUTURISM (PDF READY)
+       ======================================================================== */
+    :root {
+      --ink-900: #0f172a;
+      --ink-700: #334155;
+      --ink-500: #64748b;
+      --line-200: #e2e8f0;
+      --line-300: #cbd5e1;
+      --bg-soft: #f8fafc;
+      --crimson-700: #be123c;
+      --crimson-600: #e11d48;
+      --crimson-50: #fff1f2;
+      --emerald-700: #047857;
+      --emerald-600: #059669;
+      --emerald-50: #ecfdf5;
+      --amber-700: #b45309;
+      --amber-600: #d97706;
+      --amber-50: #fffbeb;
+      --sky-700: #0369a1;
+      --sky-600: #0284c7;
+      --sky-50: #f0f9ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      background: #f1f5f9 !important;
+      color: var(--ink-900);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       margin: 0;
       padding: 0;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .report-paper { 
-      background-color: #ffffff; 
-      border: 1px solid #e2e8f0; 
-      border-radius: 12px; 
-      padding: 40px; 
-      box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05);
+    /* Top Action Bar */
+    .top-action-bar {
+      background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%);
+      border-bottom: 1px solid #334155;
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .top-action-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      color: #ffffff;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+    .action-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+    .action-btn-muted { background: #475569; }
+    .action-btn-primary { background: linear-gradient(135deg, #be123c, #e11d48); box-shadow: 0 4px 12px rgba(225, 29, 72, 0.35); }
+
+    /* Secret Demo Bar (Never Printed) */
+    .demo-banner-bar {
+      display: none;
+      background: linear-gradient(90deg, #1e1b4b 0%, #312e81 100%);
+      color: #e0e7ff;
+      border-bottom: 2px solid #818cf8;
+      padding: 12px 20px;
+    }
+    .demo-banner-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.82rem;
+    }
+    .demo-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .demo-pill {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .demo-pill.active, .demo-pill:hover {
+      background: #ffffff;
+      color: #1e1b4b;
     }
 
-    .score-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.88rem; }
-    .score-table th, .score-table td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: center; }
-    .score-table th { background-color: #f8fafc; font-weight: 700; color: #0f172a; border-bottom: 2px solid #e11d48; }
+    /* Main Paper Container */
+    .report-wrapper {
+      max-width: 980px;
+      margin: 28px auto 56px auto;
+      padding: 0 16px;
+    }
+
+    .report-paper {
+      background-color: #ffffff;
+      border: 1px solid var(--line-200);
+      border-radius: 16px;
+      padding: 40px 44px;
+      box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.12);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .report-accent-strip {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, #0f172a 0%, #be123c 55%, #f43f5e 100%);
+    }
+
+    /* Print / PDF Protection */
+    .avoid-break {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    /* Kop Header */
+    .exec-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--ink-900);
+      margin-bottom: 20px;
+    }
+    .exec-brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .instansi-logo {
+      width: 62px;
+      height: 62px;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+    .exec-brand h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: var(--ink-900);
+    }
+    .exec-brand .sub-title {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--crimson-600);
+      margin-top: 2px;
+    }
+    .exec-brand .address {
+      font-size: 0.76rem;
+      color: var(--ink-500);
+      margin-top: 2px;
+    }
+    .exec-doc-meta {
+      text-align: right;
+      font-size: 0.75rem;
+      color: var(--ink-500);
+      line-height: 1.5;
+    }
+    .doc-code-pill {
+      display: inline-block;
+      background: var(--ink-900);
+      color: #ffffff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 700;
+      font-size: 0.72rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.8px;
+      margin-bottom: 4px;
+    }
+
+    /* Report Title Block */
+    .exec-title-block {
+      text-align: center;
+      background: linear-gradient(135deg, #f8fafc 0%, #fff1f2 100%);
+      border: 1px solid #fecdd3;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+    .exec-title-block .eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--crimson-600);
+      margin-bottom: 4px;
+    }
+    .exec-title-block h3 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--ink-900);
+      letter-spacing: 0.3px;
+    }
+
+    /* Biodata Table */
+    .report-biodata {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 14px;
+      font-size: 0.84rem;
+      border: 1px solid var(--line-200);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .report-biodata td {
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--line-200);
+      color: var(--ink-900);
+    }
+    .report-biodata tr:last-child td { border-bottom: none; }
+    .report-biodata td.label {
+      width: 18%;
+      background: var(--bg-soft);
+      font-weight: 600;
+      color: var(--ink-700);
+    }
+
+    /* Validity & Ethics Strip */
+    .validity-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--line-200);
+      background: var(--bg-soft);
+      margin-bottom: 14px;
+      font-size: 0.8rem;
+    }
+    .validity-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+    }
+    .valid-good { background: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; }
+    .valid-warn { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+    .valid-error { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+
+    .ethics-box {
+      background: #ffffff;
+      border: 1px solid var(--line-200);
+      border-left: 4px solid var(--ink-900);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 22px;
+      font-size: 0.8rem;
+      color: var(--ink-700);
+      line-height: 1.55;
+    }
+
+    /* Section Headings */
+    .report-section {
+      margin-top: 28px;
+    }
+    .report-section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.94rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: #ffffff;
+      background: linear-gradient(90deg, #0f172a 0%, #334155 100%);
+      padding: 10px 16px;
+      border-radius: 8px;
+      border-left: 5px solid var(--crimson-600);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+
+    /* Alert Banners (2-Layer Early Warning) */
+    .red-flag-banner {
+      display: none;
+      background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%);
+      border: 2px solid #f43f5e;
+      border-left: 8px solid #dc2626;
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin: 18px 0;
+    }
+    .red-flag-list {
+      margin: 10px 0 0 0;
+      padding-left: 18px;
+      font-size: 0.82rem;
+      color: #881337;
+      line-height: 1.55;
+    }
+    .red-flag-list li { margin-bottom: 6px; }
+
+    .localized-alert-banner {
+      display: none;
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1.5px solid #f59e0b;
+      border-left: 7px solid #d97706;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 18px 0;
+    }
+    .localized-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .localized-chip {
+      background: #ffffff;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* Global Score Card */
+    .global-score-card {
+      display: flex;
+      align-items: stretch;
+      gap: 24px;
+      background: linear-gradient(135deg, #ffffff 0%, #fff1f2 100%);
+      border: 1px solid #fecdd3;
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .global-score-left {
+      flex: 0 0 220px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-right: 1.5px dashed #fda4af;
+      padding-right: 20px;
+    }
+    .global-score-number {
+      font-size: 3.4rem;
+      font-weight: 800;
+      color: var(--crimson-600);
+      line-height: 1;
+      margin: 8px 0 10px 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .tscore-pill {
+      margin-top: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--ink-700);
+      background: #ffffff;
+      border: 1px solid var(--line-300);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .global-score-right {
+      flex: 1;
+    }
 
     .badge-status {
-      font-weight: 700;
-      padding: 4px 14px;
-      border-radius: 6px;
-      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.74rem;
       color: #ffffff;
       display: inline-block;
       letter-spacing: 0.5px;
+      text-transform: uppercase;
     }
-
     .badge-normal { background: linear-gradient(135deg, #059669, #10b981); }
     .badge-mild { background: linear-gradient(135deg, #0284c7, #38bdf8); }
     .badge-moderate { background: linear-gradient(135deg, #d97706, #f59e0b); }
     .badge-severe { background: linear-gradient(135deg, #dc2626, #f43f5e); }
 
-    /* RED FLAG CRISIS BANNER */
-    .red-flag-banner {
-      background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%);
-      border: 2px solid #f43f5e;
-      border-left: 8px solid #dc2626;
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin: 20px 0;
-      display: none; /* Controlled via JS */
-      animation: pulseBorder 2s infinite;
-    }
-
-    @keyframes pulseBorder {
-      0% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.4); }
-      70% { box-shadow: 0 0 0 10px rgba(225, 29, 72, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0); }
-    }
-
-    .global-score-card {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      background: linear-gradient(135deg, #ffffff 0%, #fff1f2 100%);
+    .tindakan-callout {
+      margin-top: 10px;
+      padding: 10px 14px;
+      background: #ffffff;
       border: 1px solid #fecdd3;
+      border-left: 4px solid var(--crimson-600);
+      border-radius: 8px;
+      font-size: 0.82rem;
+      color: var(--ink-900);
+      line-height: 1.5;
+    }
+
+    /* Executive Synthesis Box */
+    .synthesis-box {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
       border-radius: 12px;
-      padding: 24px;
-      margin: 20px 0;
+      padding: 18px 22px;
+      margin-bottom: 18px;
+      position: relative;
+    }
+    .synthesis-box .eyebrow {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #fda4af;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .synthesis-box p {
+      margin: 0;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: #e2e8f0;
     }
 
-    .global-score-number {
-      font-size: 3.4rem;
-      font-weight: 800;
-      color: #e11d48;
-      line-height: 1;
-      margin: 6px 0;
-      font-family: monospace, sans-serif;
+    /* Burnout Trajectory Meter */
+    .trajectory-card {
+      border: 1px solid var(--line-200);
+      border-radius: 12px;
+      padding: 18px 20px;
+      background: #ffffff;
     }
-
-    .chart-box { 
-      background: #ffffff; 
-      border: 1px solid #e2e8f0; 
-      border-radius: 14px;
-      padding: 20px;
-      box-shadow: 0 4px 16px rgba(225, 29, 72, 0.05);
-      margin: 20px 0;
+    .trajectory-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 12px 0 14px 0;
     }
-
-    .dimensi-card {
-      border: 1px solid #e2e8f0;
+    .traj-step {
+      border: 1px solid var(--line-200);
       border-radius: 10px;
+      padding: 12px;
+      background: var(--bg-soft);
+      position: relative;
+    }
+    .traj-step.active {
+      border: 2px solid var(--crimson-600);
+      background: var(--crimson-50);
+      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.12);
+    }
+    .traj-step.active::after {
+      content: "POSISI SAAT INI";
+      position: absolute;
+      top: -9px;
+      right: 8px;
+      background: var(--crimson-600);
+      color: #ffffff;
+      font-size: 0.62rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      letter-spacing: 0.5px;
+    }
+    .traj-num {
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: var(--ink-500);
+      text-transform: uppercase;
+    }
+    .traj-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--ink-900);
+      margin: 3px 0;
+    }
+    .traj-range {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--crimson-700);
+      font-family: ui-monospace, monospace;
+      margin-bottom: 4px;
+    }
+    .traj-desc {
+      font-size: 0.74rem;
+      color: var(--ink-700);
+      line-height: 1.4;
+    }
+    .projection-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .proj-box {
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.81rem;
+      line-height: 1.5;
+    }
+    .proj-risk { background: #fff1f2; border: 1px solid #fecdd3; color: #881337; }
+    .proj-recover { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+
+    /* Chart Box */
+    .chart-box {
+      background: #ffffff;
+      border: 1px solid var(--line-200);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+    }
+    .chart-legend-strip {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.75rem;
+      color: var(--ink-700);
+      margin-top: 10px;
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    /* Typology Card */
+    .typology-card {
+      border: 1.5px solid #cbd5e1;
+      border-top: 5px solid var(--ink-900);
+      border-radius: 12px;
+      padding: 20px 22px;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 35%);
       margin-bottom: 16px;
-      padding: 20px;
+    }
+    .typology-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+    .typo-code {
+      background: var(--ink-900);
+      color: #ffffff;
+      font-family: ui-monospace, monospace;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .typo-list {
+      margin: 6px 0 12px 0;
+      padding-left: 18px;
+      font-size: 0.83rem;
+      color: var(--ink-700);
+      line-height: 1.55;
+    }
+    .typo-list li { margin-bottom: 4px; }
+
+    /* Dual Cards: Primary Stressor vs Protective Factor */
+    .dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .insight-card {
+      border-radius: 12px;
+      padding: 18px 20px;
+      border: 1px solid var(--line-200);
+    }
+    .card-stressor {
+      background: linear-gradient(135deg, #ffffff 0%, #fff1f2 100%);
+      border-color: #fecdd3;
+      border-left: 5px solid var(--crimson-600);
+    }
+    .card-protective {
+      background: linear-gradient(135deg, #ffffff 0%, #ecfdf5 100%);
+      border-color: #a7f3d0;
+      border-left: 5px solid var(--emerald-600);
+    }
+
+    /* Internal vs External Discrepancy Card */
+    .discrepancy-card {
+      border: 1px solid var(--line-200);
+      border-radius: 12px;
+      padding: 18px 20px;
+      background: #ffffff;
+    }
+    .meter-row {
+      display: grid;
+      grid-template-columns: 170px 1fr 52px;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+      font-size: 0.82rem;
+    }
+    .meter-track {
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .meter-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    /* Tables */
+    .score-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 18px 0;
+      font-size: 0.84rem;
+    }
+    .score-table th, .score-table td {
+      border: 1px solid var(--line-300);
+      padding: 10px 12px;
+      text-align: center;
+    }
+    .score-table th {
+      background-color: var(--bg-soft);
+      font-weight: 700;
+      color: var(--ink-900);
+      border-bottom: 2px solid var(--crimson-600);
+    }
+
+    /* Dimension Breakdown Cards */
+    .dimensi-card {
+      border: 1px solid var(--line-200);
+      border-radius: 12px;
+      margin-bottom: 14px;
+      padding: 18px 20px;
       background-color: #ffffff;
     }
+    .dim-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1.5px solid #f1f5f9;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .dim-sub-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .dim-sub-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--line-200);
+      border-radius: 8px;
+      padding: 11px 13px;
+      font-size: 0.8rem;
+      color: var(--ink-700);
+      line-height: 1.5;
+    }
+    .dim-sub-box ul {
+      margin: 6px 0 0 0;
+      padding-left: 16px;
+    }
+    .dim-sub-box li { margin-bottom: 4px; }
 
+    /* Top Personal Triggers */
+    .triggers-box {
+      border: 1px solid #fecdd3;
+      background: #fffafa;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 18px;
+    }
+    .trigger-item {
+      background: #ffffff;
+      border: 1px solid var(--line-200);
+      border-left: 4px solid var(--crimson-600);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-top: 10px;
+      font-size: 0.82rem;
+    }
+
+    /* Academic Impact Matrix */
+    .impact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .impact-card {
+      border: 1px solid var(--line-200);
+      border-radius: 10px;
+      padding: 15px 16px;
+      background: #ffffff;
+    }
+    .risk-pill {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .risk-Tinggi { background: #fee2e2; color: #b91c1c; }
+    .risk-Moderat { background: #fef3c7; color: #b45309; }
+    .risk-Rendah { background: #d1fae5; color: #047857; }
+
+    /* 3-Party Dynamic Guidance Grid */
     .guidance-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      margin-top: 16px;
+      gap: 14px;
+      margin-bottom: 18px;
     }
-
-    @media (max-width: 868px) {
-      .guidance-grid { grid-template-columns: 1fr; }
-    }
-
     .guidance-card {
-      background: #f8fafc;
-      border: 1px solid #cbd5e1;
+      background: var(--bg-soft);
+      border: 1px solid var(--line-300);
       border-radius: 10px;
-      padding: 16px;
+      padding: 15px 16px;
+    }
+    .guidance-item {
+      margin-bottom: 10px;
+      font-size: 0.8rem;
+      color: var(--ink-700);
+      line-height: 1.5;
+    }
+    .guidance-item:last-child { margin-bottom: 0; }
+
+    /* Micro Interventions Toolkit */
+    .micro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .micro-card {
+      background: #ffffff;
+      border: 1px solid #bae6fd;
+      border-top: 4px solid var(--sky-600);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .micro-steps {
+      margin: 8px 0 0 0;
+      padding-left: 18px;
+      font-size: 0.8rem;
+      color: var(--ink-700);
+      line-height: 1.5;
+    }
+    .micro-steps li { margin-bottom: 4px; }
+
+    /* Parent Communication Table */
+    .comm-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.8rem;
+      margin-bottom: 18px;
+    }
+    .comm-table th, .comm-table td {
+      border: 1px solid var(--line-300);
+      padding: 10px 12px;
+      vertical-align: top;
+      text-align: left;
+      line-height: 1.48;
+    }
+    .comm-table th {
+      background: var(--ink-900);
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .comm-avoid { background: #fff5f5; color: #9f1239; }
+    .comm-say { background: #f0fdf4; color: #065f46; }
+
+    /* 14-Day Roadmap */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .roadmap-col {
+      border: 1px solid var(--line-300);
+      border-radius: 12px;
+      padding: 16px 18px;
+      background: #ffffff;
+    }
+    .roadmap-list {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0 0;
+    }
+    .roadmap-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 9px;
+      font-size: 0.81rem;
+      color: var(--ink-700);
+      line-height: 1.48;
+    }
+    .check-square {
+      flex: 0 0 15px;
+      width: 15px;
+      height: 15px;
+      border: 1.5px solid var(--ink-500);
+      border-radius: 3px;
+      margin-top: 2px;
+      display: inline-block;
+    }
+
+    /* Reflection & Consultation Section */
+    .reflection-card {
+      background: linear-gradient(135deg, #f8fafc 0%, #f0f9ff 100%);
+      border: 1px solid #bae6fd;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .reflection-prompt {
+      background: #ffffff;
+      border: 1px dashed #94a3b8;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--ink-900);
+    }
+    .closing-note {
+      background: var(--bg-soft);
+      border-left: 4px solid var(--ink-900);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-top: 14px;
+      font-size: 0.83rem;
+      font-style: italic;
+      color: var(--ink-700);
+      line-height: 1.6;
+    }
+
+    /* Signature Footer */
+    .report-footer-sign {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line-200);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+    }
+    .footer-disclaimer {
+      max-width: 56%;
+      font-size: 0.72rem;
+      color: var(--ink-500);
+      line-height: 1.5;
+    }
+    .sign-box {
+      text-align: center;
+      min-width: 220px;
+    }
+    .sign-space {
+      height: 54px;
+    }
+
+    /* Invalid State Box */
+    .invalid-state-box {
+      display: none;
+      background: #fff1f2;
+      border: 2px solid #f43f5e;
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      margin: 24px 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 820px) {
+      .report-paper { padding: 24px 18px; }
+      .exec-header { flex-direction: column; align-items: flex-start; }
+      .exec-doc-meta { text-align: left; }
+      .global-score-card { flex-direction: column; }
+      .global-score-left { border-right: none; border-bottom: 1.5px dashed #fda4af; padding-right: 0; padding-bottom: 14px; }
+      .trajectory-grid, .projection-grid, .dual-grid, .dim-sub-grid, .impact-grid, .guidance-grid, .micro-grid, .roadmap-grid {
+        grid-template-columns: 1fr;
+      }
+      .report-footer-sign { flex-direction: column; align-items: flex-start; }
+      .footer-disclaimer { max-width: 100%; }
+    }
+
+    @media print {
+      body { background: #ffffff !important; }
+      .no-print { display: none !important; }
+      .report-wrapper { margin: 0; padding: 0; max-width: 100%; }
+      .report-paper { border: none; box-shadow: none; padding: 12px 16px; border-radius: 0; }
+      * { animation: none !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Navigation Bar -->
-  <div class="no-print" style="background-color: #0f172a; border-bottom: 1px solid #334155; padding: 16px 0;">
-    <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
-      <a href="../../index.html" class="btn-primary" style="width: auto; background-color: #475569; text-decoration: none;">&larr; Kembali ke Portal</a>
-      <button onclick="PATS_PDF.exportToPDF('report-paper', 'Laporan_KS16_AASBI_Stres_Burnout_Akademik.pdf')" class="btn-primary" style="width: auto; background-color: #e11d48;">Cetak Laporan Lengkap</button>
+  <!-- Top Navigation Bar (Tidak Ikut Tercetak) -->
+  <div class="no-print top-action-bar">
+    <div class="top-action-inner">
+      <a href="../../index.html" class="action-btn action-btn-muted">&larr; Kembali ke Portal</a>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <button onclick="exportLaporanKS16()" class="action-btn action-btn-primary">Cetak / Unduh Laporan PDF</button>
+      </div>
     </div>
   </div>
 
-  <main class="container" style="padding: 40px 0;">
+  <!-- Secret Demo Mode Control Bar (Hanya Muncul Jika ?demo=1 dan Tidak Ikut Tercetak) -->
+  <div id="demo-banner-bar" class="no-print demo-banner-bar">
+    <div class="demo-banner-inner">
+      <div>
+        <strong>MODE PREVIEW DEMO AKTIF</strong> &mdash; Data simulasi digunakan. Pengiriman ke Google Sheets <strong>DINONAKTIFKAN</strong>.
+      </div>
+      <div class="demo-pills">
+        <a href="?demo=normal" class="demo-pill" data-preset="normal">Resilien (Normal)</a>
+        <a href="?demo=mild" class="demo-pill" data-preset="mild">Ringan (Mild)</a>
+        <a href="?demo=1" class="demo-pill" data-preset="moderate">Sedang + Localized Alert</a>
+        <a href="?demo=severe" class="demo-pill" data-preset="severe">Berat (Red Flag)</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="report-wrapper">
     <div id="report-paper" class="report-paper">
-      
+      <div class="report-accent-strip"></div>
+
       <!-- Kop Laporan Resmi -->
-      <div class="report-header">
-        <img id="kop-logo" class="instansi-logo" alt="Logo Instansi">
-        <div class="instansi-info">
-          <h2 id="kop-instansi-nama">APACA CONSULTING</h2>
-          <div id="kop-instansi-sub" class="sub-title">Psychometric & Educational Assessment Center</div>
-          <div id="kop-instansi-alamat" class="address">Makassar, Sulawesi Selatan</div>
+      <div class="exec-header avoid-break">
+        <div class="exec-brand">
+          <img id="kop-logo" class="instansi-logo" alt="Logo Instansi">
+          <div>
+            <h2 id="kop-instansi-nama">APACA CONSULTING</h2>
+            <div id="kop-instansi-sub" class="sub-title">Psychometric &amp; Educational Assessment Center</div>
+            <div id="kop-instansi-alamat" class="address">Makassar, Sulawesi Selatan</div>
+          </div>
+        </div>
+        <div class="exec-doc-meta">
+          <div id="r-doc-code" class="doc-code-pill">KS16 &bull; AASBI v2.0</div>
+          <div>Tanggal Asesmen: <strong id="r-tanggal">-</strong></div>
+          <div>Sifat Dokumen: <strong>Rahasia / Konfidensial</strong></div>
         </div>
       </div>
 
       <!-- Judul Laporan -->
-      <div class="report-title">
-        <h3 id="r-judul-tes">LAPORAN HASIL ASESMEN ACADEMIC STRESS & BURNOUT INVENTORY (AASBI)</h3>
+      <div class="exec-title-block avoid-break">
+        <div class="eyebrow">Executive Psychometric Consultation Report</div>
+        <h3 id="r-judul-tes">LAPORAN HASIL ASESMEN ACADEMIC STRESS &amp; BURNOUT INVENTORY (AASBI)</h3>
       </div>
 
       <!-- Biodata Peserta -->
-      <table class="report-biodata">
+      <table class="report-biodata avoid-break">
         <tr>
-          <td class="label">Nama Peserta / Siswa</td>
-          <td>: <span id="r-nama">-</span></td>
+          <td class="label">Nama Peserta</td>
+          <td><strong id="r-nama">-</strong></td>
           <td class="label">Kode Akses / Sesi</td>
-          <td>: <span id="r-kode">-</span></td>
+          <td><span id="r-kode" style="font-family: ui-monospace, monospace;">-</span></td>
         </tr>
         <tr>
           <td class="label">Jenis Kelamin</td>
-          <td>: <span id="r-jk">-</span></td>
+          <td><span id="r-jk">-</span></td>
           <td class="label">Asal Sekolah / Kampus</td>
-          <td>: <span id="r-instansi">-</span></td>
+          <td><span id="r-instansi">-</span></td>
         </tr>
         <tr>
           <td class="label">Wilayah Domisili</td>
-          <td>: <span id="r-daerah">-</span></td>
+          <td><span id="r-daerah">-</span></td>
           <td class="label">Instrumen Diagnostik</td>
-          <td>: <span id="r-instrumen">KS16 - APACA Academic Stress & Burnout Inventory (AASBI)</span></td>
+          <td><span id="r-instrumen">KS16 - APACA Academic Stress &amp; Burnout Inventory (AASBI)</span></td>
         </tr>
       </table>
 
-      <!-- RED FLAG CRISIS ALERT BANNER -->
-      <div id="red-flag-banner" class="red-flag-banner">
-        <div style="display:flex; align-items:center; gap:16px;">
-          <div style="font-size:2.8rem;">🚨</div>
-          <div>
-            <h3 style="margin:0; color:#9f1239; font-size:1.15rem;">RED FLAG: PROTOKOL TINDAK LANJUT KRISIS KRUSIAL DIBUTUHKAN</h3>
-            <p style="margin:6px 0 0 0; font-size:0.88rem; color:#881337; line-height:1.5;">
-              Siswa menunjukkan Indeks Stres Akademik pada kategori <strong>STRES BERAT (SEVERE BURNOUT)</strong>. Diperlukan pendampingan dan konseling tatap muka oleh Konselor Sekolah/Guru BK dalam waktu maksimal <strong>2×24 jam</strong>.
-            </p>
-          </div>
+      <!-- Indikator Validitas & Kualitas Respon (Poin 3) -->
+      <div id="validity-strip" class="validity-strip avoid-break">
+        <div>
+          <div style="font-weight:700; color:#0f172a; margin-bottom:3px;">Indikator Kualitas &amp; Konsistensi Respon</div>
+          <div id="r-validity-desc" style="color:#475569; line-height:1.48;">-</div>
+        </div>
+        <div style="text-align:right;">
+          <span id="r-validity-badge" class="validity-badge valid-good">VALID &amp; KONSISTEN</span>
+          <div id="r-validity-meta" style="font-size:0.71rem; color:#64748b; margin-top:4px; white-space:nowrap;">40/40 Butir Terisi</div>
         </div>
       </div>
 
-      <!-- Section I: Ringkasan Indeks Stres Akademik Global -->
-      <div class="report-section">
-        <div class="report-section-title">I. RINGKASAN INDEKS STRES AKADEMIK GLOBAL</div>
-        
-        <div class="global-score-card">
-          <div style="flex: 1; text-align: center; border-right: 2px solid #fecdd3; padding-right: 20px;">
-            <div style="font-size: 0.82rem; color: #e11d48; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Indeks Stres Global</div>
-            <div id="r-overall-index" class="global-score-number">0%</div>
-            <div id="r-overall-badge" class="badge-status badge-mild">NORMAL</div>
-          </div>
-          <div style="flex: 2; padding-left: 8px;">
-            <h4 id="r-global-kategori" style="margin-top: 0; margin-bottom: 8px; color: #0f172a; font-size: 1.15rem;">-</h4>
-            <p id="r-global-deskripsi" style="font-size: 0.9rem; color: #334155; line-height: 1.5; margin-bottom: 8px;">-</p>
-            <p style="font-size: 0.85rem; color: #475569; margin: 0;"><strong>Dampak Akademik:</strong> <span id="r-global-dampak">-</span></p>
-          </div>
-        </div>
+      <!-- Informasi Instrumen & Catatan Etika Skrining (Poin 2) -->
+      <div class="ethics-box avoid-break">
+        <div style="font-weight:700; color:#0f172a; margin-bottom:4px;">Tentang Instrumen &amp; Batasan Etika Skrining</div>
+        <div id="r-info-umum">-</div>
+        <div id="r-catatan-etika" style="margin-top:6px; color:#64748b; font-size:0.76rem;">-</div>
       </div>
 
-      <!-- Section II: Visualisasi Profil Dimensi Stres & Burnout -->
-      <div class="report-section">
-        <div class="report-section-title">II. PROFIL ELEVASI 4 DIMENSI STRES AKADEMIK</div>
-        
-        <div class="chart-box">
-          <h5 style="text-align: center; margin-top: 0; color: #0f172a; font-size: 0.95rem;">Perbandingan Tingkat Elevasi Stres per Dimensi (%)</h5>
-          <canvas id="aasbiBarChart" style="max-height: 320px;"></canvas>
-        </div>
+      <!-- Kotak Status Invalid (Hanya Muncul Bila Careless Responding / Data Kosong) -->
+      <div id="invalid-state-box" class="invalid-state-box avoid-break">
+        <h3 style="margin:0 0 8px 0; color:#9f1239;">Laporan Tidak Dapat Diproses</h3>
+        <p id="invalid-state-msg" style="margin:0; font-size:0.9rem; color:#881337; line-height:1.6;">-</p>
       </div>
 
-      <!-- Section III: Tabulasi & Breakdown 4 Dimensi Utama -->
-      <div class="report-section">
-        <div class="report-section-title">III. BREAKDOWN EVALUASI DIMENSI PENDUKUNG</div>
-        
-        <table class="score-table">
-          <thead>
-            <tr>
-              <th style="text-align: left;">Dimensi Stres & Burnout</th>
-              <th>Skor Mentah (RS)</th>
-              <th>Indeks Dimensi (%)</th>
-              <th>Tingkat Elevasi</th>
-            </tr>
-          </thead>
-          <tbody id="score-table-body">
-            <!-- Render via JavaScript -->
-          </tbody>
-        </table>
+      <!-- Konten Utama Laporan (Disembunyikan Otomatis Jika Invalid) -->
+      <div id="report-main-content">
 
-        <div id="dimension-cards-container" style="margin-top: 20px;">
-          <!-- Render via JavaScript -->
-        </div>
-      </div>
-
-      <!-- Section IV: Panduan Aksional untuk Siswa, Orang Tua, dan Sekolah -->
-      <div class="report-section">
-        <div class="report-section-title">IV. PANDUAN REKOMENDASI INTERVENSI & KOPING SEHAT</div>
-        
-        <div class="guidance-grid">
-          <div class="guidance-card">
-            <h4 style="color:#0284c7; margin-top:0; margin-bottom:8px; font-size:0.95rem;">🙋‍♂️ Untuk Siswa</h4>
-            <div id="guidance-siswa" style="font-size:0.85rem; color:#334155; line-height:1.5;">
-              <!-- Inserted via JS -->
-            </div>
-          </div>
-
-          <div class="guidance-card">
-            <h4 style="color:#059669; margin-top:0; margin-bottom:8px; font-size:0.95rem;">👨‍👩‍👧 Untuk Orang Tua</h4>
-            <div id="guidance-ortu" style="font-size:0.85rem; color:#334155; line-height:1.5;">
-              <!-- Inserted via JS -->
-            </div>
-          </div>
-
-          <div class="guidance-card">
-            <h4 style="color:#e11d48; margin-top:0; margin-bottom:8px; font-size:0.95rem;">🏫 Untuk Konselor / Sekolah</h4>
-            <div id="guidance-sekolah" style="font-size:0.85rem; color:#334155; line-height:1.5;">
-              <!-- Inserted via JS -->
+        <!-- PERINGATAN DINI LAPIS 1: RED FLAG KRISIS (>75%) -->
+        <div id="red-flag-banner" class="red-flag-banner avoid-break">
+          <div style="display:flex; align-items:flex-start; gap:14px;">
+            <div style="font-size:2.1rem; line-height:1;">&#9888;&#65039;</div>
+            <div style="flex:1;">
+              <h4 id="r-redflag-title" style="margin:0; color:#9f1239; font-size:1rem; letter-spacing:0.3px;">RED FLAG: PROTOKOL TINDAK LANJUT KRISIS DIBUTUHKAN</h4>
+              <p style="margin:5px 0 0 0; font-size:0.84rem; color:#881337; line-height:1.5;">
+                Peserta menunjukkan Indeks Stres Akademik Global pada kategori <strong>STRES BERAT (SEVERE BURNOUT)</strong>. Aktifkan prosedur pendampingan darurat berikut dalam waktu maksimal <strong>2&times;24 jam</strong>:
+              </p>
+              <ol id="r-redflag-steps" class="red-flag-list"></ol>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- Tanda Tangan Psikolog Penanggung Jawab -->
-      <div class="report-footer-sign">
+        <!-- PERINGATAN DINI LAPIS 2: LOCALIZED HIGH RISK (Dimensi >= 75% saat Global <= 75%) -->
+        <div id="localized-alert-banner" class="localized-alert-banner avoid-break">
+          <div style="font-weight:800; color:#92400e; font-size:0.9rem; margin-bottom:4px;" id="r-localized-title">CATATAN PERHATIAN KHUSUS (LOCALIZED HIGH RISK)</div>
+          <div id="r-localized-desc" style="font-size:0.82rem; color:#78350f; line-height:1.5;">-</div>
+          <div id="r-localized-chips" class="localized-chips"></div>
+        </div>
+
+        <!-- ==================================================================
+             SECTION I: RINGKASAN EKSEKUTIF & PETA KONDISI GLOBAL
+             ================================================================== -->
+        <div class="report-section">
+          <div class="report-section-title">I. Ringkasan Eksekutif &amp; Peta Kondisi Global</div>
+
+          <div class="global-score-card avoid-break">
+            <div class="global-score-left">
+              <div style="font-size:0.74rem; color:#be123c; font-weight:800; text-transform:uppercase; letter-spacing:0.8px;">Indeks Stres Global</div>
+              <div id="r-overall-index" class="global-score-number">0%</div>
+              <div id="r-overall-badge" class="badge-status badge-normal">NORMAL</div>
+              <div id="r-tscore-pill" class="tscore-pill">T-Score: -</div>
+              <div id="r-raw-total" style="font-size:0.72rem; color:#64748b; margin-top:5px;">Skor Mentah: - / 160</div>
+            </div>
+            <div class="global-score-right">
+              <h4 id="r-global-kategori" style="margin:0 0 6px 0; color:#0f172a; font-size:1.12rem;">-</h4>
+              <p id="r-global-deskripsi" style="font-size:0.86rem; color:#334155; line-height:1.58; margin:0 0 8px 0;">-</p>
+              <p style="font-size:0.83rem; color:#475569; margin:0; line-height:1.5;"><strong>Dampak Akademik Utama:</strong> <span id="r-global-dampak">-</span></p>
+              <div class="tindakan-callout">
+                <strong>Arahan Tindakan Lanjutan:</strong> <span id="r-global-tindakan">-</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ringkasan Eksekutif ala Konsultasi Psikolog (Poin 5) -->
+          <div class="synthesis-box avoid-break">
+            <div class="eyebrow">Catatan Sintesis Konsultasi Psikometrik</div>
+            <p id="r-executive-summary">-</p>
+          </div>
+
+          <!-- Peta Tahapan Burnout & Proyeksi (Poin 7) -->
+          <div class="trajectory-card avoid-break">
+            <div style="font-weight:800; font-size:0.88rem; color:#0f172a;">Peta Tahapan Progresif Burnout (Burnout Trajectory Meter)</div>
+            <div id="r-trajectory-grid" class="trajectory-grid"></div>
+            <div class="projection-grid">
+              <div class="proj-box proj-risk">
+                <strong>Proyeksi 1&ndash;3 Bulan Jika Pola Saat Ini Dibiarkan:</strong>
+                <div id="r-proj-dibiarkan" style="margin-top:4px;">-</div>
+              </div>
+              <div class="proj-box proj-recover">
+                <strong>Proyeksi Jika Strategi Pemulihan Segera Diterapkan:</strong>
+                <div id="r-proj-ditangani" style="margin-top:4px;">-</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             SECTION II: DINAMIKA PROFIL PSIKOLOGIS
+             ================================================================== -->
+        <div class="report-section">
+          <div class="report-section-title">II. Dinamika Profil Psikologis &amp; Peta Sumber Tekanan</div>
+
+          <!-- Grafik Profil 4 Dimensi + Zona Risiko (Poin 8) -->
+          <div class="chart-box avoid-break">
+            <div style="text-align:center; font-weight:800; color:#0f172a; font-size:0.92rem; margin-bottom:10px;">
+              Visualisasi Elevasi 4 Dimensi Stres Akademik (%) &amp; Garis Ambang Risiko
+            </div>
+            <div style="height:280px; position:relative;">
+              <canvas id="aasbiBarChart"></canvas>
+            </div>
+            <div class="chart-legend-strip">
+              <span><span class="legend-dot" style="background:#059669;"></span>Zona Aman / Rendah (0&ndash;40%)</span>
+              <span><span class="legend-dot" style="background:#d97706;"></span>Zona Waspada / Sedang (41&ndash;60%)</span>
+              <span><span class="legend-dot" style="background:#dc2626;"></span>Zona Kritis / Tinggi (61&ndash;100%)</span>
+            </div>
+          </div>
+
+          <!-- Tipologi Profil Stres Akademik (Poin 9) -->
+          <div class="typology-card avoid-break">
+            <div class="typology-header">
+              <div>
+                <div style="font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#be123c;">Tipologi Pola Kombinasi 4 Dimensi</div>
+                <h4 id="r-typo-nama" style="margin:3px 0 4px 0; font-size:1.08rem; color:#0f172a;">-</h4>
+                <div id="r-typo-tagline" style="font-size:0.84rem; color:#475569; font-style:italic;">-</div>
+              </div>
+              <span id="r-typo-code" class="typo-code">T1</span>
+            </div>
+            <p id="r-typo-dinamika" style="font-size:0.84rem; color:#334155; line-height:1.58; margin:8px 0 10px 0;">-</p>
+            <div style="font-size:0.82rem; font-weight:700; color:#0f172a;">Jebakan Pola Pikir Khas Profil Ini:</div>
+            <ul id="r-typo-jebakan" class="typo-list"></ul>
+            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f172a; border-radius:8px; padding:10px 14px; font-size:0.82rem; color:#0f172a; line-height:1.5;">
+              <strong>Fokus Utama Penanganan:</strong> <span id="r-typo-fokus">-</span>
+            </div>
+          </div>
+
+          <!-- Pemicu Utama vs Faktor Protektif (Poin 10) -->
+          <div class="dual-grid avoid-break">
+            <div class="insight-card card-stressor">
+              <div style="font-size:0.71rem; font-weight:800; text-transform:uppercase; letter-spacing:0.9px; color:#be123c;">Area Prioritas (Primary Stressor)</div>
+              <div id="r-stressor-judul" style="font-size:0.98rem; font-weight:800; color:#0f172a; margin:4px 0;">-</div>
+              <div id="r-stressor-score" style="font-size:0.8rem; font-weight:700; color:#dc2626; margin-bottom:8px;">-</div>
+              <p id="r-stressor-desc" style="font-size:0.81rem; color:#334155; line-height:1.52; margin:0;">-</p>
+            </div>
+            <div class="insight-card card-protective">
+              <div style="font-size:0.71rem; font-weight:800; text-transform:uppercase; letter-spacing:0.9px; color:#047857;">Modal Pemulihan (Recovery Anchor)</div>
+              <div id="r-protective-label" style="font-size:0.98rem; font-weight:800; color:#0f172a; margin:4px 0;">-</div>
+              <div id="r-protective-score" style="font-size:0.8rem; font-weight:700; color:#059669; margin-bottom:8px;">-</div>
+              <p id="r-protective-desc" style="font-size:0.81rem; color:#334155; line-height:1.52; margin:0;">-</p>
+            </div>
+          </div>
+
+          <!-- Analisa Arah Tekanan: Internal vs Eksternal (Poin 11) -->
+          <div class="discrepancy-card avoid-break">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+              <div style="font-weight:800; font-size:0.9rem; color:#0f172a;">Analisa Arah Tekanan: Internal vs Eksternal</div>
+              <span id="r-dir-judul" style="background:#0f172a; color:#ffffff; font-size:0.73rem; font-weight:700; padding:4px 10px; border-radius:999px;">-</span>
+            </div>
+            <div class="meter-row">
+              <div style="font-weight:600; color:#334155;">Ketegangan Internal (Rata-rata)</div>
+              <div class="meter-track"><div id="r-meter-internal" class="meter-fill" style="width:0%; background:#e11d48;"></div></div>
+              <div id="r-val-internal" style="font-weight:800; text-align:right; font-family:ui-monospace, monospace;">0%</div>
+            </div>
+            <div class="meter-row" style="margin-bottom:12px;">
+              <div style="font-weight:600; color:#334155;">Tekanan Eksternal (Lingkungan)</div>
+              <div class="meter-track"><div id="r-meter-external" class="meter-fill" style="width:0%; background:#0284c7;"></div></div>
+              <div id="r-val-external" style="font-weight:800; text-align:right; font-family:ui-monospace, monospace;">0%</div>
+            </div>
+            <p id="r-dir-penjelasan" style="font-size:0.82rem; color:#334155; line-height:1.55; margin:0 0 8px 0;">-</p>
+            <div style="font-size:0.81rem; color:#0f172a; background:#f8fafc; padding:9px 12px; border-radius:6px; border:1px solid #e2e8f0;">
+              <strong>Arahan Strategis:</strong> <span id="r-dir-arahan">-</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             SECTION III: BEDAH MENDALAM 4 DIMENSI & SINYAL SPESIFIK
+             ================================================================== -->
+        <div class="report-section">
+          <div class="report-section-title">III. Bedah Mendalam 4 Dimensi &amp; Sinyal Jawaban Spesifik</div>
+
+          <table class="score-table avoid-break">
+            <thead>
+              <tr>
+                <th style="text-align:left;">Dimensi Stres &amp; Burnout</th>
+                <th>Skor Mentah (RS)</th>
+                <th>Indeks Dimensi (%)</th>
+                <th>Tingkat Elevasi</th>
+                <th>Status Kondisi</th>
+              </tr>
+            </thead>
+            <tbody id="score-table-body"></tbody>
+          </table>
+
+          <div id="dimension-cards-container"></div>
+
+          <!-- Top Personal Triggers (Poin 14 - Otomatis Tampil Bila Ada Item Skor Tinggi) -->
+          <div id="top-triggers-section" class="triggers-box avoid-break" style="display:none;">
+            <div style="font-weight:800; font-size:0.9rem; color:#9f1239; margin-bottom:4px;">Sorotan Sinyal Spesifik dari Jawaban Peserta (Top Personal Triggers)</div>
+            <div style="font-size:0.79rem; color:#475569; line-height:1.48;">
+              Berikut beberapa butir pernyataan dengan intensitas respons stres paling menonjol yang perlu menjadi bahan dialog prioritas:
+            </div>
+            <div id="top-triggers-list"></div>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             SECTION IV: PETA PREDIKSI DAMPAK AKADEMIK
+             ================================================================== -->
+        <div class="report-section">
+          <div class="report-section-title">IV. Peta Prediksi Dampak pada 4 Area Keseharian Belajar</div>
+          <div id="impact-matrix-grid" class="impact-grid"></div>
+        </div>
+
+        <!-- ==================================================================
+             SECTION V: PLAYBOOK PEMULIHAN & INTERVENSI PERSONAL
+             ================================================================== -->
+        <div class="report-section">
+          <div class="report-section-title">V. Playbook Pemulihan, Intervensi &amp; Roadmap 14 Hari</div>
+
+          <!-- Panduan 3 Pihak Dinamis (Poin 16) -->
+          <div style="font-weight:800; font-size:0.88rem; color:#0f172a; margin-bottom:10px;">A. Rekomendasi Kolaboratif 3 Pihak (Disesuaikan dengan Kategori Hasil)</div>
+          <div class="guidance-grid avoid-break">
+            <div class="guidance-card" style="border-top:4px solid #0284c7;">
+              <h4 style="color:#0369a1; margin:0 0 10px 0; font-size:0.9rem;">Untuk Peserta / Siswa</h4>
+              <div id="guidance-siswa"></div>
+            </div>
+            <div class="guidance-card" style="border-top:4px solid #059669;">
+              <h4 style="color:#047857; margin:0 0 10px 0; font-size:0.9rem;">Untuk Orang Tua / Wali</h4>
+              <div id="guidance-ortu"></div>
+            </div>
+            <div class="guidance-card" style="border-top:4px solid #e11d48;">
+              <h4 style="color:#be123c; margin:0 0 10px 0; font-size:0.9rem;">Untuk Sekolah / Konselor</h4>
+              <div id="guidance-sekolah"></div>
+            </div>
+          </div>
+
+          <!-- Toolkit Pertolongan Pertama Psikologis (Poin 17) -->
+          <div style="font-weight:800; font-size:0.88rem; color:#0f172a; margin:18px 0 10px 0;">B. Toolkit Pertolongan Pertama Psikologis (Micro-Interventions)</div>
+          <div id="micro-interventions-grid" class="micro-grid"></div>
+
+          <!-- Panduan Komunikasi Orang Tua (Poin 18) -->
+          <div class="avoid-break" style="margin-top:18px;">
+            <div style="font-weight:800; font-size:0.88rem; color:#0f172a; margin-bottom:10px;">C. Panduan Komunikasi Keluarga: &ldquo;Katakan Ini, Hindari Itu&rdquo;</div>
+            <table class="comm-table">
+              <thead>
+                <tr>
+                  <th style="width:20%;">Situasi Keseharian</th>
+                  <th style="width:28%;">Kalimat yang Sebaiknya Dihindari</th>
+                  <th style="width:22%;">Dampak Psikologisnya</th>
+                  <th style="width:30%;">Kalimat Pengganti yang Menenangkan</th>
+                </tr>
+              </thead>
+              <tbody id="comm-table-body"></tbody>
+            </table>
+          </div>
+
+          <!-- Roadmap Pemulihan 14 Hari (Poin 19) -->
+          <div class="avoid-break" style="margin-top:18px;">
+            <div style="font-weight:800; font-size:0.88rem; color:#0f172a; margin-bottom:10px;">D. Roadmap Pemulihan Terstruktur 14 Hari (Checklist Aksi)</div>
+            <div id="roadmap-grid" class="roadmap-grid"></div>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             SECTION VI: LEMBAR REFLEKSI & PANDUAN KONSULTASI LANJUTAN
+             ================================================================== -->
+        <div class="report-section">
+          <div class="report-section-title">VI. Lembar Refleksi Mandiri &amp; Panduan Konsultasi Lanjutan</div>
+
+          <!-- 3 Pertanyaan Refleksi Mandiri (Poin 20) -->
+          <div class="reflection-card avoid-break">
+            <div style="font-weight:800; font-size:0.88rem; color:#0369a1;">Lembar Self-Coaching: 3 Pertanyaan Refleksi Sesuai Profil Anda</div>
+            <div style="font-size:0.78rem; color:#475569; margin-top:3px;">Luangkan 10 menit di tempat tenang untuk menuliskan jawaban jujur atas tiga pertanyaan berikut:</div>
+            <div id="reflection-prompts-container"></div>
+          </div>
+
+          <!-- Kapan Perlu Profesional & Panduan Membawa Laporan (Poin 21) -->
+          <div class="dual-grid avoid-break">
+            <div class="insight-card" style="background:#ffffff;">
+              <div style="font-weight:800; font-size:0.86rem; color:#9f1239; margin-bottom:8px;">Tanda Objektif Perlu Bertemu Profesional</div>
+              <ul id="r-tanda-profesional" class="typo-list" style="margin:0;"></ul>
+            </div>
+            <div class="insight-card" style="background:#ffffff;">
+              <div style="font-weight:800; font-size:0.86rem; color:#0f172a; margin-bottom:8px;">Cara Membawa Laporan Ini ke Sesi Konseling</div>
+              <ul id="r-poin-konseling" class="typo-list" style="margin:0;"></ul>
+            </div>
+          </div>
+
+          <div id="r-pesan-penutup" class="closing-note avoid-break">-</div>
+        </div>
+
+      </div><!-- End #report-main-content -->
+
+      <!-- Otorisasi & Tanda Tangan Psikolog Penanggung Jawab (Poin 22) -->
+      <div class="report-footer-sign avoid-break">
+        <div class="footer-disclaimer">
+          <strong>Catatan Kerahasiaan Dokumen:</strong> Laporan ini dihasilkan secara terukur oleh sistem asesmen psikometrik <strong>APACA Consulting</strong>. Penggandaan atau penyebarluasan tanpa izin peserta/wali sangat dilarang. Gunakan hasil ini secara bijak dan empatik demi kesejahteraan akademik peserta.
+        </div>
         <div class="sign-box">
-          <p>Psikolog Penanggung Jawab,</p>
+          <p style="margin:0; font-size:0.82rem; color:#475569;">Penanggung Jawab Asesmen,</p>
           <div class="sign-space"></div>
-          <p id="r-psikolog-nama" style="font-weight: 700; text-decoration: underline;">Dra. Fitriani Rahayu, M.Psi., Psikolog</p>
-          <p id="r-psikolog-sipp" style="font-size: 0.75rem; color: #64748b;">SIPP: 2026-0819-PSI-01</p>
+          <p id="r-psikolog-nama" style="margin:0; font-weight:800; font-size:0.9rem; text-decoration:underline; color:#0f172a;">Tim Asesmen APACA</p>
+          <p id="r-psikolog-sipp" style="margin:3px 0 0 0; font-size:0.75rem; color:#64748b;">SIPP: -</p>
         </div>
       </div>
 
@@ -279,8 +1319,210 @@
   <script src="../../assets/js/pdf-exporter.js"></script>
   <script src="scoring.js"></script>
   <script>
+    /* ========================================================================
+       HELPER FUNCTIONS & SECRET DEMO ENGINE (?demo=1)
+       ======================================================================== */
+    function escapeHtml(str) {
+      return String(str == null ? "" : str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function formatTanggalIndonesia(dateObj) {
+      const bulan = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+      return `${dateObj.getDate()} ${bulan[dateObj.getMonth()]} ${dateObj.getFullYear()}`;
+    }
+
+    function exportLaporanKS16() {
+      const fileName = "Laporan_Eksekutif_KS16_AASBI.pdf";
+      if (typeof PATS_PDF !== "undefined" && typeof PATS_PDF.exportToPDF === "function") {
+        PATS_PDF.exportToPDF("report-paper", fileName);
+      } else {
+        window.print();
+      }
+    }
+
+    /**
+     * Menghasilkan paket soal dummy 40 item HANYA jika soal.json tidak ditemukan saat Mode Demo
+     */
+    function buildFallbackDemoSoal() {
+      const templates = {
+        "Academic Anxiety": [
+          "Jantung saya berdebar kencang setiap kali membayangkan ujian yang akan datang.",
+          "Pikiran saya sering mendadak kosong saat melihat lembar soal ujian.",
+          "Saya sulit tidur nyenyak pada malam sebelum ulangan atau presentasi penting.",
+          "Saya merasa sangat panik jika menyadari waktu pengerjaan ujian tinggal sedikit.",
+          "Saya sering merasa cemas berlebihan bahwa hasil belajar saya tidak akan memenuhi harapan.",
+          "Tangan saya terasa dingin atau perut mulas menjelang pembagian nilai.",
+          "Saya tetap mampu berpikir jernih meskipun soal ujian terasa sulit.",
+          "Saya merasa tenang dan percaya diri saat memasuki ruang ujian.",
+          "Saya sering membayangkan skenario terburuk jika nilai saya turun.",
+          "Ketakutan akan kegagalan akademik sering mengganggu konsentrasi belajar saya."
+        ],
+        "Emotional Exhaustion": [
+          "Saya bangun di pagi hari dalam keadaan sudah merasa sangat lelah untuk berangkat belajar.",
+          "Saya merasa energi pikiran saya benar-benar terkuras habis setelah pulang sekolah/kampus.",
+          "Saya sering mengeluh sakit kepala, pegal, atau mual ketika jadwal tugas sedang padat.",
+          "Waktu istirahat di akhir pekan terasa tidak cukup untuk memulihkan rasa lelah saya.",
+          "Saya merasa kewalahan oleh tumpukan tugas yang datang bersamaan.",
+          "Saya mudah merasa sensitif atau emosional ketika lelah belajar.",
+          "Saya memiliki stamina fisik dan mental yang prima sepanjang minggu belajar.",
+          "Saya merasa segar kembali setelah beristirahat semalam dengan cukup.",
+          "Di pertengahan hari belajar, daya fokus saya langsung menurun drastis.",
+          "Rutinitas akademik saat ini terasa menyedot habis cadangan tenaga saya."
+        ],
+        "Burnout (Cynicism)": [
+          "Saya mulai merasa bahwa usaha keras saya dalam belajar tidak banyak membawa arti.",
+          "Saya sering mengerjakan tugas sekadar menggugurkan kewajiban tanpa minat.",
+          "Saya merasa ingin menjauh dari diskusi kelas maupun kegiatan akademik.",
+          "Saya semakin sering menunda memulai tugas karena merasa jenuh dengan pelajaran.",
+          "Sekolah/kuliah belakangan ini terasa seperti rutinitas yang hambar dan membebani.",
+          "Saya kehilangan antusiasme pada mata pelajaran yang sebelumnya saya sukai.",
+          "Saya melihat manfaat nyata dari proses belajar bagi masa depan saya.",
+          "Saya merasa bangga dan bersemangat saat berhasil memecahkan materi menantang.",
+          "Saya merasa sulit terhubung secara emosional dengan lingkungan belajar saat ini.",
+          "Kadang saya berharap bisa berhenti sejenak dari seluruh tuntutan akademik."
+        ],
+        "Pressure Source": [
+          "Saya merasa terbebani oleh ketakutan akan mengecewakan ekspektasi orang tua.",
+          "Saya merasa selalu dibandingkan dengan prestasi teman sebaya atau saudara.",
+          "Persaingan nilai di lingkungan belajar saya terasa sangat kaku dan menekan.",
+          "Saya sungkan bercerita saat mengalami kesulitan belajar karena takut dinilai kurang mampu.",
+          "Tuntutan target nilai dari lingkungan sekitar membuat saya sulit menikmati proses belajar.",
+          "Saya merasa ruang istirahat saya berkurang akibat banyaknya tuntutan tambahan.",
+          "Keluarga saya memberikan dukungan hangat tanpa memaksakan standar nilai yang kaku.",
+          "Saya merasa aman mendiskusikan kegagalan belajar bersama orang tua atau guru.",
+          "Saya merasa harga diri saya di mata lingkungan sangat bergantung pada angka rapor/IPK.",
+          "Komentar sekitar terkait peringkat kelas sering membuat saya merasa tertekan."
+        ]
+      };
+
+      const questions = [];
+      let idCounter = 1;
+      for (const [dim, list] of Object.entries(templates)) {
+        list.forEach((teks, idx) => {
+          // 8 favorable, 2 unfavorable (indeks 6 dan 7)
+          questions.push({
+            id: `Q${idCounter}`,
+            dimensi: dim,
+            is_favorable: !(idx === 6 || idx === 7),
+            pertanyaan: teks
+          });
+          idCounter++;
+        });
+      }
+      return { questions };
+    }
+
+    /**
+     * Membuat jawaban dummy sesuai preset skenario demo tanpa mengubah struktur soal.json asli
+     */
+    function generateDemoPayload(presetName, soalData) {
+      const normalized = String(presetName || "moderate").toLowerCase();
+      const presetKey = ["normal", "mild", "moderate", "severe"].includes(normalized) ? normalized : "moderate";
+
+      // Profil persentase target per dimensi untuk 4 preset demo
+      const presetConfig = {
+        normal: {
+          nama: "Nadia Putri Ramadhani (Demo - Resilien)",
+          jk: "Perempuan",
+          instansi: "SMA Negeri 1 Makassar",
+          daerah: "Kota Makassar, Sulawesi Selatan",
+          kode: "DEMO-KS16-NORM",
+          targets: { "Academic Anxiety": 20, "Emotional Exhaustion": 23, "Burnout (Cynicism)": 13, "Pressure Source": 17 }
+        },
+        mild: {
+          nama: "Dimas Pratama Putra (Demo - Ringan)",
+          jk: "Laki-laki",
+          instansi: "SMA Negeri 5 Makassar",
+          daerah: "Kota Makassar, Sulawesi Selatan",
+          kode: "DEMO-KS16-MILD",
+          targets: { "Academic Anxiety": 47, "Emotional Exhaustion": 53, "Burnout (Cynicism)": 30, "Pressure Source": 37 }
+        },
+        moderate: {
+          nama: "Aulia Rahma Wijaya (Demo - Sedang + Alert)",
+          jk: "Perempuan",
+          instansi: "Universitas Hasanuddin",
+          daerah: "Kota Makassar, Sulawesi Selatan",
+          kode: "DEMO-KS16-MOD",
+          // Global ~60% (Moderate), tapi Academic Anxiety 80% -> memicu Localized Alert + Tipologi Perfeksionis Tertekan!
+          targets: { "Academic Anxiety": 80, "Emotional Exhaustion": 63, "Burnout (Cynicism)": 33, "Pressure Source": 67 }
+        },
+        severe: {
+          nama: "Raka Mahendra Kusuma (Demo - Red Flag)",
+          jk: "Laki-laki",
+          instansi: "SMA Harapan Bangsa Jakarta",
+          daerah: "Jakarta Selatan, DKI Jakarta",
+          kode: "DEMO-KS16-SEV",
+          // Global ~84% -> memicu Red Flag Krisis 2x24 Jam + Tipologi Beban Multi-Arah / Disengaged!
+          targets: { "Academic Anxiety": 83, "Emotional Exhaustion": 90, "Burnout (Cynicism)": 87, "Pressure Source": 77 }
+        }
+      };
+
+      const cfg = presetConfig[presetKey];
+      const questions = (soalData && Array.isArray(soalData.questions)) ? soalData.questions : [];
+      const grouped = {};
+      questions.forEach(q => {
+        if (!grouped[q.dimensi]) grouped[q.dimensi] = [];
+        grouped[q.dimensi].push(q);
+      });
+
+      const dummyAnswers = {};
+      for (const [dim, items] of Object.entries(grouped)) {
+        const targetPct = cfg.targets[dim] != null ? cfg.targets[dim] : 50;
+        const count = items.length;
+        // Total target skor stres di dimensi ini
+        let remainingStress = Math.round(count + (targetPct / 100) * (count * 3));
+        remainingStress = Math.max(count, Math.min(count * 4, remainingStress));
+
+        // Distribusikan skor stres (1..4) secara natural bervariasi
+        const stressScores = new Array(count).fill(1);
+        let extra = remainingStress - count;
+        let cursor = 0;
+        while (extra > 0) {
+          if (stressScores[cursor] < 4) {
+            stressScores[cursor]++;
+            extra--;
+          }
+          cursor = (cursor + 1) % count;
+        }
+
+        items.forEach((q, i) => {
+          const desiredStress = stressScores[i];
+          const isFav = Boolean(q.is_favorable);
+          const rawChoice = isFav ? desiredStress : (5 - desiredStress);
+          dummyAnswers[q.id] = Math.max(1, Math.min(4, rawChoice));
+        });
+      }
+
+      return {
+        presetKey,
+        user: {
+          nama_lengkap: cfg.nama,
+          jenis_kelamin: cfg.jk,
+          asal_instansi: cfg.instansi,
+          asal_daerah: cfg.daerah,
+          kode_akses: cfg.kode
+        },
+        answers: dummyAnswers
+      };
+    }
+
+    /* ========================================================================
+       MAIN REPORT RENDERER
+       ======================================================================== */
     document.addEventListener("DOMContentLoaded", async () => {
-      // 1. Kop Laporan
+      document.getElementById("r-tanggal").innerText = formatTanggalIndonesia(new Date());
+
+      // 1. Cek Mode Demo Rahasia (?demo=1 / ?demo=normal / ?demo=mild / ?demo=moderate / ?demo=severe)
+      const urlParams = new URLSearchParams(window.location.search);
+      const demoParam = urlParams.get("demo");
+      const isDemoMode = Boolean(demoParam && demoParam !== "0" && demoParam.toLowerCase() !== "false");
+
+      // 2. Kop Laporan dari PATS_CONFIG
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
         document.getElementById("kop-instansi-nama").innerText = org.name || "APACA CONSULTING";
@@ -288,59 +1530,157 @@
         document.getElementById("kop-instansi-alamat").innerText = org.address || "Makassar, Sulawesi Selatan";
         const logoElem = document.getElementById("kop-logo");
         logoElem.src = org.logoUrl || "../../logo.png";
-        logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
+        logoElem.onerror = () => {
+          logoElem.onerror = () => { logoElem.style.display = "none"; };
+          logoElem.src = "../../assets/images/logo.png";
+        };
+      } else {
+        const logoElem = document.getElementById("kop-logo");
+        logoElem.src = "../../logo.png";
+        logoElem.onerror = () => { logoElem.style.display = "none"; };
       }
-
-      // 2. Data Peserta
-      const user = PATS_AUTH.getSession();
-      if (user) {
-        document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
-        document.getElementById("r-kode").innerText = user.kode_akses || user.kode_kegiatan || "-";
-        document.getElementById("r-jk").innerText = user.jenis_kelamin || "-";
-        document.getElementById("r-instansi").innerText = user.asal_instansi || "Umum";
-        
-        let daerahText = "Umum";
-        if (user.asal_kabupaten || user.asal_provinsi) {
-          daerahText = `${user.asal_kabupaten || ''}, ${user.asal_provinsi || ''}`.replace(/^,\s*|\s*,\s*$/g, '');
-        } else if (user.asal_daerah) {
-          daerahText = user.asal_daerah;
-        }
-        document.getElementById("r-daerah").innerText = daerahText;
-      }
-
-      // 3. Muat Data Jawaban, Soal, dan Rubrik KS16
-      const rawAnswers = sessionStorage.getItem("pats_answers_KS16");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
-        const [resSoal, resRubrik] = await Promise.all([
-          fetch("soal.json"),
-          fetch("rubrik.json")
-        ]);
-
-        const soalData = await resSoal.json();
+        // 3. Muat rubrik.json & soal.json (soal.json punya fallback aman khusus Mode Demo)
+        const resRubrik = await fetch("rubrik.json");
+        if (!resRubrik.ok) throw new Error("Gagal memuat rubrik.json");
         const rubrikData = await resRubrik.json();
 
-        // 4. Hitung Evaluasi Engine KS16
-        const result = KS16_Scoring.evaluate(answers, soalData, rubrikData);
+        let soalData = null;
+        try {
+          const resSoal = await fetch("soal.json");
+          if (resSoal.ok) {
+            soalData = await resSoal.json();
+          }
+        } catch (_) {
+          // Ditangani di bawah
+        }
 
-        if (result.isInvalid) {
-          alert(result.message);
+        if (!soalData) {
+          if (isDemoMode) {
+            soalData = buildFallbackDemoSoal();
+          } else {
+            throw new Error("Gagal memuat soal.json");
+          }
+        }
+
+        // 4. Tentukan Sumber Data Peserta & Jawaban (Demo vs Aktual)
+        let user = null;
+        let answers = {};
+
+        if (isDemoMode) {
+          const demo = generateDemoPayload(demoParam === "1" ? "moderate" : demoParam, soalData);
+          user = demo.user;
+          answers = demo.answers;
+
+          // Tampilkan Demo Control Bar & tandai preset aktif
+          const demoBar = document.getElementById("demo-banner-bar");
+          demoBar.style.display = "block";
+          demoBar.querySelectorAll(".demo-pill").forEach(pill => {
+            if (pill.dataset.preset === demo.presetKey) pill.classList.add("active");
+          });
+        } else {
+          user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+            ? PATS_AUTH.getSession()
+            : null;
+          const rawAnswers = sessionStorage.getItem("pats_answers_KS16");
+          answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+        }
+
+        // 5. Render Biodata Peserta
+        if (user) {
+          document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
+          document.getElementById("r-kode").innerText = user.kode_akses || user.kode_kegiatan || "-";
+          document.getElementById("r-jk").innerText = user.jenis_kelamin || "-";
+          document.getElementById("r-instansi").innerText = user.asal_instansi || "Umum";
+
+          let daerahText = "Umum";
+          if (user.asal_kabupaten || user.asal_provinsi) {
+            daerahText = `${user.asal_kabupaten || ""}, ${user.asal_provinsi || ""}`.replace(/^,\s*|\s*,\s*$/g, "");
+          } else if (user.asal_daerah) {
+            daerahText = user.asal_daerah;
+          }
+          document.getElementById("r-daerah").innerText = daerahText || "Umum";
+        }
+
+        // 6. Render Meta Instrumen & Psikolog Penanggung Jawab (Sinkron 100% dari rubrik.json)
+        const psikolog = rubrikData.psikolog_penanggung_jawab || { nama: "Tim Asesmen APACA", sipp: "-" };
+        document.getElementById("r-psikolog-nama").innerText = psikolog.nama || "Tim Asesmen APACA";
+        document.getElementById("r-psikolog-sipp").innerText = `SIPP: ${psikolog.sipp || "-"}`;
+        document.getElementById("r-info-umum").innerText = rubrikData.informasi_umum || "-";
+        document.getElementById("r-catatan-etika").innerText = rubrikData.catatan_etika_skrining || "";
+
+        // Cek jika belum ada jawaban sama sekali pada mode non-demo
+        if (!isDemoMode && Object.keys(answers).length === 0) {
+          document.getElementById("report-main-content").style.display = "none";
+          document.getElementById("validity-strip").style.display = "none";
+          document.getElementById("invalid-state-box").style.display = "block";
+          document.getElementById("invalid-state-msg").innerText = "Data jawaban asesmen KS16 belum ditemukan di sesi ini. Silakan selesaikan pengisian instrumen terlebih dahulu.";
           return;
         }
 
-        if (user && typeof KS16_Scoring.sendRekapToGAS === "function") {
-          KS16_Scoring.sendRekapToGAS(answers, user, result);
+        // 7. Jalankan Engine Evaluasi KS16 v2.0
+        const result = KS16_Scoring.evaluate(answers, soalData, rubrikData, user);
+
+        // Render Validitas Respon
+        if (result.validity) {
+          const valBadge = document.getElementById("r-validity-badge");
+          valBadge.innerText = result.validity.status;
+          valBadge.className = `validity-badge ${result.validity.badge_class || "valid-good"}`;
+          document.getElementById("r-validity-desc").innerText = result.validity.deskripsi || "-";
+          document.getElementById("r-validity-meta").innerText = `${result.validity.totalAnswered}/${result.validity.totalQuestions} Butir Terisi`;
         }
 
-        // 5. Render Ringkasan Global & Red Flag
-        const idx = result.globalStressIndex || 0;
-        document.getElementById("r-overall-index").innerText = `${idx}%`;
+        // Tangani Invalid (Careless Responding) secara elegan
+        if (result.isInvalid) {
+          document.getElementById("report-main-content").style.display = "none";
+          document.getElementById("invalid-state-box").style.display = "block";
+          document.getElementById("invalid-state-msg").innerText = result.message;
+          return;
+        }
 
+        // 8. Kirim Rekap ke Google Apps Script HANYA BILA BUKAN MODE DEMO
+        if (!isDemoMode && user && typeof KS16_Scoring.sendRekapToGAS === "function") {
+          KS16_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.log("[KS16 DEMO MODE] sendRekapToGAS dilewati agar tidak mencemari Google Sheets.");
+        }
+
+        // 9. Peringatan Dini 2 Lapis (Red Flag Global & Localized High Risk)
+        if (result.isRedFlag) {
+          const rfBanner = document.getElementById("red-flag-banner");
+          rfBanner.style.display = "block";
+          if (result.protokolRedFlag && result.protokolRedFlag.peringatan_sistem) {
+            document.getElementById("r-redflag-title").innerText = result.protokolRedFlag.peringatan_sistem;
+          }
+          const rfSteps = (result.protokolRedFlag && Array.isArray(result.protokolRedFlag.prosedur_darurat_2x24_jam))
+            ? result.protokolRedFlag.prosedur_darurat_2x24_jam
+            : [];
+          document.getElementById("r-redflag-steps").innerHTML = rfSteps
+            .map(step => `<li>${escapeHtml(step.replace(/^\d+\.\s*/, ""))}</li>`)
+            .join("");
+        } else if (result.hasLocalizedWarning) {
+          const locBanner = document.getElementById("localized-alert-banner");
+          locBanner.style.display = "block";
+          const locMeta = (result.protokolRedFlag && result.protokolRedFlag.localized_risk_warning) || {};
+          document.getElementById("r-localized-title").innerText = locMeta.judul || "CATATAN PERHATIAN KHUSUS (LOCALIZED HIGH RISK)";
+          document.getElementById("r-localized-desc").innerText = locMeta.deskripsi || "-";
+          document.getElementById("r-localized-chips").innerHTML = result.localizedAlerts
+            .map(a => `<span class="localized-chip">${escapeHtml(a.judul_dimensi)}: ${a.percentage}% (${escapeHtml(a.kondisi)})</span>`)
+            .join("");
+        }
+
+        // 10. Section I: Skor Global, Sintesis Eksekutif & Burnout Trajectory Meter
+        const idx = result.globalStressIndex || 0;
         const norm = result.globalNorm || {};
+        document.getElementById("r-overall-index").innerText = `${idx}%`;
+        document.getElementById("r-tscore-pill").innerText = `Norma: ${norm.t_score || "-"}`;
+        document.getElementById("r-raw-total").innerText = `Skor Mentah: ${result.totalRawScore} / ${result.maxRawScore || 160}`;
         document.getElementById("r-global-kategori").innerText = norm.kategori || "-";
         document.getElementById("r-global-deskripsi").innerText = norm.deskripsi_kondisi || "-";
         document.getElementById("r-global-dampak").innerText = norm.dampak_akademik || "-";
+        document.getElementById("r-global-tindakan").innerText = norm.tindakan_lanjutan || "-";
+        document.getElementById("r-executive-summary").innerText = result.ringkasanEksekutif || "-";
 
         const badgeElem = document.getElementById("r-overall-badge");
         badgeElem.innerText = norm.label_status || "NORMAL";
@@ -350,98 +1690,277 @@
           idx > 25 ? "badge-mild" : "badge-normal"
         );
 
-        if (result.isRedFlag) {
-          document.getElementById("red-flag-banner").style.display = "block";
-        }
+        const activeFase = norm.fase_burnout || (idx > 75 ? 4 : idx > 50 ? 3 : idx > 25 ? 2 : 1);
+        document.getElementById("r-trajectory-grid").innerHTML = (result.tahapanBurnoutMeter || []).map(step => `
+          <div class="traj-step ${step.fase === activeFase ? "active" : ""}">
+            <div class="traj-num">Fase ${step.fase}</div>
+            <div class="traj-title">${escapeHtml(step.judul)}</div>
+            <div class="traj-range">${escapeHtml(step.rentang)}</div>
+            <div class="traj-desc">${escapeHtml(step.ringkasan)}</div>
+          </div>
+        `).join("");
+        document.getElementById("r-proj-dibiarkan").innerText = norm.proyeksi_jika_dibiarkan || "-";
+        document.getElementById("r-proj-ditangani").innerText = norm.proyeksi_jika_ditangani || "-";
 
-        // 6. Render Bar Chart 4 Dimensi
-        const dimLabels = Object.keys(result.dimensionScores);
-        const dimValues = Object.values(result.dimensionScores);
-        const dimColors = dimValues.map(v => v >= 76 ? '#dc2626' : v >= 51 ? '#f59e0b' : v >= 26 ? '#0284c7' : '#10b981');
+        // 11. Section II: Bar Chart 4 Dimensi + Garis Zona Risiko (Warna 100% Sinkron dengan Tabel)
+        const chartLabelsMap = {
+          "Academic Anxiety": "Kecemasan Akademik",
+          "Emotional Exhaustion": "Kelelahan Emosional",
+          "Burnout (Cynicism)": "Kejenuhan (Cynicism)",
+          "Pressure Source": "Sumber Tekanan"
+        };
+        const orderedRows = result.dimensionRows || [];
+        const chartLabels = orderedRows.map(r => chartLabelsMap[r.dimensi] || r.dimensi);
+        const chartValues = orderedRows.map(r => r.percentage);
+        const chartColors = chartValues.map(v => v >= 61 ? "#dc2626" : v >= 41 ? "#d97706" : "#059669");
 
-        new Chart(document.getElementById('aasbiBarChart').getContext('2d'), {
-          type: 'bar',
+        const riskZoneLinesPlugin = {
+          id: "riskZoneLines",
+          afterDatasetsDraw(chart) {
+            const { ctx, chartArea: { left, right }, scales: { y } } = chart;
+            const drawThreshold = (value, color, label) => {
+              const yPos = y.getPixelForValue(value);
+              ctx.save();
+              ctx.beginPath();
+              ctx.setLineDash([5, 4]);
+              ctx.lineWidth = 1.25;
+              ctx.strokeStyle = color;
+              ctx.moveTo(left, yPos);
+              ctx.lineTo(right, yPos);
+              ctx.stroke();
+              ctx.fillStyle = color;
+              ctx.font = "700 10px Inter, sans-serif";
+              ctx.textAlign = "right";
+              ctx.fillText(label, right - 4, yPos - 4);
+              ctx.restore();
+            };
+            drawThreshold(40, "#059669", "Batas Aman (40%)");
+            drawThreshold(61, "#dc2626", "Ambang Kritis (61%)");
+          }
+        };
+
+        new Chart(document.getElementById("aasbiBarChart").getContext("2d"), {
+          type: "bar",
           data: {
-            labels: ['Kecemasan Akademik', 'Kelelahan Emosional', 'Kejenuhan (Cynicism)', 'Sumber Tekanan'],
+            labels: chartLabels,
             datasets: [{
-              data: dimValues,
-              backgroundColor: dimColors,
-              borderRadius: 6
+              data: chartValues,
+              backgroundColor: chartColors,
+              borderRadius: 7,
+              barPercentage: 0.56
             }]
           },
           options: {
             responsive: true,
+            maintainAspectRatio: false,
+            animation: false,
             scales: {
-              y: { beginAtZero: true, max: 100 }
+              y: {
+                beginAtZero: true,
+                max: 100,
+                ticks: { callback: v => `${v}%`, font: { size: 11 } },
+                grid: { color: "#f1f5f9" }
+              },
+              x: {
+                ticks: { font: { size: 11, weight: "600" }, color: "#0f172a" },
+                grid: { display: false }
+              }
             },
-            plugins: { legend: { display: false } }
-          }
+            plugins: {
+              legend: { display: false },
+              tooltip: { callbacks: { label: ctx => ` Indeks Elevasi: ${ctx.raw}%` } }
+            }
+          },
+          plugins: [riskZoneLinesPlugin]
         });
 
-        // 7. Render Tabulasi & Detail Kartu Dimensi
+        // Tipologi Profil
+        const typo = result.tipologi || {};
+        document.getElementById("r-typo-code").innerText = typo.kode_tipe || "T-";
+        document.getElementById("r-typo-nama").innerText = typo.nama_tipe || "-";
+        document.getElementById("r-typo-tagline").innerText = typo.tagline || "-";
+        document.getElementById("r-typo-dinamika").innerText = typo.dinamika_batin || "-";
+        document.getElementById("r-typo-fokus").innerText = typo.fokus_utama_penanganan || "-";
+        document.getElementById("r-typo-jebakan").innerHTML = (typo.jebakan_pola_pikir || [])
+          .map(j => `<li>${escapeHtml(j)}</li>`)
+          .join("");
+
+        // Primary Stressor vs Protective Factor
+        const st = result.primaryStressor || {};
+        document.getElementById("r-stressor-judul").innerText = st.judul_dimensi || "-";
+        document.getElementById("r-stressor-score").innerText = `Indeks: ${st.percentage || 0}% — ${st.kondisi || "-"}`;
+        document.getElementById("r-stressor-desc").innerText = st.interpretasi || "-";
+
+        const pf = result.protectiveFactor || {};
+        document.getElementById("r-protective-label").innerText = pf.label_kekuatan || pf.judul_dimensi || "-";
+        document.getElementById("r-protective-score").innerText = `${pf.judul_dimensi || "-"}: ${pf.percentage || 0}% (Area Paling Stabil)`;
+        document.getElementById("r-protective-desc").innerText = pf.penjelasan_kekuatan || "-";
+
+        // Analisa Arah Tekanan (Internal vs Eksternal)
+        const dir = result.arahTekanan || {};
+        document.getElementById("r-dir-judul").innerText = dir.judul || "-";
+        document.getElementById("r-meter-internal").style.width = `${dir.internalAvg || 0}%`;
+        document.getElementById("r-val-internal").innerText = `${dir.internalAvg || 0}%`;
+        document.getElementById("r-meter-external").style.width = `${dir.externalScore || 0}%`;
+        document.getElementById("r-val-external").innerText = `${dir.externalScore || 0}%`;
+        document.getElementById("r-dir-penjelasan").innerText = dir.penjelasan || "-";
+        document.getElementById("r-dir-arahan").innerText = dir.arahan_strategis || "-";
+
+        // 12. Section III: Tabulasi & Kartu Bedah Mendalam 4 Dimensi
         const tbody = document.getElementById("score-table-body");
-        tbody.innerHTML = "";
+        tbody.innerHTML = orderedRows.map(row => {
+          const levelColor = row.percentage >= 61 ? "#dc2626" : row.percentage >= 41 ? "#d97706" : "#059669";
+          return `
+            <tr>
+              <td style="text-align:left; font-weight:700; color:#0f172a;">${escapeHtml(row.judul_dimensi)}</td>
+              <td>${row.rs} / ${row.maxRs || 40}</td>
+              <td><strong style="font-family:ui-monospace, monospace;">${row.percentage}%</strong></td>
+              <td><span style="font-weight:800; color:${levelColor};">${escapeHtml(row.level)}</span></td>
+              <td style="font-size:0.8rem; color:#334155;">${escapeHtml(row.kondisi)}</td>
+            </tr>
+          `;
+        }).join("");
 
         const cardsContainer = document.getElementById("dimension-cards-container");
-        cardsContainer.innerHTML = "";
-
-        result.dimensionRows.forEach(row => {
-          // Table Row
-          const tr = document.createElement("tr");
-          tr.innerHTML = `
-            <td style="text-align: left; font-weight: 600; color: #0f172a;">${row.dimensi}</td>
-            <td>${row.rs} / 40</td>
-            <td><strong>${row.percentage}%</strong></td>
-            <td><span style="font-weight:700; color:${row.percentage >= 61 ? '#dc2626' : row.percentage >= 41 ? '#d97706' : '#059669'};">${row.level}</span></td>
-          `;
-          tbody.appendChild(tr);
-
-          // Card Detail
-          const card = document.createElement("div");
-          card.className = "dimensi-card";
-          card.innerHTML = `
-            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #f1f5f9; padding-bottom:8px; margin-bottom:10px;">
-              <div style="font-weight: 800; color: #0f172a; font-size: 1rem;">${row.judul_dimensi}</div>
-              <div style="font-weight:700; font-size:0.88rem; color: #e11d48;">Indeks: ${row.percentage}% (${row.kondisi})</div>
+        cardsContainer.innerHTML = orderedRows.map(row => {
+          const accent = row.percentage >= 61 ? "#dc2626" : row.percentage >= 41 ? "#d97706" : "#059669";
+          const tandaList = (row.tanda_keseharian || []).map(t => `<li>${escapeHtml(t)}</li>`).join("");
+          const aksiList = (row.langkah_praktis || []).map(a => `<li>${escapeHtml(a)}</li>`).join("");
+          return `
+            <div class="dimensi-card avoid-break" style="border-left: 5px solid ${accent};">
+              <div class="dim-card-head">
+                <div>
+                  <div style="font-weight:800; color:#0f172a; font-size:0.96rem;">${escapeHtml(row.judul_dimensi)}</div>
+                  <div style="font-size:0.76rem; color:#64748b; margin-top:2px;">${escapeHtml(row.deskripsi)}</div>
+                </div>
+                <div style="text-align:right; white-space:nowrap;">
+                  <span style="display:inline-block; font-weight:800; font-size:0.82rem; color:${accent}; background:#f8fafc; border:1px solid #e2e8f0; padding:4px 10px; border-radius:8px;">
+                    ${row.percentage}% &bull; ${escapeHtml(row.kondisi)}
+                  </span>
+                </div>
+              </div>
+              <p style="font-size:0.84rem; color:#334155; line-height:1.56; margin:0 0 8px 0;">${escapeHtml(row.interpretasi)}</p>
+              <div style="font-size:0.79rem; color:#475569; margin-bottom:8px;">
+                <strong>Implikasi Jangka Menengah:</strong> ${escapeHtml(row.dampak_jangka_menengah)}
+              </div>
+              <div class="dim-sub-grid">
+                <div class="dim-sub-box">
+                  <strong style="color:#0f172a;">Tanda Keseharian yang Sering Muncul:</strong>
+                  <ul>${tandaList}</ul>
+                </div>
+                <div class="dim-sub-box" style="background:#fffafa; border-color:#fecdd3;">
+                  <strong style="color:#9f1239;">Langkah Praktis Prioritas:</strong>
+                  <ul>${aksiList}</ul>
+                </div>
+              </div>
             </div>
-            <p style="font-size: 0.88rem; color: #334155; margin-bottom: 8px; line-height: 1.5;">${row.interpretasi}</p>
-            <div style="font-size: 0.85rem; color: #9f1239; background: #fff1f2; padding: 10px 14px; border-radius: 6px; border-left: 4px solid #e11d48;">
-              <strong>Saran Pengembangan:</strong> ${row.saran_pengembangan}
+          `;
+        }).join("");
+
+        // Top Personal Triggers (Poin 14)
+        const triggers = result.topPersonalTriggers || [];
+        if (triggers.length > 0) {
+          document.getElementById("top-triggers-section").style.display = "block";
+          document.getElementById("top-triggers-list").innerHTML = triggers.map(tr => `
+            <div class="trigger-item">
+              <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:4px;">
+                <span style="font-weight:700; font-size:0.74rem; color:#be123c; text-transform:uppercase;">${escapeHtml(tr.judul_dimensi)}</span>
+                <span style="font-size:0.73rem; font-weight:700; color:#475569;">Respon Peserta: ${escapeHtml(tr.responseLabel)}</span>
+              </div>
+              <div style="color:#0f172a; font-style:italic;">&ldquo;${escapeHtml(tr.text)}&rdquo;</div>
+            </div>
+          `).join("");
+        }
+
+        // 13. Section IV: Matriks Prediksi Dampak Akademik (Poin 15)
+        document.getElementById("impact-matrix-grid").innerHTML = (result.matriksDampak || []).map(item => `
+          <div class="impact-card avoid-break">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
+              <strong style="font-size:0.86rem; color:#0f172a;">${escapeHtml(item.nama_area)}</strong>
+              <span class="risk-pill risk-${escapeHtml(item.tingkat_risiko)}">Risiko ${escapeHtml(item.tingkat_risiko)} (${item.skor_risiko}%)</span>
+            </div>
+            <p style="margin:0; font-size:0.8rem; color:#334155; line-height:1.5;">${escapeHtml(item.deskripsi)}</p>
+          </div>
+        `).join("");
+
+        // 14. Section V: Playbook Pemulihan, Micro-Interventions, Komunikasi Ortu & Roadmap 14 Hari
+        const renderGuidanceList = (arr) => (arr || []).map(g => `
+          <div class="guidance-item">
+            <strong style="color:#0f172a;">${escapeHtml(g.judul)}:</strong> ${escapeHtml(g.isi)}
+          </div>
+        `).join("");
+
+        const panduan = result.panduanIntervensi || {};
+        document.getElementById("guidance-siswa").innerHTML = renderGuidanceList(panduan.untuk_siswa);
+        document.getElementById("guidance-ortu").innerHTML = renderGuidanceList(panduan.untuk_orang_tua);
+        document.getElementById("guidance-sekolah").innerHTML = renderGuidanceList(panduan.untuk_sekolah_dan_guru);
+
+        // Micro-Interventions
+        const tools = result.microInterventions || [];
+        const microGrid = document.getElementById("micro-interventions-grid");
+        if (tools.length === 3) {
+          microGrid.style.gridTemplateColumns = "repeat(3, 1fr)";
+        }
+        microGrid.innerHTML = tools.map(tool => `
+          <div class="micro-card avoid-break">
+            <div style="font-size:0.68rem; font-weight:800; color:#0369a1; text-transform:uppercase; letter-spacing:0.6px;">Fokus: ${escapeHtml(tool.sumber_dimensi || "")}</div>
+            <div style="font-weight:800; font-size:0.9rem; color:#0f172a; margin:3px 0;">${escapeHtml(tool.nama_teknik)}</div>
+            <div style="font-size:0.74rem; font-weight:700; color:#64748b; margin-bottom:6px;">Durasi: ${escapeHtml(tool.durasi)}</div>
+            <div style="font-size:0.79rem; color:#334155; line-height:1.45; margin-bottom:6px;">${escapeHtml(tool.tujuan)}</div>
+            <ol class="micro-steps">
+              ${(tool.langkah || []).map(l => `<li>${escapeHtml(l)}</li>`).join("")}
+            </ol>
+          </div>
+        `).join("");
+
+        // Panduan Komunikasi Orang Tua
+        document.getElementById("comm-table-body").innerHTML = (result.panduanKomunikasiOrtu || []).map(row => `
+          <tr>
+            <td><strong>${escapeHtml(row.konteks)}</strong></td>
+            <td class="comm-avoid">${escapeHtml(row.hindari)}</td>
+            <td style="color:#475569;">${escapeHtml(row.mengapa_memicu_stres)}</td>
+            <td class="comm-say">${escapeHtml(row.katakan_ini)}</td>
+          </tr>
+        `).join("");
+
+        // Roadmap 14 Hari
+        const rm = result.roadmap14Hari;
+        if (rm) {
+          const renderWeek = (wk, accent) => `
+            <div class="roadmap-col avoid-break" style="border-top: 4px solid ${accent};">
+              <div style="font-weight:800; font-size:0.9rem; color:#0f172a;">${escapeHtml(wk.judul)}</div>
+              <div style="font-size:0.78rem; color:#64748b; margin-top:3px;">${escapeHtml(wk.fokus)}</div>
+              <ul class="roadmap-list">
+                ${(wk.aksi || []).map(a => `<li><span class="check-square"></span><span>${escapeHtml(a)}</span></li>`).join("")}
+              </ul>
             </div>
           `;
-          cardsContainer.appendChild(card);
-        });
-
-        // 8. Render Panduan Intervensi Koping
-        const koping = rubrikData.panduan_intervensi_dan_koping || {};
-        
-        if (koping.untuk_siswa) {
-          document.getElementById("guidance-siswa").innerHTML = `
-            <p><strong>Efisiensi Studi:</strong> ${koping.untuk_siswa.efisiensi_studi}</p>
-            <p><strong>Kebersihan Mental:</strong> ${koping.untuk_siswa.kebersihan_mental}</p>
-            <p><strong>Reframing Kognitif:</strong> ${koping.untuk_siswa.reframing_kognitif}</p>
-          `;
+          document.getElementById("roadmap-grid").innerHTML =
+            renderWeek(rm.minggu_1, "#e11d48") + renderWeek(rm.minggu_2, "#059669");
         }
 
-        if (koping.untuk_orang_tua) {
-          document.getElementById("guidance-ortu").innerHTML = `
-            <p><strong>Dukungan Emosional:</strong> ${koping.untuk_orang_tua.dukungan_emosional}</p>
-            <p><strong>Komunikasi Terbuka:</strong> ${koping.untuk_orang_tua.komunikasi_terbuka}</p>
-            <p><strong>Ruang Pemulihan:</strong> ${koping.untuk_orang_tua.ruang_pemulihan}</p>
-          `;
-        }
+        // 15. Section VI: Refleksi Mandiri & Panduan Konsultasi Lanjutan
+        const prompts = (typo && Array.isArray(typo.pertanyaan_refleksi)) ? typo.pertanyaan_refleksi : [];
+        document.getElementById("reflection-prompts-container").innerHTML = prompts.map((p, i) => `
+          <div class="reflection-prompt">
+            <strong>Refleksi ${i + 1}:</strong> ${escapeHtml(p)}
+          </div>
+        `).join("");
 
-        if (koping.untuk_sekolah_dan_guru) {
-          document.getElementById("guidance-sekolah").innerHTML = `
-            <p><strong>Penyesuaian Beban:</strong> ${koping.untuk_sekolah_dan_guru.penyesuaian_beban}</p>
-            <p><strong>Iklim Inklusi:</strong> ${koping.untuk_sekolah_dan_guru.iklim_inklusi}</p>
-            <p><strong>Akses Konseling:</strong> ${koping.untuk_sekolah_dan_guru.akses_konseling}</p>
-          `;
-        }
+        const kons = result.panduanKonsultasi || {};
+        document.getElementById("r-tanda-profesional").innerHTML = (kons.tanda_perlu_profesional || [])
+          .map(t => `<li>${escapeHtml(t)}</li>`)
+          .join("");
+        document.getElementById("r-poin-konseling").innerHTML = (kons.poin_diskusi_konseling || [])
+          .map(p => `<li>${escapeHtml(p)}</li>`)
+          .join("");
+        document.getElementById("r-pesan-penutup").innerText = kons.pesan_penutup_psikolog || "";
 
       } catch (err) {
         console.error("Gagal memuat data laporan KS16:", err);
-        alert("Terjadi kesalahan saat memuat file data pendukung laporan AASBI.");
+        document.getElementById("report-main-content").style.display = "none";
+        document.getElementById("invalid-state-box").style.display = "block";
+        document.getElementById("invalid-state-msg").innerText = "Terjadi kesalahan saat memuat file data pendukung laporan AASBI. Pastikan file rubrik.json dan soal.json tersedia di folder tes.";
       }
     });
   </script>
