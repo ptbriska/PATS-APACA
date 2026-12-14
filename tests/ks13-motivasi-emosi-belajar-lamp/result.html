@@ -1086,9 +1086,10 @@
 
       // 3. Muat soal.json & rubrik.json
       try {
+        const cacheBuster = `?v=${Date.now()}`;
         const [resSoal, resRubrik] = await Promise.all([
-          fetch("soal.json"),
-          fetch("rubrik.json")
+          fetch("soal.json" + cacheBuster, { cache: "no-store" }),
+          fetch("rubrik.json" + cacheBuster, { cache: "no-store" })
         ]);
 
         const soalData = await resSoal.json();
