@@ -822,6 +822,84 @@
   <script src="../../assets/js/pdf-exporter.js"></script>
   <script src="scoring.js"></script>
   <script>
+    // =========================================================================
+    // HELPER UJI DEMO (?demo=1) — ISOLASI DATA DUMMY & PROTEKSI APPS SCRIPT
+    // =========================================================================
+    const IS_DEMO_MODE = new URLSearchParams(window.location.search).get("demo") === "1";
+
+    function injectDemoBanner() {
+      const topBar = document.querySelector(".no-print .container");
+      if (!topBar) return;
+      const badge = document.createElement("span");
+      badge.style.cssText = "background:#fef3c7; color:#92400e; border:1px solid #f59e0b; padding:6px 12px; border-radius:6px; font-size:0.78rem; font-weight:800; letter-spacing:0.3px;";
+      badge.innerText = "🧪 MODE DEMO (?demo=1) — Data Dummy Aktif | Tidak Dikirim ke Spreadsheet";
+      topBar.insertBefore(badge, topBar.lastElementChild);
+    }
+
+    function buildDummyAnswersKU9(soalData, rubrikData, shapeType = "best_worst") {
+      const items = Array.isArray(soalData)
+        ? soalData
+        : (soalData.soal || soalData.questions || soalData.items || soalData.data || []);
+
+      const dummy = {};
+      const slightMissIdx = new Set([3, 8, 13, 18]); // ~80% presisi agar grafik & analisis gap terlihat realistis
+
+      items.forEach((q, idx) => {
+        const qId = q.id !== undefined ? q.id : (idx + 1);
+
+        // Deteksi kunci opsi dari struktur soal
+        let optKeys = ["A", "B", "C", "D"];
+        const rawOpts = q.opsi || q.options || q.pilihan || q.choices;
+        if (Array.isArray(rawOpts) && rawOpts.length > 0) {
+          if (typeof rawOpts[0] === "object" && rawOpts[0] !== null) {
+            optKeys = rawOpts.map((o, i) => o.kode || o.key || o.id || o.label || String.fromCharCode(65 + i));
+          } else {
+            optKeys = rawOpts.map((_, i) => String.fromCharCode(65 + i));
+          }
+        } else if (rawOpts && typeof rawOpts === "object") {
+          optKeys = Object.keys(rawOpts);
+        }
+
+        // Cari kunci terbaik & terburuk bila tersedia di soal.json / rubrik.json
+        const rubrikKeyObj = (rubrikData && (rubrikData.kunci || rubrikData.scoring_key || rubrikData.jawaban))
+          ? (rubrikData.kunci || rubrikData.scoring_key || rubrikData.jawaban)[qId]
+          : null;
+        const scoreMap = q.skor || q.bobot || q.weights || (rubrikKeyObj && (rubrikKeyObj.skor || rubrikKeyObj.bobot));
+
+        let bestKey = q.kunci_best || q.best || (q.kunci && q.kunci.best) || (rubrikKeyObj && rubrikKeyObj.best) || optKeys[0];
+        let worstKey = q.kunci_worst || q.worst || (q.kunci && q.kunci.worst) || (rubrikKeyObj && rubrikKeyObj.worst) || optKeys[optKeys.length - 1];
+
+        if (scoreMap && typeof scoreMap === "object" && !Array.isArray(scoreMap)) {
+          const sorted = Object.entries(scoreMap).sort((a, b) => Number(b[1]) - Number(a[1]));
+          if (sorted.length >= 2) {
+            bestKey = sorted[0][0];
+            worstKey = sorted[sorted.length - 1][0];
+          }
+        }
+
+        // Simulasikan sedikit variasi pilihan pada beberapa nomor agar profil tidak kaku 100%
+        if (slightMissIdx.has(idx) && optKeys.length >= 3) {
+          const altBest = optKeys.find(k => k !== bestKey && k !== worstKey);
+          if (altBest) bestKey = altBest;
+        }
+        if (bestKey === worstKey && optKeys.length >= 2) {
+          worstKey = optKeys.find(k => k !== bestKey) || optKeys[optKeys.length - 1];
+        }
+
+        if (shapeType === "most_least") {
+          dummy[qId] = { most: bestKey, least: worstKey };
+        } else if (shapeType === "terbaik_terburuk") {
+          dummy[qId] = { terbaik: bestKey, terburuk: worstKey };
+        } else if (shapeType === "single") {
+          dummy[qId] = bestKey;
+        } else {
+          dummy[qId] = { best: bestKey, worst: worstKey };
+        }
+      });
+
+      return dummy;
+    }
+
     function escapeHtml(str) {
       if (str === null || str === undefined) return "";
       return String(str)
@@ -857,6 +935,10 @@
     }
 
     document.addEventListener("DOMContentLoaded", async () => {
+      if (IS_DEMO_MODE) {
+        injectDemoBanner();
+      }
+
       // 1. Kop Laporan
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -868,10 +950,19 @@
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 2. Data Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+      // 2. Data Peserta (Gunakan biodata dummy jika ?demo=1 dan belum ada sesi login)
+      const sessionUser = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
         ? PATS_AUTH.getSession()
         : null;
+
+      const user = sessionUser || (IS_DEMO_MODE ? {
+        nama_lengkap: "Budi Santoso, S.E., M.M. (Kandidat Demo)",
+        kode_akses: "DEMO-KU9-2026",
+        jenis_kelamin: "Laki-laki",
+        asal_instansi: "PT Nusantara Strategis Indonesia",
+        asal_kabupaten: "Kota Makassar",
+        asal_provinsi: "Sulawesi Selatan"
+      } : null);
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -890,7 +981,7 @@
 
       // 3. Muat Data Jawaban, Soal, dan Rubrik KU9
       const rawAnswers = sessionStorage.getItem("pats_answers_KU9");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -901,16 +992,33 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
 
+        // Injeksi jawaban dummy otomatis saat mode ?demo=1 aktif
+        if (IS_DEMO_MODE) {
+          answers = buildDummyAnswersKU9(soalData, rubrikData, "best_worst");
+        }
+
         // 4. Evaluasi Engine KU9 v2.0
-        const result = KU9_Scoring.evaluate(answers, soalData, rubrikData);
+        let result = KU9_Scoring.evaluate(answers, soalData, rubrikData);
+
+        // Fallback otomatis bentuk kunci jawaban jika engine skoring memakai nama properti lain
+        if (IS_DEMO_MODE && result.isInvalid) {
+          for (const shape of ["most_least", "terbaik_terburuk", "single"]) {
+            answers = buildDummyAnswersKU9(soalData, rubrikData, shape);
+            result = KU9_Scoring.evaluate(answers, soalData, rubrikData);
+            if (!result.isInvalid) break;
+          }
+        }
 
         if (result.isInvalid) {
           alert(result.message);
           return;
         }
 
-        if (user && typeof KU9_Scoring.sendRekapToGAS === "function") {
+        // Kirim rekap ke Google Apps Script HANYA jika bukan mode demo
+        if (!IS_DEMO_MODE && user && typeof KU9_Scoring.sendRekapToGAS === "function") {
           KU9_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (IS_DEMO_MODE) {
+          console.info("[DEMO MODE] Submit data ke Google Apps Script dinonaktifkan.");
         }
 
         // ===================================================================
