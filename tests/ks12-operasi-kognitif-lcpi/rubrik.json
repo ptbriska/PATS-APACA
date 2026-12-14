@@ -1,313 +1,955 @@
 {
   "kode_tes": "KS12",
   "nama_tes": "APACA Learning Cognitive Process Inventory (LCPI)",
+  "versi_rubrik": "2.0-Comprehensive",
   "psikolog_penanggung_jawab": {
-    "nama": "Dra. Fitriani Rahayu, M.Psi., Psikolog",
-    "sipp": "2026-0819-PSI-01"
+    "nama": "Tim Asesmen APACA",
+    "sipp": "-"
   },
-  "informasi_umum": "APACA Learning Cognitive Process Inventory (LCPI) memetakan operasi mental dan arsitektur kognitif internal otak siswa saat menyerap, memproses, menyimpan, dan menerapkan informasi akademik. Instrumen ini tidak mengukur teknik luar belajar (apa yang dilakukan), melainkan dinamika sistem berpikir internal individu saat berinteraksi dengan materi pelajaran.",
+  "informasi_umum": "APACA Learning Cognitive Process Inventory (LCPI) memetakan arsitektur pemrosesan kognitif internal peserta tes jenjang SD hingga SMA saat menerima, mengolah, menyimpan, dan menerapkan materi pelajaran. Instrumen ini tidak mengukur tingkat kecerdasan bawaan (IQ) maupun sekadar kebiasaan belajar luar, melainkan mekanisme kerja mental internal yang menentukan seberapa efisien otak memproses tuntutan akademik sehari-hari.",
+  "validitas_pengerjaan": {
+    "valid_optimal": {
+      "status": "VALID & LAYAK INTERPRETASI PENUH",
+      "badge_class": "badge-advanced",
+      "deskripsi": "Pola distribusi jawaban peserta tes pada 108 butir pernyataan menunjukkan variasi yang wajar dan reflektif. Hasil profil kognitif ini dapat dijadikan acuan utama dalam menyusun strategi belajar dan pendampingan."
+    },
+    "cenderung_ekstrem": {
+      "status": "VALID DENGAN CATATAN (POLA RESPON EKSTREM)",
+      "badge_class": "badge-developing",
+      "deskripsi": "Peserta tes cenderung sering memilih opsi jawaban di ujung skala (sangat setuju atau sangat tidak setuju). Interpretasi tetap dapat digunakan, namun pendamping disarankan mengonfirmasi kembali temuan dengan observasi keseharian belajar agar gambaran tidak terlalu hitam-putih."
+    },
+    "cenderung_tengah": {
+      "status": "VALID DENGAN CATATAN (POLA RESPON MODERAT)",
+      "badge_class": "badge-developing",
+      "deskripsi": "Peserta tes banyak memilih opsi jawaban tengah atau berhati-hati dalam menilai diri sendiri. Profil yang muncul mungkin tampak lebih datar dari potensi atau hambatan aslinya, sehingga perhatikan dimensi yang relatif paling tinggi dan paling rendah sebagai kompas utama."
+    },
+    "tidak_valid_seragam": {
+      "status": "TIDAK VALID (INATTENTIVE RESPONDING)",
+      "badge_class": "badge-impaired",
+      "deskripsi": "Jawaban terdeteksi seragam pada seluruh 108 butir pernyataan. Profil tidak dapat diinterpretasikan dan peserta tes disarankan mengulang pengerjaan dalam kondisi fokus dan tenang."
+    }
+  },
   "norma_kategorisasi_global": [
     {
       "rentang_skor_persen": "81% - 100%",
       "t_score": "T ≥ 63",
       "kategori": "Sangat Otomatis (Advanced)",
       "label_status": "OTOMATIS & EFISIEN",
-      "deskripsi_kondisi": "Operasi mental kognitif berjalan sangat otomatis, cepat, dan mendalam. Anda memiliki efisiensi pemrosesan memori dan kelincahan penalaran yang luar biasa dalam menyerap materi rumit.",
-      "dampak_akademik": "Daya tangkap materi sangat cepat, pemahaman konseptual kuat, dan mampu menyelesaikan persoalan tingkat tinggi (HOTS) dengan beban mental yang minimal.",
-      "tindakan_lanjutan": "Berikan tantangan akademik berbasis riset, kompetensi, atau pemecahan masalah nyata untuk mengoptimalkan potensi kreativitas dan transfer kognitif."
+      "deskripsi_kondisi": "Operasi mental kognitif peserta tes berjalan sangat otomatis, cepat, dan terstruktur. Sistem berpikir mampu menyerap materi baru yang kompleks sekaligus menalarnya secara mendalam dengan kelelahan mental yang rendah.",
+      "dampak_akademik": "Daya tangkap terhadap pelajaran sangat cepat, pemahaman konsep melekat kuat, dan peserta tes siap menghadapi soal penalaran tingkat tinggi (HOTS), proyek riset, maupun kompetisi akademik.",
+      "tindakan_lanjutan": "Berikan pengayaan materi lintas bidang, proyek pemecahan masalah nyata, serta peran tutor sebaya agar potensi kognitif tidak mengalami kejenuhan di kelas reguler."
     },
     {
       "rentang_skor_persen": "61% - 80%",
       "t_score": "55 ≤ T < 63",
       "kategori": "Efisien (Proficient)",
       "label_status": "MAHIR",
-      "deskripsi_kondisi": "Proses kognitif internal berjalan lancar pada sebagian besar mata pelajaran. Sistem berpikir Anda mampu mengolah data kompleks dengan kecepatan dan ketepatan yang tergolong baik.",
-      "dampak_akademik": "Prestasi akademik tergolong stabil, mampu mengikuti alur pengajaran abstrak, namun memerlukan sedikit waktu tambahan pada materi yang memerlukan manipulasi variabel memori masif.",
-      "tindakan_lanjutan": "Pertajam kemampuan kritis dan elaborasi analogi saat berhadapan dengan konsep-konsep lintas bidang studi."
+      "deskripsi_kondisi": "Arsitektur pemrosesan kognitif peserta tes bekerja lancar dan efektif pada sebagian besar mata pelajaran. Otak mampu mengolah informasi abstrak maupun prosedural dengan kecepatan dan ketepatan yang baik.",
+      "dampak_akademik": "Performa belajar cenderung stabil dan mandiri. Peserta tes hanya sesekali membutuhkan waktu tambahan atau strategi bantu ketika menghadapi materi yang menuntut pengolahan banyak variabel sekaligus.",
+      "tindakan_lanjutan": "Fokuskan pengembangan pada penajaman dimensi terendah dan latihan variasi soal non-rutin agar kemampuan belajar naik dari sekadar stabil menjadi unggul."
     },
     {
       "rentang_skor_persen": "41% - 60%",
       "t_score": "45 ≤ T < 55",
       "kategori": "Moderat (Developing)",
       "label_status": "BERKEMBANG",
-      "deskripsi_kondisi": "Cukup mampu memproses materi pelajaran standar. Namun, operasi kognitif cenderung mengalami perlambatan atau penurunan akurasi saat dihadapkan pada materi yang terlalu padat atau abstrak.",
-      "dampak_akademik": "Hasil belajar sangat bergantung pada pola penyajian materi dari guru; mudah lelah jika informasi disampaikan sekaligus tanpa pemecahan bertahap.",
-      "tindakan_lanjutan": "Gunakan teknik pemecahan materi (chunking) dan alat bantu representasi visual (diagram/skema) untuk mempermudah penyandian memori."
+      "deskripsi_kondisi": "Peserta tes mampu memproses materi pelajaran standar dengan cukup baik, namun sistem kognitifnya masih sensitif terhadap beban informasi yang terlalu padat, cepat, atau terlalu abstrak.",
+      "dampak_akademik": "Capaian belajar sangat dipengaruhi oleh cara guru menjelaskan dan keteraturan metode belajar mandiri. Peserta tes dapat memahami pelajaran dengan baik bila materi dipecah bertahap disertai contoh konkret.",
+      "tindakan_lanjutan": "Terapkan strategi manajemen beban kognitif (chunking), catatan visual, dan latihan terarah pada dua dimensi prioritas selama 30 hari ke depan."
     },
     {
       "rentang_skor_persen": "21% - 40%",
       "t_score": "37 ≤ T < 45",
       "kategori": "Terbatas (Constrained)",
       "label_status": "HAMBATAN KOGNITIF",
-      "deskripsi_kondisi": "Mengalami hambatan fungsional pada rantai pemrosesan kognitif. Otak sering mengalami ketiadaan ruang memori kerja (Working Memory Overload) atau kesulitan memadukan fakta baru dengan konsep lama.",
-      "dampak_akademik": "Sering merasa 'kehabisan kapasitas berpikir' di pertengahan penjelasan, cepat bingung pada soal rumit, dan nilai akademik cenderung fluktuatif.",
-      "tindakan_lanjutan": "Diperlukan penyesuaian beban kognitif (Cognitive Load Management) serta bantuan media catatan eksternal untuk meredakan ketegangan memori."
+      "deskripsi_kondisi": "Peserta tes mengalami hambatan fungsional yang cukup terasa pada rantai pemrosesan informasi. Otak cepat kehabisan ruang olah (overload) saat harus menyimak, mengingat, dan menalar secara bersamaan.",
+      "dampak_akademik": "Peserta tes sering merasa cepat lelah atau 'blank' di tengah pelajaran, nilai ulangan fluktuatif, dan kerap kesulitan mengikuti tempo kelas yang cepat meski sebenarnya sudah berusaha keras.",
+      "tindakan_lanjutan": "Segera terapkan penyesuaian beban belajar, gunakan alat bantu ingatan eksternal (daftar langkah/rumus, skema visual), dan lakukan pendampingan bertahap dari guru, mentor, atau orang tua."
     },
     {
       "rentang_skor_persen": "0% - 20%",
       "t_score": "T < 37",
       "kategori": "Sangat Terbatas (Impaired)",
       "label_status": "SANGAT TERBATAS",
-      "deskripsi_kondisi": "Menunjukkan hambatan pemrosesan kognitif yang serius. Sistem berpikir sangat cepat kewalahan saat menerima arus informasi pelajaran harian.",
-      "dampak_akademik": "Risiko tinggi mengalami hambatan belajar berat, frustrasi akademik, dan ketertinggalan pemahaman konsep dasar.",
-      "tindakan_lanjutan": "Diperlukan intervensi remedial khusus individual dengan penyederhanaan beban materi menjadi unit-unit mikro."
+      "deskripsi_kondisi": "Terdapat indikasi hambatan pemrosesan kognitif yang signifikan di sebagian besar tahapan belajar. Arus informasi kelas harian terasa terlalu berat dan cepat memicu kelelahan mental.",
+      "dampak_akademik": "Berisiko tinggi mengalami ketertinggalan konsep dasar, penurunan rasa percaya diri akademik, serta keengganan menghadapi tugas yang terlihat panjang atau rumit.",
+      "tindakan_lanjutan": "Diperlukan pendampingan individual yang terstruktur dengan penyederhanaan materi ke unit mikro serta evaluasi lanjutan bersama guru BK atau psikolog pendidikan."
     }
   ],
+  "arketipe_kognitif": {
+    "conceptual_architect": {
+      "nama_arketipe": "The Conceptual Architect",
+      "julukan": "Perancang Peta Makna & Struktur Visual",
+      "cara_kerja_alami": "Otak peserta tes bekerja paling optimal ketika mampu melihat 'gambaran besar' dan menerjemahkan penjelasan abstrak menjadi struktur konsep atau visualisasi mental yang rapi. Peserta tes tidak betah menghafal potongan fakta tanpa mengerti letaknya dalam kerangka utuh.",
+      "keunggulan_utama": [
+        "Cepat menangkap inti pelajaran dan memisahkan prinsip utama dari detail tambahan.",
+        "Ingatan bertahan lama apabila materi dipetakan dalam diagram, skema, atau alur cerita konsep.",
+        "Mampu menjelaskan ulang materi rumit dengan bahasa sendiri secara terstruktur."
+      ],
+      "titik_rawan": [
+        "Cepat bosan atau terhambat pada tugas hafalan mekanis yang disajikan tanpa konteks makna.",
+        "Terkadang terlalu fokus merapikan pemahaman konsep hingga kurang melatih kecepatan eksekusi soal teknis."
+      ],
+      "kondisi_belajar_ideal": "Belajar dimulai dari peta konsep (mind map) atau rangkuman bab terlebih dahulu sebelum masuk ke detail latihan soal."
+    },
+    "analytical_strategist": {
+      "nama_arketipe": "The Analytical Strategist",
+      "julukan": "Penalar Logis & Penguji Kebenaran",
+      "cara_kerja_alami": "Otak peserta tes digerakkan oleh ketajaman logika sebab-akibat dan sikap kritis terhadap informasi. Peserta tes secara alami suka mengurai masalah menjadi bagian kecil, memeriksa bukti, dan memastikan setiap kesimpulan punya alasan rasional yang kuat.",
+      "keunggulan_utama": [
+        "Unggul dalam pembuktian logika, analisis data, perbandingan argumen, dan soal cerita analitis.",
+        "Tidak mudah terkecoh oleh soal jebakan atau informasi yang asumsinya lemah.",
+        "Mampu mengambil keputusan pemecahan masalah secara objektif dan runtut."
+      ],
+      "titik_rawan": [
+        "Bisa mengalami 'kelumpuhan analisis' saat menghadapi tugas terbuka yang tidak memiliki satu jawaban benar yang pasti.",
+        "Terkadang tampak kritis berlebihan atau lambat memulai tugas bila petunjuk dirasa belum sepenuhnya logis."
+      ],
+      "kondisi_belajar_ideal": "Belajar berbasis studi kasus, debat ilmiah, eksperimen pembuktian, dan latihan soal yang menantang alur penalaran."
+    },
+    "creative_synthesizer": {
+      "nama_arketipe": "The Creative Synthesizer",
+      "julukan": "Penggagas Ide & Perangkai Analogi",
+      "cara_kerja_alami": "Otak peserta tes sangat kaya dalam mengaitkan materi pelajaran dengan pengalaman nyata, imajinasi, serta ide-ide baru di luar pola standar. Peserta tes belajar paling hidup ketika diberi ruang bereksplorasi, membuat analogi sendiri, dan menciptakan karya orisinal.",
+      "keunggulan_utama": [
+        "Mampu menemukan cara penyelesaian alternatif yang cerdik dan tidak kaku pada satu rumus tunggal.",
+        "Menonjol pada tugas proyek, penulisan kreatif, presentasi, dan perancangan solusi inovatif.",
+        "Mudah menghidupkan materi abstrak melalui perumpamaan sehari-hari."
+      ],
+      "titik_rawan": [
+        "Rentan terdistraksi oleh ide baru di tengah pengerjaan tugas rutin yang menuntut ketelitian langkah demi langkah.",
+        "Terkadang ide besar di kepala sulit tertuang rapi jika tidak dibantu kerangka kerja tertulis."
+      ],
+      "kondisi_belajar_ideal": "Belajar berbasis proyek (project-based learning), diskusi terbuka, simulasi nyata, dengan bantuan daftar periksa (checklist) agar ide tuntas dieksekusi."
+    },
+    "agile_problem_solver": {
+      "nama_arketipe": "The Agile Problem-Solver",
+      "julukan": "Eksekutor Adaptif Lintas Konteks",
+      "cara_kerja_alami": "Otak peserta tes memiliki kelincahan tinggi dalam menahan beberapa informasi sekaligus lalu menerapkannya pada situasi atau variasi soal yang belum pernah ditemui sebelumnya. Peserta tes tumbuh paling cepat melalui praktik langsung dan tantangan nyata.",
+      "keunggulan_utama": [
+        "Adaptif menghadapi perubahan format soal ujian dan soal terapan lintas bab.",
+        "Mampu mengolah informasi prosedural secara gesit di bawah batas waktu ujian.",
+        "Cepat belajar dari uji coba (trial and error) dan umpan balik langsung."
+      ],
+      "titik_rawan": [
+        "Cenderung terburu-buru langsung mengerjakan soal sebelum membaca penuh nuansa teori atau asumsi tersembunyi.",
+        "Kurang sabar pada sesi pemaparan teori panjang tanpa contoh penerapan praktis."
+      ],
+      "kondisi_belajar_ideal": "Belajar aktif lewat variasi soal bertingkat, simulasi kasus nyata, dan evaluasi kesalahan langsung setelah latihan."
+    },
+    "methodical_processor": {
+      "nama_arketipe": "The Methodical Processor",
+      "julukan": "Penyerap Fokus & Pengolah Teratur",
+      "cara_kerja_alami": "Otak peserta tes memiliki gerbang penerimaan informasi yang tertib, fokus, dan disiplin. Peserta tes mampu menyimak instruksi secara utuh, menahan detail penting dengan rapi, dan bekerja paling meyakinkan ketika alur belajar terstruktur langkah demi langkah.",
+      "keunggulan_utama": [
+        "Stamina fokus yang stabil saat menyimak guru, membaca teks panjang, dan mengerjakan latihan terstruktur.",
+        "Teliti dalam mengikuti prosedur kerja, urutan langkah hitungan, dan detail instruksi tugas.",
+        "Cepat menguasai materi yang disajikan secara sistematis dan berulang."
+      ],
+      "titik_rawan": [
+        "Bisa merasa ragu atau terhambat ketika diminta langsung memodifikasi konsep ke kasus asing tanpa contoh awal.",
+        "Perlu dorongan tambahan untuk berani mempertanyakan materi atau mencoba cara di luar buku teks."
+      ],
+      "kondisi_belajar_ideal": "Belajar dengan jadwal teratur, panduan langkah kerja jelas, lalu secara bertahap diberi tantangan variasi soal dan diskusi terbuka."
+    },
+    "balanced_generalist": {
+      "nama_arketipe": "The Balanced Cognitive All-Rounder",
+      "julukan": "Pemroses Seimbang & Serba Bisa",
+      "cara_kerja_alami": "Arsitektur kognitif peserta tes berkembang merata dari tahap penerimaan informasi, pendalaman konsep, hingga penerapan kreatif. Tidak ada satu sisi yang tertinggal tajam sehingga peserta tes fleksibel beradaptasi di berbagai karakter mata pelajaran.",
+      "keunggulan_utama": [
+        "Fleksibel berpindah antara pelajaran hitungan, bacaan konseptual, hingga tugas proyek kreatif.",
+        "Minim risiko kemacetan parah karena tiap tahap pemrosesan saling menopang dengan harmonis.",
+        "Mampu mengikuti beragam gaya mengajar guru tanpa banyak hambatan."
+      ],
+      "titik_rawan": [
+        "Karena cenderung nyaman di zona aman yang serba cukup, peserta tes kadang belum terdorong mengasah satu bidang keunggulan spesifik hingga level luar biasa."
+      ],
+      "kondisi_belajar_ideal": "Kombinasi belajar mandiri yang terstruktur dengan tantangan proyek mendalam sesuai minat utama untuk melahirkan spesialisasi unggulan."
+    },
+    "developing_explorer": {
+      "nama_arketipe": "The Emerging Cognitive Builder",
+      "julukan": "Pembangun Fondasi Strategi Belajar",
+      "cara_kerja_alami": "Sistem pemrosesan kognitif peserta tes saat ini berada pada fase pembangunan fondasi. Potensi belajar tetap ada, namun otak masih membutuhkan struktur bantuan eksternal, tempo penyajian yang lebih tenang, dan strategi kerja yang jelas agar energi mental tidak cepat terkuras.",
+      "keunggulan_utama": [
+        "Memiliki ruang pertumbuhan yang sangat besar begitu strategi belajar yang tepat mulai diterapkan secara rutin.",
+        "Mampu menyerap materi dengan baik apabila disajikan secara konkret, bertahap, dan bebas tekanan berlebih."
+      ],
+      "titik_rawan": [
+        "Mudah kewalahan menghadapi penjelasan cepat, tugas menumpuk, atau soal panjang tanpa pemecahan langkah.",
+        "Rentan mengira dirinya 'tidak mampu' padahal yang dibutuhkan adalah penyesuaian cara belajar, bukan sekadar menambah jam belajar."
+      ],
+      "kondisi_belajar_ideal": "Pendampingan hangat berbasis sesi singkat (15-20 menit), contoh konkret sebelum teori, serta perayaan kemajuan kecil tiap minggu."
+    }
+  },
+  "analisis_keseimbangan_profil": {
+    "merata": {
+      "label": "Profil Seimbang (Balanced Profile)",
+      "kriteria": "Selisih dimensi tertinggi dan terendah ≤ 20%",
+      "deskripsi_klinis": "Distribusi kekuatan kognitif peserta tes tergolong sangat merata di seluruh 9 dimensi. Tidak terdapat ketimpangan tajam antara daya serap awal, pemahaman, dan penerapan.",
+      "implikasi_belajar": "Performa antar mata pelajaran cenderung konsisten. Kenaikan skor biasanya dapat dicapai dengan menaikkan kualitas strategi belajar secara menyeluruh.",
+      "saran_penanganan": "Pertahankan stabilitas ini sambil memilih 1-2 dimensi favorit untuk diasah menjadi keunggulan khas peserta tes."
+    },
+    "bergelombang": {
+      "label": "Profil Bergelombang Moderat (Moderately Varied)",
+      "kriteria": "Selisih dimensi tertinggi dan terendah 21% - 34%",
+      "deskripsi_klinis": "Peserta tes memiliki spesialisasi kognitif yang mulai terlihat jelas—ada beberapa dimensi yang bekerja sangat lincah, sementara sebagian lainnya masih berperan sebagai pendukung.",
+      "implikasi_belajar": "Peserta tes akan tampak menonjol pada mata pelajaran yang cocok dengan dimensi puncaknya, tetapi membutuhkan upaya ekstra pada tugas yang menuntut dimensi terendahnya.",
+      "saran_penanganan": "Gunakan dimensi terkuat sebagai 'jembatan' untuk melatih dimensi terendah agar jurang performa antar jenis tugas tidak melebar."
+    },
+    "asimetris_tajam": {
+      "label": "Profil Asimetris Tajam (Spiky / Asynchronous Profile)",
+      "kriteria": "Selisih dimensi tertinggi dan terendah ≥ 35%",
+      "deskripsi_klinis": "Terdapat kontras yang sangat tajam antara puncak kekuatan dan titik lemah kognitif peserta tes. Dalam psikologi pendidikan, profil ini sering dialami peserta tes cerdas yang kerap disalahpahami sebagai 'kurang teliti' atau 'tidak konsisten'.",
+      "implikasi_belajar": "Hasil belajar dapat terlihat ekstrem: sangat brilian pada satu jenis evaluasi (misalnya diskusi/konsep), namun merosot drastis pada format lain (misalnya hitung cepat atau hafalan detail).",
+      "saran_penanganan": "Hindari menyamaratakan beban belajar atau melabeli peserta tes malas. Prioritaskan perbaikan pada 2 dimensi terendah sekaligus akomodasi cara belajar agar potensi puncaknya tidak tersandera."
+    }
+  },
+  "fase_kognitif": {
+    "akuisisi_input": {
+      "nama_fase": "Fase 1: Gerbang Input & Akuisisi Informasi",
+      "dimensi_terkait": ["Attention", "Encoding", "Working Memory"],
+      "fungsi_utama": "Mengatur seberapa stabil fokus masuk ke otak, seberapa kuat informasi diterjemahkan menjadi jejak memori, dan seberapa lega ruang olah sementara saat menyimak pelajaran.",
+      "interpretasi": {
+        "optimal": "Gerbang penerimaan informasi sangat prima. Peserta tes mampu menyimak materi padat, menyandikannya dengan cepat, dan menahan banyak detail di kepala tanpa cepat lelah.",
+        "efisien": "Proses masuknya informasi berjalan lancar. Peserta tes dapat mengikuti alur penjelasan guru dengan baik dan hanya perlu bantuan catatan rapi pada materi berkapasitas besar.",
+        "berkembang": "Penerimaan informasi cukup berjalan pada materi sederhana, namun mudah tersendat bila penjelasan guru terlalu cepat, panjang, atau minim media visual.",
+        "perlu_penguatan": "Terjadi hambatan utama di gerbang masuk informasi. Materi sering sudah terputus atau menguap sebelum sempat masuk ke tahap pemahaman mendalam."
+      },
+      "pesan_dominan": "Kekuatan terbesar peserta tes berada di hulu pembelajaran: daya serap, ketertiban fokus, dan ketahanan menangkap informasi awal menjadi modal utama.",
+      "pesan_bocor": "Kebocoran energi belajar paling sering terjadi di tahap awal (saat menyimak/membaca). Memperbaiki fokus, catatan visual, dan kertas corat-coret akan memberi dampak perbaikan paling cepat."
+    },
+    "integrasi_proses": {
+      "nama_fase": "Fase 2: Mesin Integrasi & Pembentukan Makna",
+      "dimensi_terkait": ["Comprehension", "Elaboration", "Reasoning"],
+      "fungsi_utama": "Mengolah informasi mentah menjadi pemahaman konseptual yang utuh, menghubungkannya dengan pengetahuan lama, serta merangkainya dalam logika sebab-akibat.",
+      "interpretasi": {
+        "optimal": "Mesin pemahaman dan penalaran bekerja sangat tajam. Peserta tes tidak sekadar tahu 'apa' jawabannya, tetapi benar-benar mengerti 'mengapa' dan 'bagaimana' konsep saling terhubung.",
+        "efisien": "Peserta tes mampu membangun pemahaman konsep dan alur logika dengan baik pada sebagian besar materi pelajaran.",
+        "berkembang": "Peserta tes menangkap garis besar materi, tetapi pemahaman sering masih di permukaan dan membutuhkan lebih banyak contoh nyata agar konsep benar-benar melekat.",
+        "perlu_penguatan": "Informasi cenderung tertahan sebagai hafalan terpisah-pisah. Peserta tes sangat terbantu jika pelajaran selalu diawali analogi konkret sebelum masuk ke definisi abstrak."
+      },
+      "pesan_dominan": "Keunggulan utama peserta tes berada di ruang pengolahan makna: kuat dalam memahami konsep, merangkai analogi, dan menyusun alur logika.",
+      "pesan_bocor": "Tantangan utama berada di tahap pencernaan makna. Peserta tes perlu mengurangi belajar hafalan pasif dan memperbanyak latihan menjelaskan konsep dengan kata-kata sendiri."
+    },
+    "aplikasi_output": {
+      "nama_fase": "Fase 3: Aplikasi, Evaluasi & Daya Cipta (HOTS)",
+      "dimensi_terkait": ["Critical Thinking", "Transfer", "Creativity"],
+      "fungsi_utama": "Menguji ketepatan informasi secara kritis, memindahkan konsep ke soal atau situasi baru yang asing, serta menghasilkan solusi orisinal.",
+      "interpretasi": {
+        "optimal": "Kesiapan berpikir tingkat tinggi (HOTS) sangat menonjol. Peserta tes lincah menguji kebenaran argumen, menghadapi soal modifikasi baru, dan menciptakan solusi orisinal.",
+        "efisien": "Peserta tes cukup tangkas menerapkan ilmu ke variasi tugas baru dan mulai mampu menilai kualitas argumen secara mandiri.",
+        "berkembang": "Peserta tes nyaman pada soal yang polanya mirip contoh, namun masih perlu latihan bertahap untuk soal studi kasus terbuka, jebakan premis, atau proyek inovatif.",
+        "perlu_penguatan": "Pemahaman peserta tes masih sangat terikat pada contoh standar di buku. Diperlukan latihan variasi konteks dan pertanyaan terbuka agar ilmu bisa dipakai secara fleksibel."
+      },
+      "pesan_dominan": "Kekuatan paling menonjol peserta tes berada di hilir (output HOTS): lincah mengkritisi, memodifikasi, dan mencipta solusi pada tantangan baru.",
+      "pesan_bocor": "Hambatan paling terasa muncul saat ujian berbentuk soal cerita baru, soal jebakan, atau proyek terbuka. Peserta tes perlu dibiasakan mengerjakan variasi soal di luar pola buku paket."
+    }
+  },
+  "dinamika_kompensasi": {
+    "high_integrasi_low_input": {
+      "judul": "Kompensasi Logika Menutup Gerbang Input",
+      "narasi": "Peserta tes sebenarnya memiliki pemahaman dan penalaran yang baik, sehingga selama ini mampu 'menebak alur besar' pelajaran meski sempat kehilangan fokus atau lupa detail rumus. Strategi kompensasi ini menyelamatkan nilai di tingkat dasar, tetapi cepat menguras stamina saat masuk materi panjang yang padat detail teknis."
+    },
+    "high_output_low_input": {
+      "judul": "Kelincahan Ide & HOTS Menarik Beban Memori",
+      "narasi": "Peserta tes memiliki daya kritis, kreativitas, atau adaptasi tinggi yang membuat jawabannya sering cerdas dan unik. Namun karena fondasi fokus/memori kerja di awal lebih rendah, peserta tes kerap kehilangan poin justru pada hal-hal teknis sepele seperti salah salin angka, lupa instruksi kecil, atau tugas tidak rapi."
+    },
+    "high_input_low_integrasi": {
+      "judul": "Ketekunan Fokus & Hafalan Menutup Celah Konsep",
+      "narasi": "Peserta tes mengandalkan ketekunan menyimak dan daya ingat untuk mengejar ketertinggalan pemahaman konsep. Cara ini membuat peserta tes tampak rajin dan aman pada ulangan hafalan langsung, tetapi mendadak kewalahan ketika soal menuntut penjelasan sebab-akibat atau hubungan antarbab."
+    },
+    "high_input_low_output": {
+      "judul": "Kepatuhan Pola Standar Menutup Celah Transfer",
+      "narasi": "Peserta tes sangat rapi menyerap materi dan mengikuti contoh guru, sehingga nilai latihan harian cenderung baik. Namun otak terbiasa bekerja di dalam rel contoh yang sudah dikenal; begitu format ujian diubah menjadi studi kasus baru, rasa percaya diri peserta tes mudah goyah."
+    },
+    "high_integrasi_low_output": {
+      "judul": "Paham di Dalam Kepala, Tertahan Saat Eksekusi Kasus Baru",
+      "narasi": "Peserta tes mengerti teori dan mekanisme pelajaran saat dibahas di kelas, tetapi belum terbiasa menerjemahkan pemahaman itu menjadi evaluasi kritis atau solusi pada soal yang dimodifikasi. Akibatnya nilai ujian sering terasa lebih rendah dari tingkat kepahaman sebenarnya."
+    },
+    "balanced_strong": {
+      "judul": "Sinergi Lintas Fase yang Harmonis",
+      "narasi": "Tidak ditemukan kompensasi paksa yang melelahkan otak. Kemampuan menyerap informasi, mengolah makna, dan menerapkan solusi saling menguatkan secara efisien sehingga peserta tes memiliki cadangan energi mental yang baik untuk tantangan akademik lebih tinggi."
+    },
+    "global_developing": {
+      "judul": "Beban Kerja Merata yang Membutuhkan Penopang Eksternal",
+      "narasi": "Karena seluruh fase masih berada pada tahap penguatan, otak peserta tes belum memiliki satu fase dominan yang cukup kuat untuk menopang fase lain secara otomatis. Kunci sukses bukan memaksa belajar lebih lama, melainkan membangun alat bantu eksternal (visual, checklist, sesi singkat) secara konsisten."
+    }
+  },
+  "analisis_cognitive_bottleneck": [
+    {
+      "id": "working_memory_overload",
+      "nama_pola": "Working Memory Overload (Kemacetan Memori Kerja)",
+      "tingkat_prioritas": "TINGGI",
+      "kriteria_skor": "Comprehension / Reasoning tinggi (≥ 65% atau selisih ≥ 28%) sementara Working Memory rendah (≤ 45%)",
+      "akar_mekanisme": "Peserta tes memiliki daya paham konsep dan penalaran yang baik, tetapi ruang olah sementara di otaknya cepat penuh. Akibatnya, informasi langkah awal sering terhapus sebelum langkah akhir selesai dihitung atau ditulis.",
+      "tanda_nyata_di_kelas": "Sering tahu cara mengerjakan soal saat ditanya lisan, namun sering salah hitung di tengah jalan, tertukar tanda positif/negatif, atau bingung saat membaca soal cerita yang panjang.",
+      "intervensi_cepat": "Biasakan 'mengosongkan kepala ke atas kertas': tuliskan semua angka diketahui, rumus singkat, dan setiap langkah perantara di kertas corat-coret—jangan menghitung lebih dari dua langkah di dalam kepala."
+    },
+    {
+      "id": "encoding_deficit_high_attention",
+      "nama_pola": "Encoding Deficit with High Attention (Fokus Menyimak Tanpa Jejak Memori)",
+      "tingkat_prioritas": "TINGGI",
+      "kriteria_skor": "Attention tinggi (≥ 65% atau selisih ≥ 28%) sementara Encoding rendah (≤ 45%)",
+      "akar_mekanisme": "Peserta tes tekun duduk tenang dan mendengarkan penjelasan dalam waktu lama, namun otak kesulitan menerjemahkan kata-kata guru menjadi gambaran mental atau skema ingatan yang tahan lama.",
+      "tanda_nyata_di_kelas": "Terlihat sangat memperhatikan di kelas dan rajin mencatat salinan papan tulis, tetapi materi cepat menguap dalam 1-2 hari dan bingung saat mengulang bacaan menjelang ulangan.",
+      "intervensi_cepat": "Terapkan teknik Dual Coding: setiap selesai membaca 1 paragraf atau menyimak 1 subbab, wajib ubah teks menjadi simbol, panah sebab-akibat, atau sketsa sederhana di pinggir catatan."
+    },
+    {
+      "id": "low_transfer_agility",
+      "nama_pola": "Low Transfer Agility (Pemahaman Terkunci pada Contoh Asal)",
+      "tingkat_prioritas": "TINGGI",
+      "kriteria_skor": "Comprehension tinggi (≥ 65% atau selisih ≥ 28%) sementara Transfer rendah (≤ 45%)",
+      "akar_mekanisme": "Peserta tes memahami pelajaran dengan baik dalam konteks contoh pertama yang diajarkan guru, tetapi skema pengetahuannya masih kaku menempel pada bentuk soal lama.",
+      "tanda_nyata_di_kelas": "Lancar mengerjakan PR dan latihan buku paket, namun nilainya turun tajam saat ulangan menggunakan cerita baru, grafik berbeda, atau gabungan dua bab sekaligus.",
+      "intervensi_cepat": "Setelah menguasai satu konsep, wajib latih minimal 3 bentuk soal berbeda (soal langsung, soal cerita kehidupan nyata, dan soal terbalik yang menanyakan variabel awal)."
+    },
+    {
+      "id": "critical_thinking_disconnect",
+      "nama_pola": "Critical Thinking Disconnect (Penalaran Cepat Tanpa Filter Premis)",
+      "tingkat_prioritas": "SEDANG-TINGGI",
+      "kriteria_skor": "Reasoning tinggi (≥ 65% atau selisih ≥ 28%) sementara Critical Thinking rendah (≤ 45%)",
+      "akar_mekanisme": "Peserta tes lincah merangkai logika dan menarik kesimpulan, tetapi belum otomatis memeriksa keabsahan data awal atau jebakan asumsi di dalam soal.",
+      "tanda_nyata_di_kelas": "Langkah pengerjaan terlihat rapi dan meyakinkan, tetapi jawaban akhir keliru karena luput melihat satu kata kunci pengecualian ('kecuali', 'bukan', atau satuan yang belum disamakan).",
+      "intervensi_cepat": "Terapkan aturan 'Cek Premis 10 Detik': sebelum menghitung atau menjawab, garis bawahi syarat soal, satuan data, dan kata kunci pengecualian terlebih dahulu."
+    },
+    {
+      "id": "creative_execution_gap",
+      "nama_pola": "Creative–Execution Gap (Kaya Ide, Tersendat Fokus & Eksekusi)",
+      "tingkat_prioritas": "SEDANG-TINGGI",
+      "kriteria_skor": "Creativity tinggi (≥ 65% atau selisih ≥ 28%) sementara Attention atau Working Memory rendah (≤ 45%)",
+      "akar_mekanisme": "Otak peserta tes sangat aktif memproduksi ide dan asosiasi baru, namun kendali fokus dan memori kerjanya belum cukup kuat menahan satu jalur pekerjaan hingga tuntas.",
+      "tanda_nyata_di_kelas": "Antusias dan brilian saat sesi curah pendapat atau awal proyek, tetapi tugas sering terbengkalai di tengah jalan, melewati tenggat waktu, atau kehilangan detail persyaratan guru.",
+      "intervensi_cepat": "Gunakan 'Kotak Parkir Ide' (kertas kecil di samping meja untuk mencatat ide baru yang muncul mendadak agar tidak mengganggu tugas utama) dan pecah proyek menjadi daftar periksa 15 menitan."
+    },
+    {
+      "id": "surface_memorizer_trap",
+      "nama_pola": "Surface Memorizer Trap (Jebakan Hafalan Permukaan)",
+      "tingkat_prioritas": "SEDANG-TINGGI",
+      "kriteria_skor": "Attention atau Encoding cukup/tinggi (≥ 55% dan selisih ≥ 25%) sementara Comprehension atau Elaboration rendah (≤ 45%)",
+      "akar_mekanisme": "Peserta tes memusatkan energi belajar pada membaca berulang-ulang dan menghafal redaksi kalimat buku tanpa membangun jaring makna dan contoh kontekstual.",
+      "tanda_nyata_di_kelas": "Mampu menyebutkan definisi buku secara persis, namun langsung buntu ketika diminta menjelaskan dengan bahasa sendiri atau menjawab pertanyaan 'mengapa hal ini terjadi?'.",
+      "intervensi_cepat": "Ganti metode baca ulang pasif dengan Teknik Feynman: tutup buku, lalu jelaskan ulang 1 konsep seolah sedang mengajari adik kelas menggunakan contoh kehidupan sehari-hari."
+    },
+    {
+      "id": "analytical_paralysis",
+      "nama_pola": "Analytical Rigidity (Logika Tajam, Kaku pada Tugas Terbuka)",
+      "tingkat_prioritas": "SEDANG",
+      "kriteria_skor": "Reasoning dan Critical Thinking tinggi (≥ 65%) sementara Creativity rendah (≤ 45%)",
+      "akar_mekanisme": "Filter evaluasi dan logika peserta tes bekerja sangat ketat sejak awal, sehingga ide-ide mentah yang belum sempurna langsung dikritik dan dihentikan sebelum sempat berkembang.",
+      "tanda_nyata_di_kelas": "Sangat kuat pada soal pilihan ganda dan hitungan pasti, tetapi lama menatap kertas kosong saat mendapat tugas membuat esai bebas, proyek inovasi, atau karya kreatif.",
+      "intervensi_cepat": "Pisahkan sesi 'Mencipta' dan sesi 'Mengkritik': beri waktu 5 menit pertama untuk menulis minimal 5 ide kasar tanpa boleh menilai salah atau benar, baru seleksi secara logis setelahnya."
+    },
+    {
+      "id": "global_cognitive_fatigue",
+      "nama_pola": "Global Cognitive Overload (Kelelahan Beban Kognitif Menyeluruh)",
+      "tingkat_prioritas": "PRIORITAS UTAMA",
+      "kriteria_skor": "Indeks Global CPI ≤ 40% atau minimal 5 dari 9 dimensi berada pada kategori Perlu Penguatan (≤ 40%)",
+      "akar_mekanisme": "Bukan hanya satu titik yang tersumbat, melainkan kapasitas pemrosesan dari hulu hingga hilir sedang berada di bawah tuntutan beban kurikulum saat ini, sehingga energi mental cepat habis sebelum materi tuntas dipelajari.",
+      "tanda_nyata_di_kelas": "Peserta tes tampak cepat lelah, sering menunda tugas karena terasa terlalu berat sejak dilihat, mudah kehilangan kepercayaan diri saat belajar, dan membutuhkan pengulangan penjelasan berkali-kali.",
+      "intervensi_cepat": "Kurangi durasi sesi belajar menjadi blok mikro (15 menit belajar + 5 menit jeda gerak), kurangi target menjadi 1 konsep kunci per sesi, dan bangun kembali rasa percaya diri lewat tugas bertingkat dari mudah ke sedang."
+    }
+  ],
+  "status_bebas_bottleneck": {
+    "judul": "Alur Pemrosesan Kognitif Bebas Sumbatan Kritis",
+    "deskripsi": "Tidak terdeteksi adanya jurang penyumbatan fungsional (cognitive bottleneck) yang kritis antar dimensi pada profil peserta tes saat ini. Aliran informasi dari tahap masuk, pengolahan makna, hingga penerapan berjalan selaras dengan kapasitas globalnya."
+  },
   "rubrik_dimensi": {
     "Attention": {
       "judul_dimensi": "Attention (Atensi & Kendali Fokus Mental)",
-      "deskripsi_umum": "Mengukur kapasitas otak dalam mengarahkan, mempertahankan (sustained), memfilter pengganggu (selective), dan memindahkan fokus mental (switching) antar stimulus pelajaran.",
+      "fase": "akuisisi_input",
+      "deskripsi_umum": "Mengukur kemampuan otak mengarahkan, mempertahankan konsentrasi dalam durasi tertentu, menyaring gangguan sekitar, serta memindahkan fokus secara mulus antar tugas pelajaran.",
+      "latihan_mingguan_30_hari": "Latihan Sesi Fokus Bertahap (Pomodoro Mikro 15-20 menit): singkirkan gawai dari jangkauan pandang, pasang pengatur waktu, beri tanda centang kecil di kertas setiap kali pikiran sempat melayang lalu kembalikan fokus ke bacaan.",
       "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Atensi Tajam & Resisten Distraksi",
-          "operasi_mental": "Sistem atensi eksekutif mampu menyaring stimulus tidak relevan dan mempertahankan saluran pemrosesan materi dalam durasi panjang.",
-          "dampak_akademik": "Konsentrasi belajar stabil, tidak mudah buyar oleh suara bising, dan mampu berpindah antartugas secara mulus.",
-          "mitigasi_kognitif": "Pertahankan stamina atensi dengan menyelingi sesi belajar intensif menggunakan jeda waktu singkat."
+        "Sangat Optimal (81% - 100%)": {
+          "kondisi": "Atensi Sangat Tajam & Resisten Distraksi",
+          "operasi_mental": "Sistem kendali atensi eksekutif bekerja sangat stabil. Peserta tes mampu menyaring kebisingan kelas maupun pikiran pengganggu dan menjaga konsentrasi mendalam dalam durasi panjang.",
+          "ciri_keseharian": "Mampu menyimak penjelasan panjang hingga tuntas, jarang salah baca instruksi, dan cepat kembali fokus meski sempat terinterupsi sebentar.",
+          "dampak_akademik": "Penyerapan informasi di kelas sangat utuh sehingga waktu belajar ulang di rumah menjadi jauh lebih singkat dan efektif.",
+          "mitigasi_kognitif": "Jaga stamina fokus dengan jeda istirahat mata 5 menit tiap 40 menit belajar intensif agar tidak terjadi kelelahan fokus terselubung."
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Atensi Kondisional",
-          "operasi_mental": "Daya tahan atensi berjalan baik pada materi yang disukai, namun cepat mengendur saat materi dirasa membosankan atau terlalu rumit.",
-          "dampak_akademik": "Kadang melewatkan instruksi penting di tengah-tengah penjelasan panjang dari guru.",
-          "mitigasi_kognitif": "Gunakan teknik penanda aktif (active highlighting) atau mencatat poin kata kunci saat mendengarkan penjelasan."
+        "Efisien (61% - 80%)": {
+          "kondisi": "Atensi Stabil & Terkendali",
+          "operasi_mental": "Otak peserta tes mampu mempertahankan jalur perhatian dengan baik pada sebagian besar aktivitas belajar dan dapat mengalihkan fokus antarmapel dengan cukup lancar.",
+          "ciri_keseharian": "Konsentrasi cukup awet saat mengerjakan tugas, hanya sesekali melamun apabila suasana ruang terlalu ramai atau kondisi tubuh sedang lelah.",
+          "dampak_akademik": "Peserta tes jarang tertinggal materi inti di kelas dan mampu menyelesaikan latihan tepat waktu.",
+          "mitigasi_kognitif": "Gunakan daftar target mikro sebelum belajar (misalnya 'selesaikan 5 soal dulu') untuk menjaga ketajaman atensi hingga akhir sesi."
         },
-        "Rendah (0% - 40%)": {
+        "Berkembang (41% - 60%)": {
+          "kondisi": "Atensi Kondisional (Bergantung Minat)",
+          "operasi_mental": "Daya tahan fokus berjalan baik pada topik yang menarik atau interaktif, tetapi cepat mengendur ketika menghadapi penjelasan monoton, teks panjang, atau suasana penuh gangguan.",
+          "ciri_keseharian": "Terkadang melewatkan kalimat instruksi di tengah penjelasan guru, mudah teralihkan oleh notifikasi atau suara teman, dan perlu membaca ulang paragraf tertentu.",
+          "dampak_akademik": "Pemahaman materi bisa bolong di bagian tengah sehingga peserta tes butuh usaha tambahan merangkai ulang catatan di rumah.",
+          "mitigasi_kognitif": "Terapkan baca/simak aktif: pegang stabilo atau pensil untuk menggarisbawahi kata kunci dan menuliskan 3 poin penting setiap 10 menit penjelasan."
+        },
+        "Perlu Penguatan (0% - 40%)": {
           "kondisi": "Kelelahan & Kebocoran Atensi",
-          "operasi_mental": "Saluran pemrosesan informasi sangat mudah terinterupsi oleh pikiran internal (melamun) maupun stimulus eksternal.",
-          "dampak_akademik": "Pemahaman materi terputus-putus dan harus mengulang bacaan berulang kali dari awal.",
-          "mitigasi_kognitif": "Batasi durasi membaca maksimal 15-20 menit per sesi (metode mikro) dan minimalkan distraksi visual meja belajar."
+          "operasi_mental": "Saluran perhatian sangat mudah terputus baik oleh gangguan lingkungan (suara/visual) maupun pikiran internal (melamun atau berpindah-pindah topik dengan cepat).",
+          "ciri_keseharian": "Sering harus mengulang bacaan dari awal, duduk lama di meja belajar namun tugas sedikit yang selesai, dan mudah luput pada detail kecil di lembar soal.",
+          "dampak_akademik": "Informasi masuk secara terpotong-potong sehingga pelajaran terasa membingungkan meski sebenarnya tidak terlalu sulit.",
+          "mitigasi_kognitif": "Bersihkan meja belajar hanya untuk 1 buku yang sedang dikerjakan, gunakan durasi belajar mikro 15 menit + 5 menit jeda gerak, dan pilih posisi duduk di barisan depan di kelas."
         }
       }
     },
     "Encoding": {
-      "judul_dimensi": "Encoding (Penyandian & Representation Skills)",
-      "deskripsi_umum": "Mengukur proses penerjemahan informasi eksternal menjadi bentuk representasi mental (skema visual, simbolis, atau spasial) di dalam memori.",
+      "judul_dimensi": "Encoding (Penyandian & Representasi Memori)",
+      "fase": "akuisisi_input",
+      "deskripsi_umum": "Mengukur kemampuan otak menerjemahkan teks, angka, dan penjelasan lisan menjadi representasi mental (gambaran visual, skema, atau simbol) yang kuat tersimpan di memori jangka panjang.",
+      "latihan_mingguan_30_hari": "Latihan Dual Coding Harian: setiap selesai mempelajari 1 topik, ubah catatan teks menjadi 1 gambar skema, tabel perbandingan 2 kolom, atau alur panah sederhana tanpa menyalin kalimat panjang.",
       "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Penyandian Visual & Skematik Tingkat Tinggi",
-          "operasi_mental": "Otak secara otomatis mengubah teks/rumus abstrak menjadi peta konsep visual, gambaran ruang, atau perumpamaan fisik yang kaya.",
-          "dampak_akademik": "Daya ingat materi bertahan dalam jangka panjang dan sangat mudah memanggil kembali memori saat ujian.",
-          "mitigasi_kognitif": "Gunakan teknik Mind Mapping dan diagram alur untuk mempercepat penyandian konsep-konsep baru."
+        "Sangat Optimal (81% - 100%)": {
+          "kondisi": "Penyandian Skematik & Visual Sangat Kuat",
+          "operasi_mental": "Otak peserta tes secara otomatis mengubah informasi abstrak menjadi peta visual, simbol, dan struktur kategori yang sangat mudah dipanggil kembali kapan saja.",
+          "ciri_keseharian": "Cepat mengingat letak informasi, struktur proses, atau gambaran konsep tanpa perlu mengulang hafalan berkali-kali secara kaku.",
+          "dampak_akademik": "Daya ingat jangka panjang sangat andal untuk menghadapi ujian akhir semester maupun soal lintas bab.",
+          "mitigasi_kognitif": "Kembangkan sistem peta konsep digital atau buku skema ringkas antarbab untuk mempercepat persiapan ujian besar."
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Penyandian Teks Pasif",
-          "operasi_mental": "Menyimpan informasi cenderung dalam bentuk hafalan kata demi kata (verbal text) tanpa banyak membentuk gambaran mental.",
-          "dampak_akademik": "Ingatan mudah goyah jika redaksi soal ujian diubah dari teks asli buku.",
-          "mitigasi_kognitif": "Latih diri menggambarkan atau merepresentasikan konsep verbal ke dalam bentuk simbol atau sketsa sederhana."
+        "Efisien (61% - 80%)": {
+          "kondisi": "Penyandian Terstruktur dengan Baik",
+          "operasi_mental": "Peserta tes cukup terampil mengemas informasi baru ke dalam bentuk ringkasan, poin terstruktur, atau gambaran mental yang mudah diingat.",
+          "ciri_keseharian": "Mampu mengingat materi pelajaran dengan baik selama sempat dirangkum atau dibaca ulang satu hingga dua kali.",
+          "dampak_akademik": "Kesiapan menghadapi kuis dan ulangan harian tergolong aman dan stabil.",
+          "mitigasi_kognitif": "Tambahkan kode warna atau ikon sederhana pada rangkuman materi yang padat istilah asing agar pemanggilan memori makin cepat."
         },
-        "Rendah (0% - 40%)": {
+        "Berkembang (41% - 60%)": {
+          "kondisi": "Penyandian Verbal Pasif",
+          "operasi_mental": "Peserta tes cenderung menyimpan informasi sebagai hafalan kata demi kata yang persis seperti buku teks, dengan sedikit pengolahan menjadi skema atau visualisasi mental.",
+          "ciri_keseharian": "Hafal materi malam sebelum ujian, namun ingatan mudah goyah apabila redaksi pertanyaan diubah atau lupa satu kata pemicu di awal kalimat.",
+          "dampak_akademik": "Energi belajar banyak habis untuk menghafal ulang materi yang sama setiap kali mendekati masa ujian.",
+          "mitigasi_kognitif": "Latih membuat kartu ringkas (flashcard) berisi gambar/kata kunci di satu sisi dan penjelasan singkat di sisi balik, lalu uji ingatan secara aktif."
+        },
+        "Perlu Penguatan (0% - 40%)": {
           "kondisi": "Defisit Penyandian (Encoding Lag)",
-          "operasi_mental": "Kesulitan menghubungkan fakta baru ke dalam kerangka ingatan, sehingga informasi hanya mentah hinggap di memori sesaat.",
-          "dampak_akademik": "Materi pelajaran 'numpang lewat' dan cepat lupa dalam hitungan jam pasca-belajar.",
-          "mitigasi_kognitif": "Gunakan teknik penyandian ganda (Dual Coding): gabungkan teks penjelasan dengan gambar atau simulasi objek nyata."
+          "operasi_mental": "Informasi baru kesulitan menempel ke dalam jaringan memori jangka panjang sehingga hanya singgah sesaat dan cepat terhapus setelah sesi belajar selesai.",
+          "ciri_keseharian": "Merasa sudah belajar dan mengerti saat dibahas, namun keesokan harinya lupa hampir seluruh materi seolah baru pertama kali melihatnya.",
+          "dampak_akademik": "Materi terasa 'numpang lewat', menyebabkan frustrasi karena hasil ulangan tidak sebanding dengan lama waktu belajar.",
+          "mitigasi_kognitif": "Gunakan penyandian multi-indera: gabungkan gambar/video simulasi, ucapkan poin penting dengan suara keras, dan lakukan pengulangan berjarak (diulang 10 menit, 1 hari, dan 3 hari kemudian)."
         }
       }
     },
     "Working Memory": {
       "judul_dimensi": "Working Memory (Memori Kerja Mental)",
-      "deskripsi_umum": "Mengukur kapasitas memori jangka pendek berkapasitas terbatas dalam menahan, memanipulasi, dan mengolah beberapa variabel mental secara bersamaan.",
+      "fase": "akuisisi_input",
+      "deskripsi_umum": "Mengukur kapasitas ruang kerja sementara otak dalam menahan, mengatur, dan memanipulasi beberapa potong informasi atau langkah kerja secara bersamaan.",
+      "latihan_mingguan_30_hari": "Latihan Externalizing Steps: biasakan menulis seluruh langkah antara di kertas buram saat mengerjakan soal hitungan/cerita, serta latih mengingat dan merangkum kembali 3-4 instruksi beruntun secara lisan.",
       "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Kapasitas Memori Kerja Luas",
-          "operasi_mental": "Ruang olah mental mampu menampung banyak data, angka, dan rumus sekaligus tanpa kehilangan jejak langkah awal.",
-          "dampak_akademik": "Sangat mahir dalam perhitungan matematika rumit, logika bertingkat, dan pengerjaan soal hitungan beruntun.",
-          "mitigasi_kognitif": "Manfaatkan kapasitas luas ini untuk mempelajari algoritma pemecahan masalah tingkat tinggi."
+        "Sangat Optimal (81% - 100%)": {
+          "kondisi": "Kapasitas Memori Kerja Sangat Luas",
+          "operasi_mental": "Ruang olah mental mampu menampung banyak variabel, aturan, angka, dan urutan langkah sekaligus tanpa kehilangan kendali alur awal.",
+          "ciri_keseharian": "Lancar melakukan hitungan bertingkat, mengikuti instruksi multi-tahap dengan sekali dengar, dan tetap tenang menghadapi soal panjang.",
+          "dampak_akademik": "Keunggulan besar pada Matematika, Fisika, pemrograman, dan soal cerita kompleks dengan banyak data.",
+          "mitigasi_kognitif": "Tetap tuliskan langkah kunci pada ujian resmi agar tidak kehilangan poin proses dan terhindar dari kesalahan ceroboh akibat terlalu percaya diri."
         },
-        "Sedang (41% - 60%)": {
+        "Efisien (61% - 80%)": {
+          "kondisi": "Kapasitas Memori Kerja Baik",
+          "operasi_mental": "Otak peserta tes mampu mengolah beberapa informasi bersamaan dengan cukup rapi dan jarang kehilangan benang merah tugas.",
+          "ciri_keseharian": "Cukup tangkas menyelesaikan soal bertahap dan hanya perlu corat-coret ekstra bila data soal sangat banyak.",
+          "dampak_akademik": "Mendukung kinerja stabil pada soal hitungan standar hingga menengah maupun pemahaman teks yang padat detail.",
+          "mitigasi_kognitif": "Saat menghadapi soal lebih dari 3 langkah, buat nomor urut kecil (1, 2, 3) di lembar buram agar ruang memori tetap lega untuk mengecek ketelitian."
+        },
+        "Berkembang (41% - 60%)": {
           "kondisi": "Kapasitas Memori Kerja Moderat",
-          "operasi_mental": "Mampu menahan 3-4 variabel mental sekaligus, namun mulai cemas dan lupa langkah jika variabel ditambah.",
-          "dampak_akademik": "Kadang membuat kesalahan ceroboh di pertengahan hitungan rumit akibat kelelahan memori kerja.",
-          "mitigasi_kognitif": "Selalu tuliskan langkah perantara (intermediate steps) di kertas corat-coret untuk menghemat ruang memori kerja."
+          "operasi_mental": "Mampu menahan 3 hingga 4 unsur mental secara bersamaan, tetapi mulai tegang, lambat, atau lupa langkah ketika beban variabel ditambah secara mendadak.",
+          "ciri_keseharian": "Terkadang lupa angka hasil hitungan sebelumnya saat baru saja menghitung langkah berikutnya, atau perlu meminta guru mengulang instruksi panjang.",
+          "dampak_akademik": "Sering muncul kesalahan teknis kecil di tengah pengerjaan soal panjang meskipun konsep dasarnya sudah dikuasai.",
+          "mitigasi_kognitif": "Jadikan kertas buram sebagai 'RAM tambahan': selalu catat data diketahui dan hasil sementara tiap langkah sebelum berpindah ke langkah berikutnya."
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Working Memory Overload (Kelebihan Beban)",
-          "operasi_mental": "Ruang olah mental sangat cepat penuh. Jika informasi datang bertubi-tubi, data lama langsung terhapus.",
-          "dampak_akademik": "Sering bingung di tengah-tengah pengerjaan soal panjang dan merasa pusing saat membaca instruksi kompleks.",
-          "mitigasi_kognitif": "Gunakan bantuan alat eksternal (rumus ringkas di samping kertas, papan corat-coret) untuk meringankan beban otak."
+        "Perlu Penguatan (0% - 40%)": {
+          "kondisi": "Working Memory Overload (Cepat Kelebihan Beban)",
+          "operasi_mental": "Ruang olah sementara di otak sangat cepat penuh. Ketika arus informasi baru datang bertubi-tubi, informasi yang baru masuk beberapa detik sebelumnya langsung terdesak keluar.",
+          "ciri_keseharian": "Cepat pusing atau 'blank' saat membaca paragraf soal yang panjang, lupa instruksi tugas yang terdiri dari 3 perintah sekaligus, dan sering macet di tengah hitungan.",
+          "dampak_akademik": "Performa sangat rentan turun pada ujian berbatas waktu ketat dan mata pelajaran yang menuntut banyak langkah prosedural sekaligus.",
+          "mitigasi_kognitif": "Pecah setiap soal panjang menjadi potongan kecil (garis miring tiap kalimat), tempelkan daftar rumus/langkah ringkas di samping meja belajar, dan kerjakan satu sub-langkah hingga selesai sebelum melihat langkah lain."
         }
       }
     },
     "Comprehension": {
       "judul_dimensi": "Comprehension (Pemahaman Konseptual Inti)",
-      "deskripsi_umum": "Mengukur operasi kognitif dalam membongkar makna, menangkap struktur hierarki informasi, dan menguraikan hubungan sebab-akibat materi.",
+      "fase": "integrasi_proses",
+      "deskripsi_umum": "Mengukur kemampuan otak membongkar makna mendalam, membedakan prinsip utama dari detail pelengkap, serta menangkap struktur hubungan antarbagian materi.",
+      "latihan_mingguan_30_hari": "Latihan 3 Pertanyaan Inti: di akhir setiap bab, tuliskan jawaban singkat atas (1) Apa ide utamanya? (2) Mengapa aturan/fenomena ini bekerja demikian? (3) Apa hubungannya dengan bab sebelumnya?",
       "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Pemahaman Konseptual Mendalam",
-          "operasi_mental": "Otak mampu membedakan dengan tegas mana prinsip utama dan mana detail penjelas, serta paham alasan di balik teori.",
-          "dampak_akademik": "Tidak sekadar menghafal, tetapi benar-benar 'mengerti' mekanisme di balik mata pelajaran.",
-          "mitigasi_kognitif": "Kembangkan pemahaman ini dengan mengajarkan kembali materi tersebut kepada teman (Teknik Feynman)."
+        "Sangat Optimal (81% - 100%)": {
+          "kondisi": "Pemahaman Konseptual Sangat Mendalam",
+          "operasi_mental": "Otak peserta tes mampu melihat arsitektur dasar sebuah teori dengan jernih—memahami alasan di balik rumus atau peristiwa, bukan sekadar kulit luarnya.",
+          "ciri_keseharian": "Mudah merangkum bab tebal menjadi beberapa kalimat inti yang tepat sasaran dan mampu menjelaskan materi kepada teman dengan bahasa sederhana.",
+          "dampak_akademik": "Fondasi akademik sangat kokoh karena pemahaman baru mudah menumpuk rapi di atas konsep dasar yang benar.",
+          "mitigasi_kognitif": "Tantang diri membandingkan dua konsep berbeda antarbab atau antarmapel untuk memperdalam penguasaan konseptual tingkat lanjut."
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Pemahaman Parsial (Permukaan)",
-          "operasi_mental": "Menangkap garis besar materi, namun kerap luput pada hubungan sebab-akibat atau dinamika antarvariabel.",
-          "dampak_akademik": "Lancar pada soal hafalan langsung, namun mulai kesulitan pada soal analisis sebab-akibat.",
-          "mitigasi_kognitif": "Buat pertanyaan 'Mengapa hal ini bisa terjadi?' pada setiap hukum atau teori yang dipelajari."
+        "Efisien (61% - 80%)": {
+          "kondisi": "Pemahaman Konseptual Baik",
+          "operasi_mental": "Peserta tes mampu menangkap inti pelajaran dan struktur sebab-akibat materi dengan baik selama penjelasan disampaikan secara runtut.",
+          "ciri_keseharian": "Dapat membedakan gagasan utama dan contoh penjelas, serta mengerti arah tujuan suatu rumus atau teori digunakan.",
+          "dampak_akademik": "Tidak bergantung penuh pada hafalan teks sehingga performa cukup aman pada soal pemahaman maupun uraian.",
+          "mitigasi_kognitif": "Biasakan menutup buku setelah belajar lalu mencoba menuliskan ulang kerangka besar materi untuk memastikan tidak ada bagian konsep yang masih samar."
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Gagal Menangkap Struktur Konsep",
-          "operasi_mental": "Informasi diserap sebagai potongan fakta acak yang terpisah tanpa ada ikatan struktur bangunan konsep.",
-          "dampak_akademik": "Materi terasa sangat abstrak, asing, dan membingungkan secara menyeluruh.",
-          "mitigasi_kognitif": "Minta guru memberikan contoh nyata sebelum membahas definisi atau rumus matematisnya."
+        "Berkembang (41% - 60%)": {
+          "kondisi": "Pemahaman Parsial (Masih di Permukaan)",
+          "operasi_mental": "Peserta tes menangkap gambaran umum pelajaran, tetapi sering belum tuntas mengerti hubungan sebab-akibat atau alasan mengapa suatu langkah harus dilakukan.",
+          "ciri_keseharian": "Lancar menjawab pertanyaan 'apa definisinya', tetapi mulai ragu atau menjawab berputar-putar saat ditanya 'mengapa bisa begitu?'.",
+          "dampak_akademik": "Cukup baik pada soal ingatan langsung, namun nilai mudah turun pada soal esai penjelasan atau analisis cerita.",
+          "mitigasi_kognitif": "Biasakan mengajukan pertanyaan 'Mengapa?' pada setiap rumus atau poin penting, dan minta penjelasan dengan bahasa sehari-hari sebelum menghafal istilah resminya."
+        },
+        "Perlu Penguatan (0% - 40%)": {
+          "kondisi": "Kesulitan Menangkap Struktur Konsep",
+          "operasi_mental": "Materi pelajaran terserap sebagai potongan fakta acak yang berdiri sendiri tanpa benang merah, sehingga otak tidak melihat keutuhan makna.",
+          "ciri_keseharian": "Sering merasa bahasa buku teks terlalu asing, kesulitan merangkum bacaan karena merasa semua kalimat sama pentingnya, dan cepat bingung pada topik abstrak.",
+          "dampak_akademik": "Pelajaran terasa berat karena setiap bab harus dihafal dari nol tanpa dukungan pemahaman konsep sebelumnya.",
+          "mitigasi_kognitif": "Mulai setiap topik baru dari contoh nyata, video animasi pendek, atau benda konkret terlebih dahulu; hindari langsung menghafal definisi formal sebelum gambaran nyatanya jelas."
         }
       }
     },
     "Elaboration": {
       "judul_dimensi": "Elaboration (Elaborasi & Pengayaan Skema)",
-      "deskripsi_umum": "Mengukur kemampuan memperkaya struktur kognitif melalui pengaitan materi baru dengan skema lama, pembuatan analogi, dan contoh kontekstual.",
+      "fase": "integrasi_proses",
+      "deskripsi_umum": "Mengukur kemampuan otak memperkaya pengetahuan baru dengan mengaitkannya pada pengalaman pribadi, pengetahuan lama, analogi, dan contoh kontekstual.",
+      "latihan_mingguan_30_hari": "Latihan '1 Konsep 1 Analogi': setiap mempelajari materi baru, wajib temukan 1 contoh kejadian nyata di rumah, hobi, atau berita yang mirip dengan cara kerja konsep tersebut.",
       "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
+        "Sangat Optimal (81% - 100%)": {
           "kondisi": "Elaborator Aktif & Kaya Analogi",
-          "operasi_mental": "Secara otomatis mencari perumpamaan nyata, membayangkan skenario aplikasi, dan mengaitkan materi dengan pengalaman hidup.",
-          "dampak_akademik": "Pengetahuan menjadi sangat hidup, personal, dan melekat erat di dalam ingatan jangka panjang.",
-          "mitigasi_kognitif": "Pertahankan kebiasaan membuat analogi pribadi untuk memahami konsep-konsep tingkat tinggi."
+          "operasi_mental": "Secara refleks otak peserta tes membangun jembatan antara teori sekolah dengan fenomena dunia nyata, sehingga tiap konsep baru langsung punya banyak jangkar ingatan.",
+          "ciri_keseharian": "Suka membuat perumpamaan sendiri yang tepat, sering bertanya tentang kaitan pelajaran dengan kehidupan nyata, dan tulisannya kaya contoh relevan.",
+          "dampak_akademik": "Pengetahuan melekat sangat kuat dalam jangka panjang dan memicu motivasi belajar intrinsik yang tinggi.",
+          "mitigasi_kognitif": "Pastikan analogi pribadi yang dibuat tetap dicek batas kesesuaiannya dengan definisi ilmiah resmi agar tidak terjadi salah konsep (miskonsepsi)."
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Elaborasi Terbatas",
-          "operasi_mental": "Hanya mengandalkan contoh yang ada di buku teks tanpa berinisiatif mencari contoh perumpamaan sendiri.",
-          "dampak_akademik": "Pemahaman materi terbatas pada contoh resmi sekolah; canggung jika diberikan contoh kasus baru.",
-          "mitigasi_kognitif": "Tantang diri sendiri untuk membuat minimal 1 contoh aplikasi baru di luar contoh buku teks."
+        "Efisien (61% - 80%)": {
+          "kondisi": "Elaborasi Cukup Aktif",
+          "operasi_mental": "Peserta tes mampu menghubungkan materi baru dengan pelajaran sebelumnya serta memahami perumpamaan yang diberikan guru maupun buku.",
+          "ciri_keseharian": "Dapat memberikan contoh tambahan yang relevan saat berdiskusi dan mengerti manfaat praktis sebagian besar materi.",
+          "dampak_akademik": "Membantu mempercepat penguasaan bab lanjutan karena otak tidak memperlakukan setiap bab sebagai informasi terpisah.",
+          "mitigasi_kognitif": "Buat kolom khusus 'Contoh di Sekitarku' pada catatan pelajaran agar kebiasaan mengaitkan materi makin konsisten."
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Isolasi Pengetahuan (Tanpa Elaborasi)",
-          "operasi_mental": "Materi pelajaran disimpan terisolasi dari dunia nyata dan tidak terhubung dengan wawasan lama yang dimiliki.",
-          "dampak_akademik": "Menganggap pelajaran sebagai kumpulan dogma kaku yang tidak ada gunanya bagi kehidupan nyata.",
-          "mitigasi_kognitif": "Diskusikan relevansi materi pelajaran dengan hobi, peristiwa sehari-hari, atau fenomena populer."
+        "Berkembang (41% - 60%)": {
+          "kondisi": "Elaborasi Terbatas pada Contoh Buku",
+          "operasi_mental": "Peserta tes cenderung hanya menyimpan contoh resmi yang diberikan guru atau buku tanpa berinisiatif memperkaya konsep dengan analogi buatan sendiri.",
+          "ciri_keseharian": "Jika diminta menyebutkan contoh lain di luar buku paket, peserta tes membutuhkan waktu lama atau kembali mengulang contoh guru.",
+          "dampak_akademik": "Ingatan lebih cepat memudar dan pemahaman kurang luwes saat menghadapi soal berbasis kasus kehidupan sehari-hari.",
+          "mitigasi_kognitif": "Tantang diri menambahkan minimal 1 contoh buatan sendiri di setiap subbab yang dipelajari, lalu diskusikan dengan guru, orang tua, atau teman."
+        },
+        "Perlu Penguatan (0% - 40%)": {
+          "kondisi": "Isolasi Pengetahuan (Minim Kaitan Konteks)",
+          "operasi_mental": "Materi pelajaran tersimpan dalam 'kotak tertutup' yang terpisah dari wawasan lama dan pengalaman sehari-hari, sehingga otak menganggapnya informasi asing yang kurang bermakna.",
+          "ciri_keseharian": "Sering merasa pelajaran hanya untuk kepentingan ujian semata, tidak melihat hubungan antarbab, dan cepat bosan saat membaca teori.",
+          "dampak_akademik": "Materi cepat dilupakan segera setelah ulangan selesai karena tidak memiliki jangkar pengait di memori jangka panjang.",
+          "mitigasi_kognitif": "Libatkan diskusi ringan bersama orang tua atau mentor tentang bagaimana topik pelajaran muncul di kehidupan harian (misalnya pecahan di resep masakan, gaya fisika di olahraga, atau sejarah di film)."
         }
       }
     },
     "Reasoning": {
       "judul_dimensi": "Reasoning (Penalaran Logis & Kausalitas)",
-      "deskripsi_umum": "Mengukur operasi kognitif dalam menarik kesimpulan rasional melalui alur deduktif, induktif, kausal, dan analisis skenario.",
+      "fase": "integrasi_proses",
+      "deskripsi_umum": "Mengukur ketajaman operasi mental dalam menarik kesimpulan rasional secara deduktif (aturan ke kasus), induktif (pola data ke aturan), dan kausal (sebab-akibat).",
+      "latihan_mingguan_30_hari": "Latihan Pohon Logika (Logic Tree): petakan soal cerita atau bacaan sebab-akibat menjadi alur 'Jika [Data A] + [Aturan B] -> Maka [Hasil C]' secara tertulis sebelum memilih jawaban.",
       "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Penalaran Logis Runtut & Presisi",
-          "operasi_mental": "Sistem berpikir sangat lincah dalam menarik kesimpulan ilmiah, menemukan pola data acak, dan mendeteksi korelasi.",
-          "dampak_akademik": "Sangat unggul dalam pembuktian soal, logika sains, analisis grafik, dan pemecahan masalah bertahap.",
-          "mitigasi_kognitif": "Gunakan kemampuan penalaran ini untuk melatih soal-soal Olimpiade atau Sains tingkat lanjut."
+        "Sangat Optimal (81% - 100%)": {
+          "kondisi": "Penalaran Logis Sangat Runtut & Presisi",
+          "operasi_mental": "Sistem berpikir sangat lincah membaca pola tersembunyi, mengurai rantai sebab-akibat bercabang, dan menarik kesimpulan valid secara sistematis.",
+          "ciri_keseharian": "Cepat menemukan pola soal matematika/sains, argumennya terstruktur rapi, dan tangkas memprediksi dampak suatu perubahan variabel.",
+          "dampak_akademik": "Modal utama untuk unggul pada soal analisis tingkat tinggi, olimpiade sains/matematika, dan pemecahan masalah kompleks.",
+          "mitigasi_kognitif": "Asah terus dengan teka-teki logika, analisis grafik data nyata, dan soal pembuktian bertingkat."
         },
-        "Sedang (41% - 60%)": {
+        "Efisien (61% - 80%)": {
+          "kondisi": "Penalaran Logis Baik & Konsisten",
+          "operasi_mental": "Peserta tes mampu menarik kesimpulan logis secara runtut pada sebagian besar materi sekolah dan jarang melakukan lompatan logika yang keliru.",
+          "ciri_keseharian": "Mampu mengikuti alur pembuktian guru dan menyusun langkah jawaban soal uraian dengan cukup masuk akal.",
+          "dampak_akademik": "Mendukung kinerja kuat pada mata pelajaran sains, matematika, dan analisis bacaan terstruktur.",
+          "mitigasi_kognitif": "Perbanyak latihan soal dengan dua atau lebih kondisi sebab-akibat bersamaan agar ketajaman penalaran semakin matang."
+        },
+        "Berkembang (41% - 60%)": {
           "kondisi": "Penalaran Linier Sederhana",
-          "operasi_mental": "Lancar pada rantai logika sebab-akibat 1 tingkat, namun mulai bingung pada alur logika bercabang.",
-          "dampak_akademik": "Sering terjebak pada kesimpulan yang terburu-buru sebelum memeriksa seluruh data pendukung.",
-          "mitigasi_kognitif": "Gunakan diagram pohon logika (Logic Tree) untuk memetakan sebab-akibat bercabang secara visual."
+          "operasi_mental": "Lancar menarik kesimpulan pada rantai sebab-akibat satu tahap, namun mulai ragu atau tergesa-gesa menyimpulkan ketika logika bercabang menjadi beberapa syarat.",
+          "ciri_keseharian": "Terkadang menebak jawaban berdasarkan kemiripan kata sebelum menuntaskan alur pembuktian seluruh syarat dalam soal.",
+          "dampak_akademik": "Aman pada soal penerapan langsung satu rumus, namun kerap kehilangan poin pada soal cerita bertingkat atau analisis tabel/grafik.",
+          "mitigasi_kognitif": "Gunakan panah alur sebab-akibat di kertas corat-coret dan biasakan mengecek balik: 'Apakah kesimpulan ini cocok dengan semua syarat di soal?'."
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Penalaran Tidak Runtut / Lompatan Logika",
-          "operasi_mental": "Sering melakukan lompatan kesimpulan yang tidak berdasar atau mengabaikan premis-premis penting.",
-          "dampak_akademik": "Sering keliru menyimpulkan maksud soal dan langkah pengerjaan sering tidak konsisten.",
-          "mitigasi_kognitif": "Latih langkah-langkah logika verbal dasar: 'Jika A maka B, karena B maka C, maka A menghasilkan C'."
+        "Perlu Penguatan (0% - 40%)": {
+          "kondisi": "Penalaran Belum Runtut / Lompatan Logika",
+          "operasi_mental": "Otak sering mengambil jalan pintas kesimpulan tanpa memeriksa keterhubungan antarpremis, atau bingung menentukan langkah mana yang harus didahulukan.",
+          "ciri_keseharian": "Langkah pengerjaan sering meloncat-loncat, keliru memahami maksud pertanyaan, atau bingung memulai soal jika tidak diberi petunjuk rumus yang dipakai.",
+          "dampak_akademik": "Menghambat capaian pada soal cerita, sains, dan esai argumentatif karena jawaban sering melenceng dari inti pertanyaan.",
+          "mitigasi_kognitif": "Latih pola kalimat logika dasar secara rutin: tuliskan terpisah bagian 'Diketahui (Fakta)', 'Ditanya (Tujuan)', dan 'Jembatan Hubungan (Cara)' pada setiap soal latihan."
         }
       }
     },
     "Critical Thinking": {
       "judul_dimensi": "Critical Thinking (Berpikir Kritis & Evaluasi)",
-      "deskripsi_umum": "Mengukur kapasitas evaluasi objektif terhadap kebenaran informasi, pengujian bukti, pemilahan fakta vs opini, dan deteksi bias/asumsi.",
+      "fase": "aplikasi_output",
+      "deskripsi_umum": "Mengukur kapasitas otak menguji kebenaran informasi secara objektif, membedakan fakta dan opini, mendeteksi asumsi atau bias, serta mengevaluasi kekuatan suatu argumen.",
+      "latihan_mingguan_30_hari": "Latihan Cek Fakta vs Opini: ambil 1 artikel pendek atau soal cerita tiap 2 hari, lalu pisahkan dalam 2 kolom: mana 'Fakta/Data Pasti' dan mana 'Asumsi/Opini/Syarat Tersembunyi'.",
       "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Pemikir Kritis Skeptis & Analitis",
-          "operasi_mental": "Secara otomatis mempertanyakan kesahihan data, menguji argumen dari dua sisi, dan tidak gampang percaya klaim.",
-          "dampak_akademik": "Sangat tajam dalam penulisan esai, debat ilmiah, membedakan fakta vs hoax, dan analisis literatur.",
-          "mitigasi_kognitif": "Gunakan pemikiran kritis untuk mengevaluasi sudut pandang ilmiah alternatif."
+        "Sangat Optimal (81% - 100%)": {
+          "kondisi": "Pemikir Kritis Sangat Tajam & Objektif",
+          "operasi_mental": "Otak peserta tes secara otomatis menguji kesahihan data, menimbang argumen dari berbagai sudut pandang, dan peka mendeteksi celah logika maupun informasi bias.",
+          "ciri_keseharian": "Jarang terjebak soal pengecoh, mampu mengevaluasi kesalahan jawabannya sendiri secara jujur, dan kritis saat membaca berita atau bacaan.",
+          "dampak_akademik": "Sangat menonjol pada penulisan esai argumentatif, diskusi kelas, literasi membaca tingkat lanjut, dan analisis studi kasus.",
+          "mitigasi_kognitif": "Imbangi sikap kritis dengan keterampilan menyampaikan masukan secara konstruktif dan empatik dalam kerja kelompok."
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Kritis Terbatas (Menerima Otoritas)",
-          "operasi_mental": "Mampu berpikir kritis jika diminta, namun cenderung menerima begitu saja apa pun yang tertulis di buku teks.",
-          "dampak_akademik": "Kurang peka terhadap adanya celah kelemahan atau bias dalam suatu argumen tulisan.",
-          "mitigasi_kognitif": "Biasakan bertanya: 'Apa bukti objektif di balik pernyataan ini?' saat membaca buku."
+        "Efisien (61% - 80%)": {
+          "kondisi": "Evaluasi Kritis Baik",
+          "operasi_mental": "Peserta tes mampu memilah fakta dari opini dan memeriksa kembali kewajaran jawaban sebelum dikumpulkan.",
+          "ciri_keseharian": "Cukup teliti mendeteksi kejanggalan data atau jawaban yang tidak masuk akal saat mengecek ulang lembar kerja.",
+          "dampak_akademik": "Melindungi peserta tes dari kesalahan jebakan umum pada soal pilihan ganda kompleks maupun soal uraian analisis.",
+          "mitigasi_kognitif": "Latih kemampuan melihat sudut pandang tandingan ('Bagaimana argumen pihak yang tidak setuju?') untuk menajamkan kedalaman analisis."
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Pasif & Menerima Informasi Mentah",
-          "operasi_mental": "Menyerap seluruh informasi tanpa proses filter evaluasi; sulit membedakan mana opini dan mana fakta nyata.",
-          "dampak_akademik": "Sangat rentan terkecoh oleh soal-soal jebakan yang menggunakan asumsi palsu.",
-          "mitigasi_kognitif": "Latih pemilahan dasar dengan membuat tabel 2 kolom: Kolom Data/Fakta vs Kolom Opini/Asumsi."
+        "Berkembang (41% - 60%)": {
+          "kondisi": "Kritis Kondisional (Cenderung Mengikuti Otoritas)",
+          "operasi_mental": "Mampu bersikap kritis apabila dipancing pertanyaan oleh guru, namun secara alami cenderung menerima informasi tertulis apa adanya tanpa menguji ulang buktinya.",
+          "ciri_keseharian": "Jarang memeriksa ulang kewajaran hasil akhir hitungan (misalnya angka terlalu besar/kecil tetap ditulis) dan terkadang terkecoh opsi jawaban yang tampak meyakinkan.",
+          "dampak_akademik": "Cukup baik pada tugas rutin, tetapi belum maksimal saat menghadapi soal HOTS yang menguji evaluasi argumen atau pengecualian.",
+          "mitigasi_kognitif": "Biasakan bertanya dua hal setiap selesai mengerjakan soal: 'Apa bukti pendukung jawabanku?' dan 'Apakah hasil akhir ini masuk akal secara logika?'."
+        },
+        "Perlu Penguatan (0% - 40%)": {
+          "kondisi": "Penerimaan Informasi Pasif (Minim Filter Evaluasi)",
+          "operasi_mental": "Informasi masuk dan diterima mentah-mentah tanpa proses penyaringan bukti, sehingga sulit membedakan pernyataan benar, opini pribadi, dan informasi pengecoh.",
+          "ciri_keseharian": "Mudah terjebak soal jebakan, cepat percaya satu sumber tanpa cek ulang, dan kesulitan menilai bagian mana dari jawabannya sendiri yang keliru.",
+          "dampak_akademik": "Rentan kehilangan banyak nilai pada soal literasi membaca, pilihan ganda analisis, dan tugas evaluasi teks.",
+          "mitigasi_kognitif": "Latih daftar periksa kritis 3 langkah saat membaca soal/teks: (1) Lingkari kata syarat/pengecualian, (2) Cek apakah ada data pengecoh yang tidak dipakai, (3) Buktikan alasan mengapa opsi lain salah."
         }
       }
     },
     "Transfer": {
       "judul_dimensi": "Transfer (Transfer Pengetahuan Lintas Konteks)",
-      "deskripsi_umum": "Mengukur kemampuan mengaplikasikan konsep kognitif yang telah dipelajari ke luar konteks asal, situasi baru, dan persoalan yang belum pernah diajarkan.",
+      "fase": "aplikasi_output",
+      "deskripsi_umum": "Mengukur kelincahan otak mengenali prinsip dasar yang sama lalu menerapkannya pada konteks baru, variasi soal asing, atau situasi kehidupan nyata yang belum pernah dicontohkan.",
+      "latihan_mingguan_30_hari": "Latihan 'Ubah Baju Soal': setelah berhasil mengerjakan 1 contoh soal, ubah sendiri cerita, konteks, atau bagian yang ditanyakan menjadi 2 versi soal baru lalu selesaikan kembali.",
       "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Kelincahan Transfer Pengetahuan",
-          "operasi_mental": "Mampu mengenali pola struktural yang sama di bawah permukaan kasus yang tampak berbeda total.",
-          "dampak_akademik": "Sangat adaptif menghadapi tipe soal uji coba yang asing, aplikasi rumus ke kasus nyata, dan soal studi kasus rumit.",
-          "mitigasi_kognitif": "Pertahankan agilitas transfer dengan rajin melatih variasi soal dari berbagai sumber tak standar."
+        "Sangat Optimal (81% - 100%)": {
+          "kondisi": "Kelincahan Transfer Sangat Tinggi",
+          "operasi_mental": "Otak peserta tes mampu melihat pola prinsip yang sama di balik permukaan kasus yang tampak berbeda total, sehingga ilmu mudah dipakai lintas bab dan lintas bidang.",
+          "ciri_keseharian": "Tetap tenang dan kreatif menghadapi tipe soal ujian yang baru pertama kali dilihat serta mudah menerapkan teori sekolah ke praktik nyata.",
+          "dampak_akademik": "Sangat siap menghadapi ujian standar nasional (AKM/UTBK/SNBT), soal olimpiade, dan tugas studi kasus terapan.",
+          "mitigasi_kognitif": "Manfaatkan keunggulan ini untuk mengerjakan proyek lintas mata pelajaran (STEM/riset terpadu) agar agilitas berpikir makin terasah."
         },
-        "Sedang (41% - 60%)": {
+        "Efisien (61% - 80%)": {
+          "kondisi": "Transfer Pengetahuan Adaptif",
+          "operasi_mental": "Peserta tes mampu menyesuaikan konsep yang telah dipelajari ke sebagian besar variasi soal baru dengan sedikit waktu penyesuaian.",
+          "ciri_keseharian": "Tidak mudah panik jika redaksi soal ujian berbeda dari latihan kelas selama masih mengenali prinsip dasarnya.",
+          "dampak_akademik": "Menjaga kestabilan nilai saat ujian sumatif yang menggabungkan beberapa subbab sekaligus.",
+          "mitigasi_kognitif": "Saat berlatih ujian, campurkan soal dari beberapa bab secara acak (interleaved practice) agar otak makin sigap memilih strategi yang tepat."
+        },
+        "Berkembang (41% - 60%)": {
           "kondisi": "Transfer Kontekstual Dekat",
-          "operasi_mental": "Mampu menerapkan konsep pada variasi soal yang mirip, tetapi ragu jika kasus diubah menjadi bentuk yang sama sekali baru.",
-          "dampak_akademik": "Kinerja bagus pada soal latihan standar, namun nilai merosot jika format soal ujian dimodifikasi total.",
-          "mitigasi_kognitif": "Fokus pada struktur prinsip utama ketimbang menghafal bentuk spesifik contoh soal."
+          "operasi_mental": "Mampu menerapkan konsep pada soal yang format dan ceritanya mirip latihan, namun mulai ragu atau buntu apabila konteks diubah menjadi bentuk yang terasa asing.",
+          "ciri_keseharian": "Nilai latihan harian bagus karena tahu sedang belajar bab apa, tetapi bingung saat ujian akhir karena tidak ada petunjuk bab mana yang dipakai.",
+          "dampak_akademik": "Terjadi selisih cukup terasa antara nilai PR/latihan dengan nilai ujian gabungan.",
+          "mitigasi_kognitif": "Fokus menghafal 'kapan dan untuk ciri masalah apa sebuah konsep digunakan', bukan hanya menghafal urutan pengerjaan satu contoh soal."
         },
-        "Rendah (0% - 40%)": {
+        "Perlu Penguatan (0% - 40%)": {
           "kondisi": "Keterikatan Konteks Kaku (Low Transfer)",
-          "operasi_mental": "Pemahaman terkunci rapat pada contoh soal pertama yang diajarkan; bingung total jika variabel angka/nama diubah.",
-          "dampak_akademik": "Sangat tergantung pada contoh persis dari guru; kesulitan mempraktikkan ilmu ke dunia nyata.",
-          "mitigasi_kognitif": "Latih diri menyelesaikan 3 variasi soal berbeda untuk 1 konsep rumus yang sama."
+          "operasi_mental": "Pengetahuan terkunci sangat erat pada bentuk persis contoh pertama dari guru; perubahan kecil pada nama, cerita, atau posisi angka membuat otak menganggapnya materi yang sama sekali baru.",
+          "ciri_keseharian": "Sering berkomentar 'ini belum pernah diajarkan guru' saat menemui soal modifikasi, padahal prinsip dasarnya sama persis.",
+          "dampak_akademik": "Sangat bergantung pada soal latihan yang sama persis dengan kisi-kisi; kesulitan berat pada soal cerita terapan.",
+          "mitigasi_kognitif": "Hindari mengulang 10 soal yang bentuknya sama persis. Lebih baik kerjakan 3-4 soal dengan bentuk cerita berbeda untuk 1 konsep yang sama, sambil menandai ciri-ciri prinsip yang tetap sama."
         }
       }
     },
     "Creativity": {
       "judul_dimensi": "Creativity (Kreativitas Kognitif & Solusi Orisinal)",
-      "deskripsi_umum": "Mengukur kemampuan generasi pemikiran baru (divergent thinking), penciptaan alur alternatif, pengombinasian ide, dan pemecahan masalah orisinal.",
+      "fase": "aplikasi_output",
+      "deskripsi_umum": "Mengukur kemampuan berpikir divergen untuk menghasilkan ide baru, menemukan jalan alternatif saat menemui jalan buntu, serta memadukan konsep menjadi karya atau solusi orisinal.",
+      "latihan_mingguan_30_hari": "Latihan 'Cari Cara Kedua': setiap minggu pilih 2 soal atau tugas, setelah selesai dengan cara standar, luangkan 5 menit mencari minimal 1 cara penyelesaian atau sudut pandang alternatif lain.",
       "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Kreativitas Divergen & Solutif",
-          "operasi_mental": "Pikiran sangat kaya akan pemikiran orisinal, mampu memadukan ide acak, dan menemukan jalan pintas penyelesaian masalah yang cerdik.",
-          "dampak_akademik": "Sangat menonjol dalam proyek inovasi, esai kreatif, pembuatan karya seni/desain, dan metode pemecahan masalah unik.",
-          "mitigasi_kognitif": "Salurkan ide-ide orisinal ke dalam proyek riset mandiri atau karya akademik nyata."
+        "Sangat Optimal (81% - 100%)": {
+          "kondisi": "Kreativitas Divergen & Inovatif Tinggi",
+          "operasi_mental": "Pikiran sangat produktif memunculkan ide orisinal, memadukan gagasan lintas topik, dan merancang jalan pintas penyelesaian masalah yang cerdik.",
+          "ciri_keseharian": "Menonjol dalam tugas proyek, presentasi, desain, karangan, atau sering punya ide tak terduga saat kerja kelompok.",
+          "dampak_akademik": "Memberi nilai tambah tinggi pada asesmen berbasis proyek (P5/PjBL), karya tulis ilmiah, dan pemecahan masalah terbuka.",
+          "mitigasi_kognitif": "Padukan kelimpahan ide dengan seleksi prioritas dan jadwal penyelesaian agar karya kreatif selalu tuntas rapi tepat waktu."
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Kreativitas Terarah",
-          "operasi_mental": "Mampu memikirkan 1-2 cara alternatif jika cara utama macet, namun masih berada di dalam koridor standar.",
-          "dampak_akademik": "Cukup fleksibel mencari jawaban lain saat menghadapi soal buntu.",
-          "mitigasi_kognitif": "Latih sesi Brainstorming: Tuliskan minimal 5 ide cara penyelesaian masalah tanpa menilai salah/benarnya dulu."
+        "Efisien (61% - 80%)": {
+          "kondisi": "Kreativitas Solutif & Fleksibel",
+          "operasi_mental": "Peserta tes mampu menghasilkan variasi ide dan cara penyelesaian yang segar saat menghadapi tugas terbuka maupun hambatan belajar.",
+          "ciri_keseharian": "Tidak mudah menyerah bila satu cara macet karena cukup cepat memikirkan rencana cadangan atau pendekatan lain.",
+          "dampak_akademik": "Membantu hasil tugas esai, presentasi, dan proyek kelompok tampil lebih menarik dan tidak monoton.",
+          "mitigasi_kognitif": "Dokumentasikan ide-ide menarik di buku catatan khusus ide agar dapat dikembangkan menjadi proyek sekolah atau lomba karya."
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Pemikiran Linier (Kaku Konvensional)",
-          "operasi_mental": "Hanya mengenal 1 cara kaku dalam menyelesaikan masalah; langsung menyerah jika cara tunggal tersebut gagal.",
-          "dampak_akademik": "Mudah buntu saat menghadapi tantangan akademik terbuka yang tidak ada petunjuk tunggalnya.",
-          "mitigasi_kognitif": "Amati cara teman lain dalam menyelesaikan soal yang sama untuk membuka wawasan alternatif."
+        "Berkembang (41% - 60%)": {
+          "kondisi": "Kreativitas Terarah dalam Koridor Aman",
+          "operasi_mental": "Mampu memikirkan 1-2 alternatif jika didorong atau diberi contoh inspirasi awal, namun cenderung tetap memilih jalur aman yang sudah dicontohkan.",
+          "ciri_keseharian": "Tugas proyek berjalan rapi sesuai petunjuk, tetapi jarang berani memodifikasi format atau mengusulkan gagasan baru di luar pola standar.",
+          "dampak_akademik": "Cukup baik memenuhi kriteria standar penilaian, namun belum banyak meraih nilai ekstra dari sisi orisinalitas.",
+          "mitigasi_kognitif": "Latih teknik curah pendapat bebas selama 5 menit sebelum mengerjakan tugas proyek: tulis 5 ide awal tanpa takut dinilai aneh, lalu pilih yang paling realistis."
+        },
+        "Perlu Penguatan (0% - 40%)": {
+          "kondisi": "Pemikiran Linier & Konvensional",
+          "operasi_mental": "Cenderung bergantung pada satu prosedur tunggal yang dianggap 'paling benar'; otak cepat macet apabila cara tunggal tersebut gagal atau tugas tidak memiliki langkah baku.",
+          "ciri_keseharian": "Bingung dan cemas menghadapi tugas terbuka seperti 'buatlah karya bebas tentang tema ini', dan sering menunggu contoh jadi sebelum berani memulai.",
+          "dampak_akademik": "Cukup terhambat pada penilaian proyek terbuka, esai bebas, maupun soal non-rutin yang menuntut eksplorasi cara.",
+          "mitigasi_kognitif": "Mulai kreativitas dengan teknik ATM (Amati, Tiru, Modifikasi): ambil 1 contoh yang sudah ada, lalu ubah minimal 2 unsurnya (tema, sudut pandang, atau bentuk penyajiannya)."
         }
       }
     }
   },
-  "analisis_cognitive_bottleneck": [
+  "translasi_dunia_nyata": {
+    "kelompok_mapel": [
+      {
+        "id": "eksakta_hitungan",
+        "nama": "Eksakta & Hitungan Bertingkat",
+        "contoh_mapel": "Matematika, Fisika, Kimia Hitungan, Akuntansi, Informatika/Logika",
+        "dimensi_penopang": ["Working Memory", "Reasoning", "Transfer"],
+        "zona": {
+          "zona_unggul": {
+            "status": "ZONA UNGGUL",
+            "prediksi_performa": "Peserta tes memiliki modal kognitif sangat kuat untuk memahami alur rumus, menahan langkah hitungan, dan menaklukkan variasi soal terapan.",
+            "strategi_mapel": "Tingkatkan level tantangan ke soal gabungan antarbab, pembuktian konsep, atau persiapan kompetisi bidang eksakta."
+          },
+          "zona_stabil": {
+            "status": "ZONA STABIL",
+            "prediksi_performa": "Peserta tes mampu mengikuti pelajaran hitungan dengan baik pada tipe soal standar, namun perlu ketelitian ekstra saat soal dibuat bertingkat atau berbentuk cerita panjang.",
+            "strategi_mapel": "Wajib menuliskan langkah perantara di kertas buram dan rutin berlatih 3 variasi bentuk soal berbeda pada setiap subbab."
+          },
+          "zona_strategi_khusus": {
+            "status": "ZONA PERLU STRATEGI KHUSUS",
+            "prediksi_performa": "Bidang hitungan rentan terasa melelahkan karena tuntutan memori kerja dan pemindahan rumus ke cerita baru cukup tinggi.",
+            "strategi_mapel": "Gunakan kartu contekan rumus ringkas saat latihan (bukan ujian), pecah soal cerita jadi poin 'Diketahui–Ditanya–Langkah 1, 2, 3', dan kuasai konsep lewat contoh angka kecil dulu."
+          }
+        }
+      },
+      {
+        "id": "konseptual_sains_sosial",
+        "nama": "Konseptual, Sains Deskriptif & Ilmu Sosial",
+        "contoh_mapel": "IPA/Biologi, IPS, Sejarah, Geografi, Sosiologi, Ekonomi Konseptual, PPKn",
+        "dimensi_penopang": ["Comprehension", "Elaboration", "Encoding"],
+        "zona": {
+          "zona_unggul": {
+            "status": "ZONA UNGGUL",
+            "prediksi_performa": "Peserta tes mudah menyerap materi bacaan luas, menyusunnya dalam peta makna yang rapi, dan mengingat hubungan sebab-akibat peristiwa dalam jangka panjang.",
+            "strategi_mapel": "Kembangkan kebiasaan membuat ringkasan visual satu halaman per bab dan hubungkan topik pelajaran dengan isu aktual."
+          },
+          "zona_stabil": {
+            "status": "ZONA STABIL",
+            "prediksi_performa": "Peserta tes cukup lancar menangkap garis besar materi, namun ingatan detail istilah dan alur sebab-akibat masih perlu penguatan agar tidak cepat lupa.",
+            "strategi_mapel": "Ubah catatan paragraf panjang menjadi tabel perbandingan, garis waktu (timeline), atau diagram alur agar otak tidak sekadar menghafal teks."
+          },
+          "zona_strategi_khusus": {
+            "status": "ZONA PERLU STRATEGI KHUSUS",
+            "prediksi_performa": "Materi bacaan tebal dan padat istilah berisiko membuat peserta tes cepat bosan atau merasa pelajaran hanya berupa hafalan lepas.",
+            "strategi_mapel": "Mulai belajar dari video visual pendek atau cerita analogi nyata sebelum membaca buku paket, lalu ulangi materi dengan menceritakannya kembali secara lisan."
+          }
+        }
+      },
+      {
+        "id": "literasi_kritis_esai",
+        "nama": "Literasi Kritis, Bahasa & Analisis Kasus",
+        "contoh_mapel": "Bahasa Indonesia, Bahasa Inggris, Esai/Karya Tulis, Debat, Soal Literasi AKM",
+        "dimensi_penopang": ["Critical Thinking", "Comprehension", "Reasoning"],
+        "zona": {
+          "zona_unggul": {
+            "status": "ZONA UNGGUL",
+            "prediksi_performa": "Peserta tes sangat tangkas membedah teks panjang, menangkap makna tersirat, menyusun argumen kuat, dan menghindari jebakan pengecoh.",
+            "strategi_mapel": "Arahkan pada kegiatan menulis esai opini, resensi kritis, debat, atau latihan literasi tingkat lanjut."
+          },
+          "zona_stabil": {
+            "status": "ZONA STABIL",
+            "prediksi_performa": "Peserta tes mampu memahami isi teks dengan cukup baik, namun perlu lebih cermat mengecek asumsi tersembunyi dan memperkuat bukti dalam jawaban uraian.",
+            "strategi_mapel": "Gunakan struktur menjawab esai 'Poin Utama -> Bukti/Data dari Teks -> Penjelasan Singkat' agar argumen makin tajam."
+          },
+          "zona_strategi_khusus": {
+            "status": "ZONA PERLU STRATEGI KHUSUS",
+            "prediksi_performa": "Teks panjang dan soal pilihan ganda pengecoh berpotensi menyulitkan peserta tes menemukan inti bacaan secara cepat.",
+            "strategi_mapel": "Terapkan teknik baca pertanyaan terlebih dahulu sebelum baca teks, lalu garis bawahi kata kunci fakta dan kata pengecualian ('kecuali', 'bukan', 'paling tepat')."
+          }
+        }
+      },
+      {
+        "id": "proyek_inovasi",
+        "nama": "Proyek Terbuka, Desain & Inovasi",
+        "contoh_mapel": "Proyek P5/PjBL, Seni & Desain, Prakarya, Kewirausahaan, Riset Siswa",
+        "dimensi_penopang": ["Creativity", "Transfer", "Elaboration"],
+        "zona": {
+          "zona_unggul": {
+            "status": "ZONA UNGGUL",
+            "prediksi_performa": "Peserta tes bersinar dalam tugas terbuka yang memberi ruang eksplorasi ide, penggabungan konsep lintas bidang, dan penciptaan karya orisinal.",
+            "strategi_mapel": "Lengkapi kreativitas dengan jadwal pengerjaan bertahap (milestone) agar karya inovatif selesai rapi tanpa tergesa-gesa di hari terakhir."
+          },
+          "zona_stabil": {
+            "status": "ZONA STABIL",
+            "prediksi_performa": "Peserta tes mampu menghasilkan karya proyek yang baik dan relevan, meski terkadang masih membutuhkan pemantik inspirasi di tahap awal.",
+            "strategi_mapel": "Lakukan riset 2-3 referensi di awal proyek lalu gabungkan elemen terbaiknya dengan sentuhan ide pribadi."
+          },
+          "zona_strategi_khusus": {
+            "status": "ZONA PERLU STRATEGI KHUSUS",
+            "prediksi_performa": "Tugas tanpa petunjuk langkah baku rentan memicu rasa bingung atau takut salah saat memulai.",
+            "strategi_mapel": "Minta rubrik penilaian yang jelas dari guru, gunakan metode ATM (Amati–Tiru–Modifikasi) dari contoh karya sebelumnya, dan pecah pengerjaan menjadi langkah kecil."
+          }
+        }
+      }
+    ],
+    "blueprint_belajar": {
+      "durasi_fokus": {
+        "mikro": {
+          "label": "Blok Fokus Mikro: 15–20 Menit Belajar + 5 Menit Jeda Gerak",
+          "alasan": "Karena daya tahan atensi dan/atau ruang memori kerja cepat terisi penuh, memaksa belajar 1 jam nonstop justru membuat 40 menit terakhir tidak masuk ke memori. Sesi pendek berulang jauh lebih efektif."
+        },
+        "moderat": {
+          "label": "Blok Fokus Ritmik: 25–30 Menit Belajar + 5 Menit Jeda (Pomodoro)",
+          "alasan": "Kapasitas fokus dan memori kerja berada di zona sedang-baik. Ritme 25-30 menit menjaga konsentrasi tetap tajam sebelum otak mulai mengalami kelelahan ringan."
+        },
+        "mendalam": {
+          "label": "Blok Fokus Mendalam (Deep Work): 40–45 Menit Belajar + 10 Menit Jeda",
+          "alasan": "Stamina atensi dan kapasitas memori kerja sangat memadai untuk menyelami materi kompleks secara utuh tanpa perlu terlalu sering memutus alur berpikir."
+        }
+      },
+      "metode_catatan": {
+        "dual_coding": {
+          "label": "Dual Coding & Skema Visual Ringkas",
+          "panduan": "Hindari menyalin paragraf buku. Bagi halaman catatan menjadi 2 sisi: sisi kiri kata kunci singkat, sisi kanan gambar/diagram/panah alur agar memori lebih kuat menyimpan jejak visual."
+        },
+        "cornell_active": {
+          "label": "Metode Cornell (Tanya–Inti–Ringkasan)",
+          "panduan": "Tulis isi materi di kolom kanan, tulis pertanyaan 'Mengapa/Bagaimana?' di kolom kiri, dan rangkum 3 kalimat inti dengan bahasa sendiri di bagian bawah untuk memperkuat pemahaman konsep."
+        },
+        "mind_map_logic": {
+          "label": "Peta Konsep Cabang & Pohon Logika",
+          "panduan": "Letakkan topik utama di tengah, buat cabang untuk subkonsep dan hubungan sebab-akibatnya, serta tambahkan 1 contoh nyata di ujung tiap cabang untuk mengasah elaborasi dan transfer."
+        }
+      },
+      "urutan_belajar": {
+        "akuisisi_input": "Mulai dengan merapikan meja dari distraksi -> tonton/lihat gambaran visual ringkas 5 menit -> baca potongan materi kecil sambil coret kata kunci -> uji ingatan cepat tanpa melihat buku.",
+        "integrasi_proses": "Mulai dari contoh nyata atau analogi sederhana -> baca konsep utamanya sambil bertanya 'mengapa bisa begitu?' -> jelaskan ulang dengan bahasa sendiri -> baru kerjakan latihan soal.",
+        "aplikasi_output": "Tinjau ringkasan konsep 10 menit -> langsung kerjakan latihan soal campuran lintas bentuk cerita -> cek premis & alasan tiap jawaban -> cari 1 cara alternatif untuk soal tersulit."
+      }
+    },
+    "taktik_ujian": {
+      "Attention": "Teknik Jari & Garis Bawah: saat membaca soal panjang di ruang ujian, arahkan ujung pensil mengikuti kalimat dan garis bawahi kata kunci agar mata tidak melompati baris penting.",
+      "Encoding": "Teknik Brain Dump 2 Menit Pertama: begitu bel ujian dimulai, segera tuliskan rumus, urutan proses, atau singkatan jembatan keledai yang paling rawan lupa di sudut kertas buram.",
+      "Working Memory": "Aturan Nol Hitungan di Kepala: jangan menyimpan hasil langkah sementara di ingatan. Tulis tiap sub-langkah berurutan di kertas buram dan coret data yang sudah selesai dipakai.",
+      "Comprehension": "Teknik Parafrase Soal: sebelum memilih jawaban pada soal uraian atau cerita rumit, terjemahkan ulang maksud soal menjadi satu kalimat pendek yang sederhana di kertas buram.",
+      "Elaboration": "Teknik Bayangkan Kasus Nyata: jika lupa definisi resmi sebuah istilah saat ujian, bayangkan contoh nyata atau eksperimen yang pernah dibahas untuk memancing kembali konsep intinya.",
+      "Reasoning": "Teknik Eliminasi Berbasis Syarat: pada soal pilihan ganda logika, jangan langsung mencari yang benar—coret dulu 2 opsi yang paling bertentangan dengan syarat soal untuk mempersempit pilihan.",
+      "Critical Thinking": "Cek Pengecualian & Kewajaran Akhir: selalu lingkari kata jebakan ('KECUALI', 'BUKAN', 'TIDAK TEPAT') dan luangkan 5 detik di akhir tiap soal untuk menguji apakah jawaban akhir masuk akal.",
+      "Transfer": "Identifikasi 'Baju Soal vs Inti Konsep': jika menemukan soal cerita yang terasa asing, abaikan dulu nama tokoh/situasinya dan cari tahu konsep/rumus dasar apa yang tersembunyi di baliknya.",
+      "Creativity": "Teknik Mulai dari Kerangka Kasar: pada soal esai terbuka atau proyek ujian, tulis 3-4 poin ide mentah di pinggir kertas dalam 2 menit pertama agar tidak macet terlalu lama di kalimat pembuka."
+    }
+  },
+  "manajemen_beban_kognitif_adaptif": {
+    "prinsip_dasar": "Manajemen Beban Kognitif (Cognitive Load Management) bertujuan menyelaraskan volume dan cara penyajian materi dengan kapasitas kerja otak peserta tes agar informasi benar-benar berpindah ke memori jangka panjang tanpa memicu kelelahan mental.",
+    "berdasarkan_fase_terlemah": {
+      "akuisisi_input": {
+        "fokus_utama": "Mengurangi beban distraksi dan meringankan kerja memori sementara saat informasi baru masuk.",
+        "panduan_belajar_mandiri": [
+          "Gunakan teknik Chunking: bagi 1 bab tebal menjadi 3-4 sub-bagian kecil dan pelajari terpisah dalam blok 15-20 menit.",
+          "Selalu sediakan kertas buram dan daftar rumus/langkah ringkas saat berlatih agar memori kerja tidak cepat penuh.",
+          "Ubah catatan teks menjadi gambar skema, tabel, atau kode warna (Dual Coding) untuk membantu penyandian memori."
+        ],
+        "panduan_guru_mentor": [
+          "Hindari menyampaikan lebih dari 2-3 instruksi lisan panjang sekaligus; tuliskan poin instruksi di papan tulis atau lembar kerja.",
+          "Berikan jeda 1-2 menit setiap selesai menjelaskan satu subkonsep agar peserta tes sempat mencatat kata kunci atau skema singkat.",
+          "Sajikan materi secara bertahap dengan bantuan media visual sebelum masuk ke latihan soal bertingkat."
+        ],
+        "panduan_orangtua": [
+          "Ciptakan sudut belajar yang minim gangguan visual dan jauhkan gawai saat blok fokus berlangsung.",
+          "Hindari memaksa sesi belajar maraton berjam-jam; 3 sesi x 20 menit dengan jeda gerak jauh lebih berhasil daripada 1 jam penuh tekanan.",
+          "Bantu anak menyiapkan daftar periksa (checklist) tugas harian agar tidak bingung mengingat apa yang harus dikerjakan dulu."
+        ]
+      },
+      "integrasi_proses": {
+        "fokus_utama": "Mengubah pola belajar dari hafalan pasif menjadi pemahaman makna, analogi nyata, dan penalaran runtut.",
+        "panduan_belajar_mandiri": [
+          "Gunakan Teknik Feynman: setelah membaca 1 subbab, tutup buku lalu jelaskan ulang dengan bahasa sendiri seolah sedang mengajar teman.",
+          "Buat minimal 1 contoh atau analogi kehidupan sehari-hari untuk setiap teori atau rumus yang sedang dipelajari.",
+          "Gambar alur sebab-akibat (Logic Tree) pada materi yang memiliki banyak hubungan antarvariabel."
+        ],
+        "panduan_guru_mentor": [
+          "Terapkan urutan mengajar: Contoh Nyata / Fenomena -> Gambaran Visual -> Baru Definisi / Rumus Abstrak.",
+          "Gunakan pertanyaan pemantik 'Mengapa bisa terjadi?' dan 'Apa akibatnya jika variabel ini diubah?' daripada hanya menanyakan definisi hafalan.",
+          "Bantu peserta tes melihat kaitan antara bab hari ini dengan materi yang sudah dipelajari pada pertemuan sebelumnya."
+        ],
+        "panduan_orangtua": [
+          "Saat mendampingi belajar, minta anak menceritakan kembali inti pelajaran dengan kata-katanya sendiri daripada sekadar mengetes hafalan buku.",
+          "Kaitkan topik pelajaran dengan obrolan ringan sehari-hari (di dapur, perjalanan, berita, atau hobi anak).",
+          "Hargai proses berpikir dan cara anak menjelaskan, bukan semata-mata hasil angka akhir."
+        ]
+      },
+      "aplikasi_output": {
+        "fokus_utama": "Melatih kelincahan transfer konsep ke situasi baru, ketajaman evaluasi kritis, dan keberanian bereksplorasi ide.",
+        "panduan_belajar_mandiri": [
+          "Biasakan latihan campuran (interleaved practice): gabungkan soal dari 2-3 bab berbeda dalam satu sesi agar otak terbiasa mengenali konsep tanpa petunjuk judul bab.",
+          "Sebelum mengerjakan soal, latih kebiasaan memeriksa syarat, satuan data, dan kata kunci pengecualian.",
+          "Untuk tugas terbuka atau proyek, mulai dengan menulis 5 ide kasar tanpa mengkritiknya dulu agar kelancaran berpikir divergen terlatih."
+        ],
+        "panduan_guru_mentor": [
+          "Berikan variasi bentuk soal (cerita nyata, grafik, soal terbalik) secara bertahap agar pemahaman tidak terkunci pada contoh buku paket.",
+          "Sisipkan diskusi studi kasus singkat atau tugas 'temukan kesalahan pada contoh jawaban ini' untuk mengasah berpikir kritis.",
+          "Sediakan rubrik penilaian yang jelas pada tugas proyek terbuka agar peserta tes berani berkreasi dalam koridor yang terarah."
+        ],
+        "panduan_orangtua": [
+          "Ajak anak berdiskusi ringan tentang suatu berita atau masalah harian dengan bertanya: 'Menurutmu apa alasannya?' dan 'Adakah cara lain menyelesaikannya?'.",
+          "Biasakan anak mengevaluasi ulang kesalahan tugasnya sendiri secara tenang untuk menemukan pola jebakan yang sering terjadi.",
+          "Dukung rasa ingin tahu dan eksperimen ide anak meski cara yang dicoba berbeda dari cara konvensional."
+        ]
+      }
+    }
+  },
+  "kerangka_roadmap_30_hari": {
+    "prinsip": "Perubahan pola kognitif terjadi paling efektif melalui latihan singkat yang konsisten (10–15 menit per hari) dibandingkan perubahan drastis sesaat. Berikut peta penguatan 4 minggu yang disusun khusus mengikuti profil skor peserta tes:",
+    "minggu_1_judul": "Minggu 1 — Stabilisasi Lingkungan & Ritme Belajar",
+    "minggu_2_judul": "Minggu 2 — Penguatan Area Prioritas #1",
+    "minggu_3_judul": "Minggu 3 — Penguatan Area Prioritas #2",
+    "minggu_4_judul": "Minggu 4 — Integrasi Lewat Kekuatan Utama & Evaluasi Mandiri",
+    "minggu_4_aksi": "Gabungkan strategi dari Minggu 1–3 pada 1 mata pelajaran paling menantang, manfaatkan dimensi kekuatan utama sebagai jembatan belajar, lalu lakukan evaluasi ringan di akhir pekan: catat 2 hal yang terasa makin mudah dan 1 kebiasaan yang perlu dipertahankan."
+  },
+  "panduan_komunikasi_reframing": [
     {
-      "nama_pola": "Working Memory Overload (Kemacetan Memori Kerja)",
-      "kriteria_skor": "Comprehension / Reasoning ≥ 65% DAN Working Memory ≤ 40%",
-      "analisis_klinis": "Siswa memiliki penalaran dan daya paham konseptual yang sangat cerdas. Namun, sistem berpikirnya mengalami kemacetan parah karena kapasitas memori kerja mentalnya terbatas. Siswa paham konsepnya, tetapi sering salah hitung atau lupa langkah karena otaknya kelebihan beban data.",
-      "rekomendasi_instruksional": "Wajib gunakan alat bantu ingatan eksternal! Tuliskan langkah perantara di kertas corat-coret, buat daftar rumus ringkas di samping meja, dan pecah soal panjang menjadi 3 sub-soal kecil."
+      "dimensi_terkait": "Attention",
+      "hindari": "\"Kamu kok nggak pernah fokus sih, melamun terus!\"",
+      "ganti_dengan": "\"Sepertinya fokusmu mulai lelah. Yuk jeda 3 menit sebentar, kita rapikan meja, lalu lanjutkan 15 menit lagi satu tugas dulu.\"",
+      "alasan_psikologis": "Label negatif memicu stres yang justru mempersempit fokus. Menata ulang durasi dan lingkungan membantu otak mengaktifkan ulang atensi eksekutif."
     },
     {
-      "nama_pola": "Encoding Deficit with High Attention (Atensi Tinggi Tanpa Penyandian)",
-      "kriteria_skor": "Attention ≥ 65% DAN Encoding ≤ 40%",
-      "analisis_klinis": "Siswa sangat tekun dan mampu duduk fokus mendengarkan pelajaran dalam waktu lama. Namun, informasi yang didengar tidak berhasil diterjemahkan otak menjadi gambaran mental atau skema memori. Siswa fokus 'mendengar', tetapi otaknya tidak 'menyimpan'.",
-      "rekomendasi_instruksional": "Ubah gaya belajar menjadi visual dan kinestetik! Gunakan teknik Dual Coding—tiap kali membaca paragraf, siswa wajib menggambar simbol atau peta konsep sederhana di marjin buku."
+      "dimensi_terkait": "Encoding",
+      "hindari": "\"Baru kemarin diajari masa sudah lupa semua?!\"",
+      "ganti_dengan": "\"Materinya memang baru mampir lewat bacaan, belum sempat digambar polanya. Yuk kita bikin skema singkatnya biar nempel di ingatan.\"",
+      "alasan_psikologis": "Lupa bukan berarti malas, melainkan metode penyandian belum cocok. Mengubah teks menjadi visual langsung mengaktifkan jalur memori jangka panjang."
     },
     {
-      "nama_pola": "Low Transfer Agility (Pemahaman Kaku Tanpa Transfer)",
-      "kriteria_skor": "Comprehension ≥ 65% DAN Transfer ≤ 40%",
-      "analisis_klinis": "Siswa sangat menguasai materi ketika dijelaskan oleh guru atau saat membaca buku pelajaran. Namun, pemahamannya terkunci kaku pada konteks asal. Saat tipe soal ujian diubah sedikit atau dijadikan studi kasus, otaknya bingung total.",
-      "rekomendasi_instruksional": "Berikan latihan variasi lintas konteks! Melatih soal-soal ujian dengan berbagai bentuk format redaksi dan hubungkan konsep pelajaran dengan kasus di dunia nyata."
+      "dimensi_terkait": "Working Memory",
+      "hindari": "\"Masa hitungan gampang begini salah terus, nggak teliti banget!\"",
+      "ganti_dengan": "\"Cara berpikirmu sudah benar, cuma otakmu lagi kepenuhan data. Coba tulis tiap langkah kecil di kertas samping supaya kepalamu lebih lega.\"",
+      "alasan_psikologis": "Kesalahan di tengah langkah sering terjadi akibat penuhnya memori kerja, bukan kurang paham. Alat bantu tulis membebaskan beban kognitif secara instan."
     },
     {
-      "nama_pola": "Critical Thinking Disconnect (Penalaran Tanpa Filter Kritis)",
-      "kriteria_skor": "Reasoning ≥ 65% DAN Critical Thinking ≤ 40%",
-      "analisis_klinis": "Siswa lincah menyusun rantai logika dan menarik kesimpulan. Namun, ia tidak memiliki filter kritis untuk menguji kebenaran fakta awal (premis). Jika premis awalnya salah/jebakan, seluruh penalaran bawahnya menjadi salah total.",
-      "rekomendasi_instruksional": "Latih pengujian bukti awal! Sebelum mulai bernalar atau menghitung, latih siswa menguji pertanyaan: 'Apakah data di dalam soal ini sudah pasti benar dan valid?'."
+      "dimensi_terkait": "Comprehension",
+      "hindari": "\"Hafalkan saja dulu yang ada di buku, nanti juga paham!\"",
+      "ganti_dengan": "\"Sebelum menghafal istilahnya, coba kita cari dulu contoh nyatanya di sekitar kita supaya kamu tahu cara kerjanya.\"",
+      "alasan_psikologis": "Menghafal tanpa struktur konsep membuat energi belajar boros. Gambaran nyata membuka kerangka makna sehingga hafalan menyusul jauh lebih mudah."
+    },
+    {
+      "dimensi_terkait": "Elaboration",
+      "hindari": "\"Jangan banyak tanya yang aneh-aneh, ikuti saja contoh di buku.\"",
+      "ganti_dengan": "\"Pertanyaan bagus! Menurutmu konsep ini mirip dengan kejadian apa yang pernah kamu lihat sehari-hari?\"",
+      "alasan_psikologis": "Mengaitkan materi dengan pengalaman pribadi adalah salah satu cara terkuat memindahkan informasi ke memori jangka panjang."
+    },
+    {
+      "dimensi_terkait": "Reasoning",
+      "hindari": "\"Salah! Bukan begitu, lihat lagi yang benar!\"",
+      "ganti_dengan": "\"Menarik nih jawabanmu, coba ceritakan dari mana kamu dapat kesimpulan itu—yuk kita cek bareng syarat di soalnya.\"",
+      "alasan_psikologis": "Menelusuri ulang alur pikir melatih penalaran kausal dan membuat peserta tes menemukan sendiri titik lompatan logikanya."
+    },
+    {
+      "dimensi_terkait": "Critical Thinking",
+      "hindari": "\"Jangan asal jawab, kamu baca soalnya nggak sih?\"",
+      "ganti_dengan": "\"Yuk kita jadi detektif soal dulu—coba garis bawahi ada kata jebakan atau data pengecoh apa di paragraf ini.\"",
+      "alasan_psikologis": "Mengubah sikap korektif menjadi kebiasaan 'mengecek bukti' melatih filter evaluatif tanpa menjatuhkan kepercayaan diri."
+    },
+    {
+      "dimensi_terkait": "Transfer",
+      "hindari": "\"Kemarin soalnya mirip begini bisa, kok diubah sedikit langsung nggak bisa?\"",
+      "ganti_dengan": "\"Cerita soalnya memang baru, tapi coba kita lihat 'mesin' konsep di dalamnya—mirip dengan materi bab mana yang kemarin sudah kamu kuasai?\"",
+      "alasan_psikologis": "Membantu peserta tes memisahkan 'baju luar soal' dari 'prinsip inti' secara bertahap melatih kelincahan transfer lintas konteks."
+    },
+    {
+      "dimensi_terkait": "Creativity",
+      "hindari": "\"Caranya bukan begitu, ikuti persis cara yang dicontohkan saja.\"",
+      "ganti_dengan": "\"Idemu menarik! Coba kita uji dulu apakah cara ini tetap memenuhi aturan tugasnya, lalu kita rapikan langkah akhirnya.\"",
+      "alasan_psikologis": "Menghargai ide alternatif sambil tetap mengajarkan ketertiban evaluasi menjaga nyala kreativitas tanpa kehilangan struktur kerja."
     }
   ],
-  "rekomendasi_manajemen_beban_kognitif": {
-    "prinsip_dasar": "Mengatur Cognitive Load (Beban Kognitif) agar informasi dapat masuk ke memori jangka panjang tanpa membuat Working Memory pingsan/overload.",
-    "panduan_siswa": [
-      "Penyajian Bertahap (Chunking): Jangan mempelajari 1 bab tebal sekaligus. Pecah materi menjadi 3-4 potongan unit mikro.",
-      "Dual Coding: Gabungkan penjelasan kata-kata dengan gambaran visual atau diagram alur di dalam catatan.",
-      "Penggunaan External Memory: Kurangi beban ingatan di kepala dengan rajin menuliskan poin-poin rumus di lembar kertas buram."
-    ],
-    "panduan_guru_ortu": [
-      "Hindari pengulangan instruksi lisan yang terlalu panjang sekaligus.",
-      "Sajikan materi dengan urutan: Contoh Konkret -> Gambaran Visual -> Rumus / Definisi Abstrak.",
-      "Berikan jeda istirahat kognitif (brain break) selama 3-5 menit setelah 25 menit sesi pemrosesan intensif."
+  "catatan_etika_psikometris": {
+    "judul": "Catatan Etika Psikometris & Prinsip Neuroplastisitas",
+    "poin_penting": [
+      "Hasil APACA Learning Cognitive Process Inventory (LCPI) merupakan potret dinamika pemrosesan kognitif peserta tes pada saat asesmen dilakukan, bukan vonis permanen maupun ukuran kecerdasan tetap (IQ).",
+      "Berdasarkan prinsip neuroplastisitas, seluruh dimensi pemrosesan kognitif—termasuk atensi, memori kerja, penyandian, penalaran, hingga transfer—dapat ditingkatkan secara nyata melalui strategi belajar yang tepat, penyesuaian beban kognitif, dan pendampingan konsisten.",
+      "Laporan ini disusun sebagai alat bantu pemetaan strategi belajar bagi peserta tes, orang tua, guru, dan mentor. Apabila ditemukan skor di kategori Sangat Terbatas (≤ 20%) disertai hambatan belajar berat yang menetap di sekolah, sangat disarankan melakukan konsultasi lanjutan secara tatap muka dengan profesional pendidikan atau psikolog."
     ]
   }
 }
