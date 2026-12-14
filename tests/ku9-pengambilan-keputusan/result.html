@@ -427,6 +427,11 @@
     </div>
   </div>
 
+  <!-- Banner Indikator Mode Uji Demo (?demo=1) - Tidak Ikut Tercetak ke PDF -->
+  <div id="demo-mode-banner" class="no-print" style="display: none; background-color: #fef3c7; border-bottom: 1px solid #f59e0b; color: #92400e; padding: 10px 16px; text-align: center; font-size: 0.84rem; font-weight: 600;">
+    🧪 MODE UJI DEMO AKTIF (<code>?demo=1</code>) &mdash; Menggunakan data dummy simulasi &amp; pengiriman data ke Spreadsheet / Apps Script <strong>DINONAKTIFKAN</strong>.
+  </div>
+
   <main class="container" style="padding: 36px 0 56px 0;">
     <div id="report-paper" class="report-paper">
 
@@ -856,7 +861,73 @@
       }
     }
 
+    // =========================================================================
+    // HELPER MODE UJI DEMO RAHASIA (?demo=1)
+    // =========================================================================
+    function isDemoModeActive() {
+      const params = new URLSearchParams(window.location.search);
+      return params.get("demo") === "1";
+    }
+
+    function getDemoUserKU9() {
+      return {
+        nama_lengkap: "Andi Pratama (Mode Demo)",
+        kode_akses: "DEMO-KU9-2026",
+        jenis_kelamin: "Laki-laki",
+        asal_instansi: "PT Nusantara Strategis (Simulasi)",
+        asal_kabupaten: "Kota Makassar",
+        asal_provinsi: "Sulawesi Selatan"
+      };
+    }
+
+    function generateDemoAnswersKU9(soalData) {
+      const dummyAnswers = {};
+      if (!soalData || !Array.isArray(soalData.questions)) return dummyAnswers;
+
+      // Pola realistis per skenario [bestRankDariAtas, worstRankDariBawah]
+      // Menghasilkan variasi dimensi (QDM kuat, DELE moderat, PRIO & CRIS tinggi)
+      const demoPattern = {
+        1: [0, 0],  2: [1, 0],  3: [0, 0],  4: [0, 1],
+        5: [0, 0],  6: [1, 1],  7: [0, 0],  8: [0, 0],
+        9: [0, 1],  10: [2, 0], 11: [1, 0], 12: [1, 0],
+        13: [0, 0], 14: [1, 1], 15: [0, 0], 16: [0, 0],
+        17: [1, 0], 18: [2, 2], 19: [0, 1], 20: [1, 1]
+      };
+
+      soalData.questions.forEach(q => {
+        const qId = Number(q.id);
+        if (!Array.isArray(q.options) || q.options.length < 2) return;
+
+        // Urutkan opsi dari bobot tertinggi ke terendah
+        const sortedOpts = [...q.options].sort((a, b) => Number(b.weight || 0) - Number(a.weight || 0));
+        const [bestRank, worstRankFromEnd] = demoPattern[qId] || [0, 0];
+
+        let bIdx = Math.min(bestRank, sortedOpts.length - 1);
+        let wIdx = Math.max(0, sortedOpts.length - 1 - worstRankFromEnd);
+
+        // Pengaman agar Best dan Worst tidak pernah memilih opsi yang sama
+        if (bIdx === wIdx) {
+          bIdx = 0;
+          wIdx = sortedOpts.length - 1;
+        }
+
+        dummyAnswers[qId] = {
+          best: sortedOpts[bIdx].code,
+          worst: sortedOpts[wIdx].code
+        };
+      });
+
+      return dummyAnswers;
+    }
+
     document.addEventListener("DOMContentLoaded", async () => {
+      const isDemoMode = isDemoModeActive();
+
+      if (isDemoMode) {
+        const demoBanner = document.getElementById("demo-mode-banner");
+        if (demoBanner) demoBanner.style.display = "block";
+      }
+
       // 1. Kop Laporan
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -868,10 +939,11 @@
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 2. Data Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+      // 2. Data Peserta (Gunakan Dummy jika ?demo=1)
+      const sessionUser = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
         ? PATS_AUTH.getSession()
         : null;
+      const user = isDemoMode ? getDemoUserKU9() : sessionUser;
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -889,9 +961,6 @@
       }
 
       // 3. Muat Data Jawaban, Soal, dan Rubrik KU9
-      const rawAnswers = sessionStorage.getItem("pats_answers_KU9");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
-
       try {
         const [resSoal, resRubrik] = await Promise.all([
           fetch("soal.json"),
@@ -901,6 +970,11 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
 
+        const rawAnswers = sessionStorage.getItem("pats_answers_KU9");
+        const answers = isDemoMode
+          ? generateDemoAnswersKU9(soalData)
+          : (rawAnswers ? JSON.parse(rawAnswers) : {});
+
         // 4. Evaluasi Engine KU9 v2.0
         const result = KU9_Scoring.evaluate(answers, soalData, rubrikData);
 
@@ -909,8 +983,11 @@
           return;
         }
 
-        if (user && typeof KU9_Scoring.sendRekapToGAS === "function") {
+        // Pengaman: Jangan kirim data ke Google Apps Script saat mode demo aktif
+        if (!isDemoMode && user && typeof KU9_Scoring.sendRekapToGAS === "function") {
           KU9_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info("[DEMO MODE] Simulasi KU9 aktif. Pengiriman rekap ke Google Apps Script dinonaktifkan.");
         }
 
         // ===================================================================
