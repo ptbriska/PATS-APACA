@@ -1,181 +1,835 @@
 {
   "kode_tes": "KS4",
+  "versi_rubrik": "2.0",
   "nama_tes": "APACA Overseas & Independent Study Readiness Inventory (AOISRI)",
+  "ambang_zona_aman": 70,
   "psikolog_penanggung_jawab": {
-    "nama": "Dra. Fitriani Rahayu, M.Psi., Psikolog",
-    "sipp": "2026-0819-PSI-01"
+    "nama": "Tim Asesmen APACA",
+    "sipp": "-"
+  },
+  "validitas_respons": {
+    "VALID_KONSISTEN": {
+      "status_label": "VALID & KONSISTEN",
+      "badge_warna": "emerald",
+      "judul": "Pola Respons Valid dan Mencerminkan Kondisi Aktual",
+      "deskripsi": "Jawaban Anda menunjukkan konsistensi internal yang baik antara pernyataan positif dan negatif di seluruh dimensi, serta variasi respons yang wajar. Hasil analisis dalam laporan ini dapat dijadikan acuan yang akurat untuk pemetaan kesiapan dan perencanaan pendampingan."
+    },
+    "PERLU_VERIFIKASI_EKSTREM": {
+      "status_label": "VALID DENGAN CATATAN (GAYA RESPONS EKSTREM)",
+      "badge_warna": "amber",
+      "judul": "Terdeteksi Kecenderungan Menjawab Secara Ekstrem",
+      "deskripsi": "Lebih dari 75% jawaban Anda berada pada pilihan ekstrem (Sangat Setuju atau Sangat Tidak Setuju). Secara psikometri, pola ini dapat mencerminkan keyakinan diri yang sangat tegas, namun juga berpotensi mengandung bias citra diri ideal (social desirability) atau kecenderungan menilai diri secara terlalu keras. Disarankan mendiskusikan hasil ini bersama orang tua atau konselor untuk memverifikasi kesesuaiannya dengan kebiasaan harian."
+    },
+    "PERLU_VERIFIKASI_INKONSISTEN": {
+      "status_label": "VALID DENGAN CATATAN (INKONSISTENSI MODERAT)",
+      "badge_warna": "amber",
+      "judul": "Terdeteksi Fluktuasi Konsistensi Jawaban pada Beberapa Dimensi",
+      "deskripsi": "Terdapat beberapa ketidakselarasan antara cara Anda menjawab pernyataan positif dan negatif pada dimensi yang sama. Hal ini sering terjadi saat peserta masih merasa ragu terhadap kemampuan dirinya sendiri, atau tergesa-gesa di sebagian butir soal. Jadikan laporan ini sebagai bahan refleksi awal dan lakukan verifikasi perilaku nyata sebelum mengambil keputusan besar."
+    },
+    "INVALID_SERAGAM": {
+      "status_label": "TIDAK VALID (RESPONS SERAGAM)",
+      "badge_warna": "rose",
+      "judul": "Terdeteksi Pola Jawaban Seragam pada Seluruh Butir",
+      "deskripsi": "Sistem mendeteksi seluruh jawaban diisi dengan pilihan yang sama secara seragam (response invariance). Profil psikometri tidak dapat diinterpretasikan secara sahih. Harap ulangi pengisian asesmen dalam kondisi tenang dan fokus."
+    }
+  },
+  "norma_kategorisasi_global": [
+    {
+      "id": "OPTIMAL",
+      "min_skor": 85,
+      "max_skor": 100,
+      "rentang_skor_persen": "85% - 100%",
+      "kategori": "Sangat Siap (Optimal)",
+      "label_status": "OPTIMAL",
+      "intensitas_pendampingan": "RINGAN",
+      "deskripsi_kondisi": "Anda memiliki kesiapan psikologis, otonomi hidup harian, ketangguhan emosi, serta kapasitas adaptasi lintas budaya yang sangat matang. Anda diprediksi mampu merespons dinamika lingkungan baru dan tuntutan akademik mandiri secara proaktif serta konstruktif.",
+      "implikasi_pemberangkatan": "Sangat direkomendasikan untuk berangkat tanpa hambatan kesiapan psikologis yang berarti.",
+      "tindakan_lanjutan": "Fokuskan persiapan pada pengayaan strategis: orientasi jejaring alumni, perencanaan target prestasi akademik atau organisasi, serta penyusunan anggaran darurat jangka panjang."
+    },
+    {
+      "id": "SIAP",
+      "min_skor": 70,
+      "max_skor": 84,
+      "rentang_skor_persen": "70% - 84%",
+      "kategori": "Siap (Taraf Aman)",
+      "label_status": "SIAP",
+      "intensitas_pendampingan": "RINGAN",
+      "deskripsi_kondisi": "Anda memiliki ketangguhan mental dan fleksibilitas yang memadai untuk bertahan sekaligus berkembang di perantauan. Penyesuaian ringan di beberapa minggu pertama merupakan hal yang sangat wajar dan berada dalam batas kendali Anda.",
+      "implikasi_pemberangkatan": "Dapat diberangkatkan dengan aman disertai penguatan terarah pada satu hingga dua dimensi terendah.",
+      "tindakan_lanjutan": "Susun Rencana Adaptasi Personal (Personal Adaptation Plan) yang secara khusus melatih dimensi terlemah Anda selama 30 hari sebelum keberangkatan."
+    },
+    {
+      "id": "PERINGATAN",
+      "min_skor": 55,
+      "max_skor": 69,
+      "rentang_skor_persen": "55% - 69%",
+      "kategori": "Cukup Siap (Risiko Ringan)",
+      "label_status": "PERINGATAN",
+      "intensitas_pendampingan": "MODERAT",
+      "deskripsi_kondisi": "Anda memiliki modal dasar untuk merantau, namun terdapat beberapa celah kerentanan spesifik yang belum terlatih optimal, seperti potensi rindu rumah berkepanjangan, ketidakteraturan anggaran, atau disiplin belajar tanpa pengawasan.",
+      "implikasi_pemberangkatan": "Dapat diberangkatkan dengan syarat wajib menjalankan program pembekalan terstruktur sebelum hari keberangkatan.",
+      "tindakan_lanjutan": "Wajib menjalankan simulasi kemandirian harian di rumah selama minimal 4 minggu, didampingi sesi penguatan regulasi emosi dan manajemen keuangan bersama orang tua atau konselor."
+    },
+    {
+      "id": "RISIKO_TINGGI",
+      "min_skor": 40,
+      "max_skor": 54,
+      "rentang_skor_persen": "40% - 54%",
+      "kategori": "Kurang Siap (Risiko Tinggi)",
+      "label_status": "RISIKO TINGGI",
+      "intensitas_pendampingan": "INTENSIF",
+      "deskripsi_kondisi": "Anda menunjukkan tingkat ketergantungan yang masih cukup tinggi terhadap dukungan lingkungan asal serta daya tahan stres adaptif yang terbatas. Pemberangkatan tanpa persiapan khusus berisiko memicu gegar budaya berat, isolasi sosial, atau penurunan performa studi secara tajam.",
+      "implikasi_pemberangkatan": "Sangat disarankan menunda keberangkatan sementara waktu atau menyiapkan skema pengawasan intensif di kota/negara tujuan hingga kesiapan dasar terbentuk.",
+      "tindakan_lanjutan": "Laksanakan program pembinaan kemandirian intensif selama 1 hingga 3 bulan dengan pendampingan psikolog/konselor pendidikan, dilanjutkan asesmen ulang sebelum keputusan akhir keberangkatan."
+    },
+    {
+      "id": "CRITICAL_FLAG",
+      "min_skor": 0,
+      "max_skor": 39,
+      "rentang_skor_persen": "0% - 39%",
+      "kategori": "Belum Disarankan (Intervensi Kritis)",
+      "label_status": "CRITICAL FLAG",
+      "intensitas_pendampingan": "KRITIS",
+      "deskripsi_kondisi": "Saat ini kapasitas fungsional mendasar untuk hidup mandiri jauh dari sistem pendukung keluarga belum terbentuk secara memadai. Risiko mengalami tekanan emosional berat, kesulitan mengurus diri, hingga kegagalan adaptasi (atrisi) tergolong sangat tinggi.",
+      "implikasi_pemberangkatan": "Tidak dianjurkan untuk diberangkatkan dalam waktu dekat sebelum intervensi kesiapan menyeluruh selesai dijalankan.",
+      "tindakan_lanjutan": "Lakukan evaluasi menyeluruh terhadap rencana studi mandiri bersama keluarga dan psikolog. Prioritaskan pembangunan kemandirian domestik, ketahanan stres, dan kebiasaan belajar mandiri secara bertahap di lingkungan yang aman terlebih dahulu."
+    }
+  ],
+  "pesan_critical_flag": {
+    "judul": "PERHATIAN KLINIS: INDIKATOR KERENTANAN ADAPTASI TINGGI (< 55%)",
+    "isi": "Skor Adaptability Index Anda saat ini berada di bawah ambang aman 55%. Secara psikometri, kondisi ini menandakan bahwa melepas Anda ke lingkungan rantau tanpa persiapan intensif membawa risiko tinggi terhadap gegar budaya berat, kelelahan emosional, atau penurunan prestasi akademik di semester pertama. Ini bukan berarti Anda tidak mampu merantau, melainkan sinyal objektif bahwa Anda membutuhkan fase pembinaan terstruktur sebelum berangkat agar pengalaman studi Anda tetap aman dan berhasil."
+  },
+  "analisis_keseimbangan_profil": {
+    "MERATA": {
+      "label": "Profil Seimbang (Balanced Profile)",
+      "deskripsi": "Selisih antara dimensi terkuat dan terlemah Anda relatif kecil (kurang dari atau sama dengan 15%). Artinya, kesiapan Anda berkembang secara serempak tanpa ketimpangan ekstrem antar aspek.",
+      "implikasi_strategis": "Pola perkembangan yang merata memudahkan Anda menjaga kestabilan ritme hidup di rantau. Strategi pengembangan terbaik adalah menaikkan seluruh dimensi secara perlahan namun konsisten."
+    },
+    "VARIATIF": {
+      "label": "Profil Dinamis (Moderate Spread)",
+      "deskripsi": "Terdapat variasi yang cukup jelas antara area keunggulan dan area yang masih perlu dilatih (selisih 16% hingga 30%). Anda memiliki modal kuat di beberapa sisi, tetapi tetap punya titik rawan spesifik.",
+      "implikasi_strategis": "Gunakan dimensi terkuat Anda sebagai mesin pendorong kepercayaan diri, sambil mengalokasikan 70% waktu persiapan pra-keberangkatan untuk menutup celah pada dua dimensi terendah."
+    },
+    "TIMPANG": {
+      "label": "Profil Timpang / Kontras Tajam (Spiky Profile)",
+      "deskripsi": "Terdapat jurang yang lebar (lebih dari 30%) antara dimensi tertinggi dan terendah Anda. Skor rata-rata global Anda bisa tampak cukup baik, tetapi menyembunyikan kerentanan tajam pada satu atau dua aspek kunci.",
+      "implikasi_strategis": "Waspadai ilusi kesiapan: keunggulan ekstrem di satu sisi tidak otomatis menutupi kelemahan di sisi lain. Perbaikan pada dimensi terendah wajib menjadi prioritas mutlak sebelum keberangkatan."
+    }
+  },
+  "arketipe_lintas_dimensi": {
+    "RESILIENT_NAVIGATOR": {
+      "nama_arketipe": "The Resilient Navigator",
+      "julukan": "Perantau Matang & Mandiri",
+      "tagline": "Tenang di bawah tekanan, cakap mengelola diri, dan lentur membaca lingkungan baru.",
+      "deskripsi_dinamika": "Kombinasi skor tinggi yang konsisten di berbagai dimensi menunjukkan bahwa Anda tidak hanya siap bertahan hidup, tetapi juga siap bertumbuh di lingkungan yang asing. Anda mampu menyeimbangkan urusan domestik, tuntutan akademik, dan pergaulan lintas budaya tanpa kehilangan jati diri.",
+      "pola_pikir_khas": "Melihat perubahan lingkungan sebagai ruang belajar yang menantang, bukan ancaman. Ketika masalah muncul, refleks pertama Anda adalah mencari solusi sistematis alih-alih panik.",
+      "jebakan_psikologis": "Over-reliance pada diri sendiri (enggan meminta bantuan ketika beban benar-benar melampaui kapasitas) serta kecenderungan mengambil terlalu banyak tanggung jawab organisasi atau sosial di luar studi.",
+      "kunci_penyeimbang": "Tetap bangun jejaring pendukung (support system) sejak awal bukan karena Anda lemah, melainkan agar Anda punya ruang berbagi dan terhindar dari kelelahan senyap (silent burnout)."
+    },
+    "ENTHUSIASTIC_EXPLORER": {
+      "nama_arketipe": "The Enthusiastic Explorer",
+      "julukan": "Penjelajah Antusias yang Butuh Struktur Harian",
+      "tagline": "Penuh rasa ingin tahu terhadap dunia baru, namun rawan tersandung urusan teknis sehari-hari.",
+      "deskripsi_dinamika": "Antusiasme dan keterbukaan Anda terhadap pengalaman baru jauh melampaui kesiapan kemandirian domestik dan finansial Anda. Di awal kedatangan, Anda akan tampak sangat bersemangat mengeksplorasi tempat, makanan, dan pertemanan baru, tetapi mulai kewalahan saat berhadapan dengan tagihan, pengaturan anggaran bulanan, dan urusan administratif.",
+      "pola_pikir_khas": "Cenderung optimis dan spontan ('nanti juga ketemu caranya'), senang mencoba hal baru, tetapi sering menganggap remeh rutinitas harian yang repetitif seperti mencuci, memasak, atau mencatat pengeluaran.",
+      "jebakan_psikologis": "Krisis finansial di pekan ketiga setiap bulan akibat pengeluaran impulsif saat eksplorasi, serta stres mendadak karena dokumen atau kebutuhan harian terabaikan.",
+      "kunci_penyeimbang": "Otomatiskan disiplin hidup sebelum berangkat: buat sistem pos anggaran mingguan yang ketat, pasang pengingat kalender untuk seluruh tenggat administrasi, dan latih 5 menu masakan dasar."
+    },
+    "ANXIOUS_ACHIEVER": {
+      "nama_arketipe": "The Anxious Achiever",
+      "julukan": "Pembelajar Disiplin dengan Tekanan Batin Tinggi",
+      "tagline": "Target akademik terjaga rapi, tetapi beban stres dan rindu rumah sering dipendam sendirian.",
+      "deskripsi_dinamika": "Anda memiliki etos belajar dan regulasi diri akademik yang kuat, namun daya tahan stres serta pengelolaan emosi Anda berada jauh di bawahnya. Anda sangat peduli pada hasil studi dan tidak ingin mengecewakan keluarga, tetapi tekanan internal ini membuat Anda rentan cemas berlebihan saat menghadapi kegagalan kecil atau rasa kesepian di rantau.",
+      "pola_pikir_khas": "Berorientasi tinggi pada pencapaian dan tanggung jawab, namun kerap mengaitkan nilai atau performa akademik dengan harga diri secara keseluruhan.",
+      "jebakan_psikologis": "Perfeksionisme yang memicu kelelahan mental (burnout), gangguan tidur menjelang ujian, dan kecenderungan mengisolasi diri saat merasa performa menurun agar tidak terlihat lemah.",
+      "kunci_penyeimbang": "Jadwalkan waktu istirahat dan pemulihan emosi sama disiplinnya dengan jadwal belajar Anda. Latih teknik grounding harian dan kenali layanan konseling kampus sejak minggu pertama tiba."
+    },
+    "LONE_WOLF": {
+      "nama_arketipe": "The Self-Reliant Lone Wolf",
+      "julukan": "Mandiri Secara Teknis, Selektif Secara Sosial",
+      "tagline": "Tangguh mengurus kebutuhan diri sendiri, namun rentan berjarak dengan lingkungan lokal.",
+      "deskripsi_dinamika": "Kemandirian hidup domestik dan finansial Anda sangat bisa diandalkan, tetapi keterbukaan budaya atau kecerdasan kultural Anda masih terbatas. Anda mampu bertahan hidup secara fungsional tanpa merepotkan siapa pun, namun ada risiko Anda membangun tembok sosial dan merasa asing meski sudah berbulan-bulan menetap.",
+      "pola_pikir_khas": "Mengutamakan efisiensi dan kenyamanan pribadi; merasa cukup selama urusan logistik dan tugas utama beres, sehingga kurang melihat urgensi memahami nuansa sosial masyarakat sekitar.",
+      "jebakan_psikologis": "Miskomunikasi dengan warga lokal, dosen, atau rekan tim lintas budaya akibat menilai kebiasaan lain memakai kacamata norma asal, yang berujung pada kesepian jangka panjang.",
+      "kunci_penyeimbang": "Gunakan kemandirian Anda sebagai modal kepercayaan diri untuk melangkah keluar: targetkan minimal satu interaksi sosial lintas budaya setiap pekan dan pelajari etika komunikasi lokal sebelum berangkat."
+    },
+    "SOCIAL_CHAMELEON": {
+      "nama_arketipe": "The Social Chameleon",
+      "julukan": "Cepat Membaur, Rawan Kehilangan Ritme Studi",
+      "tagline": "Hangat dan mudah diterima di lingkungan baru, tetapi disiplin belajar mandiri masih goyah.",
+      "deskripsi_dinamika": "Keunggulan utama Anda terletak pada kecerdasan kultural dan keterbukaan sosial, sehingga Anda cepat merasa betah dan mudah membangun lingkaran pertemanan di tempat baru. Tantangan terbesarnya adalah regulasi diri akademik yang rendah: hilangnya pengawasan orang tua atau guru berisiko membuat waktu belajar tergerus oleh aktivitas sosial dan prokrastinasi.",
+      "pola_pikir_khas": "Sangat menikmati dinamika pertemanan dan pengalaman hidup di luar kelas, namun cenderung baru tergerak mengerjakan tugas akademik ketika tenggat waktu sudah sangat mendesak.",
+      "jebakan_psikologis": "Terlena oleh rasa nyaman sosial di semester pertama sehingga kaget saat menghadapi sistem penilaian mandiri yang ketat, berujung pada kepanikan di akhir semester.",
+      "kunci_penyeimbang": "Manfaatkan kekuatan sosial Anda untuk tujuan akademik: bentuk kelompok belajar (study group) yang disiplin dan tetapkan aturan 'selesai target belajar dulu baru berkegiatan sosial'."
+    },
+    "COMFORT_ZONE_SCHOLAR": {
+      "nama_arketipe": "The Comfort-Zone Scholar",
+      "julukan": "Terstruktur di Zona Nyaman, Canggung pada Ketidakpastian",
+      "tagline": "Cakap mengelola rutinitas dan studi, tetapi butuh waktu ekstra menghadapi budaya yang asing.",
+      "deskripsi_dinamika": "Secara teknis dan akademik Anda cukup tertata, namun skor keterbukaan terhadap pengalaman baru relatif rendah. Anda menyukai kepastian, aturan yang jelas, dan kebiasaan yang familier. Perubahan gaya hidup, makanan, bahasa, atau sistem sosial yang ambigu di rantau dapat memicu rasa tidak nyaman yang kuat.",
+      "pola_pikir_khas": "Menghargai keteraturan dan prediktabilitas; cenderung membandingkan fasilitas dan kebiasaan baru dengan kenyamanan di rumah asal.",
+      "jebakan_psikologis": "Menarik diri hanya ke dalam komunitas sesama daerah/negara asal (enclave living) sehingga proses adaptasi berjalan lambat dan peluang bertumbuh secara global terlewatkan.",
+      "kunci_penyeimbang": "Bawa beberapa elemen rutinitas rumah sebagai jangkar kenyamanan, lalu latih toleransi ketidakpastian secara bertahap lewat 'tantangan eksplorasi mikro' satu hal baru setiap akhir pekan."
+    },
+    "EMOTIONAL_IDEALIST": {
+      "nama_arketipe": "The Sensitive Idealist",
+      "julukan": "Peka dan Berwawasan Luas, Rentan Guncangan Emosi",
+      "tagline": "Punya empati sosial dan semangat tinggi, namun mudah terguncang saat ekspektasi tak sesuai realitas.",
+      "deskripsi_dinamika": "Anda memasuki rencana perantauan dengan rasa ingin tahu dan kepekaan sosial yang baik, tetapi resiliensi stres Anda masih berada di zona rentan. Ketika realitas di rantau terasa lebih dingin, melelahkan, atau berbeda dari bayangan ideal, emosi Anda mudah turun drastis dan memicu rindu rumah yang intens.",
+      "pola_pikir_khas": "Membayangkan pengalaman merantau dengan penuh harapan dan makna, namun memiliki kepekaan emosional tinggi terhadap penolakan, kritik, atau rasa kesepian.",
+      "jebakan_psikologis": "Guncangan suasana hati (mood swing) yang tajam pada bulan kedua hingga ketiga, disertai dorongan kuat untuk pulang atau mempertanyakan ulang seluruh keputusan studi.",
+      "kunci_penyeimbang": "Lakukan riset realistis mengenai sisi tidak nyaman dari kota tujuan sebelum berangkat, dan siapkan 'kotak P3K emosional' berisi daftar aktivitas pemulih energi serta jadwal komunikasi sehat dengan keluarga."
+    },
+    "STEADY_ADAPTER": {
+      "nama_arketipe": "The Steady Adapter",
+      "julukan": "Pengadaptasi Bertahap yang Stabil",
+      "tagline": "Tidak tergesa-gesa, namun mampu membangun pijakan hidup secara bertahap dan konsisten.",
+      "deskripsi_dinamika": "Profil Anda berada pada rentang moderat yang relatif seimbang di sebagian besar dimensi. Anda tidak mengalami defisit ekstrem, tetapi juga belum memiliki satu sistem otomatis yang benar-benar matang untuk situasi krisis tinggi. Keberhasilan adaptasi Anda sangat ditentukan oleh kualitas persiapan di bulan-bulan menjelang keberangkatan.",
+      "pola_pikir_khas": "Realistis, berhati-hati dalam melangkah, dan mampu menyesuaikan diri selama perubahan tidak datang bertubi-tubi dalam waktu bersamaan.",
+      "jebakan_psikologis": "Merasa 'cukup aman' sehingga menunda persiapan konkret sebelum berangkat, padahal akumulasi masalah kecil (keuangan, tugas, dan rindu rumah sekaligus) dapat menggoyahkan kestabilan Anda.",
+      "kunci_penyeimbang": "Naikkan level satu hingga dua dimensi inti di atas ambang 70% sebelum hari H agar Anda memiliki cadangan ketahanan (buffer) saat memasuki masa transisi."
+    },
+    "SHELTERED_LEARNER": {
+      "nama_arketipe": "The Sheltered Learner",
+      "julukan": "Kandidat dalam Fase Inkubasi Kemandirian",
+      "tagline": "Membutuhkan jembatan transisi bertahap dari perlindungan keluarga menuju otonomi penuh.",
+      "deskripsi_dinamika": "Sebagian besar dimensi kesiapan Anda saat ini masih berada pada tahap awal perkembangan. Selama ini, dukungan keluarga atau lingkungan sekitar kemungkinan besar mengambil alih banyak keputusan harian, pengelolaan emosi, dan pemantauan belajar Anda. Melompat langsung ke perantauan tanpa masa latihan terstruktur akan terasa sangat berat secara mental maupun praktis.",
+      "pola_pikir_khas": "Terbiasa merasa aman ketika ada figur pengarah di dekat Anda, dan cenderung cemas atau buntu ketika harus mengambil keputusan penting secara sendirian.",
+      "jebakan_psikologis": "Rasa kewalahan menyeluruh (overwhelm) sejak minggu-minggu pertama yang dapat menurunkan kepercayaan diri secara drastis jika tidak didampingi dengan protokol transisi yang tepat.",
+      "kunci_penyeimbang": "Anggap skor ini sebagai peta latihan, bukan vonis gagal. Jalani program simulasi kemandirian bertahap selama 1 hingga 3 bulan di rumah dengan pengurangan bantuan orang tua secara terencana."
+    }
   },
   "rubrik_deskripsi_dimensi": {
     "Independence": {
       "judul_dimensi": "Independence (Kemandirian Hidup Domestik & Finansial)",
-      "deskripsi_umum": "Dimensi ini mengukur kapasitas fungsional Anda dalam mengelola kebutuhan hidup harian secara otonom, meliputi penganggaran keuangan, manajemen urusan rumah tangga, kesehatan personal, serta keberanian mengambil keputusan tanpa ketergantungan pada orang tua.",
+      "label_singkat": "Kemandirian Hidup",
+      "deskripsi_umum": "Dimensi ini mengukur kapasitas fungsional Anda dalam mengelola kebutuhan hidup harian secara otonom, meliputi penganggaran keuangan, manajemen urusan rumah tangga, kesehatan personal, serta keberanian mengambil keputusan praktis tanpa ketergantungan pada orang tua.",
+      "peran_sebagai_kekuatan": "Kemandirian harian yang kuat adalah jangkar kestabilan Anda di rantau. Karena urusan logistik, makan, tempat tinggal, dan keuangan dapat Anda kendalikan dengan rapi, energi mental Anda tidak habis untuk masalah dasar dan bisa difokuskan sepenuhnya pada studi serta perluasan jejaring.",
+      "risiko_sebagai_blindspot": "Kemandirian domestik dan finansial menjadi titik paling rentan yang perlu segera ditangani. Tanpa kesiapan di area ini, gangguan teknis kecil seperti kehabisan dana sebelum akhir bulan, kendala administrasi tempat tinggal, atau sakit ringan dapat cepat memicu kepanikan dan mengganggu konsentrasi belajar.",
+      "roadmap_persiapan": {
+        "pra_keberangkatan_h30": [
+          "Simulasikan anggaran bulanan penuh selama 30 hari di rumah dengan alokasi makan, transport, dan dana darurat tanpa tambahan di tengah bulan.",
+          "Kuasai minimal 5 menu masakan sehat praktis, cara mencuci pakaian mandiri, serta tata cara pengurusan dokumen pribadi (bank, asuransi, kartu identitas)."
+        ],
+        "minggu_awal_survival": [
+          "Segera selesaikan 4 kebutuhan dasar di pekan pertama: rekening/akses transaksi lokal, nomor telepon aktif, lokasi klinik/rumah sakit terdekat, dan supermarket terjangkau.",
+          "Catat seluruh pengeluaran harian sejak hari pertama menggunakan aplikasi pencatat keuangan untuk mengenali biaya hidup riil di lokasi baru."
+        ],
+        "stabilisasi_hari_30_90": [
+          "Lakukan audit keuangan pribadi setiap akhir bulan untuk memastikan rasio pengeluaran tidak melebihi batas anggaran dan dana darurat tetap utuh.",
+          "Susun jadwal tetap mingguan untuk urusan rumah tangga (belanja bahan makanan, mencuci, membersihkan kamar) agar tidak menumpuk di masa ujian."
+        ]
+      },
       "analisis_tingkat_skor": {
-        "Rendah (0% - 35%)": {
+        "Rendah": {
+          "rentang_label": "Rendah (0% - 35%)",
           "kondisi": "Ketergantungan Domestik Tinggi (High Dependency)",
-          "deskripsi_spesifik": "Anda masih sangat bergantung pada dukungan eksternal (orang tua/pengasuh) untuk mengurus kebutuhan dasar harian, perencanaan keuangan, dan pemecahan masalah administrasi. Berada jauh dari sistem pendukung utama berisiko memicu disorientasi fungsi harian.",
-          "dampak_adaptasi": "Rentan mengalami kebingungan administrasi di bulan pertama (*settling-in period*), risiko krisis finansial sebelum akhir bulan, serta tingginya tingkat kecemasan saat dihadapkan pada masalah domestik darurat.",
-          "rekomendasi_pengembangan": "Wajib mengikuti simulasi hidup mandiri sebelum berangkat. Mulailah mengelola alokasi anggaran pribadi secara mandiri dan latih keterampilan dasar seperti memasak, mencuci, serta mengurus dokumen administrasi pribadi."
+          "deskripsi_spesifik": "Anda masih sangat bergantung pada dukungan eksternal (orang tua atau pengasuh) untuk mengurus kebutuhan dasar harian, perencanaan anggaran, dan penyelesaian masalah administratif. Berada jauh dari sistem pendukung utama berisiko memicu disorientasi rutinitas harian secara cepat.",
+          "manifestasi_perilaku_harian": [
+            "Sering bingung memperkirakan biaya belanja kebutuhan harian dan cenderung kehabisan uang saku sebelum akhir bulan.",
+            "Refleks menelepon orang tua untuk meminta solusi setiap kali menghadapi kendala teknis kecil seperti urusan bank, kamar kos, atau kesehatan ringan.",
+            "Belum memiliki rutinitas tetap dalam mengurus kebersihan tempat tinggal, mencuci, atau menyiapkan makanan sendiri."
+          ],
+          "dampak_adaptasi": "Rentan mengalami kebingungan administratif berat pada bulan pertama (settling-in period), risiko krisis finansial berulang, serta tingginya kecemasan saat menghadapi situasi darurat domestik sendirian.",
+          "sinyal_peringatan_dini": [
+            "Menunda pembayaran tagihan atau pengurusan dokumen penting karena merasa bingung harus mulai dari mana.",
+            "Pola makan menjadi sangat tidak teratur atau terlalu sering membeli makanan cepat saji karena enggan mengurus logistik makan.",
+            "Muncul kepanikan berlebih ketika sakit ringan seperti demam atau flu karena tidak tahu prosedur berobat mandiri."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Mulai minggu ini, ambil alih 100% pengelolaan uang makan dan transportasi pribadi menggunakan batas anggaran mingguan (aturan amplop/dompet terpisah).",
+            "Buat 'Buku Saku Darurat' berisi daftar nomor penting, prosedur klaim asuransi, dan langkah pengurusan dokumen di kota/negara tujuan.",
+            "Terapkan latihan '24 Jam Tanpa Bantuan': setiap ada masalah teknis di rumah, cari informasi dan susun minimal 2 opsi solusi sendiri sebelum bertanya pada orang tua."
+          ],
+          "rekomendasi_pengembangan": "Wajib mengikuti simulasi hidup mandiri secara terstruktur selama minimal 4 minggu sebelum berangkat, berfokus pada literasi anggaran pribadi dan keterampilan dasar rumah tangga."
         },
-        "Sedang (36% - 65%)": {
+        "Sedang": {
+          "rentang_label": "Sedang (36% - 65%)",
           "kondisi": "Kemandirian Fungsional Bersyarat",
-          "deskripsi_spesifik": "Anda memiliki pemahaman dasar dalam mengurus diri sendiri dan mengelola rutinitas harian. Namun, pada situasi yang membutuhkan keputusan finansial besar atau kendala teknis yang kompleks, Anda masih membutuhkan konfirmasi dan arahan dari orang tua.",
-          "dampak_adaptasi": "Mampu beradaptasi secara bertahap, namun mungkin mengalami sedikit hambatan stabilitas ritme hidup di awal kedatangan sebelum menemukan pola rutin yang konsisten.",
-          "rekomendasi_pengembangan": "Buatlah lembar pencatatan pengeluaran harian (*financial tracker*) dan susun petunjuk langkah demi langkah (*checklist*) penanganan situasi darurat kesehatan/administrasi di kota/negara tujuan."
+          "deskripsi_spesifik": "Anda sudah memiliki keterampilan dasar untuk mengurus diri sendiri dan menjalankan rutinitas harian standar. Namun, ketika dihadapkan pada keputusan finansial yang besar, masalah administratif yang rumit, atau kondisi darurat tak terduga, Anda masih membutuhkan konfirmasi dan arahan dari orang tua.",
+          "manifestasi_perilaku_harian": [
+            "Mampu mengurus kebutuhan makan dan kebersihan dasar, tetapi kerap goyah saat jadwal akademik sedang padat.",
+            "Bisa mengatur uang harian secara wajar, namun belum terbiasa menyisihkan pos dana darurat atau mencatat arus kas secara disiplin.",
+            "Cukup mandiri dalam keputusan rutin, tetapi masih ragu saat harus bernegosiasi dengan pemilik sewa, pihak bank, atau birokrasi kampus."
+          ],
+          "dampak_adaptasi": "Mampu beradaptasi secara bertahap di lingkungan baru, namun berpotensi mengalami hambatan stabilitas ritme hidup dan sedikit kebocoran anggaran pada 1 hingga 2 bulan pertama sebelum menemukan pola rutin yang mantap.",
+          "sinyal_peringatan_dini": [
+            "Saldo bulanan mulai menipis tajam di pekan ketiga tanpa catatan jelas ke mana pengeluaran terbesar mengalir.",
+            "Kamar dan kebutuhan harian mulai terbengkalai setiap kali beban tugas kuliah meningkat.",
+            "Menunda keputusan praktis penting hanya karena menunggu persetujuan dari rumah."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Gunakan aplikasi pelacak pengeluaran harian (financial tracker) dengan pembagian pos 50% kebutuhan pokok, 30% fleksibel, dan 20% dana darurat/tabungan.",
+            "Siapkan daftar periksa (checklist) langkah demi langkah untuk urusan administrasi kedatangan dan akses layanan kesehatan lokal.",
+            "Latih pengambilan keputusan mandiri secara bertahap dengan meminta orang tua berperan sebagai teman diskusi, bukan penentu keputusan akhir."
+          ],
+          "rekomendasi_pengembangan": "Perkuat sistem pencatatan keuangan harian dan lengkapi panduan prosedur penanganan situasi darurat kesehatan serta administrasi sebelum hari keberangkatan."
         },
-        "Tinggi (66% - 100%)": {
+        "Tinggi": {
+          "rentang_label": "Tinggi (66% - 100%)",
           "kondisi": "Otonomi Diri & Kemandirian Optimal",
-          "deskripsi_spesifik": "Anda memiliki tingkat otonomi diri yang sangat matang. Anda cakap dalam mengontrol anggaran hidup, menyelesaikan masalah domestik, serta mengambil keputusan personal secara rasional dan mandiri di bawah situasi tertekan.",
-          "dampak_adaptasi": "Sangat cepat menyesuaikan diri dengan lingkungan tempat tinggal baru, efisien dalam mengelola waktu dan keuangan, serta tidak mudah goyah oleh perubahan fasilitas hidup.",
-          "rekomendasi_pengembangan": "Pertahankan kedisiplinan otonomi ini dan bagikan pengalaman manajemen diri Anda kepada sesama rekan perantau untuk membangun jejaring pendukung yang solid."
+          "deskripsi_spesifik": "Anda memiliki tingkat otonomi diri yang sangat matang. Anda cakap dalam merencanakan serta mengendalikan anggaran hidup, menyelesaikan masalah domestik secara praktis, serta mengambil keputusan personal secara rasional meski berada di bawah tekanan.",
+          "manifestasi_perilaku_harian": [
+            "Mampu menyusun anggaran bulanan secara presisi, membedakan kebutuhan dengan keinginan, dan disiplin menjaga dana cadangan.",
+            "Sigap mencari solusi administratif maupun teknis secara mandiri tanpa panik saat menghadapi kendala tak terduga.",
+            "Menjaga kebersihan ruang hidup, pola makan, dan kesehatan pribadi secara konsisten sebagai bagian dari tanggung jawab diri."
+          ],
+          "dampak_adaptasi": "Sangat cepat membangun pijakan hidup di tempat tinggal baru, efisien mengelola waktu serta keuangan, dan tidak mudah goyah meski fasilitas hidup berbeda jauh dari kenyamanan di rumah.",
+          "sinyal_peringatan_dini": [
+            "Memaksakan diri menyelesaikan seluruh masalah berat sendirian hingga mengabaikan tanda kelelahan fisik.",
+            "Menjadi terlalu kaku atau pelit terhadap diri sendiri dalam anggaran hingga mengorbankan kualitas nutrisi atau istirahat.",
+            "Merasa frustrasi berlebih bila tinggal bersama teman sekamar (roommate) yang tingkat kemandiriannya lebih rendah."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Tetap alokasikan pos anggaran kecil khusus untuk rekreasi sehat dan perawatan diri agar hidup mandiri tetap menyenangkan.",
+            "Bangun kesepakatan aturan bersama sejak minggu pertama jika berbagi tempat tinggal dengan rekan serumah.",
+            "Dokumentasikan sistem manajemen hidup Anda dan bagikan tips praktis pada sesama perantau untuk membangun jejaring saling bantu."
+          ],
+          "rekomendasi_pengembangan": "Pertahankan kedisiplinan otonomi ini sambil tetap membuka ruang kolaborasi dan dukungan sosial agar kemandirian tidak berubah menjadi isolasi."
         }
       }
     },
     "Stress Resilience": {
       "judul_dimensi": "Stress Resilience (Resiliensi Stres & Regulasi Homesickness)",
-      "deskripsi_umum": "Dimensi ini menilai ketangguhan mental Anda dalam menghadapi tekanan hidup di rantau, mengelola rindu rumah (*homesickness*), menangani isolasi sosial, serta daya bangkit dari kegagalan akademik atau penolakan lingkungan baru.",
+      "label_singkat": "Resiliensi Stres",
+      "deskripsi_umum": "Dimensi ini menilai ketangguhan mental Anda dalam menghadapi tekanan hidup di perantauan, mengelola rindu rumah (homesickness), menangani rasa sepi atau isolasi sosial, serta daya bangkit dari kegagalan akademik maupun penolakan lingkungan baru.",
+      "peran_sebagai_kekuatan": "Ketahanan mental yang tinggi menjadi perisai terkuat Anda di perantauan. Saat fase gegar budaya, tekanan ujian, atau rasa rindu rumah datang bersamaan, Anda memiliki kendali emosi yang stabil untuk tetap jernih berpikir dan bangkit lebih cepat.",
+      "risiko_sebagai_blindspot": "Kerentanan stres dan rindu rumah adalah titik rawan utama yang perlu dijaga sejak dini. Tekanan akademik atau rasa kesepian yang tidak terkelola dapat menggerogoti motivasi, kualitas tidur, dan performa studi meski kemampuan intelektual Anda sebenarnya sangat mumpuni.",
+      "roadmap_persiapan": {
+        "pra_keberangkatan_h30": [
+          "Susun 'Peta Pemicu & Penenang Diri': catat 3 hal yang paling cepat memicu stres Anda beserta 3 aktivitas sehat yang terbukti mampu menenangkan pikiran.",
+          "Sepakati jadwal komunikasi rutin bersama keluarga (misalnya 2-3 kali seminggu pada jam tetap) agar ada rasa aman tanpa memicu ketergantungan emosional setiap jam."
+        ],
+        "minggu_awal_survival": [
+          "Jaga tiga fondasi biologis emosi di dua minggu pertama: durasi tidur minimal 7 jam, paparan sinar matahari pagi, dan aktivitas fisik ringan minimal 20 menit.",
+          "Kenali lokasi dan prosedur layanan konseling mahasiswa atau mentor kesejahteraan (student wellbeing center) di kampus/kota tujuan sejak awal."
+        ],
+        "stabilisasi_hari_30_90": [
+          "Lakukan refleksi mingguan 10 menit (journaling) untuk memantau kondisi emosi sebelum rasa jenuh menumpuk menjadi krisis.",
+          "Bergabung dengan minimal satu komunitas hobi, olahraga, atau kelompok rohani yang memberi rasa memiliki di luar rutinitas tugas akademik."
+        ]
+      },
       "analisis_tingkat_skor": {
-        "Rendah (0% - 35%)": {
+        "Rendah": {
+          "rentang_label": "Rendah (0% - 35%)",
           "kondisi": "Kerentanan Stres Adaptif (High Vulnerability)",
-          "deskripsi_spesifik": "Anda cenderung rentan mengalami guncangan emosional saat berhadapan dengan perubahan lingkungan yang drastis. Perasaan rindu rumah (*homesickness*) yang intens berpotensi mengganggu kestabilan fungsi akademik dan kesehatan fisik Anda.",
-          "dampak_adaptasi": "Berisiko tinggi mengalami penarikan diri dari lingkungan sosial (*social withdrawal*), kemunduran performa belajar akibat kecemasan, serta kecenderungan menyerah (*atrisi*) di fase awal perantauan.",
-          "rekomendasi_pengembangan": "Disarankan melakukan pendampingan psikologis pra-keberangkatan. Pelajari teknik regulasi emosi (*mindfulness/grounding*) dan bangun komitmen komunikasi terjadwal yang sehat dengan keluarga di rumah."
+          "deskripsi_spesifik": "Anda cenderung rentan mengalami guncangan emosional ketika berhadapan dengan perubahan lingkungan yang drastis. Perasaan rindu rumah (homesickness) yang intens dan rasa terasing berpotensi mengganggu kestabilan fokus belajar serta kesehatan fisik Anda.",
+          "manifestasi_perilaku_harian": [
+            "Suasana hati mudah turun drastis saat menghadapi penolakan kecil, cuaca asing, atau kesepian di malam hari.",
+            "Cenderung memikirkan ulang kekhawatiran secara berulang (overthinking) hingga menyulitkan tidur atau menurunkan selera makan.",
+            "Ketika tekanan menumpuk, refleks utama yang muncul adalah menarik diri ke kamar atau keinginan kuat untuk segera pulang."
+          ],
+          "dampak_adaptasi": "Berisiko tinggi mengalami penarikan diri dari pergaulan (social withdrawal), penurunan performa belajar akibat kecemasan berlebih, keluhan psikosomatis, serta kecenderungan menyerah di fase awal perantauan.",
+          "sinyal_peringatan_dini": [
+            "Perubahan pola tidur mencolok (sulit tidur larut malam atau justru tidur berlebihan untuk menghindari kenyataan).",
+            "Mulai membatalkan janji, mengabaikan pesan dari teman maupun keluarga, dan menghabiskan hampir seluruh akhir pekan di dalam kamar.",
+            "Muncul keluhan fisik berulang tanpa sebab medis jelas seperti sakit kepala tegang, gangguan lambung, atau kelelahan kronis."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Latih teknik pernapasan 4-7-8 atau grounding 5-4-3-2-1 selama 5 menit setiap malam sebelum tidur untuk menurunkan ketegangan saraf.",
+            "Terapkan aturan 'Keluar Kamar Minimal 30 Menit Setiap Hari' meski hanya berjalan kaki atau belajar di perpustakaan saat suasana hati sedang buruk.",
+            "Lakukan sesi konsultasi pra-keberangkatan dengan psikolog/konselor untuk menyusun protokol manajemen rindu rumah yang konkret."
+          ],
+          "rekomendasi_pengembangan": "Sangat disarankan menjalani sesi pendampingan psikologis pra-keberangkatan guna melatih teknik regulasi emosi dan membangun komitmen komunikasi terjadwal yang sehat dengan keluarga."
         },
-        "Sedang (36% - 65%)": {
+        "Sedang": {
+          "rentang_label": "Sedang (36% - 65%)",
           "kondisi": "Ketahanan Mental Moderat",
-          "deskripsi_spesifik": "Anda mampu mengendalikan tekanan stres standar dan perasaan rindu rumah pada tingkat wajar. Namun, akumulasi tugas akademik yang menumpuk bersamaan dengan krisis adaptasi sosial masih dapat menggoyahkan ketenangan pikiran Anda.",
-          "dampak_adaptasi": "Mengalami fluktuasi suasana hati (*mood swing*) di beberapa bulan pertama, tetapi memiliki daya pulih emosional yang memadai seiring berjalannya waktu dan terbentuknya teman sebaya.",
-          "rekomendasi_pengembangan": "Identifikasi aktivitas pemulihan energi psikologis (*coping mechanism*) yang positif, seperti olahraga atau bergabung dengan klub hobi di lingkungan perantauan."
+          "deskripsi_spesifik": "Anda mampu mengendalikan tekanan stres harian dan rasa rindu rumah pada tingkat yang wajar. Namun, apabila tugas akademik menumpuk bersamaan dengan masalah adaptasi sosial atau kelelahan fisik, ketenangan pikiran Anda masih mudah goyah.",
+          "manifestasi_perilaku_harian": [
+            "Mampu menenangkan diri setelah mengalami hari yang berat, tetapi membutuhkan waktu jeda yang cukup lama untuk kembali bersemangat.",
+            "Merasa cukup tangguh pada minggu-minggu normal, namun mudah tersulut cemas atau mudah tersinggung saat memasuki pekan ujian.",
+            "Terkadang memendam perasaan tidak nyaman hingga mendekati titik jenuh sebelum akhirnya mau bercerita pada orang terdekat."
+          ],
+          "dampak_adaptasi": "Mengalami fluktuasi suasana hati (mood swing) yang wajar di dua hingga tiga bulan pertama, namun memiliki daya pulih emosional yang memadai seiring terbentuknya rutinitas dan teman sebaya.",
+          "sinyal_peringatan_dini": [
+            "Menjadi lebih mudah tersinggung terhadap hal sepele atau merasa kehilangan minat pada hobi yang biasanya disukai.",
+            "Mulai menunda tugas karena merasa beban pikiran terlalu penuh (mental freeze).",
+            "Frekuensi menelepon rumah meningkat drastis disertai keluhan emosional yang berulang."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Jadwalkan minimal 2 sesi olahraga ringan atau aktivitas pemulih energi setiap minggu sebagai katup pelepas stres rutin.",
+            "Gunakan metode 'Worry Time' 15 menit: tuliskan seluruh kekhawatiran di kertas dan pisahkan mana yang bisa dikendalikan hari ini dan mana yang tidak.",
+            "Bangun minimal 2 orang teman curhat yang suportif di lokasi rantau agar beban pikiran tidak hanya bergantung pada panggilan jarak jauh."
+          ],
+          "rekomendasi_pengembangan": "Identifikasi dan rutinkan mekanisme pemulihan energi psikologis (healthy coping mechanism) sejak sebelum berangkat agar daya tahan mental tetap stabil saat tekanan datang bersamaan."
         },
-        "Tinggi (66% - 100%)": {
+        "Tinggi": {
+          "rentang_label": "Tinggi (66% - 100%)",
           "kondisi": "Resiliensi Mental & Daya Tahan Tinggi",
-          "deskripsi_spesifik": "Anda memiliki kapasitas resiliensi psikologis yang luar biasa. Anda memandang tekanan sebagai tantangan tumbuh, memiliki kontrol emosi yang stabil saat krisis, dan mampu mengelola rasa kesepian secara konstruktif.",
-          "dampak_adaptasi": "Mampu bertahan dan bangkit dengan cepat dari *culture shock*, tetap tenang dalam situasi darurat, serta menjaga kestabilan performa di bawah tekanan tinggi.",
-          "rekomendasi_pengembangan": "Gunakan resiliensi ini untuk mengambil peran aktif dalam kegiatan kepemimpinan siswa atau kelompok studi lintas budaya di kampus/kota tujuan."
+          "deskripsi_spesifik": "Anda memiliki kapasitas resiliensi psikologis yang sangat kuat. Anda mampu memandang tekanan sebagai tantangan untuk bertumbuh, menjaga kendali emosi tetap stabil saat krisis, serta mengolah rasa kesepian menjadi ruang refleksi yang konstruktif.",
+          "manifestasi_perilaku_harian": [
+            "Tetap tenang dan rasional saat rencana berubah mendadak atau hasil ujian tidak sesuai ekspektasi.",
+            "Mampu merasakan rindu rumah secara wajar tanpa membiarkannya melumpuhkan rutinitas belajar maupun interaksi sosial.",
+            "Cepat menemukan sisi positif dan pelajaran praktis dari pengalaman yang kurang menyenangkan."
+          ],
+          "dampak_adaptasi": "Mampu melewati fase gegar budaya dengan mulus, tetap efektif dalam situasi darurat, serta menjaga kestabilan performa akademik dan sosial di bawah tekanan tinggi.",
+          "sinyal_peringatan_dini": [
+            "Terlalu sering menekan emosi negatif ('saya harus selalu kuat') sehingga mengabaikan sinyal kelelahan mental tahap awal.",
+            "Menjadi tempat curhat seluruh teman perantau tanpa menetapkan batas energi emosional pribadi.",
+            "Kurang sensitif terhadap rekan sebaya yang memiliki daya tahan stres lebih rentan dari Anda."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Tetap lakukan pengecekan diri berkala dan izinkan diri Anda beristirahat penuh tanpa rasa bersalah setelah melewati masa sibuk.",
+            "Tetapkan batasan sehat (emotional boundaries) saat membantu teman yang sedang mengalami krisis adaptasi.",
+            "Salurkan ketangguhan mental ini untuk mengambil peran kepemimpinan atau mentor sebaya (peer mentor) di komunitas mahasiswa."
+          ],
+          "rekomendasi_pengembangan": "Pertahankan kematangan emosional ini dan manfaatkan sebagai modal kepemimpinan positif dalam kelompok studi maupun komunitas mahasiswa perantau."
         }
       }
     },
     "Openness": {
       "judul_dimensi": "Openness to Experience (Keterbukaan terhadap Pengalaman Baru)",
-      "deskripsi_umum": "Dimensi ini mengukur tingkat fleksibilitas kognitif, antusiasme eksplorasi budaya, toleransi terhadap ketidakpastian (ambiguitas), serta kesediaan mencoba gaya hidup, makanan, dan tradisi baru di daerah/negara tujuan.",
+      "label_singkat": "Keterbukaan Pengalaman",
+      "deskripsi_umum": "Dimensi ini mengukur fleksibilitas kognitif, antusiasme eksplorasi budaya, toleransi terhadap ketidakpastian (ambiguitas), serta kesediaan mencoba gaya hidup, kuliner, sistem pendidikan, dan tradisi baru di daerah atau negara tujuan.",
+      "peran_sebagai_kekuatan": "Keterbukaan terhadap pengalaman baru adalah bahan bakar utama adaptasi Anda. Rasa ingin tahu yang tinggi membuat perbedaan gaya hidup, makanan, dan sistem lokal terasa sebagai petualangan menarik alih-alih beban yang melelahkan.",
+      "risiko_sebagai_blindspot": "Keterbukaan yang terbatas berpotensi membuat Anda merasa asing dan tidak nyaman berkepanjangan di perantauan. Kecenderungan mempertahankan kebiasaan lama secara kaku dapat memperberat gegar budaya dan mempersempit peluang pergaulan internasional atau lintas daerah.",
+      "roadmap_persiapan": {
+        "pra_keberangkatan_h30": [
+          "Lakukan 'Eksplorasi Virtual' setiap pekan: tonton dokumenter, vlog keseharian mahasiswa lokal, dan pelajari sistem transportasi serta kuliner di kota tujuan.",
+          "Latih fleksibilitas dari rumah dengan mencoba 1 aktivitas, makanan, atau rute/lingkungan baru setiap minggu di luar rutinitas biasa."
+        ],
+        "minggu_awal_survival": [
+          "Tetapkan target 'Tantangan Eksplorasi Ringan': cicipi minimal 2 makanan lokal dan kunjungi 2 ruang publik setempat pada dua minggu pertama.",
+          "Hindari mengurung diri hanya dengan kelompok asal; sisihkan waktu khusus untuk mengikuti orientasi kampus atau acara penyambutan mahasiswa baru."
+        ],
+        "stabilisasi_hari_30_90": [
+          "Ikuti minimal satu kegiatan ekstrakurikuler, kelas singkat, atau acara kebudayaan lokal untuk membangun rasa memiliki terhadap kota tujuan.",
+          "Biasakan menulis '1 Hal Menarik dari Lingkungan Baru' setiap minggu guna melatih sudut pandang yang apresiatif terhadap perbedaan."
+        ]
+      },
       "analisis_tingkat_skor": {
-        "Rendah (0% - 35%)": {
-          "kondisi": "Rigiditas Budaya & Exclusivity Trend",
-          "deskripsi_spesifik": "Anda cenderung merasa cemas dan enggan keluar dari zona nyaman budaya asal. Ada dorongan kuat untuk hanya bergaul dengan kelompok sesama daerah/negara dan menolak penyesuaian gaya hidup lokal.",
-          "dampak_adaptasi": "Rentan mengalami gegar budaya traumatis (*severe culture shock*), merasa terisolasi dari komunitas kampus luas, serta kehilangan peluang memperkaya wawasan internasional.",
-          "rekomendasi_pengembangan": "Latih rasa ingin tahu (*curiosity*) secara bertahap. Tantang diri Anda untuk mencoba hal-hal baru dalam skala kecil, seperti mencicipi makanan lokal atau menghadiri festival kebudayaan setempat."
+        "Rendah": {
+          "rentang_label": "Rendah (0% - 35%)",
+          "kondisi": "Rigiditas Budaya & Kecenderungan Zona Nyaman",
+          "deskripsi_spesifik": "Anda cenderung merasa cemas dan enggan keluar dari zona nyaman kebiasaan serta budaya asal. Terdapat dorongan kuat untuk hanya bergaul dengan kelompok sesama daerah atau negara asal serta menolak penyesuaian gaya hidup lokal.",
+          "manifestasi_perilaku_harian": [
+            "Sering mengeluhkan perbedaan makanan, cuaca, atau tata cara lokal dan terus membandingkannya dengan kenyamanan di rumah.",
+            "Merasa tidak nyaman dalam situasi yang belum jelas aturannya dan cenderung menghindari acara sosial yang pesertanya asing.",
+            "Memilih tinggal, makan, dan berkegiatan hampir eksklusif dengan rekan dari latar belakang budaya yang persis sama."
+          ],
+          "dampak_adaptasi": "Rentan mengalami gegar budaya yang berat dan berkepanjangan (severe culture shock), merasa terisolasi dari kehidupan kampus yang lebih luas, serta kehilangan manfaat utama dari pengalaman studi lintas wilayah.",
+          "sinyal_peringatan_dini": [
+            "Menolak menghadiri acara kampus atau kegiatan lokal selama lebih dari 3 minggu berturut-turut.",
+            "Muncul penilaian negatif yang kaku ('di sini semuanya aneh/tidak enak') secara berulang dalam percakapan harian.",
+            "Ketergantungan ekstrem pada makanan atau rutinitas rumah hingga mengganggu keseimbangan aktivitas harian."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Terapkan strategi 'Jangkar + Eksplorasi': pertahankan 2 kebiasaan nyaman dari rumah sebagai penenang, lalu tambahkan 1 percobaan hal baru berskala kecil setiap pekan.",
+            "Ganti kalimat penilaian ('ini aneh') menjadi kalimat rasa ingin tahu ('menarik, kenapa ya orang di sini melakukan cara ini?').",
+            "Ajak satu teman yang lebih adaptif sebagai pendamping saat pertama kali mencoba tempat, makanan, atau kegiatan baru."
+          ],
+          "rekomendasi_pengembangan": "Latih rasa ingin tahu dan toleransi terhadap perbedaan secara bertahap sebelum berangkat agar perpindahan ke lingkungan baru tidak memicu resistensi emosional yang tajam."
         },
-        "Sedang (36% - 65%)": {
+        "Sedang": {
+          "rentang_label": "Sedang (36% - 65%)",
           "kondisi": "Keterbukaan Selektif",
-          "deskripsi_spesifik": "Anda bersedia menerima perbedaan budaya dan beradaptasi dengan lingkungan baru selama hal tersebut tidak terlalu berbenturan dengan standar kenyamanan dan kebiasaan lama Anda.",
-          "dampak_adaptasi": "Mampu membaur dengan cukup baik di lingkungan perantauan, meskipun membutuhkan waktu jeda untuk benar-benar merasa nyaman berinteraksi di luar komunitas asal.",
-          "rekomendasi_pengembangan": "Tingkatkan partisipasi dalam kegiatan ekstra-kurikuler lintas budaya untuk memperluas perspektif dan toleransi sosial Anda."
+          "deskripsi_spesifik": "Anda bersedia menerima perbedaan budaya dan beradaptasi dengan lingkungan baru selama perubahan tersebut tidak terlalu berbenturan dengan nilai inti serta standar kenyamanan dasar Anda.",
+          "manifestasi_perilaku_harian": [
+            "Cukup antusias mencoba hal-hal baru yang terasa aman, namun membutuhkan waktu pertimbangan sebelum masuk ke lingkungan yang sangat asing.",
+            "Dapat bergaul dengan baik bersama warga lokal di kelas atau proyek, tetapi saat bersantai tetap lebih nyaman bersama komunitas asal.",
+            "Mampu menerima sistem dan gaya hidup baru setelah memahami alasan praktis di baliknya."
+          ],
+          "dampak_adaptasi": "Mampu membaur dengan cukup baik di lingkungan perantauan, meskipun membutuhkan waktu jeda yang wajar untuk benar-benar merasa lepas dan nyaman berinteraksi di luar lingkaran komunitas asal.",
+          "sinyal_peringatan_dini": [
+            "Mulai berhenti mengeksplorasi lingkungan sekitar setelah melewati bulan pertama karena merasa sudah cukup dengan lingkaran kecil.",
+            "Menghindari kesempatan proyek atau kegiatan lintas budaya karena merasa repot harus menyesuaikan diri lagi.",
+            "Merasa jenuh dengan rutinitas kota tujuan karena lingkaran aktivitas terlalu sempit."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Ikuti minimal 1 klub minat atau kegiatan relawan kampus yang anggotanya beragam latar belakang budaya.",
+            "Jadwalkan 'Hari Eksplorasi' dua minggu sekali untuk mengunjungi museum, pasar lokal, atau kawasan baru di kota tujuan.",
+            "Latih diri untuk mengatakan 'ya' pada undangan sosial yang aman meskipun di luar kebiasaan rutin Anda."
+          ],
+          "rekomendasi_pengembangan": "Perluas partisipasi dalam kegiatan lintas budaya secara konsisten agar keterbukaan selektif berkembang menjadi fleksibilitas adaptif yang matang."
         },
-        "Tinggi (66% - 100%)": {
+        "Tinggi": {
+          "rentang_label": "Tinggi (66% - 100%)",
           "kondisi": "Adaptabilitas Lintas Budaya Ekstrem",
-          "deskripsi_spesifik": "Anda memiliki fleksibilitas kognitif dan antusiasme eksplorasi budaya yang sangat tinggi. Anda menikmati keberagaman, terbuka terhadap nilai-nilai baru, serta adaptif terhadap perubahan kenyamanan hidup.",
-          "dampak_adaptasi": "Sangat cepat merasa betah di tempat baru, mudah membangun hubungan pertemanan inklusif, dan mampu memetik pelajaran berharga dari setiap pengalaman unik di perantauan.",
-          "rekomendasi_pengembangan": "Manfaatkan keterbukaan ini untuk menjadi duta budaya yang menjembatani hubungan antara komunitas perantau dengan masyarakat lokal."
+          "deskripsi_spesifik": "Anda memiliki fleksibilitas kognitif dan antusiasme eksplorasi budaya yang sangat tinggi. Anda menikmati keberagaman, terbuka terhadap sudut pandang serta nilai-nilai baru, dan tidak mudah terganggu oleh perubahan gaya hidup.",
+          "manifestasi_perilaku_harian": [
+            "Bersemangat mencoba kuliner lokal, mempelajari bahasa atau ungkapan setempat, dan berdiskusi dengan orang dari berbagai latar belakang.",
+            "Mampu menikmati ketidakpastian sebagai bagian dari petualangan hidup tanpa cepat merasa frustrasi.",
+            "Cepat menemukan keunikan positif di kota tujuan dan antusias membagikan pengalaman tersebut."
+          ],
+          "dampak_adaptasi": "Sangat cepat merasa betah di tempat baru, mudah membangun jaringan pertemanan yang inklusif, serta mampu menyerap wawasan global secara maksimal dari pengalaman perantauan.",
+          "sinyal_peringatan_dini": [
+            "Terlalu banyak mengejar pengalaman baru hingga mengorbankan anggaran bulanan atau jadwal istirahat dan belajar.",
+            "Mengalami FOMO (takut ketinggalan acara) sehingga sulit berkata tidak pada ajakan yang sebenarnya mengganggu prioritas utama.",
+            "Merasa cepat bosan pada rutinitas akademik atau administrasi yang monoton."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Pasangkan antusiasme eksplorasi dengan batas anggaran dan kuota waktu akhir pekan agar prioritas studi tetap terjaga.",
+            "Manfaatkan rasa ingin tahu Anda untuk mendalami proyek akademik lintas disiplin atau riset lapangan.",
+            "Ambil peran sebagai jembatan budaya (cultural ambassador) yang membantu rekan sesama perantau lebih cepat mengenal lingkungan lokal."
+          ],
+          "rekomendasi_pengembangan": "Arahkan energi eksplorasi yang luar biasa ini secara terukur agar menjadi keunggulan jejaring global tanpa menggerus fokus studi utama."
         }
       }
     },
     "Cultural Intelligence": {
       "judul_dimensi": "Cultural Intelligence / CQ (Kecerdasan Kultural)",
-      "deskripsi_umum": "Dimensi ini menilai kepekaan Anda dalam mengamati, menafsirkan, serta menyesuaikan gaya komunikasi verbal/non-verbal dan perilaku sosial agar selaras dengan norma, etika, dan kebiasaan masyarakat lokal.",
+      "label_singkat": "Kecerdasan Kultural",
+      "deskripsi_umum": "Dimensi ini menilai kepekaan Anda dalam mengamati, menafsirkan, serta menyesuaikan gaya komunikasi verbal, bahasa tubuh, dan perilaku sosial agar selaras dengan norma, etika, dan kebiasaan masyarakat di tempat tujuan.",
+      "peran_sebagai_kekuatan": "Kecerdasan kultural yang tinggi membuat Anda mudah dihormati dan diterima di berbagai kalangan. Anda tidak hanya sopan, tetapi juga peka membaca nuansa komunikasi tersirat sehingga efektif bekerja sama dalam tim multikultural.",
+      "risiko_sebagai_blindspot": "Kecerdasan kultural yang belum terasah berisiko memicu salah paham yang tidak disengaja dengan dosen, rekan tim, atau warga lokal. Perbedaan gaya bicara langsung vs tidak langsung, aturan ketepatan waktu, dan batas ruang pribadi dapat menimbulkan ketegangan sosial jika tidak dipelajari sebelumnya.",
+      "roadmap_persiapan": {
+        "pra_keberangkatan_h30": [
+          "Lakukan riset khusus mengenai 'Do's & Don'ts Etika Lokal': aturan ketepatan waktu, cara menyapa dosen/senior, etika antre, ruang pribadi, serta topik percakapan sensitif.",
+          "Pelajari gaya komunikasi akademik di lokasi tujuan (misalnya budaya diskusi kritis di kelas, cara menulis email formal ke dosen, serta etika kerja kelompok)."
+        ],
+        "minggu_awal_survival": [
+          "Terapkan prinsip 'Amati Sebelum Bereaksi': perhatikan cara warga lokal berbicara, berpakaian, dan berinteraksi di ruang publik selama dua minggu pertama.",
+          "Jangan ragu bertanya secara sopan kepada teman lokal atau koordinator kampus bila menemui kebiasaan sosial yang belum Anda pahami."
+        ],
+        "stabilisasi_hari_30_90": [
+          "Minta umpan balik ringan dari rekan kelompok belajar atau mentor lokal mengenai gaya komunikasi dan kerja sama Anda.",
+          "Bangun kebiasaan berinteraksi aktif dalam kelompok diskusi multikultural untuk mengasah keluwesan negosiasi lintas latar belakang."
+        ]
+      },
       "analisis_tingkat_skor": {
-        "Rendah (0% - 35%)": {
+        "Rendah": {
+          "rentang_label": "Rendah (0% - 35%)",
           "kondisi": "Etnosentrisme & Kerentanan Miskomunikasi",
-          "deskripsi_spesifik": "Anda cenderung menilai perilaku masyarakat lain berdasarkan standar norma budaya asal Anda sendiri. Kurangnya kepekaan pada etika non-verbal dapat memicu salah paham atau ketegangan sosial.",
-          "dampak_adaptasi": "Berisiko melakukan pelanggaran norma lokal secara tidak sengaja, mengalami gesekan interaksional dengan warga lokal, serta merasa canggung dalam pergaulan multikultural.",
-          "rekomendasi_pengembangan": "Pelajari secara mendalam (*pre-departure research*) mengenai etika, tabu sosial, dan gaya komunikasi spesifik di negara/kota tujuan sebelum waktu keberangkatan."
+          "deskripsi_spesifik": "Anda cenderung menilai perilaku dan gaya komunikasi orang lain semata-mata menggunakan standar norma budaya asal Anda. Kurangnya kepekaan terhadap etika non-verbal dan aturan sosial tersirat dapat memicu kesalahpahaman atau kecanggungan dalam pergaulan.",
+          "manifestasi_perilaku_harian": [
+            "Mudah tersinggung atau salah menafsirkan gaya bicara warga lokal yang terlalu lugas (atau justru terlalu formal) sebagai sikap tidak ramah.",
+            "Tanpa sengaja melanggar norma lokal seperti volume suara di ruang publik, etika ketepatan waktu, atau batas pertanyaan personal.",
+            "Merasa canggung dan pasif saat harus bekerja sama dalam kelompok yang anggotanya berbeda latar belakang budaya."
+          ],
+          "dampak_adaptasi": "Berisiko mengalami gesekan interaksional dengan rekan sekelas, pemilik tempat tinggal, atau warga lokal, yang pada akhirnya membuat Anda enggan bergaul di luar komunitas asal.",
+          "sinyal_peringatan_dini": [
+            "Sering merasa 'orang-orang di sini dingin atau tidak sopan' tanpa mencoba memahami konteks budaya komunikasinya.",
+            "Terjadi kesalahpahaman berulang dalam pembagian tugas kelompok atau saat mengirim pesan resmi kepada dosen.",
+            "Menghindari interaksi langsung dengan warga lokal karena takut salah bicara atau canggung."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Buat catatan ringkas 1 halaman berisi 10 etika emas dan 5 tabu sosial di kota/negara tujuan sebelum keberangkatan.",
+            "Gunakan teknik jeda 3 detik (Pause-Reflect-Respond): sebelum menilai perilaku seseorang tidak sopan, tanyakan dulu apakah itu perbedaan norma budaya.",
+            "Latih penulisan pesan dan email formal sesuai standar komunikasi akademik yang berlaku di institusi tujuan."
+          ],
+          "rekomendasi_pengembangan": "Wajib melakukan riset mendalam pra-keberangkatan mengenai etika sosial, gaya komunikasi verbal/non-verbal, dan aturan interaksi akademik di kota atau negara tujuan."
         },
-        "Sedang (36% - 65%)": {
+        "Sedang": {
+          "rentang_label": "Sedang (36% - 65%)",
           "kondisi": "Kesadaran Kultural Fungsional",
-          "deskripsi_spesifik": "Anda memahami pentingnya menghormati norma budaya lokal dan berusaha menyesuaikan perilaku. Namun, pada kondisi interaksi spontan yang rumit, Anda masih membutuhkan waktu untuk membaca situasi.",
-          "dampak_adaptasi": "Dapat menjalin hubungan kerja sama yang baik dengan rekan dari berbagai latar belakang, meskipun sesekali membutuhkan konfirmasi agar tidak terjadi miskonsepsi.",
-          "rekomendasi_pengembangan": "Perbanyak mendengarkan dan mengamati (*active observation*) tata cara berinteraksi warga lokal dalam kehidupan sehari-hari."
+          "deskripsi_spesifik": "Anda memahami pentingnya menghormati norma budaya lokal dan memiliki niat baik untuk menyesuaikan perilaku. Namun, pada situasi interaksi spontan yang kompleks—seperti perbedaan pendapat dalam tim atau negosiasi—Anda masih membutuhkan waktu untuk membaca nuansa situasi.",
+          "manifestasi_perilaku_harian": [
+            "Mampu menjaga sopan santun dasar di lingkungan baru dan menghargai perbedaan kebiasaan yang terlihat jelas.",
+            "Sesekali masih ragu menentukan batas antara bersikap asertif dan menjaga kesopanan saat berbeda pendapat dengan rekan lokal.",
+            "Dapat bekerja sama secara produktif jika aturan main dan ekspektasi tim dijelaskan secara terbuka sejak awal."
+          ],
+          "dampak_adaptasi": "Mampu menjalin hubungan kerja sama yang baik dengan rekan dari beragam latar belakang, meskipun sesekali memerlukan klarifikasi terbuka agar tidak muncul salah tafsir.",
+          "sinyal_peringatan_dini": [
+            "Memilih diam dan memendam ketidaksetujuan dalam kerja kelompok karena khawatir cara menyampaikannya dianggap tidak sopan.",
+            "Merasa lelah secara sosial setelah interaksi panjang karena terlalu keras memikirkan apakah perilaku sudah sesuai norma.",
+            "Salah menangkap candaan atau sarkasme lokal sehingga suasana terasa kaku."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Biasakan teknik klarifikasi hangat ('Untuk memastikan saya menangkap maksud Anda dengan tepat...') saat diskusi kelompok.",
+            "Lakukan observasi aktif terhadap cara mahasiswa lokal menyampaikan sanggahan atau pertanyaan di dalam kelas.",
+            "Cari satu teman lokal (culture buddy) yang nyaman diajak bertanya seputar kebiasaan dan nuansa bahasa sehari-hari."
+          ],
+          "rekomendasi_pengembangan": "Perbanyak observasi aktif dan latih komunikasi klarifikatif dalam interaksi sehari-hari agar kepekaan kultural semakin natural dan percaya diri."
         },
-        "Tinggi (66% - 100%)": {
+        "Tinggi": {
+          "rentang_label": "Tinggi (66% - 100%)",
           "kondisi": "Kecerdasan Kultural Tinggi (High CQ)",
-          "deskripsi_spesifik": "Anda memiliki kepekaan antardiri (*interpersonal sensitivity*) yang luar biasa. Anda sangat mahir membaca nuansa budaya, fleksibel dalam berkomunikasi, dan dihormati dalam pergaulan multikultural.",
-          "dampak_adaptasi": "Mudah diterima di berbagai kalangan masyarakat lokal, efektif dalam menyelesaikan konflik perbedaaan norma, dan mampu bernegosiasi secara diplomatis.",
-          "rekomendasi_pengembangan": "Pertahankan kepekaan kultural ini dan manfaatkan dalam memperluas jaringan profesional internasional Anda."
+          "deskripsi_spesifik": "Anda memiliki kepekaan antardiri dan kecerdasan kultural yang sangat menonjol. Anda mahir membaca nuansa verbal maupun non-verbal, luwes menyesuaikan gaya komunikasi dengan berbagai lawan bicara, serta mampu menjaga harmoni tanpa kehilangan ketegasan.",
+          "manifestasi_perilaku_harian": [
+            "Cepat menangkap aturan sosial tak tertulis di kelas, asrama, maupun ruang publik setempat.",
+            "Mampu mengubah gaya komunikasi secara luwes—dari formal saat bersama dosen hingga hangat saat bersama teman lintas negara.",
+            "Sering dipercaya menjadi penengah atau koordinator dalam kelompok kerja yang heterogen."
+          ],
+          "dampak_adaptasi": "Sangat mudah diterima di berbagai lapisan masyarakat lokal, efektif meredam konflik akibat perbedaan norma, serta memiliki daya tawar diplomatis yang kuat.",
+          "sinyal_peringatan_dini": [
+            "Terlalu banyak menyesuaikan diri demi menyenangkan semua pihak hingga kelelahan menjaga peran sosial (chameleon fatigue).",
+            "Mengorbankan kebutuhan atau prinsip pribadi demi menghindari gesekan kecil.",
+            "Terlalu sering mengambil peran penengah konflik orang lain yang menyita waktu fokus studi."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Tetap jaga kejujuran pada nilai inti dan batas pribadi di tengah keluwesan adaptasi sosial Anda.",
+            "Manfaatkan keunggulan ini untuk membangun jejaring profesional, magang internasional, atau organisasi mahasiswa lintas budaya.",
+            "Bagikan wawasan etika lokal kepada mahasiswa baru lainnya agar komunitas Anda ikut adaptif."
+          ],
+          "rekomendasi_pengembangan": "Optimalkan kecerdasan kultural tinggi ini sebagai aset strategis untuk membangun jejaring akademik dan profesional jangka panjang."
         }
       }
     },
     "Academic Self-Regulation": {
       "judul_dimensi": "Academic Self-Regulation (Regulasi Diri Akademik)",
-      "deskripsi_umum": "Dimensi ini mengukur kedisiplinan belajar mandiri, inisiatif pencarian referensi, manajemen waktu penugasan, serta kemampuan menghindari prokrastinasi tanpa adanya pengawasan langsung dari orang tua atau pengajar.",
+      "label_singkat": "Regulasi Akademik",
+      "deskripsi_umum": "Dimensi ini mengukur kedisiplinan belajar mandiri, inisiatif pencarian referensi, manajemen waktu penugasan, serta kemampuan mengendalikan prokrastinasi tanpa adanya pengawasan langsung dari orang tua maupun pengajar.",
+      "peran_sebagai_kekuatan": "Otonomi akademik yang tinggi adalah kunci sukses utama Anda di lingkungan studi baru. Anda tetap mampu menuntaskan riset, menjaga ritme belajar, dan memenuhi tenggat waktu meski berada dalam sistem pendidikan bebas tanpa pengawasan harian.",
+      "risiko_sebagai_blindspot": "Regulasi diri akademik menjadi titik krusial yang wajib segera dibenahi. Sistem pendidikan tinggi—terlebih di luar negeri atau kota rantau—menuntut kemandirian penuh; lemahnya disiplin belajar mandiri sangat cepat berdampak pada nilai semester pertama dan rasa percaya diri Anda.",
+      "roadmap_persiapan": {
+        "pra_keberangkatan_h30": [
+          "Bangun sistem kalender digital (Google Calendar/Notion) dan latih rutinitas belajar mandiri terjadwal minimal 90-120 menit per hari tanpa disuruh siapa pun.",
+          "Pelajari silabus awal, metode sitasi akademik, serta cara mencatat efektif agar tidak kaget dengan ritme perkuliahan/studi mandiri."
+        ],
+        "minggu_awal_survival": [
+          "Begitu menerima silabus semester, langsung masukkan seluruh tanggal ujian, presentasi, dan tenggat tugas ke kalender dengan pengingat H-7 dan H-3.",
+          "Tentukan satu 'Zona Fokus Belajar' di luar kamar tidur (seperti perpustakaan atau ruang belajar) untuk memisahkan waktu istirahat dan waktu belajar."
+        ],
+        "stabilisasi_hari_30_90": [
+          "Lakukan evaluasi mingguan setiap hari Minggu malam: tinjau tugas yang selesai, pindahkan prioritas pekan depan, dan deteksi mata kuliah yang perlu bantuan tutor.",
+          "Bentuk kelompok akuntabilitas belajar bersama 2-3 teman disiplin untuk menjaga konsistensi hingga akhir semester."
+        ]
+      },
       "analisis_tingkat_skor": {
-        "Rendah (0% - 35%)": {
+        "Rendah": {
+          "rentang_label": "Rendah (0% - 35%)",
           "kondisi": "Risiko Prokrastinasi & Disorientasi Belajar",
-          "deskripsi_spesifik": "Anda sangat bergantung pada pengawasan dan dorongan eksternal untuk belajar. Hilangnya kontrol langsung dari orang tua/guru di perantauan berisiko memicu prokrastinasi dan kelalaian target akademik.",
-          "dampak_adaptasi": "Potensi penurunan prestasi akademik drastis, keterlambatan pengumpulan tugas riset, serta timbulnya kepanikan menjelang masa ujian.",
-          "rekomendasi_pengembangan": "Wajib menerapkan alat bantu manajemen waktu (*digital planner/Google Calendar*). Tetapkan rutinitas belajar mandiri minimal 2 jam setiap hari yang dipatuhi secara ketat."
+          "deskripsi_spesifik": "Anda masih sangat bergantung pada pengawasan, pengingat, dan dorongan eksternal agar mau mulai belajar. Hilangnya kontrol langsung dari orang tua atau guru saat merantau berisiko tinggi memicu penundaan tugas (prokrastinasi) dan kelalaian target studi.",
+          "manifestasi_perilaku_harian": [
+            "Cenderung baru membuka materi atau mengerjakan tugas secara maraton di malam terakhir sebelum tenggat waktu (sistem kebut semalam).",
+            "Mudah teralihkan oleh gawai, media sosial, atau ajakan teman saat seharusnya belajar mandiri.",
+            "Kesulitan memecah proyek besar menjadi langkah kecil sehingga sering merasa bingung dan akhirnya menunda."
+          ],
+          "dampak_adaptasi": "Berisiko mengalami penurunan prestasi akademik yang tajam di semester awal, keterlambatan pengumpulan tugas, kualitas riset rendah, serta lonjakan kepanikan berat menjelang pekan ujian.",
+          "sinyal_peringatan_dini": [
+            "Melewatkan jadwal kelas pagi secara berulang karena begadang tanpa alasan akademik.",
+            "Tumpukan materi bacaan tidak tersentuh lebih dari dua minggu berturut-turut.",
+            "Menghindari membuka portal akademik atau email dosen karena takut melihat daftar tugas yang menumpuk."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Terapkan teknik Pomodoro (25 menit fokus penuh tanpa ponsel di meja, 5 menit istirahat) minimal 3 sesi setiap hari.",
+            "Gunakan aturan 'Mulai 5 Menit': ketika malas mengerjakan tugas besar, cukup buka dokumen dan kerjakan selama 5 menit pertama untuk mematahkan hambatan mental.",
+            "Jadwalkan sesi belajar di perpustakaan bersama rekan akuntabilitas (body doubling) agar lingkungan membantu menjaga fokus Anda."
+          ],
+          "rekomendasi_pengembangan": "Wajib membangun sistem manajemen waktu digital dan melatih blok belajar mandiri terstruktur minimal 2 jam setiap hari sebelum hari keberangkatan."
         },
-        "Sedang (36% - 65%)": {
-          "kondisi": "Regulasi Akademik Terstruktur",
-          "deskripsi_spesifik": "Anda memiliki kesadaran akan tanggung jawab akademik dan mampu memenuhi tenggat waktu standar. Namun, Anda masih membutuhkan penyesuaian pada metode belajar mandiri yang menuntut inisiatif tinggi.",
-          "dampak_adaptasi": "Performa akademik tergolong stabil, namun mungkin memerlukan usaha ekstra saat dihadapkan pada tugas kelompok berbasis riset independen.",
-          "rekomendasi_pengembangan": "Bentuk kelompok belajar (*study group*) bersama teman sekelas untuk saling menjaga konsistensi dan akuntabilitas jam belajar."
+        "Sedang": {
+          "rentang_label": "Sedang (36% - 65%)",
+          "kondisi": "Regulasi Akademik Terstruktur Bersyarat",
+          "deskripsi_spesifik": "Anda memiliki kesadaran yang baik terhadap tanggung jawab studi dan mampu menuntaskan tugas standar tepat waktu. Namun, ketika dihadapkan pada tugas riset jangka panjang yang bebas arah atau beberapa tenggat waktu bersamaan, fokus belajar Anda masih perlu penguatan sistem.",
+          "manifestasi_perilaku_harian": [
+            "Mampu menyelesaikan tugas rutin secara tertib, tetapi masih sering menunda proyek besar yang tenggatnya masih jauh.",
+            "Disiplin belajar terjaga ketika mata kuliah diminati, namun mudah menurun pada materi yang terasa membosankan atau sulit.",
+            "Sudah memiliki catatan jadwal sederhana, tetapi belum konsisten melakukan tinjauan mingguan."
+          ],
+          "dampak_adaptasi": "Performa akademik umumnya berada pada taraf aman dan stabil, namun membutuhkan penyesuaian metode belajar mandiri agar tidak kewalahan saat menghadapi sistem perkuliahan berbasis riset independen.",
+          "sinyal_peringatan_dini": [
+            "Waktu tidur mulai berkurang drastis dua pekan sebelum ujian karena materi baru dipelajari secara intensif di akhir.",
+            "Kualitas tugas menurun di paruh kedua semester akibat kelelahan mengatur banyak prioritas sekaligus.",
+            "Enggan memanfaatkan jam konsultasi dosen (office hours) saat mengalami kebuntuan materi."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Pecah setiap tugas besar menjadi 3 sub-tenggat buatan (riset, draf awal, finalisasi) di kalender Anda.",
+            "Gunakan metode belajar aktif (merangkum dengan bahasa sendiri dan latihan soal) alih-alih sekadar membaca ulang catatan.",
+            "Manfaatkan jam konsultasi dosen atau kelompok belajar minimal sekali sebulan untuk memvalidasi pemahaman Anda."
+          ],
+          "rekomendasi_pengembangan": "Bentuk kelompok belajar yang solid dan terapkan perencanaan mundur (backward planning) untuk setiap tugas jangka panjang agar konsistensi akademik tetap terjaga."
         },
-        "Tinggi (66% - 100%)": {
+        "Tinggi": {
+          "rentang_label": "Tinggi (66% - 100%)",
           "kondisi": "Otonomi Akademik Superior",
-          "deskripsi_spesifik": "Anda adalah pembelajar mandiri yang sangat terorganisir (*self-directed learner*). Anda proaktif mencari referensi riset, disiplin mengelola target jangka panjang, dan mahir menentukan prioritas studi.",
-          "dampak_adaptasi": "Sangat siap menghadapi sistem pendidikan tinggi internasional/luar daerah yang menuntut kemandirian penuh, serta berpotensi meraih prestasi akademik unggul.",
-          "rekomendasi_pengembangan": "Manfaatkan regulasi diri yang kuat ini untuk mengambil proyek riset independen atau program pertukaran mahasiswa tingkat lanjut."
+          "deskripsi_spesifik": "Anda adalah pembelajar mandiri yang sangat terorganisir (self-directed learner). Anda proaktif mencari referensi tambahan, disiplin menjaga prioritas jangka panjang, serta mampu mengendalikan distraksi tanpa perlu diawasi siapa pun.",
+          "manifestasi_perilaku_harian": [
+            "Memiliki kalender studi yang rapi dan menyelesaikan tugas jauh sebelum tenggat waktu dengan ruang revisi yang cukup.",
+            "Inisiatif menggali literatur tambahan, aktif berdiskusi kritis di kelas, dan cepat mencari bantuan akademik bila menemui hambatan.",
+            "Mampu menjaga fokus belajar tinggi meskipun lingkungan sekitar sedang tidak kondusif."
+          ],
+          "dampak_adaptasi": "Sangat siap menghadapi sistem pendidikan tinggi luar daerah maupun internasional yang menuntut inisiatif penuh, serta berpotensi besar meraih prestasi akademik unggul.",
+          "sinyal_peringatan_dini": [
+            "Menghabiskan hampir seluruh waktu hanya untuk belajar hingga mengabaikan kesehatan fisik dan kehidupan sosial.",
+            "Terlalu keras mengkritik diri sendiri ketika hasil evaluasi sedikit di bawah target sempurna.",
+            "Kesulitan mendelegasikan tugas dalam proyek kelompok karena merasa standar kerja teman kurang tinggi."
+          ],
+          "protokol_kebiasaan_mikro": [
+            "Tetapkan 'Jam Berhenti Belajar' setiap malam agar otak mendapat pemulihan optimal dan terhindar dari kelelahan kronis.",
+            "Latih kepemimpinan kolaboratif dalam tugas kelompok dengan menyepakati pembagian peran yang jelas sejak awal.",
+            "Manfaatkan keunggulan regulasi belajar ini untuk mengejar proyek riset, asisten laboratorium, beasiswa, atau program pertukaran lanjutan."
+          ],
+          "rekomendasi_pengembangan": "Pertahankan disiplin belajar mandiri ini sambil menjaga keseimbangan istirahat dan interaksi sosial agar prestasi akademik berkelanjutan."
         }
       }
     }
   },
-  "norma_kategorisasi_global": [
-    {
-      "rentang_skor_persen": "> 85%",
-      "kategori": "Sangat Siap (Optimal)",
-      "label_status": "OPTIMAL",
-      "deskripsi_kondisi": "Kandidat memiliki kesiapan psikologis, otonomi domestik, dan kapasitas adaptasi yang sangat matang. Diprediksi mampu merespons perbedaan budaya dan tantangan akademik secara mandiri dan sangat positif.",
-      "implikasi_pemberangkatan": "Sangat direkomendasikan untuk langsung diberangkatkan tanpa hambatan adaptasi yang berarti.",
-      "tindakan_lanjutan": "Pembekalan standar pra-keberangkatan dan orientasi jaringan alumni di kota/negara tujuan."
+  "prediksi_fase_adaptasi_ucurve": {
+    "fase_1_bulan_1": {
+      "periode": "Bulan ke-1",
+      "nama_fase": "Fase Honeymoon & Settling-In",
+      "dimensi_acuan": ["Openness", "Independence"],
+      "risiko_rendah": {
+        "label_risiko": "Adaptasi Lancar",
+        "warna": "emerald",
+        "judul_prediksi": "Antusiasme Terkendali & Pijakan Awal Cepat Terbentuk",
+        "narasi_prediksi": "Minggu-minggu awal Anda diprediksi berjalan penuh energi positif. Keterbukaan Anda memudahkan penerimaan suasana baru, sementara kemandirian harian membuat urusan tempat tinggal, transaksi, dan kebutuhan dasar cepat beres tanpa memicu kepanikan.",
+        "strategi_antisipasi": "Manfaatkan momentum positif bulan pertama untuk langsung membangun rutinitas harian dan berkenalan dengan minimal 5 rekan baru sebelum kesibukan studi memuncak."
+      },
+      "risiko_sedang": {
+        "label_risiko": "Penyesuaian Moderat",
+        "warna": "amber",
+        "judul_prediksi": "Semangat Eksplorasi Diiringi Kelelahan Teknis Ringan",
+        "narasi_prediksi": "Anda akan merasakan campuran rasa antusias dan sedikit kewalahan mengurus detail kedatangan (dokumen, belanja kebutuhan awal, atau penyesuaian makanan). Ritme hidup belum sepenuhnya stabil hingga pekan ketiga atau keempat.",
+        "strategi_antisipasi": "Siapkan daftar periksa kedatangan sejak di tanah air dan hindari menjadwalkan terlalu banyak aktivitas sosial sebelum urusan logistik dasar selesai."
+      },
+      "risiko_tinggi": {
+        "label_risiko": "Risiko Kaget Awal",
+        "warna": "rose",
+        "judul_prediksi": "Rentan Disorientasi Logistik & Ketidaknyamanan Lingkungan",
+        "narasi_prediksi": "Fase bulan madu berpotensi berlangsung sangat singkat atau langsung berganti menjadi rasa cemas. Perbedaan gaya hidup yang tajam ditambah kebingungan mengurus kebutuhan dasar harian dapat membuat dua minggu pertama terasa sangat melelahkan.",
+        "strategi_antisipasi": "Pastikan ada skema penjemputan, pendampingan orientasi minggu pertama (dari kampus/senior), serta panduan tertulis langkah demi langkah untuk kebutuhan harian."
+      }
     },
-    {
-      "rentang_skor_persen": "70% - 84%",
-      "kategori": "Siap (Taraf Aman)",
-      "label_status": "SIAP",
-      "deskripsi_kondisi": "Kandidat memiliki ketangguhan mental dan fleksibilitas yang cukup untuk survive dan sukses di rantau dengan penyesuaian ringan di minggu-minggu awal kedatangan.",
-      "implikasi_pemberangkatan": "Dapat diberangkatkan dengan aman.",
-      "tindakan_lanjutan": "Penyusunan rencana penyesuaian mandiri (*personal adaptation plan*) untuk mengatasi area kerentanan spesifik."
+    "fase_2_bulan_2_3": {
+      "periode": "Bulan ke-2 s/d ke-3",
+      "nama_fase": "Fase Culture Shock & Titik Jenuh (Crisis Dip)",
+      "dimensi_acuan": ["Stress Resilience", "Cultural Intelligence"],
+      "risiko_rendah": {
+        "label_risiko": "Daya Tahan Kuat",
+        "warna": "emerald",
+        "judul_prediksi": "Penurunan Mood Ringan & Cepat Teratasi",
+        "narasi_prediksi": "Saat rasa kebaruan mulai memudar dan rutinitas sebenarnya dimulai, Anda tetap mungkin merasakan rindu rumah sesekali. Namun, ketangguhan emosi dan kepekaan kultural Anda membantu menavigasi perbedaan sosial secara dewasa tanpa krisis berarti.",
+        "strategi_antisipasi": "Tetap jaga jadwal komunikasi rutin dengan keluarga dan jangan mengabaikan waktu rekreasi agar energi emosional tetap terisi."
+      },
+      "risiko_sedang": {
+        "label_risiko": "Fluktuasi Emosi Wajar",
+        "warna": "amber",
+        "judul_prediksi": "Gelombang Rindu Rumah & Kelelahan Sosial Sementara",
+        "narasi_prediksi": "Pada bulan kedua hingga ketiga, rasa kangen rumah dan sedikit gesekan perbedaan gaya komunikasi kemungkinan mulai terasa nyata. Akan ada hari-hari di mana Anda merasa ingin menyerah sejenak, tetapi perasaan ini akan mereda seiring terbentuknya teman dekat.",
+        "strategi_antisipasi": "Sadari bahwa fase ini adalah kurva biologis adaptasi yang normal (bukan tanda kegagalan). Rutinkan olahraga, hindari mengurung diri di kamar, dan bicarakan perasaan Anda pada teman atau mentor."
+      },
+      "risiko_tinggi": {
+        "label_risiko": "Risiko Krisis Adaptasi",
+        "warna": "rose",
+        "judul_prediksi": "Potensi Gegar Budaya Intens & Penarikan Diri",
+        "narasi_prediksi": "Ini merupakan fase paling kritis bagi profil Anda. Akumulasi rindu rumah yang kuat, rasa kesepian, dan potensi salah paham budaya berisiko memicu stres emosional tinggi, penurunan motivasi drastis, atau dorongan kuat untuk menghentikan studi lebih awal.",
+        "strategi_antisipasi": "Aktifkan jaringan pengaman sejak sebelum bulan kedua: jadwalkan pemantauan rutin dengan konselor kampus/psikolog, pegang teguh protokol regulasi stres harian, dan bangun komunikasi terbuka dengan orang tua tanpa saling menyalahkan."
+      }
     },
-    {
-      "rentang_skor_persen": "55% - 69%",
-      "kategori": "Cukup Siap (Beresiko Ringan)",
-      "label_status": "PERINGATAN",
-      "deskripsi_kondisi": "Kandidat mampu berangkat, namun memiliki beberapa area kerentanan (seperti risiko homesickness panjang atau ketidakmandirian finansial) yang membutuhkan perhatian khusus.",
-      "implikasi_pemberangkatan": "Dapat diberangkatkan dengan syarat wajib mengikuti program pendampingan spesifik.",
-      "tindakan_lanjutan": "Wajib mengikuti lokakarya literasi finansial dan sesi konseling pembekalan regulasi emosi pra-keberangkatan."
-    },
-    {
-      "rentang_skor_persen": "40% - 54%",
-      "kategori": "Kurang Siap",
-      "label_status": "RISIKO TINGGI",
-      "deskripsi_kondisi": "Kandidat menunjukkan tingkat ketergantungan domestik yang tinggi dan resiliensi stres yang terbatas. Berpotensi besar mengalami gegar budaya traumatis atau penurunan performa akademik drastis.",
-      "implikasi_pemberangkatan": "Penundaan pemberangkatan sangat disarankan hingga kandidat menyelesaikan program pembinaan kesiapan.",
-      "tindakan_lanjutan": "Intervensi pembinaan mandiri intensif selama 1-3 bulan sebelum penjadwalan ulang asesmen kesiapan."
-    },
-    {
-      "rentang_skor_persen": "< 40%",
-      "kategori": "Tidak Disarankan",
-      "label_status": "CRITICAL FLAG",
-      "deskripsi_kondisi": "Kandidat belum memiliki kapasitas mendasar untuk hidup mandiri di luar lingkungan keluarga. Risiko kegagalan adaptasi (atrisi) dan krisis mental profesional/akademik sangat tinggi.",
-      "implikasi_pemberangkatan": "Sangat tidak dianjurkan untuk diberangkatkan dalam waktu dekat.",
-      "tindakan_lanjutan": "Intervensi psikologis komprehensif dan evaluasi ulang keseluruhan rencana studi mandiri/luar negeri."
+    "fase_3_bulan_4_6": {
+      "periode": "Bulan ke-4 s/d ke-6",
+      "nama_fase": "Fase Pemulihan & Stabilisasi Akademik",
+      "dimensi_acuan": ["Academic Self-Regulation", "Stress Resilience"],
+      "risiko_rendah": {
+        "label_risiko": "Stabil & Produktif",
+        "warna": "emerald",
+        "judul_prediksi": "Ritme Studi Mantap & Kepercayaan Diri Meningkat",
+        "narasi_prediksi": "Memasuki ujian tengah hingga akhir semester pertama, Anda diprediksi sudah menemukan irama hidup yang seimbang. Disiplin belajar mandiri dan ketenangan mental memungkinkan Anda mencetak performa akademik yang solid sekaligus mulai menikmati peran sebagai warga lokal.",
+        "strategi_antisipasi": "Gunakan stabilitas ini untuk mengevaluasi target jangka panjang, seperti rencana magang, keterlibatan riset, atau perluasan jejaring akademik."
+      },
+      "risiko_sedang": {
+        "label_risiko": "Stabilisasi Bertahap",
+        "warna": "amber",
+        "judul_prediksi": "Adaptasi Sosial Membaik, Ritme Ujian Perlu Pengawalan",
+        "narasi_prediksi": "Secara emosional Anda mulai merasa lebih akrab dengan kota tujuan, namun lonjakan tugas akhir semester dan ujian mandiri masih berpotensi menimbulkan kepanikan sementara jika penjadwalan belajar tidak dirapikan sejak awal bulan keempat.",
+        "strategi_antisipasi": "Susun jadwal mundur persiapan ujian minimal 3 minggu sebelum hari H dan bentuk kelompok belajar agar beban materi terasa lebih ringan."
+      },
+      "risiko_tinggi": {
+        "label_risiko": "Risiko Tekanan Akademik",
+        "warna": "rose",
+        "judul_prediksi": "Rentan Kewalahan Menjelang Evaluasi Semester Pertama",
+        "narasi_prediksi": "Jika kelelahan emosional di bulan sebelumnya bertemu dengan kebiasaan menunda belajar, fase menjelang ujian semester pertama dapat terasa sangat berat. Risiko penurunan indeks prestasi dan stres ujian berada pada titik tertinggi di periode ini.",
+        "strategi_antisipasi": "Wajib menggunakan bantuan tutor akademik/writing center kampus sejak pertengahan semester, terapkan jam belajar harian terjadwal bersama teman akuntabilitas, dan hindari belajar maraton yang merusak waktu tidur."
+      }
     }
-  ],
+  },
+  "panduan_orang_tua_wali": {
+    "PENDAMPINGAN_INTENSIF_TERSTRUKTUR": {
+      "judul_pola": "Pola Pendampingan Terstruktur & Pengurangan Bantuan Bertahap (Scaffolding)",
+      "ringkasan_pendekatan": "Kemandirian harian dan daya tahan stres peserta masih memerlukan pembinaan aktif. Tantangan terbesar orang tua di fase ini adalah menahan dorongan untuk langsung mengambil alih masalah anak dari jarak jauh, sambil tetap memberi rasa aman yang terukur.",
+      "frekuensi_komunikasi_ideal": "Terjadwal 3 kali seminggu (durasi 15-20 menit pada jam yang disepakati) agar anak merasa didampingi namun tetap berlatih mengambil keputusan harian sendiri.",
+      "lakukan_dos": [
+        "Lakukan latihan 'lepas kontrol bertahap' selama 1-3 bulan sebelum keberangkatan dengan menyerahkan pengelolaan anggaran dan urusan administrasi pribadi kepada peserta.",
+        "Saat peserta mengeluh kesulitan dari rantau, validasi emosinya terlebih dahulu lalu ajukan pertanyaan pemandu ('Menurut kamu, dua langkah pertama apa yang bisa dicoba di sana?').",
+        "Kenali kontak darurat kampus, konselor mahasiswa, atau koordinator lembaga penjamin di kota tujuan sebagai mitra pendukung lokal.",
+        "Rayakan setiap keberhasilan kecil kemandirian peserta (seperti berhasil mengurus dokumen sendiri atau memasak) untuk membangun kepercayaan dirinya."
+      ],
+      "hindari_donts": [
+        "Menyelesaikan langsung masalah teknis peserta dari jarak jauh (helicopter parenting) kecuali dalam kondisi darurat medis atau keselamatan.",
+        "Menelepon berkali-kali dalam sehari atau menuntut laporan posisi setiap jam yang justru memicu kecemasan dan menghambat kemandirian.",
+        "Menunjukkan kepanikan berlebih atau rasa bersalah saat peserta menangis rindu rumah, karena hal tersebut akan memperbesar rasa tidak aman peserta.",
+        "Membandingkan kecepatan adaptasi peserta dengan saudara atau anak lain yang sudah lebih dulu merantau."
+      ]
+    },
+    "LEPAS_BERTAHAP_FOKUS_LOGISTIK": {
+      "judul_pola": "Pola Mentor Praktis (Dukungan Sistem & Literasi Mandiri)",
+      "ringkasan_pendekatan": "Secara mental peserta cukup tangguh menghadapi tekanan, namun masih membutuhkan bimbingan konkret dalam keterampilan manajemen keuangan, urusan rumah tangga, dan kedisiplinan administratif.",
+      "frekuensi_komunikasi_ideal": "Terjadwal 2 kali seminggu, ditambah 1 sesi tinjauan singkat anggaran bulanan pada akhir bulan selama 3 bulan pertama.",
+      "lakukan_dos": [
+        "Susun bersama 'Cetak Biru Anggaran & Logistik' sebelum berangkat, lengkap dengan batas pengeluaran bulanan dan prosedur penggunaan dana darurat.",
+        "Berikan kepercayaan penuh dalam urusan pergaulan dan adaptasi emosi, namun terapkan kesepakatan transparan terkait pengelolaan keuangan di semester awal.",
+        "Ajarkan keterampilan praktis rumah tangga dan navigasi administrasi secara langsung sebelum keberangkatan melalui simulasi nyata.",
+        "Berikan ruang bagi peserta belajar dari kesalahan kecil (misalnya sedikit boros di pekan pertama) tanpa langsung mengirim dana tambahan di luar kesepakatan."
+      ],
+      "hindari_donts": [
+        "Terus-menerus menalangi kekurangan uang bulanan akibat pengeluaran impulsif tanpa evaluasi bersama.",
+        "Menganggap ketenangan emosional peserta berarti ia otomatis sudah cakap mengurus semua detail dokumen dan logistik hidup.",
+        "Mengambil alih seluruh proses pengisian formulir, pemesanan tiket, dan persiapan barang tanpa melibatkan peserta.",
+        "Mengkritik dengan nada meremehkan saat peserta melakukan kekeliruan teknis di awal masa rantau."
+      ]
+    },
+    "JANGKAR_EMOSIONAL_JARAK_JAUH": {
+      "judul_pola": "Pola Jangkar Emosional yang Menenangkan (Safe Harbor)",
+      "ringkasan_pendekatan": "Peserta sudah mampu mengurus diri dan kebutuhan praktisnya dengan sangat baik, namun memiliki kepekaan emosional tinggi terhadap kesepian, tekanan prestasi, dan rindu rumah. Peran utama keluarga adalah menjadi ruang aman tanpa tekanan.",
+      "frekuensi_komunikasi_ideal": "Terjadwal 2-3 kali seminggu dengan fokus percakapan hangat mengenai keseharian dan perasaan, bukan sekadar menanyakan nilai atau tugas.",
+      "lakukan_dos": [
+        "Jadikan momen panggilan telepon sebagai ruang aman di mana peserta boleh bercerita tentang rasa lelah atau sedih tanpa takut dinilai lemah.",
+        "Tegaskan secara eksplisit bahwa dukungan dan kasih sayang keluarga tidak bergantung pada kesempurnaan nilai akademik semata.",
+        "Dorong peserta secara lembut untuk memanfaatkan layanan kesejahteraan kampus atau membangun lingkaran teman di lokasi tujuan.",
+        "Kirimkan bentuk perhatian hangat yang tidak mengganggu kemandiriannya (misalnya pesan penyemangat singkat di masa ujian)."
+      ],
+      "hindari_donts": [
+        "Membebani peserta dengan ekspektasi prestasi yang menekan atau terus mengingatkan besarnya biaya yang telah dikeluarkan keluarga.",
+        "Menyampaikan masalah berat di rumah secara impulsif saat peserta sedang menghadapi pekan ujian kecuali benar-benar mendesak.",
+        "Meremehkan perasaan rindu rumah peserta dengan kalimat seperti 'masa begitu saja stres, kan kamu sudah besar'.",
+        "Menarik kesimpulan tergesa-gesa untuk menyuruh pulang di minggu-minggu awal fase culture shock tanpa memberi waktu penyesuaian."
+      ]
+    },
+    "MITRA_DEWASA_OTONOM": {
+      "judul_pola": "Pola Kemitraan Dewasa & Dukungan Strategis (Trusted Advisor)",
+      "ringkasan_pendekatan": "Peserta telah menunjukkan kematangan yang baik baik dari sisi kemandirian hidup maupun ketahanan emosional. Peran terbaik orang tua atau wali adalah bergeser dari pengawas menjadi mitra diskusi strategis.",
+      "frekuensi_komunikasi_ideal": "Fleksibel 1-2 kali seminggu sesuai kesepakatan bersama, menghormati jadwal studi dan zona waktu peserta.",
+      "lakukan_dos": [
+        "Berikan kepercayaan dan otonomi penuh dalam pengambilan keputusan harian serta pengelolaan anggaran bulanan.",
+        "Posisikan diri sebagai mitra diskusi strategis saat peserta meminta pandangan mengenai rencana karier, organisasi, atau pengembangan diri.",
+        "Tetap jaga kehangatan komunikasi secara konsisten agar peserta tahu pintu dukungan selalu terbuka ketika ia menghadapi beban yang benar-benar berat.",
+        "Ingatkan secara halus agar peserta tetap menjaga keseimbangan istirahat dan kesehatan di tengah ambisi atau kesibukannya."
+      ],
+      "hindari_donts": [
+        "Melakukan kontrol mikro (micro-managing) terhadap detail rutinitas harian yang sudah mampu dikelola dengan baik oleh peserta.",
+        "Mengabaikan komunikasi sepenuhnya hanya karena peserta tampak selalu kuat dan mandiri.",
+        "Memaksakan keputusan pribadi tanpa melibatkan pertimbangan objektif peserta yang berada langsung di lapangan.",
+        "Lupa menanyakan kondisi kesehatan mental dan kebahagiaan peserta di luar pencapaian akademik."
+      ]
+    }
+  },
   "protokol_intervensi_pra_keberangkatan": {
-    "critical_flag_threshold": 54,
-    "prosedur_penanganan": [
-      "Pemberitahuan khusus pada laporan individu kandidat dan dasbor konselor/orang tua.",
-      "Penyusunan Cetak Biru Rutinitas (*Daily Schedule & Financial Blueprint*) yang disepakati bersama sebelum berangkat.",
-      "Sesi konsultasi pra-keberangkatan bersama Psikolog/Konselor Pendidikan untuk mengatasi kerentanan regulasi emosi dan homesickness.",
-      "Monitoring berkala pada 30 hari pertama kedatangan (*settling-in period*) oleh koordinator kampus/lembaga penjamin."
+    "critical_flag_threshold": 55,
+    "prosedur_berdasarkan_intensitas": {
+      "RINGAN": [
+        "Sesi orientasi standar pra-keberangkatan meliputi pengenalan budaya lokal, etika akademik, dan pemetaan jejaring alumni di kota/negara tujuan.",
+        "Penguatan mandiri pada 1 dimensi terendah melalui peta jalan 30 hari sebelum keberangkatan.",
+        "Pengecekan ringan (check-in) oleh konselor atau wali pada akhir bulan pertama kedatangan."
+      ],
+      "MODERAT": [
+        "Penyusunan Rencana Adaptasi Personal (Personal Adaptation Plan) yang memfokuskan latihan pada 2 dimensi terlemah selama minimal 4 minggu sebelum berangkat.",
+        "Sesi pembekalan terarah bersama konselor atau keluarga mencakup simulasi anggaran bulanan dan strategi regulasi emosi.",
+        "Pemantauan berkala setiap 2 minggu selama 60 hari pertama masa kedatangan (settling-in period).",
+        "Pengenalan awal pada layanan dukungan mahasiswa internasional/rantau dan kelompok mentor sebaya di kampus tujuan."
+      ],
+      "INTENSIF": [
+        "Pemberitahuan khusus pada laporan individu peserta, orang tua/wali, serta dasbor konselor pendamping (Status Risiko Tinggi).",
+        "Penyusunan Cetak Biru Rutinitas Harian dan Anggaran (Daily Schedule & Financial Blueprint) yang disepakati serta disimulasikan di rumah selama 1 hingga 3 bulan.",
+        "Sesi konseling pra-keberangkatan terjadwal bersama psikolog atau konselor pendidikan untuk membangun strategi menghadapi homesickness dan stres adaptif.",
+        "Pendampingan ketat pada 30 hari pertama kedatangan oleh koordinator lembaga penjamin, wali lokal, atau layanan kesejahteraan kampus."
+      ],
+      "KRITIS": [
+        "Aktivasi protokol Critical Flag: rekomendasi penundaan pemberangkatan sementara dan pertemuan evaluasi menyeluruh bersama peserta, keluarga, serta konselor.",
+        "Pelaksanaan program inkubasi kemandirian intensif (domestik, finansial, regulasi emosi, dan disiplin belajar) dengan target terukur selama minimal 3 bulan.",
+        "Pendampingan psikologis individual secara berkala untuk memperkuat ketangguhan mental dan rasa percaya diri menghadapi kemandirian.",
+        "Pelaksanaan asesmen ulang AOISRI KS4 pasca-pembinaan sebagai dasar objektif penentuan kelayakan keberangkatan berikutnya."
+      ]
+    }
+  },
+  "catatan_klinis_dan_etika": {
+    "judul": "Catatan Klinis, Cara Membaca Profil & Etika Asesmen",
+    "poin_catatan": [
+      "Sifat Skor (State, Bukan Vonis Permanen): Hasil asesmen AOISRI KS4 merekam potret kesiapan psikologis dan fungsional Anda pada saat pengukuran dilakukan. Seluruh dimensi dalam instrumen ini merupakan kompetensi yang dapat dilatih dan ditingkatkan secara signifikan sebelum keberangkatan.",
+      "Prinsip Interpretasi Holistik: Pembacaan laporan hendaknya tidak terpaku pada satu angka tunggal semata, melainkan melihat keterkaitan antara Indeks Global, Arketipe Lintas-Dimensi, Keseimbangan Profil, serta konteks dukungan keluarga dan kota tujuan.",
+      "Kerahasiaan & Penggunaan Data: Laporan ini bersifat rahasia dan ditujukan semata-mata untuk kepentingan pengembangan diri peserta, diskusi keluarga, serta pendampingan pendidikan oleh konselor berwenang."
     ]
   }
 }
