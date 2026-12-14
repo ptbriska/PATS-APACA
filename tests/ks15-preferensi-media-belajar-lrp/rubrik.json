@@ -1,205 +1,734 @@
 {
   "kode_tes": "KS15",
   "nama_tes": "APACA Learning Resource Preference Test (LRP)",
+  "versi_rubrik": "2.0-Executive",
   "psikolog_penanggung_jawab": {
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
-  "informasi_umum": "APACA Learning Resource Preference Test (LRP) memetakan efektivitas relatif dan preferensi individu terhadap 14 artefak media belajar eksternal yang terbagi dalam 4 kategori utama. Berbeda dari modalitas sensori kognitif generik, LRP memberikan panduan konkret mengenai kombinasi media (Resource Stack) yang paling memicu akselerasi pemahaman dan mencegah kejenuhan kognitif (mental fatigue).",
+  "informasi_umum": "APACA Learning Resource Preference Test (LRP) memetakan efektivitas relatif dan preferensi kognitif individu terhadap 14 artefak media belajar eksternal yang terbagi dalam 4 ekosistem utama. Berbeda dari tes gaya belajar sensori klasik yang generik, LRP menggunakan metode forced-choice ipsative untuk mengungkap arsitektur kombinasi media (Resource Stack) yang paling cepat memicu pemahaman mendalam, menjaga stamina fokus, dan mencegah kejenuhan kognitif (mental fatigue).",
+  "catatan_metodologis": {
+    "prinsip_pengukuran": "Instrumen KS15-LRP menggunakan pendekatan ipsative (pilihan paksa paling disukai dan paling dihindari). Artinya, skor Relative Preference Index (RPI %) menunjukkan hierarki prioritas relatif di dalam diri peserta sendiri, bukan vonis tingkat kecerdasan (IQ) atau batas kemampuan akademik.",
+    "cara_membaca_sehat": "Skor rendah pada suatu media bukan berarti peserta 'tidak mampu' menggunakannya, melainkan menandakan bahwa media tersebut membutuhkan biaya energi mental (cognitive load) lebih besar dibanding media lain. Gunakan profil ini sebagai strategi efisiensi, bukan alasan menghindari tugas akademik.",
+    "saran_tindak_lanjut": "Jika peserta mengalami hambatan belajar berat yang menetap meski media belajar telah disesuaikan selama 2–4 minggu, disarankan melakukan sesi konsultasi lanjutan dengan psikolog pendidikan atau konselor akademik."
+  },
   "norma_kategorisasi_global": [
     {
+      "kode_level": "PRIMARY",
       "rentang_skor_persen": "81% - 100%",
       "t_score": "T ≥ 63",
       "kategori": "Primary Resource (Utama)",
       "label_status": "PRIMARY RESOURCE / PEMICU UTAMA",
-      "deskripsi_kondisi": "Media/sumber ini merupakan sarana pilihan pertama yang paling efektif memicu pemahaman cepat, pemrosesan logika mendalam, dan retensi ingatan jangka panjang siswa.",
+      "peran_strategis": "Pintu Masuk Utama & Akselerator Pemahaman",
+      "deskripsi_kondisi": "Media/sumber ini merupakan sarana pilihan pertama yang paling efektif memicu pemahaman cepat, pemrosesan logika mendalam, dan retensi ingatan jangka panjang peserta.",
       "dampak_akademik": "Penggunaan media ini sebagai pintu masuk belajar akan melipatgandakan efisiensi waktu belajar, menjaga stamina fokus, dan meningkatkan rasa percaya diri akademik.",
-      "tindakan_lanjutan": "Jadikan sebagai media utama dalam menyusun rangkaian modul belajar harian dan persiapan ujian."
+      "tindakan_lanjutan": "Jadikan sebagai media utama (Opener & Deep Dive) dalam menyusun rangkaian modul belajar harian dan persiapan ujian."
     },
     {
+      "kode_level": "SECONDARY",
       "rentang_skor_persen": "61% - 80%",
       "t_score": "55 ≤ T < 63",
       "kategori": "Secondary Resource (Pendukung)",
       "label_status": "SECONDARY RESOURCE / PENDUKUNG",
-      "deskripsi_kondisi": "Media/sumber yang sangat berguna sebagai pendukung, penyelarasa, atau sarana klarifikasi saat siswa mengalami hambatan pemahaman pada media utama.",
+      "peran_strategis": "Penguat Konsep & Media Klarifikasi",
+      "deskripsi_kondisi": "Media/sumber yang sangat berguna sebagai pendukung, penyelarasa, atau sarana klarifikasi saat peserta mengalami kebuntuan pemahaman pada media utama.",
       "dampak_akademik": "Memperkuat retensi konsep dan memberikan sudut pandang pelengkap yang memperjelas detail materi.",
-      "tindakan_lanjutan": "Gunakan sebagai media konfirmasi atau latihan tahap kedua setelah konsep dasar dipelajari."
+      "tindakan_lanjutan": "Gunakan sebagai media konfirmasi, pendalaman tahap kedua, atau variasi belajar agar tidak monoton."
     },
     {
+      "kode_level": "TERTIARY",
       "rentang_skor_persen": "41% - 60%",
       "t_score": "45 ≤ T < 55",
       "kategori": "Tertiary Resource (Netral)",
       "label_status": "TERTIARY RESOURCE / NETRAL",
-      "deskripsi_kondisi": "Siswa dapat memanfaatkan media ini sesekali, namun tidak memiliki dorongan emosional atau akselerasi kognitif yang menonjol saat menggunakannya.",
-      "dampak_akademik": "Pemrosesan informasi berjalan standar; tidak memicu kejenuhan tetapi juga tidak memberikan lompatan pemahaman yang signifikan.",
-      "tindakan_lanjutan": "Dapat digunakan sebagai variasi agar suasana belajar tidak monoton."
+      "peran_strategis": "Cadangan Fleksibel / Variasi Selingan",
+      "deskripsi_kondisi": "Peserta dapat memanfaatkan media ini sesekali tanpa penolakan berarti, namun tidak memiliki dorongan emosional atau akselerasi kognitif yang menonjol saat menggunakannya.",
+      "dampak_akademik": "Pemrosesan informasi berjalan standar; tidak memicu kejenuhan berat tetapi juga tidak memberikan lompatan pemahaman signifikan.",
+      "tindakan_lanjutan": "Gunakan secara situasional sebagai selingan atau pelengkap ketika media Primary/Secondary sedang tidak tersedia."
     },
     {
+      "kode_level": "LOW",
       "rentang_skor_persen": "21% - 40%",
       "t_score": "37 ≤ T < 45",
       "kategori": "Low Preference (Jarang)",
       "label_status": "LOW PREFERENCE / EFFORT TINGGI",
-      "deskripsi_kondisi": "Siswa cenderung kurang menyukai dan merasa kurang efisien saat belajar menggunakan media ini. Membutuhkan energi emosional dan konsentrasi ekstra.",
-      "dampak_akademik": "Proses belajar menjadi lambat, siswa cepat merasa lelah, dan berpotensi memicu perilaku menunda-nunda (prokrastinasi).",
-      "tindakan_lanjutan": "Hindari menggunakan media ini sebagai sumber tunggal dalam mempelajari materi baru yang rumit."
+      "peran_strategis": "Gunakan Terbatas (Dosis Pendek)",
+      "deskripsi_kondisi": "Peserta cenderung kurang menyukai dan merasa kurang efisien saat belajar menggunakan media ini. Membutuhkan energi emosional dan konsentrasi ekstra untuk bertahan.",
+      "dampak_akademik": "Proses belajar menjadi lebih lambat, fokus cepat menurun, dan berpotensi memicu perilaku menunda-nunda (prokrastinasi) jika dipakai terlalu lama.",
+      "tindakan_lanjutan": "Hindari menggunakan media ini sebagai sumber tunggal untuk materi baru yang rumit; batasi durasi atau kombinasikan dengan media Primary."
     },
     {
+      "kode_level": "AVOIDED",
       "rentang_skor_persen": "0% - 20%",
       "t_score": "T < 37",
       "kategori": "Avoided Resource (Dihindari)",
       "label_status": "AVOIDED RESOURCE / INHIBITOR",
-      "deskripsi_kondisi": "Media/sumber yang dipersepsikan sangat membingungkan, membosankan, atau memicu kelelahan kognitif berat (cognitive overload) bagi siswa.",
-      "dampak_akademik": "Memaksa siswa belajar hanya menggunakan media ini akan merusak motivasi belajar, memicu frustrasi, dan menurunkan performa ujian secara drastis.",
-      "tindakan_lanjutan": "Eliminasi atau konversi format materi ke dalam media Primary/Secondary yang disukai siswa."
+      "peran_strategis": "Wajib Dikonversi ke Media Primary",
+      "deskripsi_kondisi": "Media/sumber yang dipersepsikan sangat membingungkan, membosankan, atau memicu kelelahan kognitif berat (cognitive overload) bagi peserta.",
+      "dampak_akademik": "Memaksa peserta belajar hanya menggunakan media ini akan menguras motivasi, memicu frustrasi emosional, dan menurunkan performa evaluasi secara drastis.",
+      "tindakan_lanjutan": "Terapkan Protokol Alchemist: konversi format materi dari media ini ke dalam media Primary/Secondary favorit peserta sebelum dipelajari mendalam."
     }
   ],
+  "indeks_profil_kognitif": {
+    "diferensiasi": {
+      "judul": "Indeks Diferensiasi Profil",
+      "subjudul": "Spesialis Tajam vs. Generalis Adaptif",
+      "tinggi": {
+        "label": "Spesialis Tajam (High-Contrast Learner)",
+        "deskripsi": "Jarak antara media favorit dan media yang dihindari sangat kontras. Anda dapat melesat sangat cepat ketika format belajarnya tepat, namun sangat rentan mengalami kejenuhan mendadak atau 'mental block' jika dipaksa memakai media yang tidak cocok.",
+        "implikasi": "Kunci sukses Anda bukan menambah jam belajar, melainkan ketat mengkurasi format materi sebelum mulai belajar."
+      },
+      "sedang": {
+        "label": "Selektif Terarah (Focused-Flexible Learner)",
+        "deskripsi": "Anda memiliki preferensi media andalan yang cukup jelas, namun masih punya daya tahan memadai untuk menyesuaikan diri dengan tuntutan format pengajaran yang beragam.",
+        "implikasi": "Gunakan media Primary untuk materi sulit atau target nilai tinggi, sementara media pendukung tetap aman dipakai untuk tugas rutin."
+      },
+      "rendah": {
+        "label": "Generalis Adaptif (All-Terrain Learner)",
+        "deskripsi": "Sebaran preferensi Anda relatif merata di berbagai media. Anda memiliki ketahanan kognitif yang baik terhadap aneka metode ajar dan jarang mengalami penolakan ekstrem terhadap satu format tertentu.",
+        "implikasi": "Kekuatan Anda ada pada keluwesan; fokuslah memilih media yang paling cepat sesuai karakter mata pelajaran daripada terpaku pada satu metode saja."
+      }
+    },
+    "kemandirian": {
+      "judul": "Indeks Kemandirian Belajar",
+      "subjudul": "Otonom-Mandiri vs. Terpandu-Sosial",
+      "mandiri": {
+        "label": "Dominan Mandiri (Self-Directed)",
+        "deskripsi": "Energi kognitif Anda bekerja paling tajam ketika Anda memegang kendali penuh atas ritme, urutan, dan eksplorasi materi secara otonom tanpa interupsi sosial berlebih.",
+        "implikasi": "Siapkan waktu belajar solo yang terproteksi. Gunakan diskusi sosial atau tutor secara selektif hanya saat menemukan kebuntuan spesifik."
+      },
+      "seimbang": {
+        "label": "Hibrida Mandiri-Kolaboratif",
+        "deskripsi": "Anda mampu memproses materi secara mandiri sekaligus nyaman menyerap penjelasan atau berdiskusi dengan orang lain sesuai kebutuhan situasi.",
+        "implikasi": "Terapkan pola 70% eksplorasi mandiri untuk membangun dasar, dilanjutkan 30% diskusi/klarifikasi bersama tutor atau teman untuk menguji pemahaman."
+      },
+      "sosial": {
+        "label": "Dominan Terpandu & Sosial (Relational)",
+        "deskripsi": "Pemahaman Anda meningkat drastis melalui resonansi manusia—mendengar penjelasan langsung, tanya jawab dua arah, dan validasi bersama tutor atau teman sebaya.",
+        "implikasi": "Jangan memaksa diri terisolasi terlalu lama saat mempelajari bab berat; jadwalkan sesi belajar bersama atau konsultasi berkala agar momentum tetap terjaga."
+      }
+    },
+    "orientasi_pemrosesan": {
+      "judul": "Indeks Orientasi Pemrosesan",
+      "subjudul": "Konseptual-Abstrak vs. Aplikatif-Konkret",
+      "aplikatif": {
+        "label": "Aplikatif-Eksperiensial (Learning by Doing)",
+        "deskripsi": "Otak Anda menuntut bukti nyata, latihan langsung, studi kasus, atau uji coba simulasi sebelum benar-benar 'klik' dengan teori di baliknya.",
+        "implikasi": "Balik urutan belajar tradisional: lihat contoh kasus atau coba 2–3 soal terlebih dahulu agar otak tahu mengapa teori tersebut penting dipelajari."
+      },
+      "seimbang": {
+        "label": "Integratif Teori-Praktik",
+        "deskripsi": "Anda mampu menjembatani konsep abstrak dan penerapan nyata secara berimbang, sehingga mudah berpindah dari pemahaman prinsip dasar menuju eksekusi soal atau proyek.",
+        "implikasi": "Pasangkan setiap 15 menit pemahaman konsep dengan 15 menit uji coba langsung agar jalur ingatan teoretis dan prosedural terkunci bersamaan."
+      },
+      "konseptual": {
+        "label": "Konseptual-Struktural (Theory-First)",
+        "deskripsi": "Anda merasa jauh lebih tenang dan efektif ketika gambaran besar, definisi, alur teori, dan kerangka logika sudah utuh di kepala sebelum masuk ke latihan teknis.",
+        "implikasi": "Luangkan waktu awal untuk memetakan kerangka bab dan memahami 'mengapa' sebuah rumus/aturan bekerja sebelum terjun ke bank soal."
+      }
+    },
+    "afinitas_ekosistem": {
+      "judul": "Indeks Afinitas Ekosistem",
+      "subjudul": "Digital-Modern vs. Analog-Tradisional",
+      "digital": {
+        "label": "Digital-Native Optimizer",
+        "deskripsi": "Anda merespons sangat baik terhadap media interaktif berbasis layar, ekosistem web, simulasi, audiovisual dinamis, dan kecerdasan buatan (AI).",
+        "implikasi": "Manfaatkan ekosistem digital sebagai mesin belajar utama, namun pasang pagar anti-distraksi (mode fokus/blokir notifikasi) agar layar tidak berubah menjadi hiburan."
+      },
+      "seimbang": {
+        "label": "Ekosistem Hibrida (Phygital)",
+        "deskripsi": "Anda luwes memadukan keunggulan kecepatan teknologi digital dengan ketenangan media fisik/tatap muka.",
+        "implikasi": "Gunakan perangkat digital untuk eksplorasi cepat dan visualisasi, lalu pindahkan intisari catatan ke media fisik atau latihan langsung untuk mengunci memori."
+      },
+      "analog": {
+        "label": "Analog-Grounded Learner",
+        "deskripsi": "Pemrosesan Anda lebih jernih dan tahan lama di ruang fisik non-layar—buku cetak, tulisan tangan, eksperimen nyata, serta interaksi langsung tanpa beban kelelahan layar.",
+        "implikasi": "Cetak materi penting atau salin poin inti ke kertas/papan tulis. Minimalkan paparan terlalu banyak tab digital saat belajar serius."
+      }
+    }
+  },
   "kategori_sumber_belajar": {
     "Textual & Static Visual": {
       "judul": "Textual & Static Visual Resources (Media Teks & Visual Statis)",
-      "deskripsi": "Berfokus pada pemrosesan tulisan terstruktur, peta konsep statis, dan kartu memori untuk penguasaan struktur teoritis dasar."
+      "deskripsi": "Berfokus pada pemrosesan tulisan terstruktur, peta konsep statis, dan kartu memori untuk membangun ketertiban struktur teoritis dasar.",
+      "interpretasi_dominan": "Anda memiliki stamina fokus yang kuat terhadap informasi diam dan terstruktur. Anda unggul dalam membedah detail, membangun kerangka hierarki materi, dan menjaga ketepatan istilah.",
+      "interpretasi_seimbang": "Media teks dan visual statis berfungsi efektif sebagai jangkar referensi bagi Anda—ideal digunakan untuk merangkum dan mengulang kembali materi setelah dipahami lewat media lain.",
+      "interpretasi_rendah": "Halaman teks padat dan bagan diam tanpa interaksi cenderung cepat menurunkan energi fokus Anda. Gunakan format ini hanya dalam potongan singkat (micro-notes) atau ubah menjadi media yang lebih dinamis.",
+      "implikasi_belajar": "Menentukan seberapa efisien Anda menyerap buku pelajaran, modul kuliah, ringkasan tertulis, mind-map, dan sistem hafalan terstruktur."
     },
     "Audio & Dynamic Multimedia": {
       "judul": "Audio & Dynamic Multimedia Resources (Media Audiovisual & Audio Dinamis)",
-      "deskripsi": "Berfokus pada penyampaian naratif lisan, animasi visual gerak, dan penjelasan berformat audio untuk pemrosesan alur dinamis."
+      "deskripsi": "Berfokus pada penyampaian naratif lisan, animasi visual gerak, dan penjelasan berformat audio untuk menangkap alur proses yang dinamis.",
+      "interpretasi_dominan": "Pemrosesan naratif dan stimulasi gerak membantu otak Anda merangkai alur sebab-akibat dengan cepat. Penjelasan lisan yang runtut dan animasi jauh lebih mudah menempel dibanding teks kaku.",
+      "interpretasi_seimbang": "Media audiovisual dan penjelasan lisan menjadi pengantar yang sangat sehat untuk membangun pemahaman awal sebelum Anda beralih ke pendalaman mandiri atau latihan.",
+      "interpretasi_rendah": "Penjelasan lisan berkepanjangan atau paparan video pasif mudah membuat pikiran Anda melayang. Anda membutuhkan kendali kecepatan aktif (membaca cepat, berinteraksi, atau langsung praktik).",
+      "implikasi_belajar": "Menentukan efektivitas Anda mengikuti kelas ceramah, webinar, video pembelajaran, serta rekaman ulasan audio."
     },
     "Digital, Interactive & Generative": {
       "judul": "Digital, Interactive & Generative Resources (Sumber Digital, Interaktif & AI)",
-      "deskripsi": "Berfokus pada interaksi teknologi modern, tutor cerdas berbasis AI, ekosistem web terbuka, dan laboratorium simulasi virtual."
+      "deskripsi": "Berfokus pada interaksi teknologi modern, tutor cerdas berbasis AI, ekosistem web terbuka, dan laboratorium simulasi virtual.",
+      "interpretasi_dominan": "Anda adalah pembelajar adaptif era digital yang melesat cepat saat diberi umpan balik instan, ruang tanya jawab tanpa batas, dan kebebasan mengeksplorasi simulasi interaktif.",
+      "interpretasi_seimbang": "Teknologi dan AI berperan sebagai akselerator pendukung yang kuat—sangat berguna ketika Anda butuh sudut pandang alternatif atau klarifikasi cepat di luar jam belajar formal.",
+      "interpretasi_rendah": "Terlalu banyak interaksi layar atau pencarian terbuka di internet justru berpotensi memecah fokus atau terasa tidak membumi bagi Anda. Media yang lebih terkurasi dan terarah jauh lebih efektif.",
+      "implikasi_belajar": "Menentukan daya ungkit Anda dalam memanfaatkan AI tutor, riset daring, dan simulasi interaktif tanpa terjebak banjir informasi."
     },
     "Human, Experiential & Applied": {
       "judul": "Human, Experiential & Applied Resources (Sumber Manusia & Praktik Langsung)",
-      "deskripsi": "Berfokus pada pembuktian praktis lewat latihan soal, analisis kasus dunia nyata, interaksi sosial teman/tutor, dan eksperimen fisik."
+      "deskripsi": "Berfokus pada pembuktian praktis lewat latihan soal, analisis kasus dunia nyata, interaksi sosial teman/tutor, dan eksperimen fisik.",
+      "interpretasi_dominan": "Pemahaman sejati Anda lahir dari aksi, pembuktian konkret, dan dialog nyata. Semakin dekat materi dengan persoalan kehidupan nyata atau tantangan langsung, semakin tajam daya serap Anda.",
+      "interpretasi_seimbang": "Komponen praktik dan interaksi manusia menjadi katup validasi yang sangat baik bagi Anda untuk memastikan teori yang sudah dipelajari benar-benar bisa dieksekusi.",
+      "interpretasi_rendah": "Anda cenderung lebih efisien menguasai prinsip dasar secara terstruktur di lingkungan tenang terlebih dahulu, baru kemudian memasuki latihan soal atau diskusi kelompok secara bertahap.",
+      "implikasi_belajar": "Menentukan efektivitas Anda dalam sesi praktikum, studi kasus, latihan bank soal, kerja kelompok, dan bimbingan privat."
     }
   },
   "detail_artefak_media": {
     "Textbook": {
       "nama_resmi": "Textbook / Modul Teks Terstruktur",
       "kategori": "Textual & Static Visual",
-      "deskripsi_kognitif": "Pemrosesan linier berbasis pembacaan narasi tebal, struktur bab sistematis, dan pendalaman bacaan mandiri.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Sediakan buku teks fisik yang berkualitas atau e-book berstruktur rapi dengan stabilo penanda. Jika Low/Avoided: Jangan paksa anak membaca bab tebal; ganti dengan ringkasan poin inti.",
+      "deskripsi_kognitif": "Pemrosesan linier berbasis pembacaan narasi mendalam, struktur bab sistematis, dan pendalaman bacaan mandiri tanpa distraksi suara.",
+      "kekuatan_utama": "Mampu menangkap nuansa teori, definisi presisi, dan alur logika panjang secara utuh langsung dari sumber tertulis.",
+      "risiko_friksi": "Dinding teks panjang memicu rasa kantuk cepat, mata melompat-lompat tanpa pemahaman (passive reading), dan menunda membuka buku.",
+      "aksi_opener": "Lakukan skimming selama 10 menit: baca judul bab, subjudul, kotak rangkuman, dan kata cetak tebal untuk membentuk peta besar sebelum membaca detail.",
+      "aksi_deep_dive": "Baca aktif menggunakan metode SQ3R atau teknik anotasi 3 warna (biru: definisi, kuning: ide pokok, merah: bagian yang masih membingungkan).",
+      "aksi_consolidation": "Tutup buku lalu tuliskan kembali 5 poin kunci bab tersebut dengan bahasa sendiri di selembar kertas, lalu cek akurasinya terhadap teks asli.",
+      "rekomendasi_tools": [
+        "Metode Anotasi 3 Warna & Cornell Notes",
+        "Aplikasi e-Reader (Readwise Reader / Kindle / Apple Books)",
+        "Notebook fisik bergrid untuk ringkasan bab"
+      ],
+      "protokol_konversi_jika_dihindari": "Jangan paksa membaca bab buku dari halaman awal sampai akhir sekaligus. Potong materi menjadi target mikro (maksimal 2 halaman), ambil foto/salin subjudulnya, lalu segera terjemahkan isinya ke media Primary Anda.",
+      "target_konversi_jika_utama": "Ubah rekaman kuliah, video panjang, atau materi yang tidak terstruktur menjadi ringkasan teks rapi berpoin lengkap dengan subjudul dan glosarium agar mudah Anda baca mendalam.",
+      "panduan_peserta_tinggi": "Gunakan buku teks atau modul terstruktur sebagai sumber utama sebelum menonton video atau berdiskusi. Biasakan memberi catatan pinggir (marginalia) agar otak tetap aktif.",
+      "panduan_peserta_rendah": "Perlakukan buku teks hanya sebagai 'kamus referensi' untuk mengecek rumus atau definisi tertentu, bukan sebagai bahan bacaan utama dari awal.",
+      "panduan_orang_tua_tinggi": "Sediakan buku cetak berkualitas atau e-book berstruktur rapi, stabilo warna, dan meja belajar tenang berlampukan cahaya hangat yang nyaman di mata.",
+      "panduan_orang_tua_rendah": "Hindari memaksa anak duduk berjam-jam hanya membaca bab tebal. Izinkan ia memahami inti bab lewat media favoritnya dulu, lalu gunakan buku teks sekadar untuk verifikasi.",
+      "panduan_sekolah_tinggi": "Berikan silabus bacaan lengkap, daftar isi terstruktur, glosarium istilah, dan rangkuman sistematis di setiap akhir bab.",
+      "panduan_sekolah_rendah": "Sediakan lembar intisari 1 halaman (executive cheat sheet) sebagai pendamping buku paket agar siswa tidak kewalahan menghadapi paragraf padat.",
+      "panduan_orang_tua": "Sediakan buku teks fisik berkualitas atau e-book berstruktur rapi dengan penanda warna untuk mendukung pendalaman bacaan mandiri.",
       "panduan_sekolah": "Fasilitasi modul bacaan yang memiliki struktur daftar isi, glosarium, dan poin rangkuman yang jelas di setiap akhir bab."
     },
     "Diagram": {
       "nama_resmi": "Diagram / Peta Konsep & Infografis",
       "kategori": "Textual & Static Visual",
-      "deskripsi_kognitif": "Pemrosesan spasial visual statis untuk memetakan hirarki, rantai sebab-akibat, dan matriks perbandingan antar konsep.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Belikan papan tulis kecil atau aplikasi mind-mapping agar anak dapat menggambar bagan alur belajarnya. Jika Low/Avoided: Bantu terjemahkan bagan rumit menjadi narasi langkah demi langkah.",
-      "panduan_sekolah": "Gunakan slide presentasi yang kaya akan peta konsep, diagram skematik, dan infografis berwarna."
+      "deskripsi_kognitif": "Pemrosesan spasial visual statis untuk memetakan hierarki, rantai sebab-akibat, alur sistem, dan matriks perbandingan antar konsep.",
+      "kekuatan_utama": "Cepat melihat gambaran besar (big picture) dan hubungan antar topik dalam satu pandangan utuh tanpa tersesat di detail kata-kata.",
+      "risiko_friksi": "Bagan bercabang yang terlalu padat terasa membingungkan secara visual dan gagal menjelaskan urutan langkah secara konkret.",
+      "aksi_opener": "Buka topik baru dengan mencari atau menggambar peta konsep kasar (mind-map) berisi 1 topik pusat dan 3–5 cabang subtopik utama.",
+      "aksi_deep_dive": "Buat tabel perbandingan, flowchart sebab-akibat, atau skema visual di kertas polos/kanvas digital untuk menghubungkan konsep baru dengan materi lama.",
+      "aksi_consolidation": "Ambil kertas kosong lalu gambar ulang diagram/peta konsep seluruh bab dari ingatan tanpa melihat catatan (blank-sheet recall).",
+      "rekomendasi_tools": [
+        "Miro / Whimsical / Excalidraw (Peta Konsep Digital)",
+        "XMind / MindMeister (Mind-Mapping)",
+        "Papan tulis kecil atau kertas A4 polos & spidol warna"
+      ],
+      "protokol_konversi_jika_dihindari": "Jika guru/modul menyajikan skema rumit atau grafik padat, ubah alur panahnya menjadi daftar kalimat bernomor (Langkah 1, Langkah 2, dst.) sebelum memindahkannya ke media Primary Anda.",
+      "target_konversi_jika_utama": "Pecah materi padat (teks panjang, ceramah, atau bab teori) menjadi bagan 1 halaman: gunakan kotak untuk konsep, panah untuk sebab-akibat, dan kode warna per kategori.",
+      "panduan_peserta_tinggi": "Ubah setiap bab berat menjadi satu lembar peta konsep visual. Semakin Anda yang menggambar sendiri bagannya (bukan sekadar melihat), semakin kuat daya ingatnya.",
+      "panduan_peserta_rendah": "Jangan habiskan waktu terlalu lama mempercantik mind-map jika Anda tidak merasa terbantu; pilih format linier atau praktik langsung yang lebih cepat Anda cerna.",
+      "panduan_orang_tua_tinggi": "Fasilitasi papan tulis kecil di kamar belajar, kertas A4 polos, pena warna, atau aplikasi mind-mapping agar anak bebas memetakan struktur pikirannya.",
+      "panduan_orang_tua_rendah": "Saat anak bingung melihat grafik atau bagan di buku pelajaran, bantu terjemahkan bagan tersebut menjadi cerita atau poin langkah demi langkah.",
+      "panduan_sekolah_tinggi": "Gunakan slide presentasi kaya diagram skematik, matriks perbandingan, dan infografis berstruktur rapi untuk merangkum bab.",
+      "panduan_sekolah_rendah": "Selalu sertai setiap diagram/bagan di papan tulis dengan penjelasan verbal atau contoh soal konkret agar siswa tidak menebak-nebak arti panah.",
+      "panduan_orang_tua": "Fasilitasi papan tulis kecil, kertas polos berwarna, atau aplikasi mind-mapping agar anak dapat menggambar bagan alur belajarnya sendiri.",
+      "panduan_sekolah": "Gunakan slide presentasi yang kaya akan peta konsep, diagram skematik, dan infografis terstruktur."
     },
     "Flashcards": {
       "nama_resmi": "Flashcards / Kartu Memori Kilat",
       "kategori": "Textual & Static Visual",
-      "deskripsi_kognitif": "Sistem perulangan berkala (spaced repetition) untuk mengunci retensi istilah kunci, kosa kata asing, dan rumus kaku.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Fasilitasi aplikasi kartu kilat digital (seperti Anki/Quizlet) atau kartu kertas fisik untuk latihan harian. Jika Low/Avoided: Gunakan metode latihan soal berulang sebagai pengganti hafalan kaku.",
+      "deskripsi_kognitif": "Sistem perulangan berjarak (spaced repetition) dan pemanggilan memori cepat untuk mengunci istilah kunci, kosa kata, tanggal, dan rumus.",
+      "kekuatan_utama": "Sangat efisien menanamkan hafalan presisi ke memori jangka panjang melalui sesi mikro 5–10 menit yang konsisten.",
+      "risiko_friksi": "Terasa mekanis, kaku, dan terpotong-potong dari konteks besar sehingga menimbulkan kebosanan cepat saat menghafal kartu demi kartu.",
+      "aksi_opener": "Tinjau 10–15 kartu istilah kunci di awal sesi untuk menghangatkan memori dan mengenali kosakata penting bab yang akan dipelajari.",
+      "aksi_deep_dive": "Buat kartu dengan format pertanyaan konseptual ('Mengapa X memicu Y?'), bukan sekadar definisi tempelan, agar kartu memicu berpikir aktif.",
+      "aksi_consolidation": "Jalankan sesi kilat 15 menit menggunakan algoritma spaced repetition; pisahkan kartu yang salah untuk diulang khusus H-1 ujian.",
+      "rekomendasi_tools": [
+        "Anki (Spaced Repetition Profesional)",
+        "Quizlet / RemNote (Kartu Kilat & Catatan)",
+        "Kartu indeks fisik 3x5 dengan Sistem Kotak Leitner"
+      ],
+      "protokol_konversi_jika_dihindari": "Hindari menghafal daftar istilah terisolasi dengan kartu. Masukkan istilah-istilah wajib hafal tersebut ke dalam konteks cerita, contoh nyata, atau latihan soal sesuai media Primary Anda.",
+      "target_konversi_jika_utama": "Ekstrak inti materi dari buku, video, atau ceramah menjadi pasangan Pertanyaan–Jawaban singkat (maksimal 2 kalimat per sisi kartu) untuk diulang berkala.",
+      "panduan_peserta_tinggi": "Ubah daftar rumus, kosakata, dan konsep wajib hafal menjadi dek kartu harian. Manfaatkan waktu tunggu 5–10 menit di luar jam belajar utama untuk mengulang kartu.",
+      "panduan_peserta_rendah": "Jangan memaksa diri membuat ratusan kartu hafalan jika terasa menjemukan; kunci ingatan Anda lewat latihan soal kontekstual atau mengajari orang lain.",
+      "panduan_orang_tua_tinggi": "Dukung penggunaan aplikasi kartu kilat digital (Anki/Quizlet) atau sediakan kartu indeks fisik dan ajak anak bermain tebak-tebakan cepat 10 menit sebelum tidur.",
+      "panduan_orang_tua_rendah": "Ganti metode hafalan kartu kaku dengan kuis aplikasi nyata atau diskusi santai agar anak tidak merasa belajar seperti robot.",
+      "panduan_sekolah_tinggi": "Sediakan daftar istilah kunci (key terms) dan rumus inti di akhir topik yang siap dikonversi siswa menjadi dek kartu kilat.",
+      "panduan_sekolah_rendah": "Evaluasi pemahaman lewat pertanyaan kontekstual atau penerapan kasus daripada menuntut hafalan definisi kata demi kata.",
+      "panduan_orang_tua": "Fasilitasi aplikasi kartu kilat digital (Anki/Quizlet) atau kartu kertas fisik untuk latihan pengulangan singkat harian.",
       "panduan_sekolah": "Berikan daftar kata kunci (key terms) yang siap dikonversi siswa menjadi kartu memori persiapan ujian."
     },
     "Video": {
       "nama_resmi": "Video / Animasi & Tutorial Audiovisual",
       "kategori": "Audio & Dynamic Multimedia",
-      "deskripsi_kognitif": "Penggabungan stimulasi ganda (visual gerak & narasi audio) untuk menggambarkan alur proses yang dinamis dan abstrak.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Berikan akses ke kanal video edukasi tepercaya dan izinkan anak belajar via konten YouTube berkualitas. Jika Low/Avoided: Anak lebih nyaman dengan teks tenang tanpa gangguan rekaman suara.",
+      "deskripsi_kognitif": "Penggabungan stimulasi ganda (visual bergerak dan narasi audio) untuk memodelkan alur proses yang dinamis, abstrak, dan bertahap.",
+      "kekuatan_utama": "Mampu memadatkan konsep rumit berhalaman-halaman menjadi pemahaman intuitif yang jernih dalam hitungan menit.",
+      "risiko_friksi": "Laju bicara pemateri terasa terlalu lambat atau bertele-tele, memicu ketidaksabaran, atau mudah tergelincir ke tontonan hiburan (rabbit hole).",
+      "aksi_opener": "Tonton 1 video animasi/penjelasan ringkas berdurasi 5–8 menit (kecepatan 1.25x jika perlu) untuk menangkap inti konsep sebelum membaca detail.",
+      "aksi_deep_dive": "Terapkan 'Pause & Predict': jeda video tiap 3–4 menit, tulis 1–2 poin kunci dengan kata sendiri, lalu lanjutkan menonton agar tidak sekadar menonton pasif.",
+      "aksi_consolidation": "Putar ulang bagian video yang paling krusial sambil mematikan suara (atau percepat) dan coba jelaskan sendiri proses yang terjadi di layar.",
+      "rekomendasi_tools": [
+        "YouTube Edukasi Terkurasi (3Blue1Brown, Kurzgesagt, Khan Academy, CrashCourse)",
+        "Ekstensi browser pemblokir rekomendasi samping (Unhook / DF Tube)",
+        "Platform kursus video interaktif (Coursera / Ruangguru / Zenius)"
+      ],
+      "protokol_konversi_jika_dihindari": "Jika materi wajib berupa rekaman video panjang, aktifkan transkrip/subtitle, salin poin pentingnya atau lompati langsung ke menit kunci menggunakan chapter/ringkasan, lalu olah di media Primary Anda.",
+      "target_konversi_jika_utama": "Cari video animasi berdurasi 5–10 menit yang membahas topik utama dari bab buku atau tugas berat Anda untuk membangun jembatan pemahaman awal sebelum mengerjakan detail.",
+      "panduan_peserta_tinggi": "Jadikan video edukasi sebagai pemecah kebuntuan pertama. Wajib sediakan buku catatan saat menonton agar Anda tidak terjebak 'ilusi paham' (merasa mengerti saat nonton, tapi lupa saat tes).",
+      "panduan_peserta_rendah": "Jangan memaksa menonton video berdurasi 1 jam jika Anda lebih cepat memindai teks atau langsung mengerjakan soal. Ambil intisarinya saja.",
+      "panduan_orang_tua_tinggi": "Berikan akses ke kanal edukasi tepercaya dan sepakati aturan layar bebas distraksi (mode layar penuh, tanpa autoplay hiburan) saat sesi belajar.",
+      "panduan_orang_tua_rendah": "Hormati kebutuhan anak akan suasana tenang tanpa suara video yang terus berputar; fasilitasi media belajar yang lebih hening atau interaktif.",
+      "panduan_sekolah_tinggi": "Sisipkan video animasi singkat (3–6 menit) sebagai pemantik konsep di awal kelas sebelum mengurai penurunan rumus atau teori.",
+      "panduan_sekolah_rendah": "Sediakan versi ringkasan tertulis atau lembar kerja pendamping bagi siswa yang kurang optimal saat menonton video panjang di kelas.",
+      "panduan_orang_tua": "Berikan akses ke kanal video edukasi tepercaya dengan aturan layar bebas distraksi untuk mempercepat pemahaman konsep dinamis.",
       "panduan_sekolah": "Sajikan video animasi singkat (3–5 menit) sebagai pemicu ketertarikan sebelum mengurai materi teori di kelas."
     },
     "Lecture": {
       "nama_resmi": "Lecture / Paparan Ceramah Pengajar",
       "kategori": "Audio & Dynamic Multimedia",
-      "deskripsi_kognitif": "Penyerapan auditori lisan langsung dari figur otoritas (guru/dosen) yang menyampaikan alur penjelasan secara sistematis.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Pastikan anak duduk di baris depan kelas atau rutin mendengarkan rekaman penjelasan guru. Jika Low/Avoided: Berikan kebebasan anak membaca mandiri daripada mendengarkan penjelasan lisan panjang.",
-      "panduan_sekolah": "Gunakan variasi intonasi suara, artikulasi jelas, dan diselingi pertanyaan retoris saat menyampaikan ceramah."
+      "deskripsi_kognitif": "Penyerapan auditori lisan langsung dari figur ahli (guru/dosen) yang menyusun alur logika, penekanan prioritas, dan konteks ujian secara sistematis.",
+      "kekuatan_utama": "Cepat menangkap arah pemikiran pengajar, penekanan materi penting, serta alur logika yang sudah dikurasi oleh ahlinya.",
+      "risiko_friksi": "Ceramah satu arah yang panjang cepat menurunkan atensi (melamun setelah menit ke-10) dan terasa pasif tanpa keterlibatan langsung.",
+      "aksi_opener": "Simak 10 menit pertama pemaparan guru/dosen secara penuh untuk menangkap kerangka besar dan 3 pertanyaan utama yang akan dijawab pada sesi tersebut.",
+      "aksi_deep_dive": "Catat secara selektif (bukan menyalin semua kata): fokus pada kata kunci penekanan ('yang penting adalah...', 'bedanya dengan...') dan tandai bagian yang perlu ditanyakan.",
+      "aksi_consolidation": "Segera setelah kelas berakhir (maksimal 24 jam), ulas catatan ceramah selama 10 menit dan rangkum 3 kesimpulan besar dari sesi tersebut.",
+      "rekomendasi_tools": [
+        "Metode Catatan Cornell (kolom kata kunci, isi, dan ringkasan)",
+        "Perekam suara kelas (dengan izin pengajar) / Otter.ai / NotebookLM Audio",
+        "Posisi duduk di zona fokus kelas (baris depan–tengah)"
+      ],
+      "protokol_konversi_jika_dihindari": "Saat wajib menghadiri kelas ceramah panjang, jangan sekadar duduk mendengarkan pasif. Ubah peran Anda menjadi 'pemburu 3 pertanyaan'—catat hanya konsep kunci lalu segera olah ulang di luar kelas memakai media Primary Anda.",
+      "target_konversi_jika_utama": "Hadiri sesi penjelasan langsung, simak rekaman kuliah pengajar, atau minta penjelasan alur besar secara lisan sebelum menyelami latihan mandiri.",
+      "panduan_peserta_tinggi": "Maksimalkan kehadiran penuh di kelas karena 60–70% pemahaman Anda terbentuk di sana. Duduklah di area dengan kontak pandang jelas ke pengajar dan kurangi multitasking.",
+      "panduan_peserta_rendah": "Jangan menyalahkan diri jika sulit fokus pada ceramah 1–2 jam. Gunakan kelas untuk mencatat daftar topik kunci saja, lalu kuasai materinya secara nyata lewat media favorit Anda sepulang kelas.",
+      "panduan_orang_tua_tinggi": "Pastikan anak mendapat pengajar/kelas dengan penyampaian runtut dan dorong kebiasaan mengulas catatan penjelasan guru di sore hari saat ingatan lisan masih segar.",
+      "panduan_orang_tua_rendah": "Jangan menilai anak 'tidak niat belajar' hanya karena tampak gelisah saat diceramahi panjang. Berikan instruksi singkat dan beri ruang belajar aktif sesuai profilnya.",
+      "panduan_sekolah_tinggi": "Sampaikan materi dengan struktur pembuka-isi-penutup yang jelas, variasi intonasi suara, dan penekanan eksplisit pada konsep kunci.",
+      "panduan_sekolah_rendah": "Pecah ceramah menjadi segmen mikro (maksimal 12–15 menit), lalu selingi dengan aktivitas singkat, contoh kasus, atau latihan mandiri.",
+      "panduan_orang_tua": "Pastikan anak mendapat lingkungan kelas yang kondusif untuk menyimak penjelasan guru secara langsung dan rutin mengulas catatan kelasnya.",
+      "panduan_sekolah": "Gunakan variasi intonasi suara, artikulasi jelas, dan struktur paparan sistematis yang diselingi pertanyaan retoris."
     },
     "Podcast": {
       "nama_resmi": "Podcast / Narasi Audio Murni",
       "kategori": "Audio & Dynamic Multimedia",
-      "deskripsi_kognitif": "Pemrosesan auditori independen tanpa beban visual, memungkinkan penyerapan informasi saat melakukan aktivitas fleksibel.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Sediakan earphone yang nyaman dan audiobook/podcast pelajaran untuk didengarkan saat perjalanan. Jika Low/Avoided: Hindari memberikan instruksi atau materi yang hanya berformat rekaman suara.",
+      "deskripsi_kognitif": "Pemrosesan auditori independen tanpa beban layar visual, memungkinkan penyerapan gagasan secara mengalir bahkan saat beraktivitas ringan.",
+      "kekuatan_utama": "Dapat memperkaya wawasan dan mengulang konsep secara fleksibel (saat perjalanan, olahraga ringan, atau istirahat mata) tanpa kelelahan layar.",
+      "risiko_friksi": "Tanpa pegangan visual atau teks, informasi audio murni mudah masuk telinga kanan dan keluar telinga kiri, terutama untuk materi hitungan atau struktur rumit.",
+      "aksi_opener": "Dengarkan ringkasan audio/podcast topik berdurasi 8–10 menit sebelum duduk di meja belajar untuk membangun konteks dan rasa ingin tahu.",
+      "aksi_deep_dive": "Gunakan rekaman penjelasan atau fitur Audio Overview (seperti NotebookLM) sambil berjalan santai; berhenti sejenak untuk mencatat suara/teks jika menemukan ide penting.",
+      "aksi_consolidation": "Rekam suara Anda sendiri saat menjelaskan ulang inti bab selama 3–5 menit, lalu dengarkan kembali rekaman tersebut jelang ujian.",
+      "rekomendasi_tools": [
+        "NotebookLM (Audio Overview dari catatan pribadi)",
+        "Spotify / Apple Podcasts (Kanal edukasi & sains)",
+        "Aplikasi Voice Memos untuk membuat catatan audio mandiri"
+      ],
+      "protokol_konversi_jika_dihindari": "Jangan belajar materi baru hanya dari rekaman suara atau pesan audio panjang. Ubah audio menjadi transkrip teks otomatis atau catat kata kuncinya, lalu segera konversi ke media Primary Anda.",
+      "target_konversi_jika_utama": "Konversi catatan PDF, bab bacaan, atau rangkuman materi menjadi format audio (Text-to-Speech / Audio Overview / rekaman suara sendiri) agar bisa diulang secara santai tanpa lelah mata.",
+      "panduan_peserta_tinggi": "Manfaatkan 'waktu mati' (perjalanan, bersantai, istirahat mata) untuk mengulang materi berformat audio. Rekam ringkasan suara Anda sendiri untuk topik yang sulit dihafal.",
+      "panduan_peserta_rendah": "Hindari mengandalkan rekaman suara murni untuk belajar; otak Anda butuh jangkar visual, teks, atau aksi nyata agar informasi tidak menguap.",
+      "panduan_orang_tua_tinggi": "Sediakan earphone yang nyaman serta akses ke audiobook atau podcast edukatif untuk mendukung pengulangan materi di luar meja belajar.",
+      "panduan_orang_tua_rendah": "Hindari memberikan instruksi berlapis atau penjelasan materi panjang hanya lewat suara/telepon; sertai selalu dengan catatan tertulis atau contoh visual.",
+      "panduan_sekolah_tinggi": "Sediakan rekaman audio intisari bab berdurasi 5–10 menit yang bisa diunduh siswa sebagai bahan ulasan mandiri.",
+      "panduan_sekolah_rendah": "Jangan mengandalkan arahan lisan murni tanpa dukungan papan tulis, slide, atau lembar panduan tertulis.",
+      "panduan_orang_tua": "Sediakan earphone yang nyaman dan audiobook/podcast pelajaran berkualitas untuk didengarkan saat waktu fleksibel.",
       "panduan_sekolah": "Sediakan rekaman audio intisari pelajaran yang dapat diunduh siswa untuk diulas kembali di rumah."
     },
     "AI": {
       "nama_resmi": "AI / Generative AI & Tutor Cerdas",
       "kategori": "Digital, Interactive & Generative",
-      "deskripsi_kognitif": "Interaksi dialogis adaptif, eksplorasi pertanyaan tanpa batas, dan umpan balik kustom sesuai kecepatan berpikir pribadi.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Fasilitasi akses ke gawai dan platform AI edukasi, serta bimbing anak membuat prompt tanya jawab yang kritis. Jika Low/Avoided: Dampingi belajar dengan interaksi manusia langsung (tutor/orang tua).",
-      "panduan_sekolah": "Ajarkan etika penggunaan AI sebagai mitra berpikir (thinking partner), dan bukan alat penyalin jawaban instan."
+      "deskripsi_kognitif": "Interaksi dialogis adaptif, eksplorasi pertanyaan tanpa rasa sungkan, analogi kustom, dan umpan balik instan sesuai kecepatan berpikir pribadi.",
+      "kekuatan_utama": "Mampu menyederhanakan konsep tersulit sesuai level pemahaman saat itu, menjawab pertanyaan 'mengapa' berkali-kali, dan membuat latihan soal adaptif seketika.",
+      "risiko_friksi": "Terasa artifisial, memicu keraguan terhadap akurasi jawaban, atau justru membuat pasif jika sekadar menyalin hasil tanpa proses berpikir.",
+      "aksi_opener": "Minta AI menjelaskan topik baru dengan analogi sederhana dalam 3 paragraf singkat plus 3 poin pertanyaan pemantik sebelum membuka modul utama.",
+      "aksi_deep_dive": "Gunakan pola 'Socratic Prompting': minta AI tidak langsung memberi jawaban, melainkan membimbing Anda langkah demi langkah, mengkritisi argumen Anda, dan menguji celah logika.",
+      "aksi_consolidation": "Minta AI membuat 5–10 soal evaluasi bertingkat dari catatan Anda, kerjakan mandiri dulu, lalu minta AI membedah letak kesalahan logika Anda.",
+      "rekomendasi_tools": [
+        "Gemini / ChatGPT / Claude (Mode Tutor Sokratik)",
+        "NotebookLM (AI berbasis dokumen catatan/PDF sendiri)",
+        "Perplexity (Riset cepat bersumber referensi)"
+      ],
+      "protokol_konversi_jika_dihindari": "Anda tidak wajib memaksakan diri berdialog panjang dengan AI. Gunakan AI maksimal hanya di balik layar untuk pekerjaan mekanis (merapikan catatan/membuat daftar istilah), lalu pelajari isinya lewat media Primary Anda.",
+      "target_konversi_jika_utama": "Masukkan potongan materi dari media yang Anda hindari (foto halaman buku, transkrip ceramah, atau silabus) ke AI dan minta diubah menjadi sesi tanya jawab interaktif plus analogi konkret.",
+      "panduan_peserta_tinggi": "Posisikan AI sebagai 'mitra debat dan tutor pribadi', bukan mesin copy-paste. Selalu verifikasi fakta kunci/rumus ke buku teks atau guru agar terhindar dari halusinasi informasi.",
+      "panduan_peserta_rendah": "Jika berinteraksi dengan AI terasa melelahkan atau kurang meyakinkan, prioritaskan referensi baku, buku terkurasi, atau dialog langsung dengan manusia.",
+      "panduan_orang_tua_tinggi": "Fasilitasi akses ke platform AI edukatif yang aman dan latih anak menyusun pertanyaan kritis (prompting) serta kebiasaan mengecek ulang fakta dari sumber resmi.",
+      "panduan_orang_tua_rendah": "Jangan memaksakan penggunaan aplikasi AI jika anak lebih nyaman dengan buku atau bimbingan manusia langsung; hargai ritme belajarnya.",
+      "panduan_sekolah_tinggi": "Arahkan pemanfaatan AI secara etis sebagai mitra berpikir (thinking partner), pembuatan kuis mandiri, dan umpan balik draf awal.",
+      "panduan_sekolah_rendah": "Tetap sediakan jalur bimbingan konvensional dan sumber terkurasi tanpa mewajibkan siswa bergantung pada perangkat AI.",
+      "panduan_orang_tua": "Fasilitasi akses ke platform AI edukasi yang aman dan bimbing anak membuat prompt tanya jawab yang kritis serta terverifikasi.",
+      "panduan_sekolah": "Ajarkan etika penggunaan AI sebagai mitra berpikir (thinking partner), bukan alat penyalin jawaban instan."
     },
     "Internet": {
       "nama_resmi": "Internet / Penelusuran Web & Forum Terbuka",
       "kategori": "Digital, Interactive & Generative",
-      "deskripsi_kognitif": "Eksplorasi informasi non-linier, pencarian artikel multi-sumber, dan validasi mandiri dari basis data pengetahuan terbuka.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Pastikan koneksi internet stabil dan pasang pelindung situs untuk mendukung riset mandirinya. Jika Low/Avoided: Sediakan buku atau modul terstruktur agar anak tidak tersesat oleh banjir informasi.",
+      "deskripsi_kognitif": "Eksplorasi informasi non-linier, perbandingan artikel multi-sumber, dan validasi mandiri dari basis data pengetahuan serta komunitas terbuka.",
+      "kekuatan_utama": "Cepat menemukan sudut pandang alternatif, sumber terbaru, dan pemecahan masalah spesifik yang sering tidak dibahas di buku pelajaran standar.",
+      "risiko_friksi": "Banjir informasi (information overload), kebingungan memilih sumber kredibel, dan sangat mudah terdistraksi berpindah tab ke hal non-akademik.",
+      "aksi_opener": "Lakukan pencarian terarah selama 10 menit dengan kata kunci spesifik untuk melihat peta topik dan 2–3 artikel ringkas dari situs kredibel.",
+      "aksi_deep_dive": "Bandingkan minimal 2 sumber terpercaya (artikel ilmiah, dokumentasi resmi, forum edukasi) untuk melihat kesamaan prinsip dan nuansa penerapannya.",
+      "aksi_consolidation": "Rangkum temuan dari berbagai tab ke dalam satu dokumen catatan pribadi lalu tutup seluruh tab browser untuk mencegah distraksi.",
+      "rekomendasi_tools": [
+        "Google Scholar & Situs Edukasi Kredibel",
+        "Forum Diskusi Spesialis (StackExchange / Reddit Edu / Quora terkurasi)",
+        "Ekstensi fokus & bookmark manager (Raindrop.io / Notion Web Clipper)"
+      ],
+      "protokol_konversi_jika_dihindari": "Jangan memulai belajar dengan membuka browser secara bebas karena rawan bingung dan terdistraksi. Mintalah 1–2 sumber yang sudah dikurasi guru/teman, lalu pindahkan isinya ke media Primary Anda.",
+      "target_konversi_jika_utama": "Saat mentok memahami buku atau penjelasan kelas yang terlalu kaku, segera telusuri 2 penjelasan alternatif dari artikel web atau forum tanya jawab yang bahasanya lebih membumi.",
+      "panduan_peserta_tinggi": "Terapkan aturan 'Maksimal 3 Tab Aktif' dan pasang pengatur waktu saat riset daring agar eksplorasi tetap tajam dan tidak melebar ke topik yang tidak relevan.",
+      "panduan_peserta_rendah": "Gunakan modul tunggal yang sudah terstruktur dan hindari terlalu banyak berselancar di internet saat mengejar target ujian.",
+      "panduan_orang_tua_tinggi": "Sediakan koneksi internet stabil dengan filter konten aman serta ajarkan literasi memilah sumber terpercaya dibanding opini acak.",
+      "panduan_orang_tua_rendah": "Bantu kurasikan bahan belajar yang sudah rapi (cetak atau folder terpisah) agar anak tidak kewalahan mencari materi sendiri di web.",
+      "panduan_sekolah_tinggi": "Berikan tugas riset terarah dengan rubrik evaluasi kredibilitas sumber untuk mengasah kemandirian eksplorasi.",
+      "panduan_sekolah_rendah": "Sediakan daftar tautan atau paket referensi terkurasi (curated reading pack) daripada melepas siswa mencari bebas di internet.",
+      "panduan_orang_tua": "Pastikan koneksi internet stabil, pasang perlindungan konten aman, dan dukung keterampilan riset mandiri yang terarah.",
       "panduan_sekolah": "Berikan tugas proyek berbasis riset mandiri yang melatih kemampuan memilah situs web terpercaya."
     },
     "Simulation": {
       "nama_resmi": "Simulation / Virtual Lab & Gim Edukasi",
       "kategori": "Digital, Interactive & Generative",
-      "deskripsi_kognitif": "Uji coba parameter variabel secara digital dalam ruang aman untuk memahami dampak sebab-akibat sistem rumit.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Dukung penggunaan software simulasi digital (seperti PhET Interactive) atau gim strategi edukatif. Jika Low/Avoided: Beralih ke contoh kasus nyata atau eksperimen alat fisik.",
+      "deskripsi_kognitif": "Uji coba parameter variabel secara digital dalam lingkungan aman untuk menyaksikan langsung dampak sebab-akibat sistem yang kompleks.",
+      "kekuatan_utama": "Menghidupkan konsep abstrak (fisika, matematika, ekonomi, pemrograman) melalui eksperimen interaktif instan tanpa takut salah.",
+      "risiko_friksi": "Terasa rumit secara antarmuka atau malah memicu distraksi teknis (terlalu sibuk mengutak-atik fitur tanpa menangkap rumus/teorinya).",
+      "aksi_opener": "Jalankan simulasi interaktif selama 10 menit secara bebas untuk mengamati pola: 'Apa yang berubah jika variabel A dinaikkan atau diturunkan?'",
+      "aksi_deep_dive": "Buat 3 hipotesis kecil sebelum menggeser parameter di simulasi, uji hasilnya, lalu hubungkan temuan visual tersebut dengan rumus/teori resminya.",
+      "aksi_consolidation": "Tantang diri menyelesaikan skenario simulasi/gim edukasi pada level tersulit lalu tulis aturan prinsip yang membuat skenario itu berhasil.",
+      "rekomendasi_tools": [
+        "PhET Interactive Simulations (Sains & Matematika)",
+        "GeoGebra / Desmos (Visualisasi Grafik & Geometri)",
+        "Brilliant.org / Sandbox Virtual Lab sesuai bidang studi"
+      ],
+      "protokol_konversi_jika_dihindari": "Jika diminta mengerjakan simulasi digital yang terasa membingungkan, mintalah penjelasan prinsip sebab-akibatnya dalam bentuk contoh nyata atau uraian langkah jelas sesuai media Primary Anda.",
+      "target_konversi_jika_utama": "Cari simulasi interaktif atau kalkulator visual untuk topik abstrak dari buku teks agar Anda bisa melihat reaksi sistem secara langsung sebelum menghafal rumusnya.",
+      "panduan_peserta_tinggi": "Selalu tutup sesi simulasi dengan menuliskan 3 kesimpulan teoretis di catatan; ini mencegah efek 'seru saat main tapi lupa saat ujian tulis'.",
+      "panduan_peserta_rendah": "Gunakan contoh kasus konkret, diagram statis, atau latihan soal terstruktur daripada memaksakan laboratorium virtual yang memakan waktu adaptasi.",
+      "panduan_orang_tua_tinggi": "Dukung penggunaan platform simulasi interaktif berkualitas (seperti PhET, Desmos, atau Brilliant) sebagai sarana belajar aktif di rumah.",
+      "panduan_orang_tua_rendah": "Jangan mengira anak malas jika kurang antusias pada aplikasi belajar bergaya gim; alihkan ke pendekatan yang lebih langsung sesuai preferensinya.",
+      "panduan_sekolah_tinggi": "Integrasikan laboratorium virtual atau alat visualisasi interaktif sebelum masuk ke praktikum fisik atau penurunan rumus rumit.",
+      "panduan_sekolah_rendah": "Pastikan tersedia panduan tertulis langkah demi langkah atau alternatif penjelasan konseptual bagi siswa yang kurang nyaman dengan simulasi digital.",
+      "panduan_orang_tua": "Dukung penggunaan software simulasi edukatif berkualitas (seperti PhET Interactive atau Desmos) untuk memperkuat pemahaman sebab-akibat.",
       "panduan_sekolah": "Integrasikan laboratorium virtual sebelum mengajak siswa masuk ke laboratorium fisik yang kompleks."
     },
     "Practice Questions": {
       "nama_resmi": "Practice Questions / Bank Soal & Kuis",
       "kategori": "Human, Experiential & Applied",
-      "deskripsi_kognitif": "Uji coba performa aktif (active recall) dan evaluasi pemahaman secara langsung lewat tantangan soal.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Sediakan buku bank soal berkunci jawaban rinci atau cetak kuis latihan berkala di rumah. Jika Low/Avoided: Bangun pemahaman konsep dasar terlebih dahulu sebelum menjejalkan latihan soal.",
-      "panduan_sekolah": "Gunakan kuis formatif singkat di awal/akhir kelas untuk menguji pemahaman instan siswa."
+      "deskripsi_kognitif": "Uji coba performa aktif (active recall & testing effect) untuk mengasah ketajaman pemecahan masalah dan mendeteksi celah pemahaman secara objektif.",
+      "kekuatan_utama": "Belajar paling cepat melalui tantangan langsung dan umpan balik salah-benar; sangat tangguh menghadapi format ujian berbatas waktu.",
+      "risiko_friksi": "Langsung dihadapkan pada soal sebelum konsep matang memicu kecemasan performa, rasa 'bodoh', dan keengganan melanjutkan belajar.",
+      "aksi_opener": "Lakukan 'Pre-Test Diagnostik' 3–5 soal singkat sebelum membaca bab untuk memetakan bagian mana yang sudah dikuasai dan mana yang belum.",
+      "aksi_deep_dive": "Kerjakan latihan soal bertingkat (mudah → sedang → sulit) menggunakan buku kesalahan (error log): setiap soal salah wajib dicatat alasan kesalahannya.",
+      "aksi_consolidation": "Lakukan simulasi kuis berbatas waktu (timed drill) tanpa membuka catatan, lalu evaluasi ulang khusus tipe soal yang masih meleset.",
+      "rekomendasi_tools": [
+        "Buku Bank Soal berpembahasan rinci & Arsip Soal Tahun Lalu",
+        "Error Log / Jurnal Kesalahan Soal (fisik atau spreadsheet)",
+        "Platform Kuis Interaktif (Quizizz / Khan Academy Exercises)"
+      ],
+      "protokol_konversi_jika_dihindari": "Jangan langsung menjejalkan diri dengan 50 soal sekaligus. Bangun pemahaman konsep dulu lewat media Primary Anda, lalu kerjakan soal dalam paket mikro (hanya 3–5 soal per sesi) sambil membuka catatan di tahap awal.",
+      "target_konversi_jika_utama": "Ubah materi teori yang membosankan menjadi daftar pertanyaan latihan; pelajari teori secukupnya hanya ketika diperlukan untuk memecahkan soal yang sedang dikerjakan.",
+      "panduan_peserta_tinggi": "Kekuatan terbesar Anda ada pada latihan aktif. Pastikan Anda tidak hanya mengejar jumlah soal, melainkan membedah pola kesalahan dari setiap jawaban yang salah.",
+      "panduan_peserta_rendah": "Hilangkan tekanan nilai saat latihan awal: anggap soal pertama sebagai 'contoh terbimbing' (lihat pembahasan dulu, lalu coba kerjakan ulang dengan angka/kasus berbeda).",
+      "panduan_orang_tua_tinggi": "Sediakan buku bank soal dengan kunci pembahasan lengkap (bukan sekadar huruf jawaban) dan apresiasi proses perbaikan dari soal yang salah.",
+      "panduan_orang_tua_rendah": "Hindari langsung menyodori anak tumpukan lembar soal saat ia baru mengenal bab baru. Pastikan ia sudah paham cerita besar materinya terlebih dahulu.",
+      "panduan_sekolah_tinggi": "Gunakan kuis formatif singkat di awal/akhir kelas dan sediakan kumpulan soal berjenjang dengan pembahasan langkah demi langkah.",
+      "panduan_sekolah_rendah": "Berikan contoh soal yang sudah selesai dikerjakan (worked examples) sebelum meminta siswa menyelesaikan latihan mandiri.",
+      "panduan_orang_tua": "Sediakan buku bank soal berkunci pembahasan rinci atau cetak kuis latihan berkala di rumah untuk melatih active recall.",
+      "panduan_sekolah": "Gunakan kuis formatif singkat di awal/akhir kelas untuk menguji dan menguatkan pemahaman siswa secara aktif."
     },
     "Real-World Examples": {
       "nama_resmi": "Real-World Examples / Studi Kasus Konkret",
       "kategori": "Human, Experiential & Applied",
-      "deskripsi_kognitif": "Pengaitkan konsep teori abstrak dengan peristiwa nyata, konteks aplikasi industri, dan pengalaman hidup sehari-hari.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Diskusikan berita terkini, fenomena alam, atau operasional bisnis saat mengobrol di meja makan. Jika Low/Avoided: Fokus pada logika teori dan rumus formal terlebih dahulu.",
+      "deskripsi_kognitif": "Pengaitan konsep teori abstrak dengan peristiwa nyata, fenomena sehari-hari, dan aplikasi industri agar materi memiliki makna logis yang membumi.",
+      "kekuatan_utama": "Daya ingat dan motivasi langsung melonjak begitu melihat relevansi nyata di balik rumus atau teori yang sedang dipelajari.",
+      "risiko_friksi": "Terlalu banyak cerita pengantar terasa bertele-tele dan mengaburkan inti aturan/rumus baku yang sebenarnya ingin segera diketahui.",
+      "aksi_opener": "Awali setiap bab baru dengan mencari 1 contoh kejadian nyata atau studi kasus industri di mana konsep tersebut benar-benar digunakan.",
+      "aksi_deep_dive": "Bedah 2–3 kasus nyata secara mendalam: identifikasi prinsip teori apa yang bekerja di dalamnya dan apa akibatnya jika variabelnya diubah.",
+      "aksi_consolidation": "Tantang diri menciptakan 1 contoh kasus baru dari kehidupan sehari-hari Anda sendiri yang membuktikan konsep yang baru dipelajari.",
+      "rekomendasi_tools": [
+        "Artikel Studi Kasus Industri / Berita Sains & Ekonomi Terkini",
+        "Dokumenter Singkat Aplikasi Lapangan",
+        "Jurnal 'Teori vs. Dunia Nyata' di buku catatan"
+      ],
+      "protokol_konversi_jika_dihindari": "Saat menghadapi soal cerita panjang atau studi kasus yang terasa berputar-putar, segera saring informasi intinya (ekstrak data, variabel, dan aturan dasarnya saja) lalu olah dengan media Primary Anda.",
+      "target_konversi_jika_utama": "Setiap kali berhadapan dengan teori kering atau rumus abstrak, tanyakan: 'Di dunia nyata, masalah apa yang diselesaikan oleh teori ini?' Temukan minimal 1 kasus konkret sebelum menghafal.",
+      "panduan_peserta_tinggi": "Hubungkan setiap bab pelajaran dengan profesi, hobi, atau berita terkini. Ketika otak Anda melihat 'guna nyatanya', memori Anda akan mengunci konsep itu jauh lebih awet.",
+      "panduan_peserta_rendah": "Langsung fokus pada prinsip dasar dan struktur logika murninya dulu; gunakan contoh kasus hanya di akhir sebagai pelengkap.",
+      "panduan_orang_tua_tinggi": "Ajak anak berdiskusi santai mengenai fenomena nyata, berita, bisnis, atau cara kerja benda di rumah yang terkait dengan pelajaran sekolahnya.",
+      "panduan_orang_tua_rendah": "Sampaikan penjelasan secara langsung ke inti aturan dan langkahnya tanpa analogi cerita yang terlalu panjang.",
+      "panduan_sekolah_tinggi": "Buka setiap topik bab baru dengan studi kasus aktual atau dilema dunia nyata sebelum masuk ke definisi buku paket.",
+      "panduan_sekolah_rendah": "Sajikan kerangka teori dan rumus secara tegas dan eksplisit terlebih dahulu sebelum membawanya ke studi kasus terbuka.",
+      "panduan_orang_tua": "Diskusikan berita terkini, fenomena alam, atau penerapan dunia nyata dalam percakapan harian agar teori terasa hidup.",
       "panduan_sekolah": "Mulailah setiap topik bab baru dengan menceritakan studi kasus nyata yang relevan dengan kehidupan siswa."
     },
     "Tutor": {
       "nama_resmi": "Tutor / Bimbingan Personal 1-on-1",
       "kategori": "Human, Experiential & Applied",
-      "deskripsi_kognitif": "Pendampingan instruksional terfokus, koreksi kesalahan secara personal, dan adanya rasa aman emosional dari figur ahli.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Pertimbangkan menghadirkan guru les privat 1-on-1 yang komunikatif dan sabar. Jika Low/Avoided: Biarkan anak belajar mandiri; gunakan tutor hanya saat anak benar-benar buntu.",
+      "deskripsi_kognitif": "Pendampingan instruksional terfokus, diagnosis kesalahan secara personal, penyesuaian tempo langsung, dan rasa aman emosional bersama figur ahli.",
+      "kekuatan_utama": "Menghemat waktu berjam-jam karena kebuntuan spesifik langsung terdeteksi dan diluruskan secara personal sesuai cara berpikir Anda.",
+      "risiko_friksi": "Merasa diawasi, canggung, tertekan oleh tatapan langsung 1-on-1, atau merasa kehilangan ruang berpikir bebas secara mandiri.",
+      "aksi_opener": "Siapkan 2–3 pertanyaan kunci sebelum bertemu tutor agar 10 menit pertama langsung menyasar titik kebuntuan paling penting.",
+      "aksi_deep_dive": "Minta tutor menjelaskan konsep sulit lalu segera praktikkan penyelesaian 1–2 contoh di hadapannya agar kesalahan logika langsung terkoreksi di tempat.",
+      "aksi_consolidation": "Di 10 menit terakhir sesi, jelaskan ulang intisari materi dengan bahasa Anda sendiri kepada tutor untuk mengonfirmasi tidak ada salah paham.",
+      "rekomendasi_tools": [
+        "Sesi Les Privat 1-on-1 / Mentoring Akademik",
+        "Jam Konsultasi Guru/Dosen (Office Hours)",
+        "Daftar 'Parking Lot Pertanyaan' yang dikumpulkan sepanjang minggu"
+      ],
+      "protokol_konversi_jika_dihindari": "Anda tidak harus mengambil les privat intensif. Jika wajib berkonsultasi dengan guru/pembimbing, kirimkan pertanyaan secara tertulis terlebih dahulu agar interaksi singkat, fokus, dan tidak menguras energi sosial.",
+      "target_konversi_jika_utama": "Ketika menghadapi bab atau proyek yang sangat membingungkan, jadwalkan sesi bimbingan terfokus 30–60 menit dengan tutor/mentor untuk membongkar kebuntuan sejak awal.",
+      "panduan_peserta_tinggi": "Manfaatkan interaksi 1-on-1 secara strategis dengan selalu datang membawa daftar pertanyaan spesifik agar waktu bimbingan menghasilkan lonjakan pemahaman maksimal.",
+      "panduan_peserta_rendah": "Percayai kekuatan belajar mandiri Anda. Gunakan bantuan tutor hanya secara insidental (misal menjelang ujian besar atau saat benar-benar buntu pada satu bab).",
+      "panduan_orang_tua_tinggi": "Pertimbangkan menghadirkan tutor privat 1-on-1 yang komunikatif, sabar, dan membangun rasa aman psikologis (bukan yang sekadar memberi tugas tambahan).",
+      "panduan_orang_tua_rendah": "Hindari memaksakan jadwal les privat padat jika anak justru tampak tertekan; beri ruang belajar mandiri dengan target mingguan yang jelas.",
+      "panduan_sekolah_tinggi": "Sediakan sesi konsultasi singkat personal (office hours) atau umpan balik individual bagi siswa yang membutuhkan arahan khusus.",
+      "panduan_sekolah_rendah": "Berikan umpan balik tertulis yang jelas dan rubrik mandiri sehingga siswa bisa memperbaiki pekerjaannya tanpa harus selalu tatap muka intensif.",
+      "panduan_orang_tua": "Pertimbangkan menghadirkan guru les privat 1-on-1 yang komunikatif dan sabar untuk membantu membedah materi sulit secara personal.",
       "panduan_sekolah": "Sediakan waktu konsultasi khusus (office hours) untuk siswa yang membutuhkan bimbingan personal."
     },
     "Peer": {
       "nama_resmi": "Peer / Belajar Bersama Teman Sebaya",
       "kategori": "Human, Experiential & Applied",
-      "deskripsi_kognitif": "Diskusi egalitarian, perdebatan argumen sejajar, dan pengujian pemahaman lewat metode saling mengajari (peer teaching).",
-      "panduan_orang_tua": "Jika RPI Tinggi: Izinkan anak membentuk kelompok belajar bersama teman-teman yang memiliki komitmen belajar tinggi. Jika Low/Avoided: Beri ruang tenang agar anak bisa fokus belajar sendirian tanpa terdistraksi teman.",
+      "deskripsi_kognitif": "Diskusi egalitarian, tukar sudut pandang sejajar, motivasi sosial positif, dan pengujian kedalaman pemahaman lewat metode saling mengajari (peer teaching).",
+      "kekuatan_utama": "Belajar menjadi lebih hidup, tidak terasa sepi, dan konsep cepat matang ketika harus dijelaskan ulang dengan bahasa sehari-hari kepada teman.",
+      "risiko_friksi": "Sesi belajar kelompok mudah berubah menjadi obrolan santai, tempo belajar terganggu perbedaan kecepatan teman, atau menguras baterai sosial.",
+      "aksi_opener": "Bentuk kelompok kecil (2–3 orang berkomitmen) dan sepakati 1 target spesifik yang harus tuntas di akhir sesi selama 10 menit pertama.",
+      "aksi_deep_dive": "Gunakan teknik 'Jigsaw / Peer Teaching': bagi 1 bab menjadi beberapa subtopik, masing-masing mempelajari 1 bagian lalu saling menjelaskan secara bergantian.",
+      "aksi_consolidation": "Lakukan adu kuis singkat atau saling mengoreksi jawaban latihan sambil berdiskusi mengapa satu jawaban benar dan yang lain salah.",
+      "rekomendasi_tools": [
+        "Kelompok Study-Buddy (2–3 orang terkurasi)",
+        "Sesi Body-Doubling / Co-Working Study (fisik atau Discord/Zoom)",
+        "Teknik Feynman (menjelaskan materi ke teman dengan bahasa sederhana)"
+      ],
+      "protokol_konversi_jika_dihindari": "Saat wajib mengerjakan tugas kelompok, segera sepakati pembagian porsi kerja individu yang jelas agar Anda bisa menuntaskan bagian Anda dengan tenang memakai media Primary sebelum digabungkan kembali.",
+      "target_konversi_jika_utama": "Ajak 1–2 teman belajar yang serius untuk membedah materi yang paling Anda hindari secara bergantian; rasa kebersamaan akan menurunkan hambatan mental memulai belajar.",
+      "panduan_peserta_tinggi": "Pilih teman belajar yang punya disiplin setara (maksimal 3–4 orang). Terapkan aturan '45 menit fokus diskusi, 15 menit ngobrol santai' agar sesi tetap produktif.",
+      "panduan_peserta_rendah": "Jangan merasa bersalah jika Anda lebih efektif belajar sendirian. Lindungi waktu belajar solo Anda dan jadikan diskusi teman hanya sebagai pengecekan akhir.",
+      "panduan_orang_tua_tinggi": "Izinkan dan fasilitasi sesi belajar kelompok terarah di rumah atau perpustakaan bersama teman-teman yang membawa pengaruh akademik positif.",
+      "panduan_orang_tua_rendah": "Sediakan ruang belajar pribadi yang tenang dan bebas interupsi; tidak perlu memaksa anak ikut kelompok belajar jika ia lebih produktif sendiri.",
+      "panduan_sekolah_tinggi": "Terapkan metode study-buddy, diskusi pemecahan masalah kelompok kecil, dan sesi saling mempresentasikan hasil temuan.",
+      "panduan_sekolah_rendah": "Berikan opsi pengerjaan mandiri atau peran individual yang terdefinisi jelas dalam proyek kelompok.",
+      "panduan_orang_tua": "Izinkan anak membentuk kelompok belajar kecil bersama teman-teman yang memiliki komitmen belajar tinggi.",
       "panduan_sekolah": "Bentuk metode belajar study-buddy atau kelompok kecil berbasis diskusi pemecahan masalah."
     },
     "Physical Experiment": {
       "nama_resmi": "Physical Experiment / Praktikum & Manipulasi Objek",
       "kategori": "Human, Experiential & Applied",
-      "deskripsi_kognitif": "Kinestetik-taktil lewat manipulasi benda fisik, alat laboratorium nyata, dan peragaan mekanis secara langsung.",
-      "panduan_orang_tua": "Jika RPI Tinggi: Sediakan kit eksperimen sains, alat peraga fisik, atau ajak anak melakukan aktivitas praktek tangan di rumah. Jika Low/Avoided: Gunakan media visual/simulasi digital sebagai pengganti praktikum rumit.",
+      "deskripsi_kognitif": "Pemrosesan kinestetik-taktil melalui manipulasi benda nyata, alat laboratorium fisik, prototipe, dan peragaan mekanis secara langsung.",
+      "kekuatan_utama": "Ingatan motorik dan pengalaman indrawi langsung menciptakan pemahaman mendalam yang sangat sulit dilupakan.",
+      "risiko_friksi": "Persiapan alat yang rumit atau prosedur praktikum teknis terasa melelahkan, lambat, dan mengalihkan fokus dari inti teori yang diujikan.",
+      "aksi_opener": "Pegang, amati, atau peragakan langsung objek fisik/model sederhana yang mewakili konsep bab selama 10 menit sebelum mencatat teori.",
+      "aksi_deep_dive": "Lakukan percobaan terstruktur, rakit prototipe, atau buat model peraga sederhana sambil mencatat pengamatan nyata yang terjadi di tiap tahap.",
+      "aksi_consolidation": "Hubungkan setiap temuan fisik dari praktikum kembali ke rumus/teori tertulis dalam bentuk laporan ringkas 1 halaman.",
+      "rekomendasi_tools": [
+        "Kit Praktikum Sains / Alat Peraga Fisik / Model 3D",
+        "Media Manipulatif Sederhana (kertas lipat, balok, kartu tempel fisik)",
+        "Laboratorium Sekolah/Kampus & Lokakarya Praktik"
+      ],
+      "protokol_konversi_jika_dihindari": "Saat menghadapi sesi praktikum fisik yang terasa merepotkan, pelajari dulu panduan alur dan hasil idealnya lewat media Primary Anda (misalnya video atau diagram alur) sehingga saat di lab Anda cukup mengikuti langkah dengan tenang.",
+      "target_konversi_jika_utama": "Bawa konsep abstrak ke dunia fisik: gunakan benda di sekitar meja untuk memperagakan posisi/alur, buat kartu tempel yang bisa digeser-geser dengan tangan, atau lakukan eksperimen mini.",
+      "panduan_peserta_tinggi": "Libatkan gerakan tangan dan benda nyata dalam proses belajar. Untuk pelajaran non-sains, gunakan teknik menulis ulang di papan tulis berdiri atau menyusun kartu konsep fisik di atas meja.",
+      "panduan_peserta_rendah": "Jangan terbebani jika praktikum fisik terasa kurang efisien bagi Anda; kuasai prinsipnya lewat visualisasi, simulasi, atau bacaan terstruktur terlebih dahulu.",
+      "panduan_orang_tua_tinggi": "Sediakan kit eksperimen edukatif, alat peraga sederhana, atau libatkan anak dalam proyek keterampilan tangan nyata yang relevan dengan minatnya.",
+      "panduan_orang_tua_rendah": "Gunakan media visual, video demonstrasi, atau simulasi digital yang lebih praktis sebagai pengganti proyek kerajinan/eksperimen fisik yang rumit.",
+      "panduan_sekolah_tinggi": "Perbanyak sesi praktikum laboratorium fisik, demonstrasi alat nyata di kelas, dan tugas pembuatan model/prototipe.",
+      "panduan_sekolah_rendah": "Berikan demonstrasi video singkat atau panduan langkah kerja visual sebelum siswa memegang alat laboratorium agar tidak panik atau bingung.",
+      "panduan_orang_tua": "Sediakan kit eksperimen sains, alat peraga fisik, atau aktivitas praktik tangan nyata di rumah untuk memperkuat pemahaman kinestetik.",
       "panduan_sekolah": "Perbanyak sesi praktikum laboratorium fisik dan demonstrasi alat nyata di dalam kelas."
     }
   },
-  "pola_kombinasi_resource_stack": [
+  "arketipe_kategori_dinamis": [
     {
-      "nama_pola": "Tech & Applied Interactive Learner (Pembelajar Digital & Latihan Praktis)",
-      "kriteria": "AI ≥ 75% ATAU Simulation ≥ 75% DAN Practice Questions ≥ 75% DAN Textbook ≤ 35%",
-      "analisis_klinis": "Siswa belajar secara sangat dinamis melalui akselerasi teknologi (AI/Simulasi) yang dipadukan langsung dengan tantangan Latihan Soal. Memaksa siswa ini membaca buku teks tebal secara pasif akan mematikan daya kritis dan memicu kejenuhan hebat.",
-      "rekomendasi_stack": "Gunakan AI/Video sebagai pembuka konsep (10 menit) ➔ Lanjutkan dengan pengerjaan Practice Questions berbasis kuis digital (20 menit) ➔ Diskusi klarifikasi bagian salah via AI Tutor."
+      "kode": "ARC_TEXT_AUDIO",
+      "pasangan_kategori": ["Textual & Static Visual", "Audio & Dynamic Multimedia"],
+      "nama_arketipe": "The Conceptual Story-Architect",
+      "julukan": "Arsitek Konsep Naratif-Terstruktur",
+      "ringkasan_profil": "Anda menyerap materi paling efektif ketika alur penjelasan yang hidup (audiovisual/ceramah) dipadukan dengan struktur visual dan tulisan yang tertata rapi. Otak Anda menyukai kejelasan cerita sekaligus ketertiban kerangka teori.",
+      "kekuatan_kognitif": "Cepat membangun peta mental yang utuh dan runtut dari bab-bab padat teori; unggul dalam merangkum informasi kompleks menjadi catatan yang jernih.",
+      "hidden_trap": "Jebakan 'Ilusi Pemahaman Pasif': karena sangat nyaman membaca dan menyimak penjelasan yang bagus, Anda berisiko merasa sudah menguasai materi padahal belum pernah mengujinya lewat latihan soal aktif tanpa catatan.",
+      "strategi_anti_jenuh": "Setiap selesai menyimak video/ceramah dan mencatat selama 30 menit, wajib tutup materi dan uji diri dengan 3–5 pertanyaan cepat atau menjelaskan ulang inti konsep dengan kata sendiri.",
+      "rekomendasi_stack_utama": "Buka konsep lewat Video/Lecture singkat ➔ Kunci struktur memakai Diagram/Textbook ➔ Tutup dengan ringkasan mandiri atau Flashcards."
     },
     {
-      "nama_pola": "Classical Textual & Theoretical Scholar (Pembelajar Teks & Teori Klasik)",
-      "kriteria": "Textbook ≥ 75% DAN Diagram ≥ 75% DAN Lecture ≥ 65% DAN AI ≤ 35%",
-      "analisis_klinis": "Siswa memiliki ketahanan kognitif yang sangat tinggi terhadap media tenang berstruktur rapi (buku modul, peta konsep, dan ceramah guru). Penggunaan gawai digital berlebih justru berisiko memecah konsentrasi belajarnya.",
-      "rekomendasi_stack": "Membaca bab modul cetak & stabilo poin inti (25 menit) ➔ Menggambar Diagram/Peta Konsep buatan sendiri (15 menit) ➔ Menuntaskan latihan soal pilihan di buku."
+      "kode": "ARC_TEXT_DIGITAL",
+      "pasangan_kategori": ["Textual & Static Visual", "Digital, Interactive & Generative"],
+      "nama_arketipe": "The Digital Knowledge Synthesizer",
+      "julukan": "Penyintesis Pengetahuan Digital-Struktural",
+      "ringkasan_profil": "Anda menggabungkan ketajaman eksplorasi teknologi modern (AI, riset web, simulasi) dengan kecintaan pada struktur informasi yang rapi (teks, peta konsep, kartu memori). Anda adalah pembelajar mandiri yang sangat efisien dalam menyaring dan menata informasi.",
+      "kekuatan_kognitif": "Sangat cepat melakukan riset mandiri, membandingkan berbagai sumber, lalu mengemasnya menjadi sistem pengetahuan terstruktur yang mudah dipanggil kembali.",
+      "hidden_trap": "Jebakan 'Over-Research & Perfeksionisme Catatan': terlalu lama mengumpulkan referensi digital, mengatur warna catatan, atau berdiskusi dengan AI hingga kehabisan waktu untuk eksekusi latihan nyata.",
+      "strategi_anti_jenuh": "Pasang batas waktu riset maksimal 20 menit. Begitu kerangka utama terbentuk, langsung kunci poin inti dan uji pemahaman Anda tanpa membuka tab baru lagi.",
+      "rekomendasi_stack_utama": "Eksplorasi & bedah konsep lewat AI/Internet ➔ Rangkum menjadi Diagram/Catatan terstruktur ➔ Kunci retensi dengan Flashcards."
     },
     {
-      "nama_pola": "Kinesthetic Experiential Practitioner (Pembelajar Praktikum & Aplikasi Nyata)",
-      "kriteria": "Physical Experiment ≥ 75% DAN Real-World Examples ≥ 75% DAN Podcast ≤ 35%",
-      "analisis_klinis": "Siswa menyerap materi secara optimal ketika teori diwujudkan dalam contoh nyata dan peragaan benda fisik. Media audio murni tanpa bentuk nyata sangat sukar dicerna oleh pikirannya.",
-      "rekomendasi_stack": "Pelajari Studi Kasus nyata/Aplikasi Industri (15 menit) ➔ Lakukan Praktikum Fisik/Simulasi alat nyata (20 menit) ➔ Evaluasi pemahaman bersama Tutor."
+      "kode": "ARC_TEXT_HUMAN",
+      "pasangan_kategori": ["Textual & Static Visual", "Human, Experiential & Applied"],
+      "nama_arketipe": "The Structured Practical Scholar",
+      "julukan": "Pembelajar Terstruktur Berbasis Pembuktian",
+      "ringkasan_profil": "Anda memiliki keseimbangan kuat antara fondasi teori yang rapi (buku, diagram, catatan) dan pembuktian konkret (latihan soal, studi kasus, bimbingan terarah). Anda tidak puas sekadar menghafal tanpa bukti penerapan, namun juga butuh pegangan teori yang jelas sebelum bertindak.",
+      "kekuatan_kognitif": "Disiplin, teliti, dan punya daya tahan tinggi dalam persiapan ujian formal maupun proyek akademik terstruktur.",
+      "hidden_trap": "Jebakan 'Kaku pada Satu Cara': jika sumber bacaan utama membingungkan atau mentor sedang tidak tersedia, Anda cenderung menunda karena enggan bereksperimen mencari sudut pandang audiovisual/digital alternatif.",
+      "strategi_anti_jenuh": "Ketika mentok di teks atau latihan soal lebih dari 15 menit, beri izin diri sendiri mencari 1 contoh kasus segar atau video pendek untuk memecah kebuntuan sebelum kembali ke struktur utama.",
+      "rekomendasi_stack_utama": "Pahami struktur dasar lewat Textbook/Diagram ➔ Uji langsung dengan Practice Questions/Real-World Examples ➔ Validasi celah kesalahan bersama Tutor/Catatan."
     },
     {
-      "nama_pola": "Social Collaborative Guided Learner (Pembelajar Sosio-Relasional)",
-      "kriteria": "Peer ≥ 75% DAN Tutor ≥ 75% DAN Internet ≤ 35%",
-      "analisis_klinis": "Siswa membutuhkan iklim relasi manusia (diskusi teman & bimbingan tutor) untuk membangun pemahaman dan rasa aman emosional. Belajar terisolasi secara mandiri di internet membuat semangatnya cepat padam.",
-      "rekomendasi_stack": "Sesi diskusi konsep dasar bersama Tutor/Guru (15 menit) ➔ Sesi belajar kelompok & saling mengajari bersama Peer (30 menit) ➔ Kuis uji coba bersama."
+      "kode": "ARC_AUDIO_DIGITAL",
+      "pasangan_kategori": ["Audio & Dynamic Multimedia", "Digital, Interactive & Generative"],
+      "nama_arketipe": "The Dynamic Multimedia Navigator",
+      "julukan": "Navigator Multimedia & Eksplorasi Digital",
+      "ringkasan_profil": "Otak Anda hidup dalam stimulasi dinamis—animasi, penjelasan naratif, simulasi interaktif, dan dialog cepat bersama AI. Materi statis yang kering sulit memancing fokus Anda, tetapi begitu informasi disajikan secara bergerak dan responsif, kecepatan serap Anda melonjak tajam.",
+      "kekuatan_kognitif": "Sangat cepat menangkap konsep baru, pola dinamis, dan ide-ide kompleks lintas disiplin dalam waktu singkat.",
+      "hidden_trap": "Jebakan 'Distraksi Layar & Kelelahan Atensi': karena ekosistem belajar Anda sangat dekat dengan perangkat digital dan media dinamis, notifikasi media sosial atau algoritma rekomendasi mudah membajak sesi belajar Anda.",
+      "strategi_anti_jenuh": "Gunakan perangkat dalam mode fokus penuh (Do Not Disturb), dan selalu sediakan kertas/pena fisik di samping gawai untuk memindahkan poin inti agar pemahaman tidak cepat menguap.",
+      "rekomendasi_stack_utama": "Pemicu cepat lewat Video/Animasi ➔ Pendalaman tanya jawab lewat AI/Simulation ➔ Kunci ingatan lewat kuis singkat atau ringkasan suara."
+    },
+    {
+      "kode": "ARC_AUDIO_HUMAN",
+      "pasangan_kategori": ["Audio & Dynamic Multimedia", "Human, Experiential & Applied"],
+      "nama_arketipe": "The Experiential Communicator",
+      "julukan": "Pembelajar Naratif-Praktis & Relasional",
+      "ringkasan_profil": "Anda belajar paling optimal ketika materi 'berbicara' dan 'bergerak' dalam konteks nyata—lewat penjelasan hidup dari guru/video, studi kasus nyata, diskusi bersama teman/tutor, serta praktik langsung.",
+      "kekuatan_kognitif": "Kuat dalam memahami konteks sosial-aplikatif, cepat menangkap nuansa penjelasan lisan, dan mudah mengingat materi yang terhubung dengan pengalaman atau percakapan nyata.",
+      "hidden_trap": "Jebakan 'Hilang Arah Saat Belajar Sendirian dengan Teks Kering': ketika dihadapkan pada buku tebal sendirian di kamar tanpa interaksi atau video, motivasi Anda bisa jatuh drastis sehingga memicu prokrastinasi.",
+      "strategi_anti_jenuh": "Jangan pernah mulai belajar bab berat sendirian dari halaman teks polos. Awali dengan menonton video 5 menit atau berdiskusi singkat dengan teman/tutor untuk menghidupkan energi belajar Anda.",
+      "rekomendasi_stack_utama": "Buka konsep lewat Video/Lecture/Studi Kasus ➔ Bedah bersama Peer/Tutor atau Praktik Langsung ➔ Uji kesiapan memakai Practice Questions."
+    },
+    {
+      "kode": "ARC_DIGITAL_HUMAN",
+      "pasangan_kategori": ["Digital, Interactive & Generative", "Human, Experiential & Applied"],
+      "nama_arketipe": "The Agile Tech-Applied Optimizer",
+      "julukan": "Pengoptimal Teknologi & Aksi Nyata",
+      "ringkasan_profil": "Anda adalah pembelajar berorientasi aksi (action-oriented) yang memadukan kecanggihan teknologi interaktif (AI, simulasi, web) dengan uji coba langsung (bank soal, kasus nyata, eksperimen, atau diskusi cepat). Anda lebih menyukai umpan balik instan daripada menyimak teori panjang secara pasif.",
+      "kekuatan_kognitif": "Lincah memecahkan masalah (problem solver), cepat beradaptasi dengan soal tipe baru, dan sangat efektif belajar melalui siklus 'coba → salah → perbaiki cepat'.",
+      "hidden_trap": "Jebakan 'Melompati Fondasi Dasar': karena terlalu bersemangat langsung mencoba soal atau simulasi, Anda kadang melewatkan definisi mendasar atau detail syarat teori yang justru sering menjebak di ujian konseptual.",
+      "strategi_anti_jenuh": "Sebelum mengerjakan latihan atau proyek, luangkan minimal 10 menit meminta AI atau membaca ringkasan 1 halaman untuk mengunci 3 konsep dasar yang tidak boleh dilanggar.",
+      "rekomendasi_stack_utama": "Uji ide awal lewat AI/Simulation/Kasus Nyata ➔ Latih ketajaman memakai Practice Questions ➔ Klarifikasi bagian tersulit bersama AI Tutor atau mentor."
+    },
+    {
+      "kode": "ARC_BALANCED",
+      "pasangan_kategori": ["Balanced", "Balanced"],
+      "nama_arketipe": "The Adaptive Polymath Learner",
+      "julukan": "Pembelajar Adaptif Multi-Ekosistem",
+      "ringkasan_profil": "Profil Anda menunjukkan keseimbangan fleksibel lintas ekosistem media tanpa ketergantungan ekstrem pada satu format saja. Anda mampu beradaptasi baik di ruang kelas konvensional, ekosistem digital, maupun sesi praktik mandiri.",
+      "kekuatan_kognitif": "Stabilitas belajar tinggi; jarang lumpuh hanya karena perubahan gaya mengajar dosen/guru atau keterbatasan fasilitas media tertentu.",
+      "hidden_trap": "Jebakan 'Tanpa Strategi Tetap (Trial-and-Error Acak)': karena merasa cukup nyaman dengan banyak media, Anda kadang berpindah-pindah metode tanpa sistem yang konsisten sehingga waktu belajar kurang terakselerasi maksimal.",
+      "strategi_anti_jenuh": "Tetapkan satu rangkaian 3-Step Resource Stack favorit sebagai standar tetap untuk mata pelajaran sulit, dan gunakan fleksibilitas Anda sebagai keunggulan cadangan.",
+      "rekomendasi_stack_utama": "Sesuaikan media dengan sifat mata pelajaran: gunakan Video/Diagram untuk teori baru, AI/Simulasi untuk kebuntuan, dan Practice Questions untuk penguncian ujian."
     }
   ],
+  "pola_kombinasi_resource_stack": [
+    {
+      "kode_pola": "POLA_TECH_APPLIED",
+      "nama_pola": "Tech & Applied Interactive Learner (Pembelajar Digital & Latihan Praktis)",
+      "kriteria": "AI ≥ 75% ATAU Simulation ≥ 75% DAN Practice Questions ≥ 75% DAN Textbook ≤ 35%",
+      "analisis_klinis": "Peserta belajar secara sangat dinamis melalui akselerasi teknologi (AI/Simulasi) yang dipadukan langsung dengan tantangan Latihan Soal. Memaksa peserta ini membaca buku teks tebal secara pasif akan mematikan daya kritis dan memicu kejenuhan kognitif berat.",
+      "rekomendasi_stack": "Gunakan AI/Simulasi sebagai pembuka konsep (10 menit) ➔ Lanjutkan dengan pengerjaan Practice Questions berbasis kuis digital (25 menit) ➔ Bedah bagian salah via AI Tutor (15 menit)."
+    },
+    {
+      "kode_pola": "POLA_CLASSICAL_SCHOLAR",
+      "nama_pola": "Classical Textual & Theoretical Scholar (Pembelajar Teks & Teori Klasik)",
+      "kriteria": "Textbook ≥ 75% DAN Diagram ≥ 75% DAN Lecture ≥ 65% DAN AI ≤ 35%",
+      "analisis_klinis": "Peserta memiliki ketahanan kognitif sangat tinggi terhadap media tenang berstruktur rapi (buku modul, peta konsep, dan paparan pengajar). Penggunaan gawai digital berlebih justru berisiko memecah fokus mendalamnya.",
+      "rekomendasi_stack": "Baca bab modul cetak & stabilo poin inti (25 menit) ➔ Gambar Diagram/Peta Konsep buatan sendiri (15 menit) ➔ Tuntaskan latihan soal terpilih di buku (15 menit)."
+    },
+    {
+      "kode_pola": "POLA_KINESTHETIC_PRACTITIONER",
+      "nama_pola": "Kinesthetic Experiential Practitioner (Pembelajar Praktikum & Aplikasi Nyata)",
+      "kriteria": "Physical Experiment ≥ 75% DAN Real-World Examples ≥ 75% DAN Podcast ≤ 35%",
+      "analisis_klinis": "Peserta menyerap materi paling optimal ketika teori diwujudkan dalam contoh konkret dan peragaan benda fisik. Media audio murni tanpa bentuk nyata sangat sukar dicerna oleh memori kerjanya.",
+      "rekomendasi_stack": "Pelajari Studi Kasus nyata/Aplikasi Industri (15 menit) ➔ Lakukan Praktikum Fisik/Peragaan nyata (25 menit) ➔ Evaluasi pemahaman bersama Tutor atau soal terapan (15 menit)."
+    },
+    {
+      "kode_pola": "POLA_SOCIAL_COLLABORATIVE",
+      "nama_pola": "Social Collaborative Guided Learner (Pembelajar Sosio-Relasional)",
+      "kriteria": "Peer ≥ 75% DAN Tutor ≥ 75% DAN Internet ≤ 35%",
+      "analisis_klinis": "Peserta membutuhkan iklim relasi manusia (diskusi teman & bimbingan tutor) untuk membangun pemahaman dan rasa aman emosional. Belajar terisolasi mencari bahan sendiri di internet membuat semangatnya cepat padam.",
+      "rekomendasi_stack": "Sesi diskusi konsep dasar bersama Tutor/Guru (15 menit) ➔ Sesi belajar kelompok & saling mengajari bersama Peer (30 menit) ➔ Kuis uji coba bersama (15 menit)."
+    },
+    {
+      "kode_pola": "POLA_AUDIOVISUAL_CONCEPT",
+      "nama_pola": "Visual-Audiovisual Concept Integrator (Pembelajar Visual-Dinamis)",
+      "kriteria": "Video ≥ 70% DAN Diagram ≥ 70% DAN Podcast ≤ 40%",
+      "analisis_klinis": "Peserta mengandalkan saluran visual secara dominan—baik gerak (video) maupun spasial (diagram). Tanpa jangkar visual di depan mata, penjelasan audio murni mudah terlewat.",
+      "rekomendasi_stack": "Tonton Video animasi inti (10 menit) ➔ Ubah alur video menjadi Diagram/Peta Konsep 1 halaman (25 menit) ➔ Uji dengan menggambar ulang bagan dari ingatan (15 menit)."
+    },
+    {
+      "kode_pola": "POLA_ACTIVE_EXAM_STRATEGIST",
+      "nama_pola": "Active Recall Exam Strategist (Pembelajar Taktis Berbasis Uji Diri)",
+      "kriteria": "Practice Questions ≥ 70% DAN Flashcards ≥ 65% DAN Lecture ≤ 45%",
+      "analisis_klinis": "Peserta paling terpacu oleh umpan balik cepat dan pengulangan aktif (testing effect). Paparan ceramah satu arah terasa terlalu lambat bagi ritme kognitifnya.",
+      "rekomendasi_stack": "Pemanasan istilah kunci via Flashcards (10 menit) ➔ Kerjakan paket Practice Questions bertingkat & catat Error Log (30 menit) ➔ Ulang kartu/soal yang meleset (15 menit)."
+    },
+    {
+      "kode_pola": "POLA_SELF_DIGITAL_EXPLORER",
+      "nama_pola": "Autonomous Digital Explorer (Pembelajar Eksploratif Digital Mandiri)",
+      "kriteria": "AI ≥ 70% DAN Internet ≥ 70% DAN Tutor ≤ 45%",
+      "analisis_klinis": "Peserta memiliki otonomi tinggi dan sangat cekatan merangkai pengetahuan sendiri melalui dialog AI dan riset web. Pendampingan yang terlalu mendikte justru menghambat inisiatif belajarnya.",
+      "rekomendasi_stack": "Riset peta konsep via Internet/AI (15 menit) ➔ Bedah celah pemahaman lewat Socratic Prompting di AI (25 menit) ➔ Rangkum mandiri dan uji lewat kuis kilat (15 menit)."
+    }
+  ],
+  "panduan_alchemist": {
+    "judul": "Protokol 'Alchemist': Seni Mengonversi Media yang Dihindari",
+    "pengantar": "Di dunia sekolah, kampus, maupun pekerjaan, Anda tidak selalu bisa memilih format materi yang diberikan. Rahasia pembelajar elit bukanlah menghindari tugas tersebut, melainkan segera 'menerjemahkan' materi dari media Avoided (penghambat) ke dalam media Primary (pemicu utama) Anda dalam 10 menit pertama."
+  },
   "resource_stack_strategy_builder": {
-    "tahap_1_opener": "Pemicu Pemahaman Awal (Gunakan Top 1 Primary Resource untuk membuka bab baru).",
-    "tahap_2_deep_dive": "Pendalaman & Analisis (Gunakan Top 2/3 Primary/Secondary Resource untuk membedah detail materi).",
-    "tahap_3_consolidation": "Kunci Retensi & Uji Persiapan (Gunakan Practice Questions atau Flashcards untuk mengunci ingatan jelang ujian)."
+    "tahap_1_opener": "Pemicu Pemahaman Awal (Gunakan Top 1 Primary Resource untuk membuka bab baru tanpa tekanan hafalan).",
+    "tahap_2_deep_dive": "Pendalaman & Analisis (Gunakan Top 2 Primary/Secondary Resource untuk membedah detail logika materi).",
+    "tahap_3_consolidation": "Kunci Retensi & Uji Persiapan (Gunakan media penguji ingatan terbaik di profil Anda sebelum hari evaluasi).",
+    "blueprint_60_menit": {
+      "fase_1": {
+        "durasi": "Menit 00–10",
+        "nama": "OPENER (Pemicu Kognitif)",
+        "tujuan": "Menurunkan resistensi memulai belajar dan menangkap gambaran besar bab tanpa beban hafalan."
+      },
+      "fase_2": {
+        "durasi": "Menit 10–35",
+        "nama": "DEEP DIVE (Bedah Inti Materi)",
+        "tujuan": "Membangun pemahaman mendalam, mengurai logika sebab-akibat, dan mengklarifikasi bagian sulit."
+      },
+      "fase_3": {
+        "durasi": "Menit 35–50",
+        "nama": "ACTIVE CONSOLIDATION (Penguncian Memori)",
+        "tujuan": "Menguji apakah materi benar-benar masuk ke memori jangka panjang melalui pemanggilan aktif."
+      },
+      "fase_4": {
+        "durasi": "Menit 50–60",
+        "nama": "MICRO-REVIEW & COOLING DOWN",
+        "tujuan": "Mencatat 3 poin terpenting yang sudah dikuasai, menandai 1 titik yang masih ragu untuk sesi berikutnya, lalu istirahat tanpa layar."
+      }
+    },
+    "skenario_taktis": {
+      "mode_materi_baru": {
+        "judul": "Mode A: Menaklukkan Bab Baru / Materi Sulit",
+        "pola_waktu": "40% Opener & Visualisasi Konsep ➔ 45% Deep Dive ➔ 15% Cek Pemahaman Awal",
+        "aturan_emas": "Jangan langsung menghafal atau mengerjakan soal tersulit. Fokus membangun intuisi 'mengapa ini bekerja' menggunakan Top 1 & Top 2 Anda terlebih dahulu."
+      },
+      "mode_persiapan_ujian": {
+        "judul": "Mode B: Akselerasi Persiapan Ujian (H-7 s.d. H-1)",
+        "pola_waktu": "15% Ulas Peta Konsep/Ringkasan ➔ 65% Active Recall & Simulasi Uji ➔ 20% Bedah Error Log",
+        "aturan_emas": "Hentikan membaca ulang pasif. Alihkan mayoritas energi ke media konsolidasi dan fokus memperbaiki hanya 20% topik yang paling sering salah."
+      }
+    }
+  },
+  "rencana_eksperimen_14_hari": {
+    "pengantar": "Hasil asesmen psikometri hanya berdampak nyata jika diuji dalam rutinitas harian. Gunakan protokol 14 hari berikut pada 1–2 mata pelajaran/topik paling menantang untuk merasakan lonjakan efisiensi belajar Anda:",
+    "tahapan": [
+      {
+        "periode": "Hari 1–3: Audit & Pembersihan Hambatan",
+        "fokus": "Menghentikan Pemicu Mental Fatigue",
+        "aksi": "Identifikasi 1 mata pelajaran yang paling sering Anda tunda. Cek apakah Anda selama ini memulainya lewat media Avoided. Siapkan akses cepat (bookmark/buku/alat) untuk Top 3 Primary Resource Anda."
+      },
+      {
+        "periode": "Hari 4–7: Uji Coba Protokol Alchemist & Opener",
+        "fokus": "Mengganti Pintu Masuk Belajar",
+        "aksi": "Terapkan aturan '10 Menit Pertama Wajib Pakai Media Top 1'. Setiap kali guru/dosen memberi materi berformat Avoided, langsung praktikkan resep konversi pada Bagian VI sebelum mendalaminya."
+      },
+      {
+        "periode": "Hari 8–10: Eksekusi Penuh Blueprint 60 Menit",
+        "fokus": "Membangun Ritme 3-Step Learning Loop",
+        "aksi": "Jalankan minimal 3 sesi penuh Blueprint 60 Menit (Opener ➔ Deep Dive ➔ Consolidation ➔ Micro-Review) menggunakan timer. Catat berapa cepat Anda memahami bab dibanding kebiasaan lama."
+      },
+      {
+        "periode": "Hari 11–14: Evaluasi Retensi & Kalibrasi Stack",
+        "fokus": "Mengukur Dampak Nyata",
+        "aksi": "Uji daya ingat Anda pada materi minggu pertama tanpa melihat catatan. Pertahankan kombinasi media yang terbukti paling meningkatkan kecepatan paham dan kenyamanan fokus Anda."
+      }
+    ]
   }
 }
