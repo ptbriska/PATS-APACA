@@ -1,105 +1,830 @@
 {
   "kode_tes": "KK1",
+  "versi_rubrik": "2.0-premium",
+  "metadata_laporan": {
+    "psikolog_pj": "Tim Asesmen APACA",
+    "sipp": "-",
+    "catatan_reflektif": "Laporan psikometri ini bukanlah vonis atau label permanen yang membatasi identitas Anda sebagai pendidik. Dalam psikologi pendidikan modern, gaya mengajar dipandang sebagai 'repertoar peran'—seperangkat alat pedagogis yang secara alami paling nyaman Anda gunakan saat ini. Pendidik yang paling berdampak bukanlah mereka yang memaksakan satu gaya ideal untuk semua situasi, melainkan mereka yang sadar penuh akan kecenderungan alaminya, memaksimalkan kekuatannya, dan tahu kapan harus melenturkan pendekatan demi menjawab kebutuhan unik peserta didik di hadapannya."
+  },
+  "diferensiasi_profil": {
+    "Terspesialisasi": {
+      "label": "Profil Terspesialisasi (Diferensiasi Tajam)",
+      "deskripsi": "Sebaran skor Anda menunjukkan perbedaan yang sangat tegas antara gaya dominan dan gaya terendah. Anda memiliki identitas mengajar yang kuat, konsisten, dan mudah dikenali siswa. Kekuatan utamanya adalah kejelasan arah kelas; tantangan utamanya adalah melatih kelenturan saat menghadapi kelas dengan kebutuhan belajar yang kontras dengan gaya alami Anda."
+    },
+    "Moderat": {
+      "label": "Profil Terarah-Fleksibel (Diferensiasi Moderat)",
+      "deskripsi": "Anda memiliki kecenderungan utama yang jelas, namun tetap menyimpan kapasitas yang cukup sehat pada beberapa gaya pendukung. Ini merupakan zona psikometri yang produktif: Anda punya karakter mengajar yang stabil, sekaligus memiliki ruang adaptasi yang baik untuk berganti pendekatan sesuai tingkat kesulitan materi."
+    },
+    "Generalis_Adaptif": {
+      "label": "Profil Generalis Adaptif (Sebaran Merata)",
+      "deskripsi": "Kelima dimensi gaya mengajar Anda berada pada rentang skor yang relatif berdekatan. Anda cenderung situasional dan mampu berpindah peran—dari instruktur hingga fasilitator—tergantung konteks kelas. Perhatian utamanya adalah memastikan siswa tetap menangkap ekspektasi yang konsisten agar perpindahan gaya Anda tidak dipersepsikan sebagai perubahan standar yang mendadak."
+    }
+  },
+  "spektrum_orientasi": {
+    "Teacher_Centered": {
+      "label": "Orientasi Direktif (Berpusat pada Pendidik)",
+      "posisi": "Kutub Direktif-Terstruktur",
+      "deskripsi": "Bobot terbesar gaya mengajar Anda terkonsentrasi pada kendali struktur, kedalaman transmisi materi, dan kejelasan standar. Anda berperan sebagai arsitek utama alur belajar yang memastikan tidak ada konsep inti yang meleset dari target kurikulum.",
+      "iklim_kelas": "Kelas cenderung tertib, padat informasi, terprediksi, dan efisien secara waktu. Siswa merasa aman karena tahu persis apa yang harus dipelajari dan bagaimana cara mengerjakannya.",
+      "strategi_penyeimbang": "Sisipkan ruang suara siswa sebesar 15-20% di tiap pertemuan melalui pertanyaan terbuka atau proyek mini agar keteraturan kelas tidak berubah menjadi kepasifan kognitif."
+    },
+    "Seimbang_Adaptif": {
+      "label": "Orientasi Transisional-Adaptif (Seimbang)",
+      "posisi": "Zona Jembatan & Kalibrasi",
+      "deskripsi": "Anda memiliki keseimbangan yang sehat antara peran pemberi struktur dan pemberi ruang eksplorasi. Anda mampu memberi pijakan konsep yang kuat di awal, lalu perlahan melepas kendali saat siswa mulai siap berpikir mandiri.",
+      "iklim_kelas": "Kelas terasa dinamis namun tetap terkendali. Siswa mendapatkan kombinasi antara bimbingan yang jelas, contoh nyata, dan kesempatan berkontribusi aktif dalam proses belajar.",
+      "strategi_penyeimbang": "Pertajam kepekaan membaca kesiapan kelas (readiness): gunakan mode direktif saat mengenalkan materi fondasi baru, dan geser ke mode eksploratif saat masuk tahap aplikasi."
+    },
+    "Student_Centered": {
+      "label": "Orientasi Partisipatif-Otonom (Berpusat pada Siswa)",
+      "posisi": "Kutub Eksploratif-Mandiri",
+      "deskripsi": "Bobot terbesar gaya mengajar Anda bertumpu pada pemberdayaan, diskusi kritis, dan kemandirian peserta didik. Anda memandang kelas sebagai laboratorium gagasan di mana siswa membangun pemahamannya sendiri melalui interaksi dan pengalaman.",
+      "iklim_kelas": "Kelas terasa hidup, demokratis, penuh dialog, dan memicu inisiatif tinggi. Siswa yang mandiri akan berkembang sangat pesat dan berani mengemukakan gagasan orisinal.",
+      "strategi_penyeimbang": "Perkuat kerangka kerja awal (rubrik, batas waktu bertahap, dan rangkuman konsep inti di akhir sesi) agar siswa dengan kematangan belajar rendah tidak kehilangan pegangan di tengah kebebasan belajar."
+    }
+  },
   "rubrik_deskripsi": {
     "Pakar": {
       "judul": "Gaya Mengajar Pakar (Expert)",
-      "deskripsi": "Pendidik dengan kecenderungan Pakar berfokus penuh pada penguasaan materi, kedalaman keilmuan, serta transmisi pengetahuan yang akurat dan berstandar tinggi. Anda menempatkan diri sebagai sumber informasi utama dan memastikan bahwa setiap konsep disampaikan secara komprehensif tanpa mengabaikan fakta-fakta penting.",
+      "tagline": "Penjaga Kedalaman Keilmuan & Transmisi Pengetahuan Presisi",
+      "deskripsi": "Pendidik dengan kecenderungan Pakar menempatkan penguasaan substansi, ketepatan ilmiah, dan kedalaman konseptual sebagai jantung dari proses pendidikan. Saat menyiapkan pembelajaran, fokus utama Anda adalah memastikan tidak ada kekeliruan fakta, kerangka teori tersusun secara logis, dan materi yang disampaikan memiliki standar mutu yang dapat dipertanggungjawabkan.\n\nSumber kepuasan batin terbesar Anda muncul ketika melihat siswa benar-benar mengerti sebuah konsep yang rumit, mampu menggunakan terminologi secara tepat, dan menunjukkan peningkatan kapasitas intelektual yang nyata. Anda menghargai kerja keras mental, ketelitian berpikir, serta rasa ingin tahu yang serius terhadap ilmu pengetahuan.\n\nDalam memandang peserta didik, Anda secara alami melihat mereka sebagai individu yang berpotensi tumbuh tinggi jika dibekali fondasi ilmu yang benar dari sumber yang kompeten. Karena komitmen Anda pada akurasi sangat kuat, Anda sering merasa bertanggung jawab penuh memastikan seluruh materi tuntas tersampaikan tanpa distorsi.",
       "kelebihan": [
-        "Menjamin akurasi ilmiah dan kedalaman materi yang diajarkan.",
-        "Mampu memberikan penjelasan terstruktur untuk konsep-konsep yang rumit.",
-        "Membangun kredibilitas profesional yang tinggi di mata siswa dan institusi."
+        "Menjamin akurasi ilmiah dan kedalaman materi sehingga siswa membangun fondasi konsep yang kuat dan minim miskonsepsi.",
+        "Mampu membedah topik abstrak atau rumit menjadi alur penjelasan yang sistematis, logis, dan terstruktur.",
+        "Membangun kredibilitas akademik dan wibawa profesional yang tinggi di mata siswa, orang tua, maupun kolega institusi.",
+        "Menjadi rujukan intelektual yang efektif dalam mempersiapkan siswa menghadapi ujian berstandar tinggi, olimpiade, atau jenjang akademik lanjut.",
+        "Menularkan budaya berpikir berbasis data, literatur, dan argumen yang dapat diverifikasi."
       ],
       "potensi_risiko": [
-        "Berisiko membuat kelas berpusat pada guru (teacher-centered) sehingga siswa menjadi pasif.",
-        "Siswa yang memiliki kemampuan awal rendah mungkin merasa kewalahan atau terintimidasi oleh kompleksitas materi.",
-        "Berpotensi mengabaikan kebutuhan perkembangan emosional atau gaya belajar individual siswa."
+        "Berisiko terjebak dalam pola komunikasi satu arah (teacher-centered) yang membuat siswa lebih banyak mencatat ketimbang mengolah gagasan sendiri.",
+        "Fenomena 'Curse of Knowledge': karena Anda sangat menguasai materi, Anda rentan menganggap konsep dasar sebagai hal yang otomatis mudah dipahami siswa.",
+        "Siswa dengan kemampuan awal rendah atau kepercayaan diri rapuh dapat merasa terintimidasi untuk bertanya karena takut terlihat tidak mampu.",
+        "Terlalu fokus mengejar kelengkapan cakupan materi hingga mengorbankan ruang jeda, refleksi emosional, atau cek pemahaman di tengah sesi."
       ],
-      "rekomendasi": "Gunakan pendekatan 'Chunking' (memecah materi kompleks menjadi bagian-bagian kecil) dan selingi ceramah dengan pertanyaan pemantik diskusi. Dorong siswa untuk mengaitkan teori dengan konteks kehidupan sehari-hari.",
+      "perspektif_tersembunyi_siswa": "Di balik kekaguman mereka terhadap luasnya wawasan Anda, sebagian siswa mungkin diam-diam berpikir: 'Beliau sangat pintar, tapi aku takut pertanyaanku terdengar bodoh jika aku memotong penjelasan. Lebih aman aku diam, catat saja dulu, nanti cari paham sendiri di rumah.'",
+      "burnout_profile": {
+        "pemicu": [
+          "Menghadapi kelas yang tampak apatis, tidak membaca bahan pra-kelas, atau hanya menginginkan jawaban instan tanpa mau memahami konsep.",
+          "Keterbatasan jam mengajar yang memaksa materi penting dipangkas secara drastis.",
+          "Tuntutan administratif atau kebijakan kurikulum yang dianggap menurunkan standar kedalaman akademik."
+        ],
+        "gejala_awal": [
+          "Nada penjelasan menjadi semakin cepat, padat, dan terasa seperti mengejar target silabus.",
+          "Muncul rasa kesal internal saat siswa berulang kali menanyakan hal mendasar yang sudah dijelaskan.",
+          "Kecenderungan menarik diri dari diskusi ringan kelas dan hanya fokus menuntaskan paparan slide."
+        ],
+        "pemulihan": "Izinkan diri Anda menurunkan ambisi 'menyampaikan 100% materi' menjadi 'memastikan 3 konsep inti benar-benar melekat'. Luangkan waktu menyalurkan gairah keilmuan Anda di forum sejawat, riset, atau tulisan agar ekspektasi kedalaman tidak seluruhnya dibebankan ke kapasitas siswa pemula."
+      },
+      "kecocokan_siswa": {
+        "berkembang_pesat": [
+          {
+            "tipe": "Siswa Kompetitif & Berorientasi Prestasi",
+            "alasan": "Mereka menyukai standar tinggi, materi kaya referensi, dan tantangan intelektual yang membedakan mereka dari rata-rata."
+          },
+          {
+            "tipe": "Siswa Mandiri dengan Minat Akademik Kuat",
+            "alasan": "Mereka mampu menyerap paparan padat dan memanfaatkannya untuk eksplorasi pengetahuan lebih dalam."
+          }
+        ],
+        "rawan_bentrok": [
+          {
+            "tipe": "Siswa Penghindar (Avoidant) & Mudah Cemas",
+            "tantangan": "Kepadatan materi dan ekspektasi presisi membuat mereka cepat merasa gagal sebelum mencoba.",
+            "jembatan": "Mulai setiap topik baru dari analogi keseharian yang sangat sederhana sebelum memperkenalkan istilah teknis."
+          },
+          {
+            "tipe": "Siswa Kolaboratif-Kinestetik",
+            "tantangan": "Cepat kehilangan fokus jika durasi penjelasan teoritis berlangsung lebih dari 15 menit tanpa aktivitas fisik atau diskusi.",
+            "jembatan": "Terapkan jeda interaksi singkat setiap 10-12 menit berupa studi kasus mikro atau diskusi berpasangan."
+          }
+        ]
+      },
+      "area_pengembangan_rendah": {
+        "akar_penghindaran": "Anda mungkin sengaja menghindari posisi sebagai 'pusat informasi' karena tidak ingin kelas terasa kaku, membosankan, atau terlalu menggurui, atau Anda lebih memprioritaskan keterlibatan rasa dan pengalaman siswa dibanding hafalan teori.",
+        "dampak_jika_rendah": "Diskusi kelas bisa terasa hangat dan aktif, namun siswa berisiko pulang tanpa kerangka teori yang kokoh, definisi yang presisi, atau standar jawaban ilmiah yang jelas saat menghadapi evaluasi terstandar.",
+        "situasi_wajib_pinjam": [
+          "Saat memperkenalkan fondasi materi baru yang sarat istilah teknis dan rawan miskonsepsi jika ditebak sendiri oleh siswa.",
+          "Di 10 menit terakhir sesi diskusi untuk merangkum, meluruskan konsep yang keliru, dan mengunci kesimpulan ilmiah.",
+          "Ketika siswa menghadapi persiapan ujian formal yang menuntut ketepatan definisi dan kedalaman analisis."
+        ],
+        "latihan_aktivasi": "Biasakan menutup setiap sesi aktif dengan 'Ringkasan 3 Pilar Konsep' tertulis yang menyajikan definisi baku dan referensi valid secara ringkas."
+      },
+      "rekomendasi": "Terapkan prinsip 'Less Coverage, Deeper Mastery' dengan teknik Chunking (memecah penjelasan berat menjadi blok 10-12 menit) yang diselingi pertanyaan cek pemahaman non-mengancam. Geser sebagian peran dari 'penyampai jawaban' menjadi 'penunjuk cara berpikir' agar siswa ikut aktif membangun struktur ilmunya.",
       "metode_ajar_disarankan": [
-        "Problem-Based Learning (PBL)",
-        "Diskusi Studi Kasus",
-        "Kuliah Interaktif & Analisis Literatur"
+        {
+          "nama": "Interactive Mini-Lecture (Aturan 10:2)",
+          "tujuan": "Menjaga kedalaman materi tanpa membuat kapasitas memori kerja siswa jenuh.",
+          "eksekusi": "Sampaikan konsep inti selama 10 menit, lalu beri jeda 2 menit bagi siswa untuk merangkum dengan bahasa sendiri ke teman sebelahnya."
+        },
+        {
+          "nama": "Problem-Based Learning (PBL) Berbasis Kasus Nyata",
+          "tujuan": "Menjembatani teori tingkat tinggi dengan konteks kehidupan sehari-hari.",
+          "eksekusi": "Sajikan satu dilema/kasus nyata di awal sesi agar siswa merasa 'butuh' teori Anda sebagai alat untuk memecahkan masalah tersebut."
+        },
+        {
+          "nama": "Concept Mapping & Analisis Literatur Terpandu",
+          "tujuan": "Melatih siswa melihat hubungan antar-konsep, bukan sekadar menghafal potongan fakta.",
+          "eksekusi": "Minta siswa menyusun peta konsep dari materi yang baru dijelaskan, lalu Anda memberi koreksi presisi pada simpul yang keliru."
+        }
+      ],
+      "skrip_komunikasi": [
+        {
+          "konteks": "Membuka Diskusi Tanpa Mengintimidasi Siswa",
+          "kalimat": "'Konsep ini memang agak menantang bahkan bagi saya dulu saat pertama mempelajarinya. Bagian mana dari penjelasan tadi yang paling terasa membingungkan atau belum masuk akal menurut kalian?'"
+        },
+        {
+          "konteks": "Memberi Instruksi Terstruktur dengan Hangat",
+          "kalimat": "'Sebelum kita masuk ke teori utamanya, coba luangkan 2 menit untuk menebak dulu jawabannya berdasarkan pengalaman kalian. Tidak perlu takut salah—tebakan awal itu justru membantu otak kita mengunci konsepnya nanti.'"
+        },
+        {
+          "konteks": "Memberi Umpan Balik Konstruktif pada Jawaban Kurang Tepat",
+          "kalimat": "'Logika awal yang kamu bangun sudah sangat dekat dengan alurnya. Sekarang mari kita per tajam satu langkah lagi di bagian konsep X—apa yang terjadi kalau variabel ini kita ubah?'"
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu": "Minggu 1",
+          "fokus": "Audit Rasio Bicara & Bahasa Tubuh",
+          "aksi": "Catat berapa menit Anda berbicara tanpa jeda di kelas, dan perhatikan menit ke berapa tatapan siswa mulai kosong.",
+          "indikator": "Anda mengetahui 'titik jenuh perhatian' rata-rata kelas Anda secara akurat."
+        },
+        {
+          "minggu": "Minggu 2",
+          "fokus": "Eksperimen Jeda 5 Detik (Wait-Time)",
+          "aksi": "Setelah melontarkan pertanyaan ke kelas, hitung dalam hati sampai 5 detik penuh sebelum menjawab sendiri atau menunjuk siswa.",
+          "indikator": "Minimal 2-3 siswa yang biasanya diam mulai berani mengangkat tangan atau merespons."
+        },
+        {
+          "minggu": "Minggu 3",
+          "fokus": "Penerapan Teknik Chunking 10:2",
+          "aksi": "Pecah satu sesi materi berat menjadi 3 blok 10 menit, dan selipkan 1 pertanyaan aplikasi keseharian di setiap pergantian blok.",
+          "indikator": "Siswa mampu menjelaskan ulang minimal 1 konsep inti dengan analogi mereka sendiri."
+        },
+        {
+          "minggu": "Minggu 4",
+          "fokus": "Exit Ticket Cek Miskonsepsi",
+          "aksi": "Di 3 menit terakhir kelas, minta siswa menuliskan satu hal yang paling paham dan satu hal yang masih kabur (boleh anonim).",
+          "indikator": "Anda mendapatkan peta miskonsepsi nyata untuk memperhalus pendekatan di pertemuan berikutnya."
+        }
       ]
     },
     "Otoritas Formal": {
       "judul": "Gaya Mengajar Otoritas Formal (Formal Authority)",
-      "deskripsi": "Pendidik dengan gaya Otoritas Formal mengutamakan struktur, tata tertib, standar baku, dan alur pembelajaran yang jelas. Anda mengelola kelas dengan kontrol yang kuat, memastikan setiap aturan dipatuhi, serta memberikan ekspektasi prosedur pembelajaran dan umpan balik yang terukur.",
+      "tagline": "Arsitek Struktur, Kedisiplinan & Standar Mutu Kelas",
+      "deskripsi": "Pendidik dengan kecenderungan Otoritas Formal meyakini bahwa pembelajaran yang efektif hanya dapat tumbuh di atas fondasi struktur, aturan yang jelas, dan ekspektasi yang terukur. Saat merancang kelas, Anda sangat teliti menyusun silabus, alur prosedur, batas waktu, serta kriteria penilaian sehingga tidak ada ruang abu-abu yang membingungkan peserta didik.\n\nKepuasan batin terbesar Anda lahir ketika kelas berjalan dengan tertib, siswa menghargai waktu, mengikuti prosedur secara bertanggung jawab, dan mencapai standar kompetensi yang telah ditetapkan bersama. Bagi Anda, ketegasan bukanlah bentuk ketidakramahan, melainkan wujud nyata dari kepedulian profesional agar siswa terbiasa menghadapi tuntutan disiplin di dunia nyata.\n\nDalam memandang siswa, Anda melihat mereka membutuhkan rambu-rambu yang kokoh agar energi belajarnya terarah dengan efisien. Anda merasa bertanggung jawab menjaga keadilan di kelas melalui penerapan aturan dan umpan balik yang objektif, konsisten, dan tidak tebang pilih.",
       "kelebihan": [
-        "Menciptakan lingkungan belajar yang sangat teratur, kondusif, dan bebas dari gangguan.",
-        "Menanamkan kedisiplinan, tanggung jawab, dan manajemen waktu yang baik pada siswa.",
-        "Sangat efektif untuk mengondisikan kelas besar atau materi yang membutuhkan kepatuhan prosedur ketat."
+        "Menciptakan iklim kelas yang tertib, aman, kondusif, dan bebas dari distraksi yang menghambat fokus belajar.",
+        "Menanamkan etos kerja, manajemen waktu, integritas, dan rasa tanggung jawab jangka panjang pada peserta didik.",
+        "Sangat efektif mengelola kelas berukuran besar, kurikulum padat, atau materi berisiko tinggi yang menuntut kepatuhan prosedur ketat.",
+        "Memberikan kejelasan ekspektasi dan rubrik penilaian yang objektif sehingga siswa tahu persis standar apa yang perlu dicapai.",
+        "Menjadi figur yang stabil dan dapat diandalkan, terutama bagi siswa yang membutuhkan kepastian struktur untuk merasa aman."
       ],
       "potensi_risiko": [
-        "Kekakuan aturan dapat mematikan kreativitas, fleksibilitas, dan keberanian siswa dalam bereksperimen.",
-        "Suasana kelas berisiko menjadi tegang jika kontrol diterapkan secara berlebihan tanpa kehangatan.",
-        "Siswa cenderung belajar karena takut pada sanksi ketimbang dorongan intrinsik."
+        "Aturan yang terlalu kaku berisiko mematikan keberanian siswa untuk bereksperimen, bertanya di luar pola, atau mengusulkan cara kreatif.",
+        "Suasana emosional kelas rentan terasa tegang dan transaksional jika ketegasan tidak diimbangi kehangatan relasional.",
+        "Siswa berpotensi mematuhi aturan semata karena takut sanksi atau demi nilai (motivasi ekstrinsik), bukan karena kesadaran belajar dari dalam.",
+        "Rentan terjadi konflik kekuasaan (power struggle) dengan siswa remaja atau peserta didik dewasa yang memiliki kebutuhan otonomi tinggi."
       ],
-      "rekomendasi": "Imbangi ketegasan aturan dengan pendekatan empati dan fleksibilitas terukur. Berikan penjelasan rasional di balik setiap aturan agar siswa memahami makna kedisiplinan tersebut.",
+      "perspektif_tersembunyi_siswa": "Meski mereka menghormati keadilan dan keteraturan kelas Anda, sebagian siswa mungkin diam-diam berpikir: 'Yang penting di kelas ini jangan sampai melanggar prosedur dan kumpulkan tepat waktu. Kalau punya ide agak beda, mending disimpan saja daripada dianggap menyalahi aturan.'",
+      "burnout_profile": {
+        "pemicu": [
+          "Siswa yang berulang kali terlambat, mengabaikan instruksi tertulis, atau meremehkan kesepakatan kelas.",
+          "Kebijakan institusi yang sering berubah mendadak tanpa SOP jelas atau atasan yang tidak konsisten menegakkan aturan.",
+          "Kelas yang terlalu gaduh atau sulit dikendalikan meskipun peringatan sudah diberikan."
+        ],
+        "gejala_awal": [
+          "Peningkatan volume suara, nada bicara yang lebih tajam, atau kalimat koreksi yang semakin absolut.",
+          "Kelelahan mental karena merasa harus terus-menerus 'berperan sebagai polisi kelas' sepanjang jam pelajaran.",
+          "Sulit memberi toleransi pada kesalahan administratif kecil yang sebenarnya tidak mengganggu substansi belajar."
+        ],
+        "pemulihan": "Bedakan antara 'Aturan Non-Negosiasi' (keselamatan, saling menghormati, integritas) dan 'Area Fleksibel' (gaya pengerjaan tugas, posisi duduk diskusi). Mengendurkan kontrol di area non-krusial akan sangat menghemat energi emosional Anda."
+      },
+      "kecocokan_siswa": {
+        "berkembang_pesat": [
+          {
+            "tipe": "Siswa Dependen (Butuh Panduan Jelas)",
+            "alasan": "Mereka merasa sangat tenang dan produktif saat langkah kerja, tenggat waktu, dan rubrik penilaian disampaikan secara rinci."
+          },
+          {
+            "tipe": "Siswa Partisipatif-Teratur",
+            "alasan": "Mereka menghargai keadilan aturan dan senang memenuhi ekspektasi terukur untuk meraih hasil optimal."
+          }
+        ],
+        "rawan_bentrok": [
+          {
+            "tipe": "Siswa Independen & Kreatif-Divergen",
+            "tantangan": "Merasa terkekang oleh format baku dan cenderung mempertanyakan atau melawan aturan yang terasa tidak dijelaskan alasannya.",
+            "jembatan": "Kunci standar hasil akhirnya (rubrik), tetapi beri kebebasan memilih cara atau media untuk mencapainya."
+          },
+          {
+            "tipe": "Siswa Sensitif secara Emosional",
+            "tantangan": "Nada koreksi yang tegas dan langsung sering disalahartikan sebagai penolakan personal terhadap diri mereka.",
+            "jembatan": "Sampaikan koreksi perilaku secara personal/privat dan pisahkan dengan tegas antara 'kesalahan tindakan' dan 'nilai diri siswa'."
+          }
+        ]
+      },
+      "area_pengembangan_rendah": {
+        "akar_penghindaran": "Anda cenderung menghindari gaya ini karena ingin menjaga hubungan yang hangat, setara, dan akrab dengan siswa, serta khawatir ketegasan aturan akan membuat kelas terasa dingin atau menakutkan.",
+        "dampak_jika_rendah": "Batas antara keramahan dan ketegasan bisa kabur; jadwal pelajaran mudah molor, instruksi tugas sering menimbulkan kebingungan standar, dan siswa yang kurang disiplin dapat mengganggu hak belajar teman lainnya.",
+        "situasi_wajib_pinjam": [
+          "Di pertemuan pertama semester untuk menetapkan kontrak belajar, batas waktu, dan standar penilaian yang transparan.",
+          "Saat suasana kelas mulai tidak kondusif atau ada perilaku yang mengganggu rasa aman siswa lain.",
+          "Ketika membimbing materi yang memiliki prosedur keselamatan atau alur kerja berurutan yang tidak boleh dilompati."
+        ],
+        "latihan_aktivasi": "Biasakan menulis 3 ekspektasi kunci dan tenggat waktu secara visual di papan/slide sebelum tugas dimulai, lalu pegang teguh kesepakatan tersebut secara tenang tanpa emosi."
+      },
+      "rekomendasi": "Transformasikan gaya dari 'Otoritas Kontrol' menuju 'Otoritas Berwibawa yang Empatik' (Authoritative Teaching). Pertahankan standar tinggi Anda, namun selalu sertakan rasional ('mengapa aturan ini penting bagi masa depan mereka') serta berikan pilihan terkendali dalam batas struktur yang aman.",
       "metode_ajar_disarankan": [
-        "Direct Instruction (Pengajaran Langsung)",
-        "Drill & Practice (Latihan Terstruktur)",
-        "Simulasi Prosedural & Demonstrasi Operasional"
+        {
+          "nama": "Direct Instruction dengan Rubrik Transparan",
+          "tujuan": "Memaksimalkan kekuatan struktur Anda agar siswa mencapai penguasaan bertahap yang jelas.",
+          "eksekusi": "Bagikan rubrik penilaian sebelum tugas dikerjakan, lalu beri contoh hasil kerja yang memenuhi standar tinggi vs. yang perlu diperbaiki."
+        },
+        {
+          "nama": "Structured Choice Board (Pilihan Terkendali)",
+          "tujuan": "Memberi rasa otonomi kepada siswa tanpa mengorbankan standar kompetensi kelas.",
+          "eksekusi": "Tetapkan 1 tujuan belajar dan 1 batas waktu baku, tetapi izinkan siswa memilih 1 dari 3 format tugas yang sudah Anda setujui."
+        },
+        {
+          "nama": "Simulasi Prosedural & Drill Terjadwal",
+          "tujuan": "Melatih ketelitian dan kepatuhan langkah kerja secara konkret dan aktif.",
+          "eksekusi": "Gunakan daftar periksa (checklist) berpasangan agar siswa saling mengecek akurasi prosedur sebelum dinilai oleh Anda."
+        }
+      ],
+      "skrip_komunikasi": [
+        {
+          "konteks": "Menjelaskan Aturan Tanpa Terkesan Otoriter",
+          "kalimat": "'Kita sepakat mengumpulkan tugas pukul 17.00 bukan untuk mempersulit kalian, melainkan agar kalian terbiasa menjaga komitmen waktu—dan agar saya punya cukup ruang memberi umpan balik detail untuk tiap karya kalian.'"
+        },
+        {
+          "konteks": "Mengoreksi Perilaku Kelas Secara Tegas namun Bermartabat",
+          "kalimat": "'Saya menghargai antusiasme kalian berdiskusi. Saat ini kita butuh fokus penuh selama 7 menit untuk instruksi inti agar tidak ada yang bingung saat praktik. Setelah ini, ruang diskusi saya buka kembali.'"
+        },
+        {
+          "konteks": "Memberi Umpan Balik yang Membangun Kemandirian",
+          "kalimat": "'Secara struktur dan ketepatan waktu, pekerjaanmu sudah memenuhi standar utama. Agar nilaimu naik ke level unggul, coba tambahkan perspektif atau contoh orisinalmu sendiri di bagian analisis.'"
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu": "Minggu 1",
+          "fokus": "Pemetaan Aturan Esensial vs. Fleksibel",
+          "aksi": "Tulis semua aturan kelas Anda, lalu tandai mana 3 aturan mutlak (non-negosiasi) dan mana 2 aturan yang boleh diberi ruang kelonggaran.",
+          "indikator": "Anda punya peta batas tegas yang lebih ringan dijalankan tanpa ketegangan berlebih."
+        },
+        {
+          "minggu": "Minggu 2",
+          "fokus": "Komunikasi 'Why Behind The Rule'",
+          "aksi": "Setiap kali menyampaikan prosedur atau larangan, wajib tambahkan satu kalimat penjelasan manfaatnya bagi siswa.",
+          "indikator": "Resistensi atau gerutuan siswa terhadap aturan menurun secara nyata."
+        },
+        {
+          "minggu": "Minggu 3",
+          "fokus": "Implementasi Pilihan Terkendali",
+          "aksi": "Berikan satu penugasan dengan standar rubrik tetap, namun bebaskan siswa memilih 2-3 opsi topik atau format penyajian.",
+          "indikator": "Variasi kreativitas hasil kerja siswa meningkat tanpa melanggar batas waktu."
+        },
+        {
+          "minggu": "Minggu 4",
+          "fokus": "Keseimbangan Rasio Apresiasi & Koreksi",
+          "aksi": "Terapkan target minimal 3 apresiasi spesifik atas kedisiplinan/usaha siswa untuk setiap 1 koreksi yang Anda sampaikan.",
+          "indikator": "Iklim kelas terasa jauh lebih hangat dan suportif dengan tingkat ketertiban yang tetap terjaga."
+        }
       ]
     },
     "Model Personal": {
       "judul": "Gaya Mengajar Model Personal (Personal Model)",
-      "deskripsi": "Pendidik dengan gaya Model Personal mengajar melalui pendekatan 'Learning by Example' (memberi teladan). Anda memandu siswa dengan cara mendemonstrasikan secara langsung langkah-langkah kerja, membagikan pengalaman praktis, serta mendorong siswa untuk mengamati, meniru, dan mempraktikkannya.",
+      "tagline": "Teladan Nyata, Mentor Praktis & Jembatan Teori ke Aksi",
+      "deskripsi": "Pendidik dengan kecenderungan Model Personal mengajar melalui kekuatan keteladanan langsung ('Learning by Example'). Bagi Anda, cara terbaik membuat siswa paham bukan sekadar menjelaskan aturan atau teori di atas kertas, melainkan menunjukkan secara nyata bagaimana Anda sendiri berpikir, memecahkan masalah, dan menjalankan keterampilan tersebut langkah demi langkah.\n\nKepuasan batin terbesar Anda hadir ketika menyaksikan siswa meniru langkah dengan percaya diri, memahami 'rasa' praktik di lapangan, dan perlahan mampu menghasilkan karya nyata dari tangannya sendiri. Anda sering membawa cerita pengalaman pribadi, studi lapangan, dan demonstrasi langsung agar materi terasa hidup dan membumi.\n\nDalam memandang peserta didik, Anda melihat mereka sebagai pemagang (apprentice) yang membutuhkan figur mentor yang hadir secara nyata, suportif, dan bersedia turun tangan membimbing langsung di samping mereka.",
       "kelebihan": [
-        "Memberikan gambaran konkret dan aplikasi nyata dari konsep yang dipelajari.",
-        "Mempermudah siswa memahami keterampilan psikomotorik atau teknis secara cepat.",
-        "Membangun hubungan mentoring yang erat melalui pembimbingan langsung."
+        "Menjadikan konsep abstrak terasa sangat konkret, mudah dibayangkan, dan langsung relevan dengan praktik dunia nyata.",
+        "Sangat efektif mempercepat penguasaan keterampilan teknis, psikomotorik, komunikasi, maupun prosedur kerja lapangan.",
+        "Membangun kedekatan psikologis, kepercayaan, dan hubungan mentoring yang otentik dengan peserta didik.",
+        "Memberikan teladan sikap kerja (ketekunan, cara menghadapi kesalahan, dan etika profesi) yang tidak bisa diajarkan lewat buku teks semata.",
+        "Berperan sebagai jembatan alami yang mampu merangkul siswa teori maupun siswa praktik sekaligus."
       ],
       "potensi_risiko": [
-        "Siswa berisiko menjadi 'fotokopi' guru dan takut mencoba cara alternatif di luar yang dicontohkan.",
-        "Dapat memicu ketergantungan siswa pada contoh yang diberikan sebelum berani mencoba sendiri.",
-        "Membutuhkan energi dan waktu ekstra dari guru untuk melakukan demonstrasi berulang."
+        "Siswa berisiko menjadi 'fotokopi' gaya guru dan ragu mengeksplorasi metode alternatif di luar apa yang dicontohkan.",
+        "Dapat menumbuhkan ketergantungan emosional maupun teknis—siswa selalu menunggu contoh atau validasi guru sebelum berani melangkah.",
+        "Sangat menguras energi fisik dan emosional guru karena tingginya intensitas demonstrasi langsung dan pendampingan personal.",
+        "Berisiko bias subjektif jika Anda secara tidak sadar menilai bahwa 'cara saya' adalah satu-satunya cara yang paling benar."
       ],
-      "rekomendasi": "Setelah memberikan demonstrasi dasar, beri ruang bagi siswa untuk memvariasikan atau mengoreksi pendekatan tersebut sesuai dengan gaya kreatif mereka sendiri.",
+      "perspektif_tersembunyi_siswa": "Siswa umumnya menyukai kehadiran Anda yang hangat dan membumi, namun sebagian mungkin diam-diam berpikir: 'Kalau melihat beliau mencontohkan kelihatannya mudah sekali, tapi pas aku coba sendiri bingung harus mulai dari mana. Lebih baik aku persis ikuti langkah beliau saja supaya aman.'",
+      "burnout_profile": {
+        "pemicu": [
+          "Rasio jumlah siswa yang terlalu besar sehingga Anda tidak sanggup membimbing secara personal satu per satu.",
+          "Kelelahan fisik akibat mengulang demonstrasi yang sama berkali-kali di banyak kelas paralel.",
+          "Rasa kecewa personal ketika siswa yang sudah dibimbing dengan sepenuh hati tampak tidak menghargai usaha tersebut."
+        ],
+        "gejala_awal": [
+          "Cepat merasa lelah secara fisik dan suara habis di tengah pekan mengajar.",
+          "Kecenderungan mengambil alih pekerjaan siswa ('sini biar saya contohkan lagi') karena tidak sabar melihat mereka tersendat.",
+          "Membawa beban pikiran tentang perkembangan individu siswa terus-menerus hingga ke rumah."
+        ],
+        "pemulihan": "Gunakan konsep 'Gradual Release of Responsibility' (Saya Lakukan -> Kita Lakukan -> Kamu Lakukan). Rekam demonstrasi dasar dalam video singkat atau lembar panduan visual agar energi Anda terfokus pada pendampingan tahap lanjut, bukan mengulang dasar."
+      },
+      "kecocokan_siswa": {
+        "berkembang_pesat": [
+          {
+            "tipe": "Siswa Visual-Kinestetik & Praktis",
+            "alasan": "Mereka belajar paling cepat lewat mengamati contoh nyata, cerita lapangan, dan langsung mempraktikkannya."
+          },
+          {
+            "tipe": "Siswa yang Butuh Koneksi Emosional & Figur Panutan",
+            "alasan": "Kehangatan dan keterbukaan pengalaman Anda menumbuhkan rasa aman serta motivasi meneladani."
+          }
+        ],
+        "rawan_bentrok": [
+          {
+            "tipe": "Siswa Analitis-Teoretis Murni",
+            "tantangan": "Terkadang merasa cerita pengalaman atau demonstrasi terlalu membumi dan menginginkan dasar teori formal yang lebih mendalam.",
+            "jembatan": "Kaitkan selalu setiap contoh praktis yang Anda bagikan dengan nama konsep/teori ilmiah yang mendasarinya."
+          },
+          {
+            "tipe": "Siswa Sangat Mandiri (Otonom)",
+            "tantangan": "Merasa proses pendampingan langkah-demi-langkah terlalu pelan atau membatasi cara eksperimen mereka sendiri.",
+            "jembatan": "Tunjukkan hasil akhir yang diharapkan, lalu beri tantangan: 'Ini cara saya—bisakah kamu menemukan cara lain yang lebih cepat?'"
+          }
+        ]
+      },
+      "area_pengembangan_rendah": {
+        "akar_penghindaran": "Anda cenderung menjaga jarak profesional secara tegas atau lebih nyaman bermain di ranah konsep abstrak dan diskusi sistemik daripada menampilkan diri atau mendemonstrasikan contoh secara personal.",
+        "dampak_jika_rendah": "Siswa mungkin memahami teori secara kognitif, tetapi kesulitan membayangkan 'seperti apa wujud nyata penerapan ilmu ini di lapangan' dan merasa jarak emosional dengan pendidik cukup jauh.",
+        "situasi_wajib_pinjam": [
+          "Saat siswa kebingungan menerjemahkan instruksi tugas menjadi langkah kerja pertama yang konkret.",
+          "Ketika mengajarkan keterampilan baru di mana siswa takut melakukan kesalahan—melihat guru berpikir terbuka ('think-aloud') sangat menurunkan kecemasan mereka.",
+          "Saat membangun kepercayaan awal di kelas baru yang masih canggung dan pasif."
+        ],
+        "latihan_aktivasi": "Cobalah teknik 'Think-Aloud Modeling' sekali seminggu: kerjakan 1 contoh soal/kasus di depan kelas sambil menyuarakan proses berpikir Anda (termasuk bagaimana Anda mengecek jika terjadi kekeliruan)."
+      },
+      "rekomendasi": "Lengkapi kekuatan demonstrasi Anda dengan strategi 'Fading Scaffolding'—setelah memberi satu contoh utuh, tahan dorongan untuk langsung membantu. Dorong siswa memodifikasi contoh Anda dan rayakan ketika mereka menemukan cara alternatif yang sama efektifnya.",
       "metode_ajar_disarankan": [
-        "Project-Based Learning (PjBL)",
-        "Praktikum Laboratorium / Studio",
-        "Coaching & Mentoring Praktis"
+        {
+          "nama": "Cognitive Apprenticeship (Think-Aloud Modeling)",
+          "tujuan": "Membuat siswa meniru cara berpikirnya, bukan sekadar menghafal gerakan atau hasil akhirnya.",
+          "eksekusi": "Saat mendemonstrasikan sesuatu, jelaskan secara lisan 'mengapa' Anda memilih langkah tersebut dan opsi apa yang sengaja Anda hindari."
+        },
+        {
+          "nama": "Project-Based Learning (PjBL) dengan Klinik Umpan Balik",
+          "tujuan": "Mengubah peran dari demonstrator tunggal menjadi mentor proyek nyata.",
+          "eksekusi": "Tunjukkan prototipe contoh di awal, lalu buka sesi konsultasi singkat per kelompok untuk meninjau progres karya orisinal mereka."
+        },
+        {
+          "nama": "Peer-Modeling (Siswa Jadi Teladan Sebaya)",
+          "tujuan": "Menghemat energi fisik Anda sekaligus melatih kemandirian siswa.",
+          "eksekusi": "Tunjuk 2-3 siswa yang sudah menguasai langkah dasar untuk mendemonstrasikan variasi cara mereka kepada kelompok kecil."
+        }
+      ],
+      "skrip_komunikasi": [
+        {
+          "konteks": "Mendorong Variasi Setelah Memberi Contoh",
+          "kalimat": "'Yang baru saja saya tunjukkan adalah satu cara yang biasa saya pakai. Sekarang giliran kalian—kalian boleh meniru kerangka dasarnya, tetapi saya justru sangat menantikan jika ada yang memodifikasinya dengan gaya kalian sendiri.'"
+        },
+        {
+          "konteks": "Menahan Diri Tidak Mengambil Alih Pekerjaan Siswa",
+          "kalimat": "'Kamu sudah berhasil melewati dua langkah pertama. Di titik macet ini, sebelum saya beri petunjuk, menurutmu dua kemungkinan apa yang bisa kamu coba dulu?'"
+        },
+        {
+          "konteks": "Menunjukkan Keteladanan Saat Menghadapi Kesalahan",
+          "kalimat": "'Perhatikan bagian ini—dulu saya juga sering keliru di titik yang sama. Begini cara saya mengecek ulang agar kesalahannya ketahuan sebelum terlambat.'"
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu": "Minggu 1",
+          "fokus": "Observasi Pola Ketergantungan",
+          "aksi": "Hitung berapa kali siswa meminta Anda mencontohkan ulang atau bertanya 'begini sudah benar belum, Pak/Bu?' sebelum mereka menyelesaikan 1 percobaan penuh.",
+          "indikator": "Anda mengenali di tahap mana siswa paling bergantung pada validasi Anda."
+        },
+        {
+          "minggu": "Minggu 2",
+          "fokus": "Penerapan Pola 'Tunjukkan 2 Cara'",
+          "aksi": "Saat memberi contoh di kelas, sengaja tampilkan 2 pendekatan berbeda untuk mencapai hasil yang sama.",
+          "indikator": "Siswa mulai sadar bahwa tidak hanya ada satu template tunggal untuk berhasil."
+        },
+        {
+          "minggu": "Minggu 3",
+          "fokus": "Delegasi Demonstrasi ke Siswa",
+          "aksi": "Minta 1-2 siswa mempraktikkan langkah kunci di depan kelas sementara Anda cukup menjadi narator atau pemberi penguatan.",
+          "indikator": "Energi fisik Anda lebih terjaga dan rasa percaya diri siswa meningkat drastis."
+        },
+        {
+          "minggu": "Minggu 4",
+          "fokus": "Dokumentasi Contoh Dasar",
+          "aksi": "Buat satu lembar panduan langkah visual atau video pendek 3 menit untuk materi yang paling sering Anda demonstrasikan berulang.",
+          "indikator": "Waktu tatap muka bisa lebih banyak dipakai untuk mentoring tingkat lanjut."
+        }
       ]
     },
     "Fasilitator": {
       "judul": "Gaya Mengajar Fasilitator (Facilitator)",
-      "deskripsi": "Pendidik dengan gaya Fasilitator berfokus pada pembelajaran yang berpusat pada siswa (student-centered). Anda bertindak sebagai pembimbing yang merangsang pemikiran kritis, mengajukan pertanyaan eksploratif, serta mendorong kolaborasi dan pemecahan masalah secara mandiri.",
+      "tagline": "Penggerak Pemikiran Kritis, Dialog & Keterlibatan Aktif",
+      "deskripsi": "Pendidik dengan kecenderungan Fasilitator menempatkan keaktifan berpikir dan suara peserta didik di pusat panggung pembelajaran. Anda percaya bahwa pengetahuan yang paling melekat bukanlah informasi yang disuapkan secara pasif, melainkan pemahaman yang ditemukan sendiri oleh siswa melalui pertanyaan kritis, diskusi, dan pemecahan masalah bersama.\n\nKepuasan batin terbesar Anda muncul saat kelas hidup oleh dialog yang sehat, siswa berani berbeda pendapat secara santun, saling mendengarkan, dan mengalami momen 'aha!' dari hasil analisis mereka sendiri. Anda melihat peran Anda layaknya seorang konduktor atau pemandu ekspedisi—membuka jalur pertanyaan dan menjaga ritme eksplorasi tanpa mendominasi percakapan.\n\nDalam memandang peserta didik, Anda menaruh respek tinggi pada kapasitas berpikir mereka. Anda melihat setiap siswa membawa pengalaman unik yang layak digali dan dikaitkan dengan materi pelajaran, sehingga tercipta ruang kelas yang inklusif dan demokratis.",
       "kelebihan": [
-        "Mengembangkan keterampilan berpikir tingkat tinggi (HOTS), analisis kritis, dan pemecahan masalah.",
-        "Meningkatkan motivasi intrinsik, rasa percaya diri, dan keterlibatan aktif siswa.",
-        "Menciptakan iklim kelas yang inklusif, demokratis, dan terbuka terhadap gagasan baru."
+        "Sangat efektif mengasah kemampuan berpikir tingkat tinggi (HOTS), analisis kritis, empati sosial, dan keberanian berpendapat.",
+        "Menumbuhkan motivasi intrinsik karena siswa merasa didengar, dihargai, dan dilibatkan sebagai subjek aktif pembelajaran.",
+        "Menciptakan iklim kelas yang inklusif, demokratis, dan aman secara psikologis untuk bertukar gagasan baru.",
+        "Mengembangkan keterampilan kolaborasi, komunikasi, dan negosiasi kelompok yang sangat dibutuhkan di abad ke-21.",
+        "Membuat sesi belajar terasa segar dan minim kebosanan karena tingginya variasi interaksi antar-peserta."
       ],
       "potensi_risiko": [
-        "Membutuhkan waktu pembelajaran yang relatif lebih lama dibanding metode langsung.",
-        "Siswa yang terbiasa disuapi informasi mungkin merasa bingung atau cemas tanpa instruksi rinci.",
-        "Berisiko melebar dari alur kurikulum jika diskusi tidak diarahkan secara efektif."
+        "Memerlukan alokasi waktu yang jauh lebih besar dibanding pengajaran langsung sehingga rawan tertinggal dari jadwal kurikulum padat.",
+        "Diskusi kelompok berisiko melebar ke luar topik inti atau didominasi oleh 2-3 siswa yang paling vokal saja.",
+        "Siswa yang terbiasa dengan pola belajar direktif atau memiliki kesiapan materi rendah sering merasa bingung, cemas, atau menganggap 'materinya tidak dijelaskan secara tuntas'.",
+        "Jika rangkuman konseptual di akhir sesi terlewat, siswa bisa pulang membawa banyak opini tanpa kejelasan mana kesimpulan yang benar secara ilmiah."
       ],
-      "rekomendasi": "Sediakan kerangka kerja (scaffolding) atau petunjuk awal yang jelas sebelum melepas siswa ke dalam diskusi atau pemecahan masalah yang kompleks.",
+      "perspektif_tersembunyi_siswa": "Banyak siswa merasa kelas Anda menyenangkan dan manusiawi, namun sebagian siswa yang pendiam atau berorientasi ujian mungkin diam-diam berpikir: 'Diskusinya seru sih, tapi sebenarnya jawaban pastinya yang mana ya untuk ujian nanti? Kadang aku bingung mana pendapat teman yang benar dan mana yang cuma opini.'",
+      "burnout_profile": {
+        "pemicu": [
+          "Menghadapi kelas yang sangat pasif, enggan merespons pertanyaan pemantik, dan hanya menunggu disuapi jawaban.",
+          "Tekanan target kurikulum atau sistem evaluasi berbasis hafalan yang tidak memberi ruang waktu untuk diskusi mendalam.",
+          "Dinamika kelompok siswa yang penuh konflik interpersonal atau ketimpangan partisipasi (free-rider)."
+        ],
+        "gejala_awal": [
+          "Kelelahan emosional karena terus berusaha 'menghidupkan energi ruangan' sendirian saat kelas dingin.",
+          "Frustrasi diam-diam dan akhirnya menyerah kembali ke mode ceramah penuh dengan rasa tidak puas.",
+          "Kehilangan kesabaran mendengar diskusi yang berputar-putar tanpa menyentuh substansi."
+        ],
+        "pemulihan": "Ingat bahwa keheningan kelas bukan selalu tanda kegagalan fasilitasi—sering kali siswa hanya butuh waktu berpikir tertulis terlebih dahulu sebelum bicara. Beri jeda bagi diri Anda dengan menggunakan format aktivitas terstruktur agar tidak seluruh beban energi kelas Anda pikul secara lisan."
+      },
+      "kecocokan_siswa": {
+        "berkembang_pesat": [
+          {
+            "tipe": "Siswa Kolaboratif & Partisipatif",
+            "alasan": "Mereka menyerap ilmu paling optimal melalui tukar gagasan, kerja kelompok, dan interaksi sosial yang hangat."
+          },
+          {
+            "tipe": "Siswa Kritis-Eksploratif",
+            "alasan": "Ruang pertanyaan terbuka memberi mereka kebebasan menguji asumsi dan menggali perspektif baru."
+          }
+        ],
+        "rawan_bentrok": [
+          {
+            "tipe": "Siswa Dependen & Berorientasi Kepastian Ujian",
+            "tantangan": "Merasa tidak aman tanpa catatan rapi dan jawaban final yang tegas dari guru.",
+            "jembatan": "Selalu tutup setiap sesi diskusi dengan 5 menit 'Kunci Konsep & Sintesis Resmi' secara tertulis di papan atau slide."
+          },
+          {
+            "tipe": "Siswa Introvert-Reflektif",
+            "tantangan": "Kalah cepat dalam diskusi kelas terbuka dan sering tampak pasif padahal pikirannya sangat dalam.",
+            "jembatan": "Gunakan metode 'Think-Pair-Share' (tulis sendiri 2 menit -> bahas berdua -> baru lempar ke forum besar)."
+          }
+        ]
+      },
+      "area_pengembangan_rendah": {
+        "akar_penghindaran": "Anda cenderung memandang diskusi terbuka sebagai metode yang boros waktu, sulit dikontrol arahnya, atau berisiko memunculkan miskonsepsi jika siswa dibiarkan berbicara terlalu banyak sebelum menguasai materi.",
+        "dampak_jika_rendah": "Kelas berisiko berjalan terlalu sunyi dan mekanis; Anda tidak pernah benar-benar tahu apakah siswa sungguh memahami materi atau sekadar mengangguk patuh, dan potensi berpikir kritis siswa kurang terlatih.",
+        "situasi_wajib_pinjam": [
+          "Ketika energi kelas mulai turun dan perhatian siswa buyar di pertengahan jam pelajaran.",
+          "Saat membahas topik yang sarat nilai, etika, studi kasus, atau memiliki lebih dari satu sudut pandang penyelesaian.",
+          "Ketika ingin mengecek kedalaman pemahaman siswa secara autentik sebelum melangkah ke bab berikutnya."
+        ],
+        "latihan_aktivasi": "Siapkan cukup 2 pertanyaan terbuka ('Mengapa...' atau 'Bagaimana jika...') di setiap rencana ajar Anda, dan wajibkan siswa berdiskusi berpasangan selama 3 menit sebelum Anda menjelaskan jawabannya."
+      },
+      "rekomendasi": "Perkuat kekuatan fasilitasi Anda dengan 'Scaffolding & Closure' (kerangka awal yang jelas + rangkuman pengunci di akhir). Dengan begitu, kebebasan berpikir siswa tetap tajam, tepat waktu, dan bermuara pada pemahaman konsep yang kokoh.",
       "metode_ajar_disarankan": [
-        "Inquiry-Based Learning",
-        "Debat & Diskusi Kelompok Interaktif",
-        "Small Group Problem Solving"
+        {
+          "nama": "Inquiry-Based Learning Terpandu",
+          "tujuan": "Menyalurkan rasa ingin tahu siswa dalam koridor kurikulum yang terukur.",
+          "eksekusi": "Berikan 1 pertanyaan utama dan 3 sumber data terkurasi, lalu bimbing siswa menarik kesimpulan berbasis bukti."
+        },
+        {
+          "nama": "Think-Pair-Share & Jigsaw Terstruktur",
+          "tujuan": "Memastikan siswa pendiam dan siswa vokal mendapat porsi kontribusi yang adil.",
+          "eksekusi": "Berikan waktu 2 menit menulis ide individu, 3 menit diskusi berpasangan, baru 5 menit sintesis di kelas besar."
+        },
+        {
+          "nama": "Socratic Seminar dengan Pengunci Sintesis",
+          "tujuan": "Melatih penalaran mendalam tanpa kehilangan kepastian kesimpulan akhir.",
+          "eksekusi": "Pimpin dialog dengan pertanyaan klarifikasi, lalu kunci 10 menit terakhir untuk menyepakati poin-poin inti secara tertulis."
+        }
+      ],
+      "skrip_komunikasi": [
+        {
+          "konteks": "Mengaktifkan Siswa Pendiam Tanpa Memaksa",
+          "kalimat": "'Sebelum kita buka ke forum besar, silakan tuliskan 1 kalimat pendapatmu di kertas dulu selama 90 detik, lalu tukarkan dengan teman di sebelahmu. Setelah itu kita dengar beberapa perspektif.'"
+        },
+        {
+          "konteks": "Mengembalikan Diskusi yang Mulai Melebar",
+          "kalimat": "'Poin yang baru muncul itu sangat menarik dan layak dibahas di kesempatan lain. Agar fokus kita hari ini tuntas tepat waktu, mari kita tarik kembali: bagaimana kaitannya dengan masalah utama kita tadi?'"
+        },
+        {
+          "konteks": "Mengunci Kepastian Konsep di Akhir Diskusi",
+          "kalimat": "'Dari seluruh argumen hebat yang kalian bangun hari ini, mari kita kunci 3 kesimpulan ilmiah yang menjadi pegangan utama kita untuk materi ini...'"
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu": "Minggu 1",
+          "fokus": "Pemetaan Dominasi Suara Kelas",
+          "aksi": "Amati siapa saja 3-4 siswa yang paling sering berbicara dan siapa yang belum pernah bersuara selama 1 pekan penuh.",
+          "indikator": "Anda punya daftar jelas siswa yang perlu dijembatani lewat diskusi berpasangan atau respon tertulis."
+        },
+        {
+          "minggu": "Minggu 2",
+          "fokus": "Disiplin Timer & Pengunci 5 Menit Akhir",
+          "aksi": "Pasang pengingat waktu agar diskusi selesai 5 menit sebelum bel, khusus untuk menulis 3 poin rangkuman resmi bersama.",
+          "indikator": "Siswa berorientasi struktur merasa lebih tenang karena punya catatan kesimpulan yang pasti."
+        },
+        {
+          "minggu": "Minggu 3",
+          "fokus": "Pembagian Peran dalam Kelompok",
+          "aksi": "Tetapkan peran konkret saat kerja kelompok (Moderator, Pencatat, Penjaga Waktu, Juru Bicara) agar tidak ada anggota pasif.",
+          "indikator": "Partisipasi antar-anggota kelompok jauh lebih merata dan konflik kerja berkurang."
+        },
+        {
+          "minggu": "Minggu 4",
+          "fokus": "Evaluasi Kualitas Pertanyaan Pemantik",
+          "aksi": "Tinjau ulang pertanyaan yang Anda pakai—ganti pertanyaan 'ya/tidak' menjadi pertanyaan perbandingan, evaluasi, atau skenario.",
+          "indikator": "Kedalaman argumen siswa meningkat dari sekadar opini singkat menjadi analisis berbasis alasan."
+        }
       ]
     },
     "Delegator": {
       "judul": "Gaya Mengajar Delegator (Delegator)",
-      "deskripsi": "Pendidik dengan gaya Delegator memberikan otonomi dan kebebasan penuh kepada siswa untuk merancang, mengelola, dan mengevaluasi kegiatan belajar mereka secara independen. Anda memosisikan diri sebagai konsultan eksternal yang baru memberi masukan saat diminta.",
+      "tagline": "Pemberdaya Otonomi, Kemandirian & Kepemimpinan Belajar",
+      "deskripsi": "Pendidik dengan kecenderungan Delegator memandang tujuan tertinggi pendidikan adalah melahirkan pembelajar mandiri yang tidak bergantung terus-menerus pada figur guru. Anda memberikan kepercayaan, ruang inisiatif, dan tanggung jawab penuh kepada siswa untuk merancang strategi kerja, mengelola waktu, hingga mengevaluasi kualitas hasil belajar mereka sendiri.\n\nKepuasan batin terbesar Anda terjadi ketika melihat siswa mampu melampaui ekspektasi tanpa harus diarahkan di setiap langkah—ketika mereka berani mengambil keputusan, memimpin tim, mencari sumber belajar sendiri, dan bertanggung jawab atas konsekuensi pilihannya. Anda memilih hadir sebagai konsultan strategis yang siap diajak berdiskusi saat siswa membutuhkan perspektif.\n\nDalam memandang peserta didik, Anda percaya penuh pada potensi kematangan dan daya juang mereka. Anda meyakini bahwa terlalu banyak mengintervensi justru akan menghambat tumbuhnya mentalitas dewasa dan kesiapan mereka menghadapi tantangan dunia nyata.",
       "kelebihan": [
-        "Sangat efektif dalam membentuk kemandirian, otonomi belajar, dan jiwa kepemimpinan siswa.",
-        "Mendorong kreativitas dan kapabilitas siswa dalam mengelola proyek kompleks secara otentik.",
-        "Mempersiapkan siswa menghadapi dunia kerja atau jenjang pendidikan tinggi yang menuntut inisiatif tinggi."
+        "Sangat ampuh membentuk kemandirian belajar (self-regulated learning), inisiatif tinggi, dan jiwa kepemimpinan autentik.",
+        "Membuka ruang maksimal bagi inovasi, kreativitas orisinal, dan pengelolaan proyek kompleks jangka panjang.",
+        "Mempersiapkan peserta didik secara realistis untuk dunia perguruan tinggi, riset, wirausaha, dan dunia kerja profesional.",
+        "Mengajarkan keterampilan metakognitif—siswa belajar cara merencanakan, memonitor, dan mengevaluasi proses belajarnya sendiri.",
+        "Menumbuhkan rasa kepemilikan (sense of ownership) yang tinggi terhadap karya yang mereka hasilkan."
       ],
       "potensi_risiko": [
-        "Siswa yang belum memiliki regulasi diri tinggi berisiko kehilangan arah atau gagal menyelesaikan tugas.",
-        "Guru dapat dipersepsikan pasif atau kurang bertanggung jawab jika melepas siswa terlalu dini.",
-        "Hasil kerja siswa bisa sangat bervariasi dari segi kualitas jika standar tidak dikawal."
+        "Siswa dengan regulasi diri rendah atau belum matang secara akademik berisiko tersesat, menunda tugas, hingga gagal menuntaskan proyek.",
+        "Jika komunikasi pendampingan kurang eksplisit, guru berisiko dipersepsikan pasif, melepas tanggung jawab, atau kurang peduli oleh siswa maupun orang tua.",
+        "Kualitas hasil belajar antar-siswa bisa sangat timpang—yang mandiri melesat jauh, sementara yang lemah makin tertinggal.",
+        "Kesalahan fatal pada proyek siswa sering baru terdeteksi di tahap akhir (saat pengumpulan) jika tidak ada titik pemeriksaan berkala."
       ],
-      "rekomendasi": "Lakukan evaluasi berkala (*check-in milestone*) secara terjadwal untuk memantau kemajuan proyek tanpa mengurangi kebebasan merancang milik siswa.",
+      "perspektif_tersembunyi_siswa": "Siswa yang matang merasa sangat dipercaya, namun siswa yang belum siap mandiri mungkin diam-diam berpikir: 'Kami diberi kebebasan penuh, tapi sejujurnya aku bingung standar bagusnya seperti apa. Aku takut salah jalan dari awal dan baru ketahuan saat nilai keluar.'",
+      "burnout_profile": {
+        "pemicu": [
+          "Rasa kecewa berat ketika kepercayaan penuh yang diberikan dibalas dengan tugas asal-asalan, plagiarisme, atau penundaan massal.",
+          "Tuntutan birokrasi sekolah atau orang tua yang menghendaki pola pengajaran serba dikontrol dan seragam.",
+          "Harus terus-menerus mendorong siswa yang pasif dan tidak memiliki inisiatif dasar."
+        ],
+        "gejala_awal": [
+          "Muncul sikap sinis atau menarik diri secara emosional ('biar saja mereka belajar dari kegagalannya sendiri').",
+          "Menurunnya frekuensi pengecekan progres karena merasa capek mengingatkan tanggung jawab dasar.",
+          "Ketidakpuasan terhadap standar kualitas akhir karya siswa yang terasa jauh di bawah potensi."
+        ],
+        "pemulihan": "Pahami bahwa kemandirian bukanlah prasyarat awal, melainkan hasil dari latihan bertahap. Membangun 'pagar pengaman' berupa jadwal check-in singkat tidak akan mengurangi otonomi siswa—justru menyelamatkan Anda dari kekecewaan di garis akhir."
+      },
+      "kecocokan_siswa": {
+        "berkembang_pesat": [
+          {
+            "tipe": "Siswa Independen & Berinisiatif Tinggi",
+            "alasan": "Mereka mencintai kebebasan mengatur ritme kerja dan terdorong menghasilkan karya orisinal melampaui standar minimal."
+          },
+          {
+            "tipe": "Peserta Didik Dewasa / Jenjang Lanjut",
+            "alasan": "Mereka sudah memiliki kematangan regulasi diri dan menghargai perlakuan yang setara serta penuh kepercayaan."
+          }
+        ],
+        "rawan_bentrok": [
+          {
+            "tipe": "Siswa Dependen & Penghindar (Avoidant)",
+            "tantangan": "Kebebasan tanpa tahapan rinci memicu kelumpuhan keputusan (analysis paralysis) dan penundaan kronis.",
+            "jembatan": "Pecah proyek besar menjadi 3-4 milestone mingguan kecil dengan daftar periksa sederhana yang wajib disetujui sebelum lanjut."
+          },
+          {
+            "tipe": "Siswa Perfeksionis yang Mudah Cemas",
+            "tantangan": "Tanpa kriteria ekspektasi yang jelas, mereka takut hasil kerjanya tidak sesuai selera guru.",
+            "jembatan": "Sediakan rubrik standar mutu yang eksplisit di hari pertama dan tawarkan jam konsultasi (office hours) terjadwal."
+          }
+        ]
+      },
+      "area_pengembangan_rendah": {
+        "akar_penghindaran": "Anda cenderung khawatir bahwa melepaskan kendali kepada siswa akan membuat kualitas hasil menurun, waktu terbuang, atau siswa belum cukup mampu mengelola tanggung jawabnya sendiri.",
+        "dampak_jika_rendah": "Siswa mungkin berhasil baik selama berada di bawah pengawasan Anda, tetapi kesulitan mengambil keputusan mandiri saat tugas tidak lagi disertai petunjuk langkah demi langkah.",
+        "situasi_wajib_pinjam": [
+          "Pada proyek penutup semester atau tugas terapan di mana siswa sudah menguasai materi fondasi.",
+          "Saat membimbing siswa berbakat atau berkemampuan tinggi yang mulai jenuh dengan instruksi yang terlalu rinci.",
+          "Ketika ingin melatih keterampilan manajemen proyek, riset mandiri, dan tanggung jawab tim."
+        ],
+        "latihan_aktivasi": "Mulailah dari 'Delegasi Mikro': berikan satu tugas kecil di mana Anda hanya menentukan tujuan akhir dan batas waktu, lalu biarkan siswa menyusun sendiri pembagian peran dan rencana kerjanya."
+      },
+      "rekomendasi": "Terapkan model 'Otonomi Terkawal' (Structured Autonomy). Pertahankan ruang kebebasan merancang milik siswa, namun kunci 3 hal di awal: rubrik standar hasil akhir, 2-3 titik pemeriksaan progres (*milestone check-in*), dan akses konsultasi aktif sehingga siswa merasa dipercaya sekaligus tetap dikawal.",
       "metode_ajar_disarankan": [
-        "Independent Study / Riset Mandiri",
-        "Proyek Kolaboratif Jangka Panjang",
-        "Self-Directed Learning Projects"
+        {
+          "nama": "Milestone-Based Project Learning",
+          "tujuan": "Menjaga otonomi penuh siswa sembari mencegah kegagalan di menit akhir.",
+          "eksekusi": "Bagi proyek mandiri menjadi 3 pos pemeriksaan (Proposal Singkat -> Draf/Prototipe -> Presentasi Akhir) dengan umpan balik singkat di tiap pos."
+        },
+        {
+          "nama": "Self-Directed Learning Contract",
+          "tujuan": "Melatih siswa bertanggung jawab pada target yang mereka rancang sendiri.",
+          "eksekusi": "Minta siswa menuliskan target pribadi, daftar sumber belajar, jadwal kerja, dan cara mereka mengukur keberhasilan proyeknya."
+        },
+        {
+          "nama": "Peer-Review & Konsultasi Klinik Terjadwal",
+          "tujuan": "Menghadirkan kontrol kualitas tanpa Anda harus mengawasi secara mikro.",
+          "eksekusi": "Jadwalkan sesi 10 menit per kelompok di mana Anda berperan sebagai 'konsultan proyek' yang memberi pertanyaan tajam atas draf mereka."
+        }
+      ],
+      "skrip_komunikasi": [
+        {
+          "konteks": "Menyerahkan Otonomi dengan Ekspektasi yang Jelas",
+          "kalimat": "'Saya mempercayakan sepenuhnya strategi dan desain proyek ini kepada tim kalian. Pagar kita hanya dua: memenuhi 4 kriteria di rubrik ini dan kita akan melakukan check-in progres 10 menit pada hari Kamis.'"
+        },
+        {
+          "konteks": "Melakukan Check-In Tanpa Terkesan Mengontrol Mikro",
+          "kalimat": "'Bagaimana perkembangan rencana yang kalian buat pekan lalu? Bagian mana yang berjalan lancar, dan hambatan spesifik apa yang kalian butuhkan dari saya sebagai konsultan hari ini?'"
+        },
+        {
+          "konteks": "Mengarahkan Siswa yang Terlihat Bingung Memulai",
+          "kalimat": "'Wajar kalau di awal terasa luas. Jangan pikirkan hasil akhirnya dulu—coba pilih 1 langkah kecil yang paling mungkin kamu selesaikan dalam 48 jam ke depan, lalu tunjukkan ke saya.'"
+        }
+      ],
+      "rencana_aksi_30_hari": [
+        {
+          "minggu": "Minggu 1",
+          "fokus": "Pemetaan Kesiapan Kemandirian Siswa",
+          "aksi": "Kelompokkan secara mental siswa mana yang sudah siap dilepas penuh dan mana yang masih butuh struktur tahapan awal.",
+          "indikator": "Anda tidak lagi menyamaratakan tingkat kebebasan pada siswa dengan kesiapan berbeda."
+        },
+        {
+          "minggu": "Minggu 2",
+          "fokus": "Penerapan Kontrak Milestone 3 Tahap",
+          "aksi": "Pada tugas mandiri berikutnya, wajibkan pengumpulan draf awal (25% progres) untuk dicek cepat sebelum siswa lanjut ke tahap final.",
+          "indikator": "Kesalahan arah proyek terdeteksi lebih dini dan kualitas hasil akhir meningkat signifikan."
+        },
+        {
+          "minggu": "Minggu 3",
+          "fokus": "Sesi 'Konsultasi Wajib' 5 Menit",
+          "aksi": "Jadwalkan 5 menit tatap muka singkat per siswa/kelompok di tengah proyek agar siswa pasif tetap tersentuh bimbingan Anda.",
+          "indikator": "Tidak ada lagi siswa yang 'menghilang' hingga tenggat pengumpulan tiba."
+        },
+        {
+          "minggu": "Minggu 4",
+          "fokus": "Refleksi Metakognitif Pasca-Tugas",
+          "aksi": "Tambahkan 2 pertanyaan refleksi di akhir proyek: 'Strategi apa yang paling berhasil?' dan 'Apa yang akan kamu ubah di proyek berikutnya?'",
+          "indikator": "Siswa benar-benar menyerap pelajaran tentang cara mengelola diri, bukan sekadar menyelesaikan tugas."
+        }
       ]
+    }
+  },
+  "kombinasi_arketipe": {
+    "Pakar|Otoritas Formal": {
+      "nama_arketipe": "The Academic Architect (Arsitek Akademis)",
+      "tagline": "Kedalaman Ilmu Berpadu dengan Ketertiban Sistem yang Presisi",
+      "ringkasan": "Anda memadukan penguasaan substansi yang tinggi dengan tata kelola kelas yang sangat terstruktur. Kelas Anda beroperasi layaknya institusi ilmiah yang tertib, padat gizi intelektual, dan memiliki standar pencapaian yang tidak main-main.",
+      "sinergi": "Otoritas Formal memastikan lingkungan kelas tetap tenang dan kondusif sehingga penjelasan mendalam dari sisi Pakar Anda dapat tersampaikan tanpa gangguan. Siswa merasakan wibawa profesional yang sangat utuh.",
+      "potensi_friksi": "Kedua gaya ini sama-sama berada di kutub direktif (teacher-centered). Risiko utamanya adalah terciptanya jarak psikologis yang terlalu lebar—siswa bisa sangat segan, pasif, dan hanya mengejar kesempurnaan prosedural tanpa keberanian bereksplorasi.",
+      "kunci_keseimbangan": "Sisipkan secara sengaja momen kehangatan informal dan ruang diskusi tanpa penilaian di setiap pertemuan agar standar tinggi Anda terasa memotivasi, bukan mengintimidasi."
+    },
+    "Pakar|Model Personal": {
+      "nama_arketipe": "The Master Practitioner (Maestro Praktisi)",
+      "tagline": "Wawasan Mendalam yang Dihidupkan Melalui Keteladanan Nyata",
+      "ringkasan": "Anda tidak hanya menguasai teori secara mendalam, tetapi juga mampu membuktikannya lewat demonstrasi langsung dan cerita pengalaman autentik. Siswa melihat Anda sebagai ahli sejati yang membumi.",
+      "sinergi": "Model Personal berperan sebagai penerjemah bagi sisi Pakar Anda. Konsep yang tadinya abstrak dan rumit langsung terasa masuk akal begitu Anda mempraktikkannya di hadapan siswa.",
+      "potensi_friksi": "Kombinasi wawasan tinggi dan contoh konkret yang terlalu sempurna dapat membuat siswa merasa minder untuk mencoba dengan caranya sendiri, karena standar yang Anda tampilkan terasa terlalu tinggi untuk ditandingi.",
+      "kunci_keseimbangan": "Tunjukkan juga proses jatuh-bangun di balik keahlian Anda dan beri ruang bagi siswa untuk menghasilkan versi mereka sendiri sebelum Anda menyempurnakannya."
+    },
+    "Pakar|Fasilitator": {
+      "nama_arketipe": "The Socratic Scholar (Cendekiawan Dialogis)",
+      "tagline": "Kedalaman Intelektual yang Menggerakkan Nalar Kritis Siswa",
+      "ringkasan": "Anda memiliki perpaduan langka antara ketajaman akademik dan kemampuan membuka ruang dialog yang hidup. Anda bukan sekadar pemberi materi, melainkan pemantik diskusi bermutu tinggi yang melatih siswa berpikir layaknya ilmuwan.",
+      "sinergi": "Sisi Fasilitator mencegah sisi Pakar Anda berubah menjadi ceramah satu arah yang membosankan, sementara sisi Pakar memastikan diskusi kelas selalu berbobot dan tidak dangkal.",
+      "potensi_friksi": "Sering muncul tarik-menarik waktu: keinginan membiarkan diskusi berkembang bebas (Fasilitator) berbenturan dengan target menuntaskan kedalaman kurikulum (Pakar), yang terkadang membuat ritme kelas tergesa-gesa di akhir sesi.",
+      "kunci_keseimbangan": "Gunakan teknik diskusi terfokus berbasis studi kasus singkat agar kedalaman teori dan keterlibatan aktif siswa berjalan beriringan tepat waktu."
+    },
+    "Pakar|Delegator": {
+      "nama_arketipe": "The Research Mentor (Pembimbing Riset Mandiri)",
+      "tagline": "Standar Keilmuan Tinggi dengan Kepercayaan Penuh pada Eksplorasi",
+      "ringkasan": "Anda memperlakukan kelas layaknya laboratorium akademik tingkat lanjut: Anda membekali fondasi keilmuan yang kuat, lalu menantang siswa mengujinya secara mandiri melalui riset atau proyek mendalam.",
+      "sinergi": "Sisi Pakar memberi bobot intelektual dan arah referensi yang akurat, sementara sisi Delegator mendorong siswa mengolah informasi tersebut menjadi temuan orisinal mereka sendiri.",
+      "potensi_friksi": "Gap antara standar keilmuan Anda yang tinggi dan kebebasan penuh tanpa pengawalan bertahap bisa membuat siswa berkemampuan menengah merasa 'dilepas di lautan dalam tanpa pelampung'.",
+      "kunci_keseimbangan": "Sediakan peta panduan riset sederhana dan 1 sesi pengecekan konsep di awal proyek sebelum melepas mereka bekerja secara independen."
+    },
+    "Otoritas Formal|Pakar": {
+      "nama_arketipe": "The Disciplined Scholar (Penjaga Standar Keilmuan)",
+      "tagline": "Ketegasan Prosedur yang Menopang Kualitas Akademik",
+      "ringkasan": "Keteraturan sistem dan kepatuhan pada standar mutu adalah prioritas pertama Anda, yang kemudian diisi oleh materi berketepatan tinggi. Anda sangat kuat dalam menyiapkan siswa menghadapi evaluasi ketat dan lingkungan profesional yang menuntut disiplin.",
+      "sinergi": "Kedalaman keilmuan (Pakar) memberi legitimasi intelektual bagi ketegasan aturan Anda (Otoritas Formal)—siswa mematuhi sistem Anda bukan hanya karena posisi, tetapi karena menghormati kompetensi Anda.",
+      "potensi_friksi": "Kombinasi dua gaya direktif ini rawan menciptakan iklim kelas yang terlalu formal dan kaku, di mana kesalahan siswa lebih sering dipandang sebagai pelanggaran standar ketimbang bagian alami dari proses belajar.",
+      "kunci_keseimbangan": "Beri ruang 'zona aman berlatih' tanpa nilai di tengah pembelajaran agar siswa berani membuat kesalahan dan belajar darinya sebelum masuk evaluasi formal."
+    },
+    "Otoritas Formal|Model Personal": {
+      "nama_arketipe": "The Structured Coach (Pelatih Berdisiplin & Teladan)",
+      "tagline": "Aturan Jelas yang Diteladankan Langsung Lewat Aksi Nyata",
+      "ringkasan": "Anda memimpin kelas dengan standar disiplin yang kokoh sekaligus turun langsung menunjukkan bagaimana standar tersebut dijalankan. Gaya Anda menyerupai pelatih profesional yang tegas pada prosedur namun hadir mendampingi di lapangan.",
+      "sinergi": "Sisi Model Personal melunakkan ketegasan Otoritas Formal. Karena Anda sendiri mempraktikkan apa yang Anda tuntut, siswa melihat aturan Anda sebagai integritas nyata, bukan sekadar perintah.",
+      "potensi_friksi": "Tuntutan kepatuhan prosedur ditambah contoh konkret yang rinci dapat membuat siswa sangat patuh namun kurang berani berinisiatif bila menghadapi situasi baru yang tidak ada di dalam SOP.",
+      "kunci_keseimbangan": "Setelah siswa menguasai prosedur dasar yang Anda contohkan, berikan skenario 'tanpa panduan' sesekali agar mereka melatih pengambilan keputusan mandiri."
+    },
+    "Otoritas Formal|Fasilitator": {
+      "nama_arketipe": "The Guided Moderator (Moderator Kelas Terstruktur)",
+      "tagline": "Diskusi Dinamis dalam Koridor Tata Tertib yang Jelas",
+      "ringkasan": "Anda mampu menciptakan ruang belajar yang aktif dan partisipatif tanpa kehilangan kendali kelas. Anda menetapkan aturan main yang tegas terlebih dahulu, baru kemudian membuka ruang diskusi yang terarah.",
+      "sinergi": "Struktur Otoritas Formal menyelamatkan diskusi Fasilitator dari kekacauan atau pelebaran topik, sementara sisi Fasilitator menyuntikkan kehangatan dan keaktifan ke dalam aturan kelas Anda.",
+      "potensi_friksi": "Konflik internal dapat muncul saat diskusi memanas dan mulai melenceng dari jadwal: Anda bisa tiba-tiba menghentikan dialog secara kaku demi menjaga waktu, yang membuat siswa merasa ruang bicaranya tidak benar-benar bebas.",
+      "kunci_keseimbangan": "Komunikasikan aturan durasi diskusi secara transparan di awal ('kita punya 12 menit penuh untuk berdebat') agar intervensi waktu Anda terasa profesional, bukan memotong secara sepihak."
+    },
+    "Otoritas Formal|Delegator": {
+      "nama_arketipe": "The Strategic Director (Pengarah Otonomi Terukur)",
+      "tagline": "Target Baku yang Jelas, Eksekusi Mandiri yang Bertanggung Jawab",
+      "ringkasan": "Anda menetapkan garis batas, tenggat waktu, dan standar kualitas secara sangat tegas di awal, lalu menyerahkan ruang pengerjaan kepada kemandirian siswa. Gaya ini sangat selaras dengan budaya kerja proyek profesional.",
+      "sinergi": "Ketegasan kontrak kerja dari Otoritas Formal menjadi pagar pengaman yang sangat efektif bagi kebebasan Delegator, sehingga kemandirian siswa tetap memiliki arah dan tenggat yang pasti.",
+      "potensi_friksi": "Dua kutub yang sangat kontras ini dapat membingungkan siswa jika transisinya tidak dijelaskan—mereka bisa bingung kapan harus meminta izin ketat dan kapan boleh mengambil keputusan sendiri.",
+      "kunci_keseimbangan": "Nyatakan secara eksplisit dua daftar di awal tugas: 'Hal yang Wajib Ikut Standar' dan 'Hal yang 100% Bebas Kalian Tentukan Sendiri'."
+    },
+    "Model Personal|Pakar": {
+      "nama_arketipe": "The Inspiring Maestro (Mentor Praktik Berwawasan Luas)",
+      "tagline": "Keteladanan Hangat yang Ditopang Fondasi Keilmuan Solid",
+      "ringkasan": "Pendekatan utama Anda adalah membimbing melalui teladan langsung dan pengalaman lapangan, yang diperkaya oleh penguasaan teori yang mendalam. Siswa merasakan kehadiran mentor yang dekat sekaligus berwawasan luas.",
+      "sinergi": "Sisi Pakar menjaga agar demonstrasi dan cerita pengalaman Model Personal Anda tetap memiliki pijakan ilmiah yang kuat dan dapat dipertanggungjawabkan secara akademik.",
+      "potensi_friksi": "Anda cenderung mengerahkan energi ganda—menyiapkan materi sekomprehensif mungkin sekaligus membimbing teknis satu per satu—yang berisiko memicu kelelahan fisik dan suara jika tidak dikelola batasannya.",
+      "kunci_keseimbangan": "Delegasikan sebagian pengulangan materi dasar lewat bahan bacaan/video singkat agar pertemuan langsung fokus pada pendampingan bernilai tinggi."
+    },
+    "Model Personal|Otoritas Formal": {
+      "nama_arketipe": "The Exemplary Mentor (Teladan Integritas & Kedisiplinan)",
+      "tagline": "Membimbing dengan Hati, Menjaga Mutu dengan Disiplin",
+      "ringkasan": "Anda adalah figur panutan yang menggabungkan kehangatan pembimbingan langsung dengan konsistensi aturan yang jelas. Siswa belajar sikap kerja dan keterampilan teknis sekaligus dari cara Anda memimpin kelas.",
+      "sinergi": "Otoritas Formal memberi kerangka tahapan dan ketertiban pada sesi praktik Model Personal, sehingga kelas praktikum atau proyek berjalan rapi, aman, dan selesai tepat waktu.",
+      "potensi_friksi": "Siswa berisiko terlalu fokus meniru prosedur dan gaya pribadi Anda agar sesuai ekspektasi, sehingga kreativitas personal dan gaya belajar unik mereka kurang muncul ke permukaan.",
+      "kunci_keseimbangan": "Tambahkan porsi penilaian khusus untuk 'orisinalitas pendekatan' agar siswa tahu bahwa variasi yang bertanggung jawab juga dihargai."
+    },
+    "Model Personal|Fasilitator": {
+      "nama_arketipe": "The Empathetic Guide (Pemandu Belajar yang Humanis)",
+      "tagline": "Keteladanan Otentik yang Membuka Ruang Dialog Bermakna",
+      "ringkasan": "Anda menghadirkan suasana belajar yang sangat hangat, dekat, dan partisipatif. Anda tidak ragu membagikan pengalaman nyata untuk memicu percakapan reflektif, lalu mendorong siswa menemukan makna personal dari materi tersebut.",
+      "sinergi": "Demonstrasi nyata dari Model Personal memberi bahan bakar konkret bagi diskusi Fasilitator, sehingga percakapan kelas terasa sangat membumi dan menyentuh pengalaman hidup siswa.",
+      "potensi_friksi": "Kelekatan emosional dan aliran diskusi yang cair dapat membuat alokasi waktu mudah melebar dan batas ketegasan terhadap siswa yang kurang disiplin menjadi agak lunak.",
+      "kunci_keseimbangan": "Siapkan rambu waktu tertulis dan rubrik penilaian objektif agar kehangatan relasi tetap berjalan seiring dengan akuntabilitas hasil belajar."
+    },
+    "Model Personal|Delegator": {
+      "nama_arketipe": "The Apprenticeship Builder (Pembentuk Kemandirian Praktis)",
+      "tagline": "Tunjukkan Caranya di Awal, Lepaskan untuk Berkarya Mandiri",
+      "ringkasan": "Anda menerapkan filosofi magang sejati: mendemonstrasikan fondasi keterampilan secara langsung di tahap awal, lalu perlahan mundur memberi ruang bagi siswa menuntaskan tantangan nyata secara independen.",
+      "sinergi": "Contoh konkret di awal dari Model Personal memberi kepercayaan diri yang sangat dibutuhkan siswa sebelum mereka masuk ke fase kebebasan proyek Delegator.",
+      "potensi_friksi": "Tantangan terbesarnya adalah menentukan waktu transisi yang tepat—terlalu cepat melepas membuat siswa panik, terlalu lama mendampingi membuat potensi Delegator Anda tidak aktif.",
+      "kunci_keseimbangan": "Gunakan aturan 3 tahap eksplisit: 'Sesi 1 Saya Tunjukkan -> Sesi 2 Kita Coba Bersama -> Sesi 3 Sepenuhnya Karya Kalian'."
+    },
+    "Fasilitator|Pakar": {
+      "nama_arketipe": "The Intellectual Catalyst (Katalisator Nalar Kritis)",
+      "tagline": "Dialog Aktif yang Bermuara pada Ketajaman Konsep",
+      "ringkasan": "Fokus utama Anda adalah menggerakkan partisipasi dan rasa ingin tahu siswa, sembari tetap menjaga agar setiap percakapan bermuara pada pemahaman ilmiah yang akurat. Anda mengubah kelas menjadi ruang bedah gagasan yang bergizi.",
+      "sinergi": "Kapasitas Pakar Anda menjadi jaring pengaman yang sangat kuat—saat diskusi siswa mulai memunculkan miskonsepsi, Anda mampu meluruskannya secara elegan melalui pertanyaan balik yang tajam.",
+      "potensi_friksi": "Saat siswa kesulitan menemukan jawaban dalam diskusi, sisi Pakar Anda terkadang tidak sabar dan langsung mengambil alih memberi kuliah panjang, sehingga ritme fasilitasi terputus mendadak.",
+      "kunci_keseimbangan": "Tahan dorongan memberi jawaban final di tengah diskusi; simpan sintesis keilmuan Anda untuk 10 menit penutup sesi agar efek penemuan siswa tetap utuh."
+    },
+    "Fasilitator|Otoritas Formal": {
+      "nama_arketipe": "The Structured Facilitator (Fasilitator Berkerangka Kokoh)",
+      "tagline": "Ruang Partisipasi Demokratis dengan Pagar Prosedur yang Rapi",
+      "ringkasan": "Anda berhasil memadukan dua dunia yang sering dianggap berlawanan: kelas yang hidup oleh keterlibatan siswa sekaligus rapi dalam manajemen waktu dan standar penilaian. Ini merupakan salah satu kombinasi paling adaptif untuk kelas besar.",
+      "sinergi": "Otoritas Formal menyediakan struktur kelompok, aturan main, dan rubrik yang membuat metode aktif Fasilitator berjalan sangat efektif dan adil bagi semua siswa.",
+      "potensi_friksi": "Beban persiapan mengajar cenderung lebih tinggi karena Anda merancang aktivitas interaktif sekaligus perangkat aturan dan evaluasi detailnya.",
+      "kunci_keseimbangan": "Buat 3-4 template aktivitas diskusi standar yang bisa dipakai berulang lintas topik agar energi persiapan Anda tetap berkelanjutan."
+    },
+    "Fasilitator|Model Personal": {
+      "nama_arketipe": "The Collaborative Mentor (Mentor Dialogis & Inspiratif)",
+      "tagline": "Belajar Bersama Melalui Percakapan Hangat dan Contoh Nyata",
+      "ringkasan": "Anda membangun komunitas belajar yang erat secara psikologis. Anda memancing keaktifan siswa lewat pertanyaan reflektif dan memperkuatnya dengan contoh nyata dari pengalaman Anda sendiri.",
+      "sinergi": "Model Personal membantu siswa yang bingung saat difasilitasi karena Anda siap turun memberi contoh konkret tanpa mengambil alih panggung diskusi terlalu lama.",
+      "potensi_friksi": "Kedua gaya ini sangat mengandalkan kehadiran emosional dan energi interpersonal Anda. Di kelas yang padat atau ketika menghadapi siswa pasif, Anda rentan mengalami kelelahan sosial (social fatigue).",
+      "kunci_keseimbangan": "Seimbangkan sesi interaksi intensif dengan aktivitas refleksi tertulis atau kerja mandiri singkat agar Anda dan siswa sama-sama punya ruang bernapas."
+    },
+    "Fasilitator|Delegator": {
+      "nama_arketipe": "The Empowerment Architect (Arsitek Pemberdayaan Siswa)",
+      "tagline": "Membangkitkan Suara Kritis Menuju Kemandirian Penuh",
+      "ringkasan": "Anda berada kuat di kutub pembelajaran berpusat pada siswa (student-centered). Anda memfasilitasi lahirnya gagasan melalui kolaborasi kelas, lalu mempercayakan siswa mengubah gagasan tersebut menjadi proyek nyata secara otonom.",
+      "sinergi": "Fasilitator membangun keterlibatan dan kejernihan masalah di awal, sementara Delegator membawa energi tersebut lebih jauh menjadi eksekusi mandiri dan kepemimpinan siswa.",
+      "potensi_friksi": "Siswa yang terbiasa dengan panduan langkah-demi-langkah atau memiliki pondasi konsep lemah dapat merasa 'terapung' tanpa kepastian jawaban dan tertinggal jauh dari teman-temannya.",
+      "kunci_keseimbangan": "Wajib hadirkan 2 jangkar struktur: lembar kerangka konsep dasar di awal topik dan sesi rangkuman pengunci di akhir agar seluruh spektrum siswa tetap terangkut."
+    },
+    "Delegator|Pakar": {
+      "nama_arketipe": "The Autonomous Challenger (Penantang Eksplorasi Mandiri)",
+      "tagline": "Kebebasan Merancang dengan Standar Kedalaman yang Tinggi",
+      "ringkasan": "Anda mendorong siswa menjadi pembelajar independen yang mampu menggali literatur dan memecahkan persoalan kompleks secara mandiri, dengan Anda berperan sebagai narasumber ahli yang siap ditantang dan diajak berkonsultasi.",
+      "sinergi": "Saat siswa datang berkonsultasi membawa kebuntuan proyek, sisi Pakar Anda mampu memberi masukan strategis berkelas tinggi yang langsung menaikkan kualitas karya mereka.",
+      "potensi_friksi": "Ekspektasi kemandirian tinggi ditambah standar materi mendalam sering membuat siswa pemula merasa terbebani dan enggan datang berkonsultasi karena takut dianggap belum siap.",
+      "kunci_keseimbangan": "Buka akses konsultasi awal yang santai ('draf kasar justru lebih bagus dibawa sekarang') agar siswa berani memanfaatkan kedalaman keahlian Anda sejak dini."
+    },
+    "Delegator|Otoritas Formal": {
+      "nama_arketipe": "The Accountability Leader (Pemimpin Otonomi Berstandar)",
+      "tagline": "Kebebasan Penuh dalam Batas Kontrak dan Akuntabilitas Tegas",
+      "ringkasan": "Anda memberi kepercayaan luas kepada siswa untuk mengelola proses belajarnya sendiri, namun tetap tegas pada tenggat waktu, etika integritas, dan standar hasil akhir. Profil ini sangat efektif menumbuhkan mentalitas profesional.",
+      "sinergi": "Otoritas Formal memastikan kebebasan Delegator tidak berubah menjadi kelonggaran tanpa hasil—siswa belajar bahwa otonomi selalu berjalan beriringan dengan tanggung jawab.",
+      "potensi_friksi": "Siswa bisa merasa jarak komunikasi cukup dingin jika Anda hanya hadir saat menetapkan aturan awal dan saat mengevaluasi hasil akhir tanpa banyak interaksi pembimbingan di tengah jalan.",
+      "kunci_keseimbangan": "Jadwalkan satu titik check-in suportif di pertengahan proyek yang berfokus pada mendengar kendala mereka, bukan sekadar memeriksa kepatuhan."
+    },
+    "Delegator|Model Personal": {
+      "nama_arketipe": "The Practical Liberator (Pemberdaya Berbasis Keteladanan)",
+      "tagline": "Melepas untuk Mandiri, Hadir Sebagai Mentor Saat Dibutuhkan",
+      "ringkasan": "Anda memberikan panggung utama kepada inisiatif dan proyek mandiri siswa, sembari tetap siap turun tangan memberikan demonstrasi praktis atau berbagi trik lapangan ketika mereka menemui jalan buntu.",
+      "sinergi": "Kehangatan Model Personal mencegah gaya Delegator Anda dipersepsikan lepas tangan. Siswa tahu mereka bebas bereksperimen sekaligus punya mentor praktis yang mudah didekati.",
+      "potensi_friksi": "Terkadang muncul ketidaksabaran halus saat melihat proyek mandiri siswa berjalan lambat—Anda bisa tergoda turun tangan memperbaiki langsung alih-alih membiarkan mereka mencari solusi sendiri.",
+      "kunci_keseimbangan": "Gunakan prinsip 'Contohkan pada Kasus Serupa, Bukan pada Tugas Mereka' agar siswa tetap memegang penuh kepemilikan atas karyanya."
+    },
+    "Delegator|Fasilitator": {
+      "nama_arketipe": "The Innovation Enabler (Penggerak Pembelajaran Otonom)",
+      "tagline": "Kemandirian Maksimal yang Didukung Dialog Reflektif",
+      "ringkasan": "Anda menciptakan ekosistem belajar yang sangat merdeka, kreatif, dan demokratis. Siswa memegang kendali atas proyek dan keputusan belajarnya, sementara Anda memandu proses refleksi serta kolaborasi antar-tim.",
+      "sinergi": "Fasilitator menghidupkan proses tukar umpan balik antar-siswa sehingga kemandirian Delegator tidak membuat mereka bekerja terisolasi, melainkan saling memperkaya dalam komunitas belajar.",
+      "potensi_friksi": "Risiko terbesarnya adalah rendahnya struktur dan ketegasan arah pada kelompok siswa yang belum memiliki regulasi diri matang, sehingga progres kelas bisa sangat timpang antar-individu.",
+      "kunci_keseimbangan": "Tetapkan 3 indikator keberhasilan minimal (minimum viable standard) dan jadwal evaluasi mingguan singkat agar semua siswa tetap bergerak di jalur kurikulum."
     }
   }
 }
