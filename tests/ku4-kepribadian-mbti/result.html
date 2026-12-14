@@ -515,6 +515,36 @@
       text-align: left;
     }
 
+    /* Demo Mode Banner (Tidak ikut tercetak di PDF) */
+    .demo-banner {
+      background: #fffbeb;
+      border-bottom: 2px solid #f59e0b;
+      color: #92400e;
+      padding: 10px 16px;
+      font-size: 0.84rem;
+    }
+
+    .demo-banner-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .demo-type-select {
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid #d97706;
+      background: #ffffff;
+      color: #78350f;
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
     @media print {
       body { background-color: #ffffff !important; }
       .report-paper {
@@ -534,6 +564,36 @@
     <div class="container" style="display: flex; justify-content: space-between; align-items: center; max-width: 960px; margin: 0 auto; padding: 0 16px;">
       <a href="../../index.html" class="btn-primary" style="width: auto; background-color: #475569; text-decoration: none;">&larr; Kembali ke Portal</a>
       <button id="btn-export-pdf" onclick="PATS_PDF.exportToPDF('report-paper', 'Laporan_KU4_PPI_MBTI_Lengkap.pdf')" class="btn-primary" style="width: auto; background-color: #4338ca;">Cetak Laporan Lengkap (PDF)</button>
+    </div>
+  </div>
+
+  <!-- Demo Mode Indicator Bar (Hanya muncul saat ?demo=1, tidak ikut tercetak PDF) -->
+  <div id="demo-mode-banner" class="demo-banner no-print" style="display: none;">
+    <div class="demo-banner-inner">
+      <div>
+        <strong>🧪 MODE DEMO AKTIF (?demo=1):</strong> Menampilkan data dummy untuk pratinjau cepat. Pengiriman ke Google Spreadsheet <strong>dinonaktifkan</strong>.
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <label for="demo-type-switcher" style="font-weight: 700;">Uji Tipe:</label>
+        <select id="demo-type-switcher" class="demo-type-select">
+          <option value="INTJ">INTJ</option>
+          <option value="ISTJ">ISTJ</option>
+          <option value="ISFJ">ISFJ</option>
+          <option value="INFJ">INFJ</option>
+          <option value="ISTP">ISTP</option>
+          <option value="ISFP">ISFP</option>
+          <option value="INFP">INFP</option>
+          <option value="INTP">INTP</option>
+          <option value="ESTP">ESTP</option>
+          <option value="ESFP">ESFP</option>
+          <option value="ENFP">ENFP</option>
+          <option value="ENTP">ENTP</option>
+          <option value="ESTJ">ESTJ</option>
+          <option value="ESFJ">ESFJ</option>
+          <option value="ENFJ">ENFJ</option>
+          <option value="ENTJ">ENTJ</option>
+        </select>
+      </div>
     </div>
   </div>
 
@@ -859,7 +919,67 @@
         .replace(/'/g, "&#039;");
     }
 
+    /**
+     * Generator Jawaban Dummy untuk Mode Demo (?demo=1)
+     * Membentuk 60 jawaban realistis agar semua tingkat PCI (Very Clear, Clear, Moderate, Slight)
+     * dapat langsung diuji tanpa mengisi soal & tanpa terkena Careless Responding Check.
+     */
+    function generateDemoAnswers(soalData, requestedType) {
+      const validType = /^[EI][SN][TF][JP]$/.test(requestedType) ? requestedType : "INTJ";
+      const targetPoles = {
+        E_vs_I: { win: validType[0], lose: validType[0] === "E" ? "I" : "E", quota: 13 }, // PCI ~73% (Clear)
+        S_vs_N: { win: validType[1], lose: validType[1] === "S" ? "N" : "S", quota: 14 }, // PCI ~87% (Very Clear / Jangkar)
+        T_vs_F: { win: validType[2], lose: validType[2] === "T" ? "F" : "T", quota: 11 }, // PCI ~47% (Moderate)
+        J_vs_P: { win: validType[3], lose: validType[3] === "J" ? "P" : "J", quota: 9 }   // PCI ~20% (Slight / Adaptif)
+      };
+      const usedWin = { E_vs_I: 0, S_vs_N: 0, T_vs_F: 0, J_vs_P: 0 };
+      const dummyAnswers = {};
+
+      const questions = Array.isArray(soalData?.questions) ? soalData.questions : [];
+      questions.forEach((q, idx) => {
+        const qId = Number(q.id) || (idx + 1);
+        const opts = Array.isArray(q.options) ? q.options : [];
+        const poles = opts.map(o => o.pole);
+
+        let dichKey = null;
+        if (poles.includes("E") || poles.includes("I")) dichKey = "E_vs_I";
+        else if (poles.includes("S") || poles.includes("N")) dichKey = "S_vs_N";
+        else if (poles.includes("T") || poles.includes("F")) dichKey = "T_vs_F";
+        else if (poles.includes("J") || poles.includes("P")) dichKey = "J_vs_P";
+
+        if (dichKey) {
+          const cfg = targetPoles[dichKey];
+          const wantWin = usedWin[dichKey] < cfg.quota;
+          const desiredPole = wantWin ? cfg.win : cfg.lose;
+          const matchedOpt = opts.find(o => o.pole === desiredPole);
+          if (matchedOpt && (matchedOpt.code === "A" || matchedOpt.code === "B")) {
+            dummyAnswers[qId] = matchedOpt.code;
+            if (wantWin) usedWin[dichKey] += 1;
+            return;
+          }
+        }
+
+        // Fallback aman jika struktur opsi soal tidak memiliki pole standar
+        dummyAnswers[qId] = idx % 2 === 0 ? "A" : "B";
+      });
+
+      // Jaminan tidak pernah seragam semua A atau semua B
+      const vals = Object.values(dummyAnswers);
+      if (vals.length > 0 && new Set(vals).size === 1) {
+        const firstKey = Object.keys(dummyAnswers)[0];
+        dummyAnswers[firstKey] = dummyAnswers[firstKey] === "A" ? "B" : "A";
+      }
+
+      return dummyAnswers;
+    }
+
     document.addEventListener("DOMContentLoaded", async () => {
+      // Deteksi Link Rahasia Mode Demo (?demo=1 & opsional ?type=XXXX)
+      const urlParams = new URLSearchParams(window.location.search);
+      const isDemoMode = urlParams.get("demo") === "1";
+      const requestedDemoType = (urlParams.get("type") || "INTJ").toUpperCase();
+      const activeDemoType = /^[EI][SN][TF][JP]$/.test(requestedDemoType) ? requestedDemoType : "INTJ";
+
       // 1. Kop Laporan Resmi
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -871,10 +991,37 @@
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 2. Data Peserta dari Session
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+      // 2. Data Peserta dari Session (atau Dummy saat Mode Demo)
+      const sessionUser = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
         ? PATS_AUTH.getSession()
         : null;
+
+      let user = sessionUser;
+
+      if (isDemoMode) {
+        const demoBanner = document.getElementById("demo-mode-banner");
+        if (demoBanner) demoBanner.style.display = "block";
+
+        const typeSwitcher = document.getElementById("demo-type-switcher");
+        if (typeSwitcher) {
+          typeSwitcher.value = activeDemoType;
+          typeSwitcher.addEventListener("change", (e) => {
+            const nextParams = new URLSearchParams(window.location.search);
+            nextParams.set("demo", "1");
+            nextParams.set("type", e.target.value);
+            window.location.search = nextParams.toString();
+          });
+        }
+
+        user = {
+          nama_lengkap: "Peserta Simulasi (Mode Demo)",
+          kode_akses: "DEMO-KU4-PREVIEW",
+          jenis_kelamin: "Laki-laki",
+          asal_instansi: "APACA Assessment Sandbox",
+          asal_kabupaten: "Makassar",
+          asal_provinsi: "Sulawesi Selatan"
+        };
+      }
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -892,9 +1039,6 @@
       }
 
       // 3. Muat Jawaban, Soal, dan Rubrik KU4
-      const rawAnswers = sessionStorage.getItem("pats_answers_KU4");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
-
       try {
         const [resSoal, resRubrik] = await Promise.all([
           fetch("soal.json"),
@@ -903,6 +1047,14 @@
 
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
+
+        let answers = {};
+        if (isDemoMode) {
+          answers = generateDemoAnswers(soalData, activeDemoType);
+        } else {
+          const rawAnswers = sessionStorage.getItem("pats_answers_KU4");
+          answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+        }
 
         // 4. Jalankan Scoring Engine KU4
         const result = KU4_Scoring.evaluate(answers, soalData, rubrikData);
@@ -917,9 +1069,11 @@
           return;
         }
 
-        // Kirim Rekap ke GAS bila sesi aktif
-        if (user && typeof KU4_Scoring.sendRekapToGAS === "function") {
-          KU4_Scoring.sendRekapToGAS(answers, user, result);
+        // Kirim Rekap ke GAS bila sesi aktif (DINONAKTIFKAN saat Mode Demo)
+        if (!isDemoMode && sessionUser && typeof KU4_Scoring.sendRekapToGAS === "function") {
+          KU4_Scoring.sendRekapToGAS(answers, sessionUser, result);
+        } else if (isDemoMode) {
+          console.log(`[Mode Demo KU4] Simulasi tipe ${result.mbtiCode} dimuat. Submit ke Google Apps Script dilewati.`);
         }
 
         const prof = result.profileDetail;
@@ -928,7 +1082,9 @@
 
         // 5. Render Metadata Instrumen & Validitas
         document.getElementById("r-info-umum").innerText = meta.informasiUmum || "-";
-        document.getElementById("r-validitas-badge").innerText = `✓ ${result.validitas.statusLabel}`;
+        document.getElementById("r-validitas-badge").innerText = isDemoMode
+          ? `✓ DEMO PREVIEW (${result.validitas.totalAnswered}/60 Butir Dummy)`
+          : `✓ ${result.validitas.statusLabel}`;
 
         // 6. Bagian 1: Hero MBTI Card & Ringkasan Eksekutif Personal
         document.getElementById("r-hero-code").innerText = result.mbtiCode;
