@@ -1,242 +1,1282 @@
 {
-  "kode_tes": "KS13",
-  "nama_tes": "APACA Learning Affective & Motivational Profile (LAMP)",
+  "kode_tes": "KS14",
+  "nama_tes": "APACA Learning Environment Inventory (LEI)",
+  "versi_rubrik": "2.0-Premium-Dossier",
   "psikolog_penanggung_jawab": {
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
-  "informasi_umum": "APACA Learning Affective & Motivational Profile (LAMP) mengukur dan memetakan daya dorong motivasi (intrinsik dan ekstrinsik), keyakinan efikasi diri, rasa ingin tahu, ketekunan (grit), regulasi emosi saat belajar, serta pola pikir (mindset) siswa. Tes ini melengkapi profil kognitif untuk memberikan gambaran ketahanan afektif pelajar secara utuh.",
+  "informasi_umum": "APACA Learning Environment Inventory (LEI) memetakan sensitivitas dan kebutuhan ekosistem belajar individu pada 5 dimensi makro dan 21 indikator mikro: Fisik, Sosial, Digital, Temporal (Ritme Waktu), dan Struktur. Laporan komprehensif ini dirancang sebagai cetak biru personal bagi Siswa, Orang Tua, dan Pendidik untuk merekayasa lingkungan belajar yang memaksimalkan pemrosesan kognitif sekaligus mencegah kelelahan mental (mental fatigue).",
+  "metadata_validitas": {
+    "valid_optimal": {
+      "kode": "VALID_HIGH_DIFFERENTIATION",
+      "label": "VALID — PROFIL RESPONS TERDIFERENSIASI BAIK",
+      "deskripsi": "Peserta merespons 90 butir pernyataan secara konsisten dengan variasi yang mencerminkan kemampuan membedakan kondisi lingkungan yang mendukung dan menghambat fokus."
+    },
+    "valid_moderat": {
+      "kode": "VALID_MODERATE_VARIANCE",
+      "label": "VALID — TENDENSI RESPONS MODERAT / ADAPTIF",
+      "deskripsi": "Peserta menunjukkan pola jawaban yang cenderung berada di area tengah, menandakan fleksibilitas adaptasi yang cukup tinggi terhadap berbagai kondisi eksternal."
+    },
+    "invalid_invariance": {
+      "kode": "INVALID_CARELESS_RESPONDING",
+      "label": "INVALID — CARELESS / INVARIANCE RESPONDING",
+      "deskripsi": "Terdeteksi pola jawaban seragam pada seluruh butir soal sehingga profil ekosistem belajar tidak dapat diinterpretasikan secara sahih."
+    }
+  },
   "norma_kategorisasi_global": [
     {
+      "min_pct": 81,
+      "max_pct": 100,
       "rentang_skor_persen": "81% - 100%",
       "t_score": "T ≥ 63",
-      "kategori": "Sangat Tangguh (Resilient)",
-      "label_status": "SANGAT TANGGUH",
-      "deskripsi_kondisi": "Memiliki daya dorong motivasi yang sangat matang, efikasi diri akademik yang tinggi, ketekunan luar biasa, serta kestabilan emosi yang sangat baik dalam menghadapi kesulitan belajar.",
-      "dampak_akademik": "Sangat mandiri, tahan banting menghadapi kegagalan, mampu memulihkan fokus dengan cepat pasca-nilai buruk, dan memiliki daya juang jangka panjang (grit).",
-      "tindakan_lanjutan": "Fasilitasi dengan target-target akademik yang lebih berani dan otonomi belajar yang lebih luas."
+      "badge_key": "essential",
+      "kategori": "Sangat Krusial (Essential)",
+      "label_status": "SANGAT KRUSIAL / ENABLER UTAMA",
+      "deskripsi_kondisi": "Kondisi ini merupakan syarat mutlak (non-negotiable enabler) bagi sistem kognitif peserta untuk mencapai fokus mendalam (deep focus) dan pemrosesan informasi puncak.",
+      "dampak_akademik": "Ketika kondisi ini terpenuhi, kecepatan pemahaman konsep dan retensi memori meningkat tajam. Sebaliknya, ketiadaan kondisi ini memicu penurunan performa secara drastis.",
+      "tindakan_lanjutan": "Jadikan prioritas nomor satu dalam penataan ruang belajar di rumah maupun penyesuaian strategi di kelas."
     },
     {
+      "min_pct": 61,
+      "max_pct": 80,
       "rentang_skor_persen": "61% - 80%",
       "t_score": "55 ≤ T < 63",
-      "kategori": "Tangguh (Motivated)",
-      "label_status": "TANGGUH",
-      "deskripsi_kondisi": "Memiliki motivasi dan ketekunan belajar yang stabil. Mampu mengelola hambatan emosional dan rasa cemas pada tingkat kesulitan materi yang standar.",
-      "dampak_akademik": "Performa belajar konsisten, relatif tenang saat ujian, dan mampu bangkit dari kegagalan kecil.",
-      "tindakan_lanjutan": "Jaga konsistensi iklim emosional yang kondusif dan bantu pertajam strategi regulasi emosi saat menghadapi ujian besar."
+      "badge_key": "preferred",
+      "kategori": "Mendukung (Preferred)",
+      "label_status": "MENDUKUNG / PREFERENSI TINGGI",
+      "deskripsi_kondisi": "Lingkungan ini secara signifikan mempermudah konsentrasi, menjaga kenyamanan emosional, dan mempercepat alur kerja kognitif peserta.",
+      "dampak_akademik": "Membuat sesi belajar terasa lebih ringan, memperpanjang stamina berpikir, dan mengurangi resistensi saat memulai tugas sulit.",
+      "tindakan_lanjutan": "Integrasikan sebagai standar pendukung utama dalam rutinitas belajar harian."
     },
     {
+      "min_pct": 41,
+      "max_pct": 60,
       "rentang_skor_persen": "41% - 60%",
       "t_score": "45 ≤ T < 55",
-      "kategori": "Moderat (Vulnerable)",
-      "label_status": "MODERAT & RENTAN",
-      "deskripsi_kondisi": "Cukup termotivasi untuk belajar, tetapi rentan mengalami penurunan daya tahan dan ketenangan emosional saat tekanan atau tingkat kesulitan materi meningkat.",
-      "dampak_akademik": "Semangat belajar cenderung fluktuatif; mudah merasa cemas jelang tes dan sering ragu pada kemampuan diri saat dihadapkan pada soal sulit.",
-      "tindakan_lanjutan": "Berikan pendampingan emosional yang konsisten, hindari kritik destruktif, dan latih reframing kegagalan."
+      "badge_key": "adaptable",
+      "kategori": "Netral (Adaptable)",
+      "label_status": "NETRAL / FLEKSIBEL",
+      "deskripsi_kondisi": "Peserta memiliki kelenturan kognitif yang baik pada dimensi ini sehingga tidak bergantung pada satu kondisi spesifik untuk tetap produktif.",
+      "dampak_akademik": "Performa belajar tetap stabil meskipun situasi sekitar berubah-ubah atau fasilitas yang tersedia bersifat standar.",
+      "tindakan_lanjutan": "Tidak memerlukan intervensi khusus; gunakan pendekatan yang paling praktis dan tersedia."
     },
     {
+      "min_pct": 21,
+      "max_pct": 40,
       "rentang_skor_persen": "21% - 40%",
       "t_score": "37 ≤ T < 45",
-      "kategori": "Rendah (Fragile)",
-      "label_status": "FRAGILE / RENTAN DROPOUT",
-      "deskripsi_kondisi": "Efikasi diri rendah, sangat rentan cemas (test anxiety), dan berisiko tinggi untuk cepat menyerah saat menghadapi kebuntuan belajar.",
-      "dampak_akademik": "Penurunan prestasi akibat kebocoran energi emosional; sering menghindari tugas sulit dan mudah mengalami kejenuhan akademik (academic burnout).",
-      "tindakan_lanjutan": "Diperlukan intervensi pemulihan efikasi diri melalui pencapaian target-target kecil (micro-wins) dan pelatihan regulasi emosi."
+      "badge_key": "inconvenient",
+      "kategori": "Kurang Sesuai (Inconvenient)",
+      "label_status": "KURANG SESUAI / GESEKAN KOGNITIF",
+      "deskripsi_kondisi": "Kondisi ini menimbulkan gesekan konsentrasi (cognitive friction) sehingga otak peserta harus bekerja ekstra untuk menyaring gangguan.",
+      "dampak_akademik": "Peserta lebih cepat merasa jenuh, membutuhkan waktu lebih lama untuk menyelesaikan soal, dan rentan kehilangan alur berpikir.",
+      "tindakan_lanjutan": "Kurangi paparan kondisi ini pada sesi belajar materi berat dan terapkan strategi kompensasi."
     },
     {
+      "min_pct": 0,
+      "max_pct": 20,
       "rentang_skor_persen": "0% - 20%",
       "t_score": "T < 37",
-      "kategori": "Sangat Rendah (Demotivated)",
-      "label_status": "DEMOTIVASI BERAT",
-      "deskripsi_kondisi": "Mengalami demotivasi berat dan hambatan emosional tinggi. Terjebak dalam rasa tidak berdaya yang dipelajari (learned helplessness).",
-      "dampak_akademik": "Apatis terhadap proses belajar, sering membolos atau menunda tugas, dan menganggap usaha belajar sama sekali tidak ada gunanya.",
-      "tindakan_lanjutan": "Segera jadwalkan sesi konseling individual bersama Konselor Sekolah atau Psikolog untuk mengurai akar masalah afektif."
+      "badge_key": "inhibitory",
+      "kategori": "Distraksi Berat (Inhibitory)",
+      "label_status": "DISTRAKSI BERAT / PENGHAMBAT UTAMA",
+      "deskripsi_kondisi": "Kondisi ini bertindak sebagai penghambat utama (major cognitive inhibitor) yang memicu beban berlebih pada memori kerja (working memory overload).",
+      "dampak_akademik": "Berisiko tinggi memicu kecemasan akademis, lupa mendadak (blank) saat mengerjakan tugas, dan kelelahan mental kronis.",
+      "tindakan_lanjutan": "Eliminasi atau hindari kondisi ini secara tegas selama sesi belajar utama berlangsung."
     }
   ],
-  "spektrum_motivasi_detail": {
-    "Intrinsic": {
-      "nama_tipe": "Intrinsic (Interest-Driven)",
-      "deskripsi": "Anak tergerak belajar murni karena rasa penasaran intelektual, kenikmatan menemukan hal baru, dan kepuasan batin saat memahami sebuah konsep.",
-      "interpretasi_pendorong": "Sangat mandiri dan tidak tergantung pada hadiah barang. Menikmati proses belajar sebagai sebuah petualangan pikiran.",
-      "panduan_orang_tua": "Beri ruang eksplorasi bebas tanpa terlalu banyak mendikte. Sediakan buku, akses informasi, dan fasilitas eksperimen mandiri.",
-      "panduan_guru": "Sajikan materi dalam bentuk teka-teki, misteri ilmiah, atau studi kasus yang memancing rasa penasaran alami."
+  "analisis_geometri_profil": {
+    "spesialis_sensitif": {
+      "judul_pola": "Profil Spesialis / Sensitivitas Terfokus (High-Contrast Profile)",
+      "makna_psikologis": "Grafik Pentagon Anda menunjukkan puncak dan lembah yang tegas. Artinya, sistem saraf dan atensi Anda sangat responsif terhadap kualitas lingkungan: Anda bisa melesat luar biasa ketika syarat ekosistem ideal terpenuhi, namun cepat terkuras jika dipaksa belajar di lingkungan yang berlawanan.",
+      "implikasi_utama": "Kunci kesuksesan belajar Anda bukan pada menambah jam belajar secara paksa, melainkan memastikan ekosistem pendukung utama tersedia sebelum mulai belajar."
     },
-    "Identified": {
-      "nama_tipe": "Identified (Value-Driven)",
-      "deskripsi": "Anak tergerak belajar jika ia memahami secara jelas alasan logis, kegunaan, dan nilai nyata materi tersebut bagi cita-cita dan masa depannya.",
-      "interpretasi_pendorong": "Sangat rasional dan berorientasi tujuan jangka panjang. Tidak mampan oleh paksaan kaku tanpa penjelasan manfaat.",
-      "panduan_orang_tua": "Gunakan diskusi makna: ajak anak berdiskusi tentang bagaimana topik pelajaran ini terhubung dengan profesi impian masa depannya.",
-      "panduan_guru": "Jelaskan aplikasi praktis dan konteks dunia nyata dari suatu bab pelajaran sebelum masuk ke rumus atau definisi teoritis."
+    "adaptif_seimbang": {
+      "judul_pola": "Profil Generalis Adaptif (Balanced Resilience Profile)",
+      "makna_psikologis": "Grafik Pentagon Anda membentuk area yang relatif merata di zona menengah hingga tinggi. Anda memiliki regulasi diri dan kelenturan kognitif yang matang sehingga mampu bertahan fokus di berbagai variasi ruang, metode, maupun dinamika sosial.",
+      "implikasi_utama": "Anda dapat diandalkan dalam situasi belajar yang dinamis. Gunakan panduan sub-dimensi mikro untuk mengoptimalkan performa dari 'baik' menjadi 'puncak'."
     },
-    "Introjected": {
-      "nama_tipe": "Introjected (Ego-Driven)",
-      "deskripsi": "Anak tergerak belajar demi dorongan internal menjaga harga diri, merasa bangga pada kemampuan diri, serta menghindari rasa bersalah atau malu.",
-      "interpretasi_pendorong": "Memiliki standar internal yang tinggi, namun rentan tertekan oleh ekspektasi diri sendiri yang terlalu perfeksionis.",
-      "panduan_orang_tua": "Bantu anak memisahkan antara nilai akademik dan harga dirinya. Tekankan bahwa kasih sayang orang tua tidak tergantung pada angka nilai.",
-      "panduan_guru": "Apresiasi usaha dan proses belajar anak secara personal tanpa perlu membanding-bandingkannya secara terbuka di depan kelas."
+    "eksploratif_tinggi": {
+      "judul_pola": "Profil Multi-Enabler Tinggi (High-Engagement Profile)",
+      "makna_psikologis": "Sebagian besar dimensi utama berada di zona tinggi. Anda memiliki kebutuhan stimulasi dan struktur lingkungan yang kaya untuk menyalurkan energi kognitif secara maksimal.",
+      "implikasi_utama": "Kombinasikan perangkat digital, interaksi terarah, dan penataan ruang yang rapi agar seluruh potensi energi belajar tersalurkan secara produktif."
     },
-    "External": {
-      "nama_tipe": "External (Incentive-Driven)",
-      "deskripsi": "Anak tergerak belajar terutama jika ada imbalan fisik (hadiah/uang), fasilitas, angka nilai formal, atau batasan aturan dan ancaman hukuman.",
-      "interpretasi_pendorong": "Sangat transaksional. Motivasi cepat padam jika hadiah dihentikan atau jika pengawasan aturan mengendur.",
-      "panduan_orang_tua": "Hentikan kebiasaan menjanjikan uang/barang untuk nilai bagus. Geser secara bertahap ke pemahaman manfaat materi (Identified).",
-      "panduan_guru": "Gunakan batasan tenggat waktu (deadline) yang jelas dan sistem poin yang terstruktur untuk menjaga ritme kerjanya."
-    },
-    "Social": {
-      "nama_tipe": "Social (Relatedness-Driven)",
-      "deskripsi": "Anak tergerak belajar melalui koneksi emosional, rasa kebersamaan dengan teman, serta dukungan dan penerimaan dari figur penting (guru/orang tua).",
-      "interpretasi_pendorong": "Sangat peka pada iklim relasi. Semangat belajarnya melejit jika merasa disayangi dan diterima oleh lingkungan sekitarnya.",
-      "panduan_orang_tua": "Temani anak saat belajar tanpa memarahi. Kehadiran fisik dan kehangatan emosional orang tua memberikan rasa aman belajar.",
-      "panduan_guru": "Libatkan anak dalam kelompok belajar kecil (peer learning) yang suportif dan bangun komunikasi guru-murid yang ramah."
-    },
-    "Achievement": {
-      "nama_tipe": "Achievement (Challenge-Driven)",
-      "deskripsi": "Anak tergerak oleh target kompetisi, melampaui rekor pribadi, standar nilai tinggi, dan tantangan yang menguji batas kemampuannya.",
-      "interpretasi_pendorong": "Menyukai persaingan dan tantangan sulit. Merasa bosan jika materi pelajaran terlalu mudah atau tidak ada target jelas.",
-      "panduan_orang_tua": "Bantu anak menetapkan target-target pencapaian pribadi (personal best) yang menantang namun tetap realistis.",
-      "panduan_guru": "Berikan soal-soal pengayaan (enrichment tasks) bertipe tantangan atau libatkan anak dalam ajang kompetisi akademik."
+    "butuh_dukungan_intensif": {
+      "judul_pola": "Profil Sensitivitas Protektif (High-Vulnerability Profile)",
+      "makna_psikologis": "Terdapat beberapa dimensi yang berada di zona rendah/gesekan. Anda membutuhkan perlindungan ekstra dari distraksi eksternal serta struktur pendampingan yang lebih jelas agar tidak mudah mengalami kelelahan mental.",
+      "implikasi_utama": "Mulailah perbaikan dari mengeliminasi 2–3 pemicu distraksi teratas sebelum menuntut peningkatan target akademik."
     }
   },
-  "rubrik_dimensi_afektif": {
-    "Self-Efficacy": {
-      "judul_dimensi": "Self-Efficacy (Efikasi Diri Akademik)",
-      "deskripsi_umum": "Mengukur keyakinan subjektif siswa terhadap kemampuan dirinya dalam menguasai materi rumit, menghadapi kesulitan tugas, dan meraih sukses akademik.",
-      "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Keyakinan Diri Kokoh",
-          "interpretasi": "Siswa sangat percaya pada kapasitas kognitifnya. Memandang tugas sulit sebagai tantangan yang harus ditaklukkan, bukan ancaman.",
-          "dampak_akademik": "Berani mengambil tugas-tugas rumit, tidak gampang cemas saat ujian, dan memiliki optimisme belajar yang kuat.",
-          "saran_pengembangan": "Salurkan efikasi diri ini untuk memimpin kelompok belajar atau mengambil proyek mandiri yang kompleks."
+  "rubrik_dimensi_utama": {
+    "Physical Environment": {
+      "judul_dimensi": "Physical Environment (Lingkungan Fisik & Spasial)",
+      "deskripsi": "Memetakan sensitivitas sensorik dan spasial meliputi pencahayaan, akustik/suara, suhu udara, ergonomi posisi tubuh, serta kebutuhan ruang privat.",
+      "peran_neurokognitif": "Mengatur beban pemrosesan sensorik di korteks parietal dan menjaga kestabilan arousal sistem saraf agar energi otak tidak habis hanya untuk menyaring gangguan fisik.",
+      "sub_dimensi": {
+        "Cahaya": {
+          "indikator": "Pencahayaan Terang/Alami vs Temaram",
+          "dampak_neurokognitif": "Intensitas dan spektrum cahaya mengatur sekresi kortisol-melatonin serta kewaspadaan visual saat membaca teks padat.",
+          "skor_tinggi": {
+            "label_kondisi": "Butuh Cahaya Terang / Alami Maksimal",
+            "analisis_psikologis": "Sistem visual Anda membutuhkan iluminasi terang atau cahaya matahari alami untuk menjaga sinyal kewaspadaan otak dan mencegah rasa kantuk.",
+            "aksi_instan": "Nyalakan lampu belajar putih terang (cool daylight 5000K-6500K) atau geser meja ke dekat jendela.",
+            "strategi_siswa": "Hindari belajar di sudut ruangan yang redup; pastikan permukaan buku atau layar tidak tertutup bayangan tubuhmu sendiri.",
+            "panduan_orang_tua": "Pasang lampu meja LED dengan tingkat kecerahan tinggi di ruang belajar anak dan buka tirai jendela pada pagi hingga sore hari.",
+            "panduan_sekolah": "Tempatkan siswa di barisan meja yang mendapat pencahayaan jendela atau lampu kelas paling merata."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Adaptif terhadap Variasi Pencahayaan",
+            "analisis_psikologis": "Anda dapat menyesuaikan fokus visual dengan baik pada pencahayaan standar kelas maupun lampu kamar biasa.",
+            "aksi_instan": "Gunakan pencahayaan ruang standar yang bebas pantulan silau pada layar.",
+            "strategi_siswa": "Atur tingkat kecerahan layar gawai menyesuaikan cahaya ruangan agar mata tidak cepat tegang.",
+            "panduan_orang_tua": "Pastikan lampu kamar berfungsi normal tanpa kedipan (flicker) yang mengganggu.",
+            "panduan_sekolah": "Tidak memerlukan penyesuaian posisi pencahayaan khusus di dalam ruang kelas."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Sensitif Silau / Nyaman Pencahayaan Temaram",
+            "analisis_psikologis": "Cahaya terlalu tajam atau silau memicu ketegangan sensorik visual. Pencahayaan lembut dan hangat justru menenangkan sistem saraf Anda.",
+            "aksi_instan": "Gunakan lampu warm white tidak langsung (indirect lighting) dan aktifkan fitur Night Shift/Eye Comfort di layar.",
+            "strategi_siswa": "Gunakan mode gelap (dark mode) pada aplikasi catatan digital dan hindari duduk menghadap langsung ke sumber cahaya menyilaukan.",
+            "panduan_orang_tua": "Ganti lampu putih yang terlalu menyilaukan di meja belajar dengan lampu meja berkap atau cahaya warm-neutral yang lembut.",
+            "panduan_sekolah": "Hindari menempatkan siswa tepat di bawah sorotan lampu neon yang berkedip atau pantulan sinar matahari langsung dari jendela."
+          }
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Keyakinan Diri Situasional",
-          "interpretasi": "Yakin pada materi yang sudah dikuasai, tetapi ragu dan cemas ketika dihadapkan pada topik bahasan baru atau tipe soal yang asing.",
-          "dampak_akademik": "Performa stabil di situasi normal, tetapi butuh dorongan ekstra saat menghadapi materi yang menantang.",
-          "saran_pengembangan": "Ingatkan siswa atas keberhasilan-keberhasilan masa lalu (mastery experiences) untuk memperkuat keyakinannya."
+        "Suara": {
+          "indikator": "Keheningan Total / Musik Fokus vs Latar Bising",
+          "dampak_neurokognitif": "Stimulus auditori yang tidak terkendali langsung menginterupsi phonological loop pada memori kerja saat membaca dan berhitung.",
+          "skor_tinggi": {
+            "label_kondisi": "Sensitivitas Akustik Tinggi (Butuh Zona Hening)",
+            "analisis_psikologis": "Otak Anda memproses suara latar secara otomatis sehingga percakapan, TV, atau keramaian langsung memecah konsentrasi membaca dan menalar.",
+            "aksi_instan": "Gunakan earplug, headphone noise-cancelling, atau pindah ke ruang tertutup sebelum membuka materi berat.",
+            "strategi_siswa": "Jika harus belajar di tempat kurang hening, putar brown noise atau musik instrumental tanpa lirik bervolume rendah sebagai perisai suara.",
+            "panduan_orang_tua": "Tegakkan aturan 'jam hening rumah' (kecilkan volume TV dan obrolan) selama jadwal belajar anak berlangsung.",
+            "panduan_sekolah": "Tempatkan siswa di barisan depan atau tengah yang jauh dari pintu kelas, jendela koridor, maupun kipas angin berisik."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Toleransi Akustik Moderat",
+            "analisis_psikologis": "Anda mampu menyaring suara latar ringan dengan cukup baik, meskipun tetap membutuhkan ketenangan saat menghadapi materi ujian yang sangat rumit.",
+            "aksi_instan": "Gunakan ruang tenang untuk menghafal konsep baru, dan ruang santai untuk latihan soal rutin.",
+            "strategi_siswa": "Kenali batas fokusmu: segera gunakan headset jika suara sekitar mulai membuatmu mengulang bacaan kalimat yang sama.",
+            "panduan_orang_tua": "Sediakan area belajar yang wajar ketenangannya tanpa perlu isolasi suara ekstrem.",
+            "panduan_sekolah": "Siswa dapat beradaptasi dengan dinamika suara kelas reguler selama diskusi tetap terkendali."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Nyaman Suasana Hidup / Ambient Noise",
+            "analisis_psikologis": "Keheningan yang terlalu sunyi justru membuat pikiran Anda mudah melamun atau mengantuk. Latar suara hidup memberi stimulasi ringan yang menjaga otak tetap terjaga.",
+            "aksi_instan": "Belajar di area ruang keluarga yang hangat, perpustakaan komunal, atau putar latar akustik/lo-fi ringan.",
+            "strategi_siswa": "Manfaatkan suasana kafe belajar atau belajar bersama di ruang terbuka saat mengerjakan tugas-tugas non-hafalan.",
+            "panduan_orang_tua": "Jangan memaksa anak selalu dikurung di kamar sunyi; izinkan ia belajar di meja makan atau ruang keluarga jika hasilnya lebih produktif.",
+            "panduan_sekolah": "Siswa tetap efektif bekerja dalam suasana kelas aktif dan proyek kolaboratif."
+          }
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Efikasi Diri Rendah (Self-Doubt)",
-          "interpretasi": "Siswa merasa dirinya kurang berbakat atau tidak mampu menguasai pelajaran. Cepat berkecil hati sebelum bertarung.",
-          "dampak_akademik": "Sering menghindari tugas sulit, cepat menyerah saat menemui jalan buntu, dan bergantung pada jawaban teman.",
-          "saran_pengembangan": "Pecah tugas besar menjadi target-target kecil yang mudah dicapai agar siswa mengalami rasa menang (micro-wins)."
+        "Temperatur": {
+          "indikator": "Suhu Dingin/Sejuk vs Suhu Hangat",
+          "dampak_neurokognitif": "Suhu udara memengaruhi termoregulasi tubuh dan kecepatan penurunan kewaspadaan prefrontal cortex.",
+          "skor_tinggi": {
+            "label_kondisi": "Membutuhkan Suhu Sejuk / Dingin untuk Fokus",
+            "analisis_psikologis": "Suhu ruangan yang hangat atau pengap dengan cepat menurunkan kewaspadaan kognitif Anda dan memicu rasa kantuk maupun iritabilitas.",
+            "aksi_instan": "Atur suhu ruangan sejuk (sekitar 20°C–23°C), nyalakan sirkulasi udara, dan siapkan air minum dingin.",
+            "strategi_siswa": "Cuci muka dengan air dingin sebelum sesi belajar sore atau malam untuk menyegarkan kembali sinyal fokus otak.",
+            "panduan_orang_tua": "Pastikan ventilasi kamar belajar lancar atau fasilitasi pendingin udara/kipas yang tidak langsung menerpa wajah.",
+            "panduan_sekolah": "Pastikan sirkulasi udara kelas berjalan baik, terutama pada jam pelajaran siang hari."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Toleransi Termoregulasi Baik",
+            "analisis_psikologis": "Perubahan suhu ruang kelas maupun kamar tidak secara signifikan mengganggu daya tahan konsentrasi Anda.",
+            "aksi_instan": "Gunakan pakaian berbahan katun yang menyerap keringat agar kenyamanan fisik tetap terjaga.",
+            "strategi_siswa": "Tetap jaga hidrasi dengan minum air putih setiap 45 menit belajar.",
+            "panduan_orang_tua": "Pertahankan suhu ruangan normal yang nyaman dan bersih dari debu.",
+            "panduan_sekolah": "Tidak memerlukan penyesuaian posisi tempat duduk terkait ventilasi atau pendingin kelas."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Nyaman Suhu Hangat / Sensitif Dingin Berlebih",
+            "analisis_psikologis": "Ruangan ber-AC terlalu dingin membuat otot Anda menegang dan mengalihkan perhatian pada rasa tidak nyaman fisik.",
+            "aksi_instan": "Siapkan jaket/sweater khusus belajar atau belajar di ruangan dengan ventilasi alami tanpa AC dingin.",
+            "strategi_siswa": "Selalu bawa luaran hangat di tas sekolah agar fokusmu tidak terganggu saat masuk ruang kelas atau lab ber-AC.",
+            "panduan_orang_tua": "Hindari mengarahkan hembusan kipas angin atau AC langsung ke meja belajar anak.",
+            "panduan_sekolah": "Hindari menempatkan siswa tepat di bawah semburan langsung unit AC kelas."
+          }
+        },
+        "Posisi Tubuh": {
+          "indikator": "Ergonomi Duduk Tegak Formal vs Lesehan/Bergerak",
+          "dampak_neurokognitif": "Postur tubuh memengaruhi aliran oksigen, propriosepsi, dan regulasi atensi motorik saat berpikir.",
+          "skor_tinggi": {
+            "label_kondisi": "Butuh Ergonomi Duduk Tegak & Meja Terstruktur",
+            "analisis_psikologis": "Postur duduk tegak di kursi dan meja memberikan sinyal psikologis 'mode kerja serius' bagi otak Anda serta menjaga kerapian catatan.",
+            "aksi_instan": "Duduk tegak di kursi dengan tinggi meja sejajar siku dan singkirkan barang yang tidak perlu dari permukaan meja.",
+            "strategi_siswa": "Hindari belajar di atas kasur karena otakmu mengasosiasikan kasur dengan istirahat dan tidur.",
+            "panduan_orang_tua": "Investasikan kursi belajar yang menopang punggung dengan baik serta meja belajar dengan tinggi ergonomis.",
+            "panduan_sekolah": "Pertahankan tata meja-kursi kelas yang rapi dan nyaman untuk menulis jangka panjang."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Fleksibel antara Duduk Formal & Santai",
+            "analisis_psikologis": "Anda bisa belajar efektif di meja belajar maupun berpindah ke sofa/karpet saat membaca materi ringan.",
+            "aksi_instan": "Gunakan meja formal untuk berhitung/menulis, dan posisi santai untuk membaca ringkasan.",
+            "strategi_siswa": "Lakukan peregangan ringan selama 2 menit setiap selesai satu bab agar otot tidak kaku.",
+            "panduan_orang_tua": "Sediakan meja belajar utama namun beri kelonggaran jika anak sesekali berpindah posisi.",
+            "panduan_sekolah": "Pola duduk kelas standar sudah sangat memadai bagi siswa."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Kinestetik / Butuh Kebebasan Posisi & Gerak",
+            "analisis_psikologis": "Dipaksa duduk kaku terlalu lama justru menguras energi mental Anda. Gerakan mikro atau posisi fleksibel (lesehan/berdiri) membantu menyalurkan kegelisahan motorik agar pikiran tetap tajam.",
+            "aksi_instan": "Gunakan meja lipat lesehan, meja berdiri (standing desk), atau baca materi sambil berjalan perlahan.",
+            "strategi_siswa": "Gunakan bola stres (fidget) tanpa suara atau ubah posisi duduk setiap 25 menit agar otak tetap segar.",
+            "panduan_orang_tua": "Jangan memarahi anak jika ia lebih paham saat belajar di karpet lantai atau berpindah posisi selama tugasnya tuntas.",
+            "panduan_sekolah": "Berikan peran aktif seperti membantu membagikan lembar kerja atau sesekali berdiri saat diskusi agar kebutuhan geraknya tersalurkan."
+          }
+        },
+        "Ruang Pribadi": {
+          "indikator": "Area Privat Terisolasi vs Area Publik/Terbuka",
+          "dampak_neurokognitif": "Rasa aman teritorial menurunkan kewaspadaan sosial (social monitoring) sehingga kapasitas korteks prefrontal fokus penuh pada tugas.",
+          "skor_tinggi": {
+            "label_kondisi": "Butuh Teritori Privat / Bebas Interupsi Visual",
+            "analisis_psikologis": "Kehadiran orang yang lalu-lalang atau merasa diawasi langsung memecah alur berpikir mendalam Anda. Anda membutuhkan batas ruang yang jelas.",
+            "aksi_instan": "Tutup pintu kamar, gunakan sekat meja, atau posisikan meja menghadap dinding agar pandangan bebas gangguan.",
+            "strategi_siswa": "Pasang tanda 'Sedang Fokus Belajar' di pintu kamar selama sesi belajar utama agar tidak diinterupsi mendadak.",
+            "panduan_orang_tua": "Hormati privasi ruang belajar anak; ketuk pintu terlebih dahulu dan hindari menengok berulang kali saat ia sedang berkonsentrasi.",
+            "panduan_sekolah": "Berikan ruang kerja sudut kelas atau akses pojok baca perpustakaan yang tenang saat tugas mandiri."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Adaptif di Ruang Privat maupun Semi-Terbuka",
+            "analisis_psikologis": "Anda tetap bisa menjaga fokus di ruang bersama selama tidak ada gangguan langsung yang mengajak berbicara.",
+            "aksi_instan": "Gunakan sudut meja yang menghadap ke area minim lalu-lalang.",
+            "strategi_siswa": "Amankan area privat saat menjelang ujian, dan gunakan area terbuka untuk diskusi ringan.",
+            "panduan_orang_tua": "Sediakan sudut belajar yang nyaman tanpa perlu sekat tertutup sepenuhnya.",
+            "panduan_sekolah": "Penempatan tempat duduk kelas standar sudah sesuai untuk siswa."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Nyaman Area Terbuka / Terkoneksi Lingkungan",
+            "analisis_psikologis": "Belajar terisolasi sendirian di ruang tertutup justru membuat Anda merasa terasing atau kehilangan dorongan eksternal. Ruang terbuka memberi rasa aman dan energi.",
+            "aksi_instan": "Belajar di ruang terbuka rumah, ruang belajar bersama, atau sudut kafe yang terang.",
+            "strategi_siswa": "Pilih area belajar yang memungkinkanmu sesekali melihat aktivitas sekitar sebagai penyegar mata.",
+            "panduan_orang_tua": "Izinkan anak belajar di ruang tengah atau meja makan bersama anggota keluarga yang juga sedang beraktivitas tenang.",
+            "panduan_sekolah": "Siswa sangat cocok ditempatkan pada tata ruang kelas terbuka atau meja kelompok kolaboratif."
+          }
         }
       }
     },
-    "Interest & Curiosity": {
-      "judul_dimensi": "Interest & Curiosity (Minat & Rasa Ingin Tahu)",
-      "deskripsi_umum": "Mengukur keterikatan emosional, dorongan penasaran intelektual proaktif, serta daya tarik perhatian terhadap topik-topik pelajaran.",
-      "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Rasa Ingin Tahu Intelektual Tinggi",
-          "interpretasi": "Siswa memiliki dahaga intelektual yang besar. Secara mandiri mencari bacaan tambahan dan antusias dalam diskusi ilmiah.",
-          "dampak_akademik": "Pemahaman materi sangat mendalam karena diserap dengan kegembiraan alami tanpa paksaan.",
-          "saran_pengembangan": "Berikan rekomendasi buku, artikel, atau kanal edukasi tingkat lanjut sesuai domain minatnya."
+    "Social Environment": {
+      "judul_dimensi": "Social Environment (Dinamika Sosial & Interaksi)",
+      "deskripsi": "Memetakan konfigurasi interaksi sosial paling efektif: Soliter (Sendiri), Berpasangan (Pair), Kelompok Kecil, Kelas Besar, dan Bimbingan Mentor.",
+      "peran_neurokognitif": "Menentukan apakah pemrosesan informasi terjadi lebih optimal melalui refleksi internal mandiri atau melalui verbalisasi dan umpan balik sosial.",
+      "sub_dimensi": {
+        "Sendiri": {
+          "indikator": "Pembelajaran Soliter Mandiri",
+          "dampak_neurokognitif": "Memungkinkan pemrosesan mendalam (deep internal encoding) tanpa beban penyesuaian ritme komunikasi dengan orang lain.",
+          "skor_tinggi": {
+            "label_kondisi": "Dominan Soliter / Pemroses Internal Mandiri",
+            "analisis_psikologis": "Anda menyerap materi baru paling cepat ketika diberikan otonomi penuh untuk membaca, merangkum, dan memecahkan masalah sendirian.",
+            "aksi_instan": "Blok waktu 60–90 menit khusus belajar mandiri tanpa chat atau diskusi sebelum membahas materi dengan orang lain.",
+            "strategi_siswa": "Kuasai dulu 70% materi secara mandiri sebelum mengikuti kelompok belajar agar diskusi tidak terasa membuang waktu.",
+            "panduan_orang_tua": "Berikan kepercayaan penuh saat anak belajar sendiri di kamarnya tanpa mendikte langkah demi langkah.",
+            "panduan_sekolah": "Beri opsi pengerjaan proyek atau riset individu serta waktu hening sebelum sesi diskusi kelas dimulai."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Seimbang antara Belajar Mandiri & Diskusi",
+            "analisis_psikologis": "Anda mampu belajar sendiri untuk pemahaman dasar, lalu menguatkannya melalui tanya jawab singkat.",
+            "aksi_instan": "Gunakan pola 40 menit belajar mandiri + 15 menit uji pemahaman dengan teman atau mentor.",
+            "strategi_siswa": "Catat pertanyaan saat belajar sendiri, lalu bahas hanya poin yang benar-benar macet.",
+            "panduan_orang_tua": "Dampingi di awal sesi untuk memastikan target jelas, lalu biarkan anak melanjutkan secara mandiri.",
+            "panduan_sekolah": "Kombinasikan tugas individu dengan sesi berbagi hasil singkat di kelas."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Kurang Efektif Belajar Terisolasi Sendiri",
+            "analisis_psikologis": "Belajar sendirian terlalu lama membuat Anda mudah kehilangan arah, cepat bosan, atau terjebak kebuntuan saat menemui soal sulit.",
+            "aksi_instan": "Gunakan teknik 'body doubling' (belajar berdampingan dengan teman secara langsung atau via video call).",
+            "strategi_siswa": "Hindari mengurung diri seharian saat belajar; cari partner belajar atau jelaskan ulang materi secara lisan.",
+            "panduan_orang_tua": "Temani anak secara fisik di ruangan yang sama saat ia mengerjakan tugas berat meski Anda mengerjakan pekerjaan sendiri.",
+            "panduan_sekolah": "Libatkan siswa dalam sistem buddy learning agar tidak merasa terisolasi."
+          }
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Minat Situasional Modis",
-          "interpretasi": "Minat belajar sangat bergantung pada cara guru mengajar atau media pembelajaran yang digunakan.",
-          "dampak_akademik": "Sangat antusias jika kelas menggunakan media interaktif, tetapi pasif jika metode mengajar murni ceramah.",
-          "saran_pengembangan": "Bantu siswa menemukan sudut pandang unik yang menarik dari materi-materi pelajaran yang berkesan membosankan."
+        "Berpasangan": {
+          "indikator": "Diskusi 1-on-1 Peer Learning",
+          "dampak_neurokognitif": "Dialog dua arah mengaktifkan efek protégé (belajar lebih dalam saat menjelaskan ke satu rekan sebaya).",
+          "skor_tinggi": {
+            "label_kondisi": "Sangat Optimal dengan Study-Buddy (1-on-1)",
+            "analisis_psikologis": "Berdiskusi berdua dengan satu teman yang sefrekuensi memicu kejernihan berpikir dan keberanian bertanya tanpa tekanan keramaian.",
+            "aksi_instan": "Pasangkan diri dengan 1 teman belajar untuk saling mengetes hafalan atau membedah soal sulit.",
+            "strategi_siswa": "Terapkan metode 'Teach-Back': bergantian menjelaskan satu sub-bab masing-masing selama 10 menit.",
+            "panduan_orang_tua": "Fasilitasi anak untuk belajar bersama 1 sahabat dekatnya di rumah atau secara daring terjadwal.",
+            "panduan_sekolah": "Gunakan strategi Think-Pair-Share di kelas agar siswa mendapat partner diskusi 1-on-1."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Cukup Nyaman dengan Partner Belajar",
+            "analisis_psikologis": "Belajar berpasangan bermanfaat bagi Anda terutama saat mengecek jawaban latihan soal.",
+            "aksi_instan": "Jadwalkan sesi tukar catatan atau kuis singkat berdua menjelang ulangan.",
+            "strategi_siswa": "Pilih partner belajar yang disiplin agar sesi berdua tidak berubah menjadi obrolan santai.",
+            "panduan_orang_tua": "Izinkan diskusi berpasangan sesekali untuk mata pelajaran yang menantang.",
+            "panduan_sekolah": "Pasangkan siswa dengan rekan sebaya yang saling melengkapi kekuatan akademiknya."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Lebih Memilih Non-Pair (Mandiri atau Mentor)",
+            "analisis_psikologis": "Berdiskusi dengan teman sebaya justru sering terasa mengalihkan fokus atau membuat ritme belajar Anda melambat.",
+            "aksi_instan": "Fokus pada pembelajaran mandiri atau bertanya langsung kepada guru/ahli.",
+            "strategi_siswa": "Jangan memaksakan diri ikut belajar berpasangan jika kamu merasa lebih cepat paham saat membaca sendiri.",
+            "panduan_orang_tua": "Hormati pilihan anak jika ia menolak ajakan belajar bersama temannya.",
+            "panduan_sekolah": "Jangan mewajibkan tugas berpasangan secara kaku apabila tugas dapat diselesaikan mandiri."
+          }
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Apatisme Intelektual (Low Curiosity)",
-          "interpretasi": "Siswa menganggap materi pelajaran sebagai beban kaku yang tidak menarik sama sekali.",
-          "dampak_akademik": "Belajar sekadar gugur kewajiban; tidak ada rasa penasaran untuk mendalami materi di luar hafalan tes.",
-          "saran_pengembangan": "Hubungkan materi pelajaran dengan hobi, musik, game, atau fenomena populer yang diminati siswa sehari-hari."
+        "Kelompok Kecil": {
+          "indikator": "Tim Interaktif (3–5 Orang)",
+          "dampak_neurokognitif": "Keragaman sudut pandang dalam kelompok kecil merangsang elaborasi kognitif dan pemecahan masalah kolaboratif.",
+          "skor_tinggi": {
+            "label_kondisi": "Berkembang Pesat dalam Kelompok Kecil (3–5 Orang)",
+            "analisis_psikologis": "Dinamika tukar pikiran dalam tim kecil menyalakan antusiasme intelektual Anda dan membantu menangkap sudut pandang baru.",
+            "aksi_instan": "Bentuk kelompok belajar berisi 3–4 orang dengan pembagian topik yang jelas per pertemuan.",
+            "strategi_siswa": "Ambil peran sebagai fasilitator atau perangkum diskusi agar kelompok tetap fokus pada target.",
+            "panduan_orang_tua": "Dukung kegiatan kelompok belajar kecil dengan menyediakan ruang diskusi yang kondusif di rumah.",
+            "panduan_sekolah": "Tempatkan siswa dalam kelompok proyek 3–4 orang dengan rubrik peran yang terstruktur."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Adaptif dalam Kerja Kelompok Kecil",
+            "analisis_psikologis": "Anda mampu berkontribusi baik dalam kelompok kecil selama pembagian tugasnya adil dan terarah.",
+            "aksi_instan": "Pastikan setiap anggota kelompok memiliki tugas spesifik sebelum diskusi dimulai.",
+            "strategi_siswa": "Kerjakan bagianmu terlebih dahulu sebelum rapat kelompok agar diskusi lebih efisien.",
+            "panduan_orang_tua": "Bantu anak mengatur manajemen waktu saat mendapat tugas proyek kelompok.",
+            "panduan_sekolah": "Berikan panduan pembagian tugas yang jelas dalam setiap kerja kelompok."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Rentan Terganggu oleh Dinamika Kelompok",
+            "analisis_psikologis": "Banyaknya suara dan perbedaan ritme dalam kelompok membuat energi mental Anda cepat terkuras sebelum sempat mencerna materi.",
+            "aksi_instan": "Batasi interaksi kelompok hanya untuk pembagian tugas, lalu kerjakan bagian analisis secara terpisah.",
+            "strategi_siswa": "Ambil bagian tugas yang bisa dikerjakan secara individual seperti riset data atau penyusunan laporan akhir.",
+            "panduan_orang_tua": "Pahami bahwa anak tidak anti-sosial; ia hanya memproses informasi jauh lebih efektif di luar keramaian kelompok.",
+            "panduan_sekolah": "Berikan evaluasi berbasis kontribusi individu dalam tugas kelompok agar siswa tidak dirugikan."
+          }
+        },
+        "Kelompok Besar": {
+          "indikator": "Suasana Kelas Masif / Seminar / Auditorium",
+          "dampak_neurokognitif": "Mengukur ketahanan atensi di tengah stimulasi sosial tinggi dan jarak interaksi dengan pengajar.",
+          "skor_tinggi": {
+            "label_kondisi": "Tahan & Terpacu di Kelas Besar / Atmosfer Kompetitif",
+            "analisis_psikologis": "Energi kelas besar atau forum masif justru memicu semangat kompetitif Anda dan membuat Anda tetap waspada.",
+            "aksi_instan": "Manfaatkan kelas besar, seminar, atau tryout akbar untuk memacu motivasi belajar.",
+            "strategi_siswa": "Duduk di zona aktif (baris 1–3) dan aktif mencatat poin kunci untuk menjaga keterlibatan.",
+            "panduan_orang_tua": "Program bimbingan klasikal atau seminar motivasi skala besar sangat cocok untuk memacu semangat anak.",
+            "panduan_sekolah": "Libatkan siswa dalam forum diskusi kelas, presentasi publik, atau kompetisi akademik."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Cukup Stabil di Kelas Reguler",
+            "analisis_psikologis": "Anda dapat mengikuti pembelajaran kelas reguler dengan baik, meski pendalaman materi tetap perlu diulang di rumah.",
+            "aksi_instan": "Tandai bagian materi kelas yang belum jelas untuk ditinjau ulang selama 15 menit sepulang sekolah.",
+            "strategi_siswa": "Gunakan catatan kerangka (Cornell Notes) selama menyimak penjelasan di kelas.",
+            "panduan_orang_tua": "Lakukan pengecekan ringan terhadap catatan harian sekolah anak.",
+            "panduan_sekolah": "Berikan ringkasan poin utama di akhir sesi pembelajaran kelas."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Kewalahan di Kelas Besar / Butuh Perhatian Personal",
+            "analisis_psikologis": "Kelas yang terlalu ramai membuat Anda mudah tenggelam, ragu bertanya, dan kehilangan fokus karena banyaknya distraksi teman sebaya.",
+            "aksi_instan": "Duduk di barisan paling depan agar pandangan langsung tertuju pada guru dan papan tulis.",
+            "strategi_siswa": "Jangan ragu menemui guru 5 menit setelah kelas selesai untuk menanyakan satu bagian yang belum dipahami.",
+            "panduan_orang_tua": "Pertimbangkan kelas pendampingan berkapasitas kecil (semi-privat) ketimbang bimbel kelas massal.",
+            "panduan_sekolah": "Lakukan kontak mata dan sapaan personal berkala agar siswa merasa diperhatikan di tengah kelas besar."
+          }
+        },
+        "Mentor": {
+          "indikator": "Bimbingan Intensif Pengajar / Privat Tutor",
+          "dampak_neurokognitif": "Umpan balik langsung (immediate corrective feedback) mempercepat pembentukan jalur neural pemahaman dan mencegah miskonsepsi.",
+          "skor_tinggi": {
+            "label_kondisi": "Sangat Responsif terhadap Bimbingan Mentor / Tutor",
+            "analisis_psikologis": "Kehadiran pembimbing yang sabar dan memberi arahan langsung membuat rasa percaya diri serta kecepatan belajar Anda melonjak drastis.",
+            "aksi_instan": "Jadwalkan sesi konsultasi rutin 1-on-1 dengan guru, dosen, atau tutor privat pada mata pelajaran kunci.",
+            "strategi_siswa": "Siapkan daftar 3–5 pertanyaan spesifik sebelum bertemu mentor agar sesi bimbingan sangat berdampak.",
+            "panduan_orang_tua": "Menghadirkan guru privat atau mentor akademik yang hangat adalah investasi pendidikan paling efektif bagi profil anak ini.",
+            "panduan_sekolah": "Sediakan jadwal konsultasi personal (office hours) atau program mentoring guru wali."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Memanfaatkan Mentor Saat Mengalami Kebuntuan",
+            "analisis_psikologis": "Anda cukup mandiri, namun kehadiran mentor pada momen krusial (persiapan ujian/proyek) sangat mempercepat kemajuan Anda.",
+            "aksi_instan": "Gunakan bimbingan mentor secara selektif untuk mata pelajaran tersulit saja.",
+            "strategi_siswa": "Coba kerjakan soal sendiri dulu selama 20 menit sebelum meminta petunjuk mentor.",
+            "panduan_orang_tua": "Berikan akses les privat berbasis kebutuhan (on-demand) menjelang ujian penting.",
+            "panduan_sekolah": "Berikan umpan balik tertulis yang spesifik pada setiap tugas siswa."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Otonom Tinggi / Kurang Nyaman Diawasi Intensif",
+            "analisis_psikologis": "Pendampingan terlalu dekat atau instruksi mikro dari pengajar justru terasa menekan dan menghambat eksplorasi mandiri Anda.",
+            "aksi_instan": "Gunakan sumber belajar mandiri (buku referensi, modul, video) daripada les privat intensif.",
+            "strategi_siswa": "Minta kebebasan mengeksplorasi cara penyelesaianmu sendiri sebelum dikoreksi.",
+            "panduan_orang_tua": "Hindari memaksakan les privat harian yang padat karena justru dapat memicu resistensi emosional anak.",
+            "panduan_sekolah": "Berikan rubrik tujuan akhir yang jelas dan biarkan siswa memilih strategi pengerjaannya."
+          }
         }
       }
     },
-    "Persistence & Grit": {
-      "judul_dimensi": "Persistence & Grit (Ketekunan & Daya Tahan Belajar)",
-      "deskripsi_umum": "Mengukur daya tahan kognitif dan emosional dalam menjaga konsistensi usaha harian, kesediaan mencoba kembali, serta kesabaran menghadapi kesulitan.",
-      "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Grit & Daya Tahan Tinggi",
-          "interpretasi": "Memiliki stamina belajar harian yang luar biasa. Tidak gampang tergoda hiburan dan bersedia mengulang pengerjaan hingga tuntas.",
-          "dampak_akademik": "Prestasi belajar sangat konsisten dari waktu ke waktu karena ditopang oleh kedisiplinan dan daya juang tinggi.",
-          "saran_pengembangan": "Jaga kestabilan ritme belajar agar tidak mengalami kelelahan fisik (overwork)."
+    "Digital Environment": {
+      "judul_dimensi": "Digital Environment (Media & Teknologi Belajar)",
+      "deskripsi": "Mengukur efektivitas pemanfaatan media audiovisual, kuis interaktif & AI, catatan digital/LMS, serta perangkat lunak simulasi.",
+      "peran_neurokognitif": "Mengoptimalkan dual-coding (pemrosesan visual-auditori simultan) dan umpan balik aktif berbasis teknologi.",
+      "sub_dimensi": {
+        "Video & Audio": {
+          "indikator": "Pembelajaran Audiovisual Interaktif",
+          "dampak_neurokognitif": "Kombinasi narasi suara dan animasi visual mempercepat pembentukan model mental pada konsep abstrak.",
+          "skor_tinggi": {
+            "label_kondisi": "Pembelajar Audiovisual Kuat",
+            "analisis_psikologis": "Anda menangkap konsep jauh lebih cepat melalui penjelasan lisan yang disertai ilustrasi visual bergerak dibanding teks panjang statis.",
+            "aksi_instan": "Tonton video penjelasan konsep (kecepatan 1.25x–1.5x) sebelum membaca buku teks.",
+            "strategi_siswa": "Rekam rangkuman suaramu sendiri (voice memo) untuk didengarkan ulang saat perjalanan.",
+            "panduan_orang_tua": "Sediakan akses ke platform video edukasi terkurasi dan headphone yang nyaman.",
+            "panduan_sekolah": "Gunakan video animasi, diagram bergerak, atau demonstrasi visual di awal penjelasan bab baru."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Seimbang antara Teks & Audiovisual",
+            "analisis_psikologis": "Anda dapat belajar dengan baik dari buku cetak maupun video pembelajaran secara bergantian.",
+            "aksi_instan": "Gunakan video hanya untuk topik yang sulit dibayangkan secara statis.",
+            "strategi_siswa": "Selalu buat catatan tangan singkat saat menonton video belajar agar tidak pasif.",
+            "panduan_orang_tua": "Kombinasikan buku referensi fisik dengan akses video edukasi secukupnya.",
+            "panduan_sekolah": "Padukan presentasi visual dengan lembar ringkasan cetak."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Preferensi Teks Statis / Cetak (Non-Video)",
+            "analisis_psikologis": "Alur video sering terasa terlalu lambat atau justru memecah fokus Anda. Anda jauh lebih tajam saat membaca teks terstruktur sesuai kecepatan mata sendiri.",
+            "aksi_instan": "Prioritaskan buku teks, modul PDF cetak, dan rangkuman tertulis dibanding menonton video panjang.",
+            "strategi_siswa": "Jika harus menonton video materi, aktifkan transkrip teksnya agar kamu bisa memindai poin penting dengan cepat.",
+            "panduan_orang_tua": "Sediakan buku cetak berkualitas dan alat stabilo/catatan fisik dibanding kursus berbasis video.",
+            "panduan_sekolah": "Sediakan bahan bacaan tertulis yang lengkap dan terstruktur rapi."
+          }
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Ketekunan Fluktuatif",
-          "interpretasi": "Tekun di awal semester atau jelang ujian, tetapi ritme belajar harian mudah goyah oleh godaan lingkungan.",
-          "dampak_akademik": "Sering menerapkan sistem skat (belajar semalam suntuk) karena ketekunan harian yang kurang teratur.",
-          "saran_pengembangan": "Buat jadwal rutinitas belajar harian berskala kecil (misal 30 menit per hari) untuk membangun kebiasaan."
+        "Interactive Apps & AI": {
+          "indikator": "Kuis Digital & Tutor Generative AI",
+          "dampak_neurokognitif": "Interaksi tanya-jawab instan mengaktifkan testing effect (penguatan memori melalui pengujian aktif).",
+          "skor_tinggi": {
+            "label_kondisi": "Sangat Terpacu oleh Interaktivitas & AI Tutor",
+            "analisis_psikologis": "Umpan balik instan dari aplikasi kuis dan dialog interaktif dengan AI membuat otak Anda tetap aktif, tertantang, dan terhindar dari rasa bosan.",
+            "aksi_instan": "Gunakan AI sebagai mitra tanya-jawab konsep (Socratic tutor) dan latih ingatan dengan aplikasi flashcard/kuis.",
+            "strategi_siswa": "Minta AI mengujimu dengan 5 soal bertahap dan menjelaskan letak kesalahanmu, bukan sekadar meminta jawaban jadi.",
+            "panduan_orang_tua": "Dampingi anak memanfaatkan aplikasi kuis edukatif dan AI secara etis untuk memperdalam pemahaman.",
+            "panduan_sekolah": "Integrasikan kuis interaktif berumpan balik langsung dalam evaluasi harian kelas."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Pemanfaat Teknologi Interaktif secara Moderat",
+            "analisis_psikologis": "Aplikasi kuis dan alat bantu digital efektif sebagai variasi latihan, meski bukan satu-satunya sumber belajar Anda.",
+            "aksi_instan": "Gunakan aplikasi kuis digital sebagai pemanasan atau evaluasi di akhir pekan.",
+            "strategi_siswa": "Batasi penggunaan perangkat hanya pada tab/aplikasi belajar agar tidak terdistraksi notifikasi.",
+            "panduan_orang_tua": "Tetapkan batasan waktu layar yang sehat dan terarah untuk aktivitas akademik.",
+            "panduan_sekolah": "Gunakan aplikasi kuis sebagai selingan penyegar di tengah pelajaran."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Preferensi Belajar Analog / Minim Layar Interaktif",
+            "analisis_psikologis": "Terlalu banyak elemen interaktif di layar justru memecah konsentrasi dan membuat otak Anda cepat lelah (digital fatigue).",
+            "aksi_instan": "Gunakan latihan soal berbasis kertas (paper-based) dan matikan notifikasi gawai saat belajar.",
+            "strategi_siswa": "Cetak bank soal penting agar kamu bisa mencoret-coret langkah penyelesaian langsung di atas kertas.",
+            "panduan_orang_tua": "Hormati kebutuhan anak untuk belajar secara analog tanpa memaksanya memakai banyak aplikasi belajar.",
+            "panduan_sekolah": "Tetap sediakan opsi lembar kerja cetak dan diskusi langsung tanpa ketergantungan gawai."
+          }
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Mudah Menyerah (Low Persistence)",
-          "interpretasi": "Daya tahan belajar sangat tipis. Langsung berhenti berusaha begitu dihadapkan pada soal yang membutuhkan pengerjaan panjang.",
-          "dampak_akademik": "Tugas-tugas sering terbengkalai, menunda pengerjaan (prokrastinasi), dan nilai merosot saat materi makin rumit.",
-          "saran_pengembangan": "Latih teknik Pomodoro (25 menit belajar, 5 menit istirahat) untuk melatih otot ketekunan secara bertahap."
+        "LMS & Digital Notes": {
+          "indikator": "Pengorganisasian Platform Digital & Catatan Elektronik",
+          "dampak_neurokognitif": "Struktur arsip digital yang rapi menurunkan beban kognitif ekstrinsik dalam mencari dan menghubungkan informasi.",
+          "skor_tinggi": {
+            "label_kondisi": "Terstruktur Kuat pada Ekosistem Catatan & LMS Digital",
+            "analisis_psikologis": "Anda berpikir lebih jernih ketika seluruh jadwal, silabus, dan catatan tersusun rapi dalam folder digital yang mudah dicari kembali.",
+            "aksi_instan": "Rapikan satu pusat catatan digital (seperti Notion, OneNote, atau Google Docs) dengan struktur folder per mata pelajaran.",
+            "strategi_siswa": "Gunakan tag, daftar isi, dan kalender digital untuk melacak seluruh tenggat tugas.",
+            "panduan_orang_tua": "Dukung kebutuhan perangkat komputer/tablet yang andal dan rapi bagi pengelolaan tugas sekolah anak.",
+            "panduan_sekolah": "Pastikan materi, rubrik penilaian, dan tenggat tugas di LMS sekolah diunggah secara teratur dan jelas."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Hibrida Catatan Kertas & Arsip Digital",
+            "analisis_psikologis": "Anda nyaman menggunakan platform digital untuk mengumpulkan tugas, namun tetap memakai buku tulis untuk mencatat cepat.",
+            "aksi_instan": "Foto atau pindai catatan tangan penting ke dalam satu folder cloud agar tidak hilang.",
+            "strategi_siswa": "Lakukan bersih-bersih folder unduhan dan catatan setiap hari Minggu selama 10 menit.",
+            "panduan_orang_tua": "Bantu anak menjaga keteraturan file sekolah maupun buku fisiknya.",
+            "panduan_sekolah": "Sediakan instruksi tugas baik secara lisan di kelas maupun tertulis di platform sekolah."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Preferensi Buku Tulis Fisik / Minim Birokrasi LMS",
+            "analisis_psikologis": "Navigasi platform digital yang berlapis-lapis sering membuat Anda kewalahan dan lupa tenggat. Menulis tangan di buku fisik menguatkan memori motorik Anda.",
+            "aksi_instan": "Gunakan buku agenda fisik dan catatan tulis tangan berkode warna untuk seluruh mata pelajaran.",
+            "strategi_siswa": "Tulis semua jadwal dan tugas dari LMS ke papan tulis kecil atau buku planner fisik di mejamu.",
+            "panduan_orang_tua": "Sediakan alat tulis lengkap, binder terpisah per pelajaran, dan papan pengingat fisik di kamar anak.",
+            "panduan_sekolah": "Berikan pengingat tenggat tugas secara verbal dan tertulis di papan tulis kelas."
+          }
+        },
+        "Simulations": {
+          "indikator": "Software Pemodelan & Simulasi Praktikum Virtual",
+          "dampak_neurokognitif": "Manipulasi variabel secara visual-eksperimental membangun pemahaman sebab-akibat yang mendalam.",
+          "skor_tinggi": {
+            "label_kondisi": "Pembelajar Eksperimental & Simulasi Tinggi",
+            "analisis_psikologis": "Anda memahami rumus atau teori paling cepat ketika dapat melihat dan mengutak-atik simulasinya secara langsung.",
+            "aksi_instan": "Gunakan laboratorium virtual (seperti PhET, GeoGebra, atau simulasi 3D) saat mempelajari sains dan matematika.",
+            "strategi_siswa": "Ubah-ubah parameter dalam simulasi untuk melihat dampak langsungnya sebelum menghafal rumus.",
+            "panduan_orang_tua": "Dukung eksplorasi perangkat lunak edukatif, kit eksperimen, atau simulasi digital sesuai minat anak.",
+            "panduan_sekolah": "Manfaatkan praktikum nyata maupun laboratorium virtual untuk menjembatani teori abstrak."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Apresiatif terhadap Demonstrasi Praktis",
+            "analisis_psikologis": "Contoh kasus nyata dan simulasi singkat membantu memperjelas pemahaman Anda setelah membaca teori dasar.",
+            "aksi_instan": "Cari satu contoh aplikasi nyata untuk setiap teori baru yang dipelajari.",
+            "strategi_siswa": "Gambarkan sketsa alur proses di kertas saat memahami konsep yang memiliki banyak tahapan.",
+            "panduan_orang_tua": "Hubungkan topik pelajaran sekolah dengan fenomena sehari-hari di rumah.",
+            "panduan_sekolah": "Sertakan studi kasus terapan pada setiap akhir bab teori."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Preferensi Konseptual Langsung / Prinsip Inti",
+            "analisis_psikologis": "Anda lebih efisien memahami aturan inti dan prinsip logis secara langsung tanpa perlu banyak simulasi visual yang memakan waktu.",
+            "aksi_instan": "Langsung pelajari kerangka rumus/definisi utama lalu uji dengan latihan soal terstruktur.",
+            "strategi_siswa": "Fokus pada ringkasan konsep kunci dan pola soal daripada menghabiskan waktu di fitur simulasi.",
+            "panduan_orang_tua": "Sediakan ringkasan materi yang padat dan langsung ke pokok pembahasan.",
+            "panduan_sekolah": "Sajikan kerangka konsep secara sistematis dan langsung pada inti materi."
+          }
         }
       }
     },
-    "Emotional Regulation": {
-      "judul_dimensi": "Emotional Regulation (Regulasi Emosi Belajar)",
-      "deskripsi_umum": "Mengukur kapasitas memantau, mengelola rasa cemas tes (test anxiety), meredam frustrasi, serta memulihkan kesegaran mental pasca-kegagalan.",
-      "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Regulasi Emosi Sangat Stabil",
-          "interpretasi": "Siswa mampu menguasai pikirannya saat dalam tekanan ujian. Cepat memulihkan emosi jika membuat kesalahan.",
-          "dampak_akademik": "Kinerja ujian mencerminkan kapasitas aslinya karena tidak terganggu oleh kecemasan berlebih.",
-          "saran_pengembangan": "Bagikan strategi pengelolaan emosi ini kepada rekan-rekan sekelas yang sering mengalami kecemasan tes."
+    "Temporal Environment": {
+      "judul_dimensi": "Temporal Environment (Ritme Waktu & Durasi Sesi)",
+      "deskripsi": "Memetakan kronobiologi puncak energi kognitif (Pagi vs Malam) serta pola daya tahan durasi belajar (Short Sprint vs Maraton).",
+      "peran_neurokognitif": "Menyelaraskan tugas dengan tingkat kesulitan kognitif tertinggi pada jam puncak kesiagaan sirkadian otak.",
+      "sub_dimensi": {
+        "Pagi vs. Siang/Sore": {
+          "indikator": "Puncak Kognitif Pagi hingga Menjelang Siang",
+          "dampak_neurokognitif": "Kadar kewaspadaan kortisol pagi hari mendukung analisis logis, berhitung, dan pemecahan masalah kompleks.",
+          "skor_tinggi": {
+            "label_kondisi": "Morning Cognitive Peak (Puncak Fokus Pagi Hari)",
+            "analisis_psikologis": "Kejernihan berpikir dan daya analisis Anda berada di titik tertinggi pada pagi hari sebelum kelelahan keputusan menumpuk.",
+            "aksi_instan": "Jadwalkan pelajaran tersulit (Matematika, Sains, Analisis) pada pukul 06.00–11.00.",
+            "strategi_siswa": "Manfaatkan 45 menit di pagi hari sebelum berangkat sekolah untuk mengulang konsep paling berat.",
+            "panduan_orang_tua": "Dukung sarapan bergizi dan jam tidur teratur agar anak bisa memaksimalkan energi emasnya di pagi hari.",
+            "panduan_sekolah": "Tempatkan mata pelajaran berbeban penalaran tinggi pada jam-jam pertama sekolah."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Kestabilan Energi Siang & Sore Hari",
+            "analisis_psikologis": "Performa berpikir Anda cukup stabil sepanjang pagi hingga sore hari tanpa lonjakan ekstrem.",
+            "aksi_instan": "Gunakan pagi hari untuk materi baru, dan sore hari untuk latihan soal terapan.",
+            "strategi_siswa": "Sisipkan istirahat singkat 15 menit sepulang sekolah sebelum mulai mengerjakan tugas.",
+            "panduan_orang_tua": "Jaga konsistensi jam makan dan istirahat siang agar stamina sore tetap terjaga.",
+            "panduan_sekolah": "Variasikan metode ajar di jam siang agar fokus siswa tetap terpelihara."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Slow Morning Starter (Pemanasan Pagi Lebih Lambat)",
+            "analisis_psikologis": "Sistem kognitif Anda membutuhkan waktu pemanasan lebih lama di pagi hari sebelum siap memproses analisis berat.",
+            "aksi_instan": "Gunakan pagi hari untuk tugas administratif, membaca ringan, atau persiapan, dan geser analisis berat ke siang/malam.",
+            "strategi_siswa": "Lakukan paparan cahaya matahari pagi dan peregangan ringan 10 menit untuk mempercepat kesiagaan otak.",
+            "panduan_orang_tua": "Hindari memaksakan sesi hafalan berat tepat setelah anak bangun tidur pagi.",
+            "panduan_sekolah": "Gunakan aktivitas pemanasan (ice-breaking kognitif) pada 10 menit pertama jam pelajaran pagi."
+          }
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Kerentanan Emosional Sedang",
-          "interpretasi": "Kadang merasa tegang berlebih sebelum tes atau merasa kepikiran beberapa hari setelah mendapat nilai kurang bagus.",
-          "dampak_akademik": "Kecerobohan kecil saat ujian sering terjadi akibat ketegangan emosi yang tidak sepenuhnya terkelola.",
-          "saran_pengembangan": "Latih teknik pernapasan dalam (deep breathing) dan penyusunan rencana persiapan ujian yang lebih terstruktur."
+        "Malam Hari": {
+          "indikator": "Puncak Kognitif Malam Hari (Night Owl)",
+          "dampak_neurokognitif": "Penurunan stimulasi sosial di malam hari memberikan ruang fokus mendalam bagi tipe kronotipe malam.",
+          "skor_tinggi": {
+            "label_kondisi": "Evening / Night-Owl Cognitive Peak",
+            "analisis_psikologis": "Otak Anda justru mencapai ketajaman analisis dan kreativitas tinggi pada sore akhir hingga malam hari ketika suasana sekitar mulai tenang.",
+            "aksi_instan": "Alokasikan sesi belajar mendalam di rentang pukul 19.00–22.00 dengan batas waktu tidur yang tetap disiplin.",
+            "strategi_siswa": "Tetapkan 'jam tutup buku' maksimal pukul 22.30 agar puncak fokus malam tidak merusak jam tidur sekolah.",
+            "panduan_orang_tua": "Berikan ruang belajar yang tenang di malam hari tanpa melabeli anak pemalas jika ia baru produktif selepas magrib.",
+            "panduan_sekolah": "Hindari tenggat pengumpulan tugas daring pada tengah malam yang mendorong siswa begadang."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Sesi Malam Moderat untuk Pengulangan Ringan",
+            "analisis_psikologis": "Anda masih dapat belajar efektif di awal malam untuk merapikan catatan atau menyiapkan materi esok hari.",
+            "aksi_instan": "Gunakan waktu malam maksimal 60–90 menit untuk mengulas pelajaran hari ini.",
+            "strategi_siswa": "Hindari memulai bab baru yang sangat rumit di atas pukul 21.00.",
+            "panduan_orang_tua": "Bantu anak menjaga ritme tidur 7–8 jam setiap malam.",
+            "panduan_sekolah": "Berikan estimasi durasi pengerjaan tugas rumah yang proporsional."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Penurunan Kognitif Tajam di Malam Hari",
+            "analisis_psikologis": "Memaksakan diri belajar di malam hari justru membuat Anda membaca berulang-ulang tanpa pemahaman dan memicu stres.",
+            "aksi_instan": "Selesaikan seluruh tugas berat sebelum pukul 19.30 dan gunakan malam hari murni untuk pemulihan.",
+            "strategi_siswa": "Jangan pernah mengandalkan sistem kebut semalam; selesaikan cicilan tugas pada sore hari.",
+            "panduan_orang_tua": "Pastikan anak tidak dibebani jadwal les tambahan hingga larut malam.",
+            "panduan_sekolah": "Sediakan waktu pengerjaan latihan terstruktur di sekolah agar beban malam hari minimal."
+          }
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Kecemasan Tes Tinggi (Test Anxiety / Frustration)",
-          "interpretasi": "Sangat mudah panik dalam situasi ujian, mengalami kelelahan emosional, dan sering terpuruk lama pasca-nilai buruk.",
-          "dampak_akademik": "Sering mengalami 'blank' saat ujian meskipun malamnya sudah belajar keras akibat penumpukan rasa cemas.",
-          "saran_pengembangan": "Berikan pendampingan teknik relaksasi kognitif dan konsultasikan dengan konselor sekolah untuk meredakan kecemasan."
+        "Short vs. Long Sessions": {
+          "indikator": "Short Sprint (Interval Pendek) vs Long Marathon",
+          "dampak_neurokognitif": "Mengatur siklus pengisian ulang dopamin dan mencegah penurunan kurva atensi berkelanjutan.",
+          "skor_tinggi": {
+            "label_kondisi": "Short Sprint Learner (Optimal dalam Interval Pendek)",
+            "analisis_psikologis": "Konsentrasi Anda sangat tajam dalam ledakan singkat (20–30 menit), namun menurun cepat jika dipaksa duduk tanpa jeda selama berjam-jam.",
+            "aksi_instan": "Terapkan ritme Pomodoro: 25 menit fokus penuh + 5 menit jeda fisik tanpa layar.",
+            "strategi_siswa": "Pecah satu bab tebal menjadi 3 target sprint kecil berdurasi 25 menit dengan checklist yang jelas.",
+            "panduan_orang_tua": "Jangan menilai anak kurang tekun jika ia bangkit setiap 25–30 menit; pastikan jedanya terukur hanya 5 menit.",
+            "panduan_sekolah": "Sisipkan jeda otak (brain break) selama 2–3 menit di tengah jam pelajaran berdurasi panjang."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Medium Deep-Work Rhythm (45–50 Menit)",
+            "analisis_psikologis": "Anda memiliki keseimbangan ideal untuk bekerja fokus selama 45–50 menit sebelum membutuhkan jeda penyegaran 10 menit.",
+            "aksi_instan": "Gunakan blok waktu 45/10 untuk setiap satu topik mata pelajaran.",
+            "strategi_siswa": "Gunakan alarm lembut sebagai penanda pergantian sesi agar ritme tetap terjaga.",
+            "panduan_orang_tua": "Susun jadwal belajar sore/malam dalam blok 45 menit yang terukur.",
+            "panduan_sekolah": "Durasi satu jam pelajaran standar (40–45 menit) sudah sangat selaras dengan ritme siswa."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Long Marathon Deep-Diver (Tahan Fokus Panjang)",
+            "analisis_psikologis": "Anda membutuhkan waktu untuk masuk ke kondisi 'flow', namun sekali masuk, Anda mampu bertahan fokus sangat lama (75–120 menit) dan justru terganggu jika sering dipotong istirahat.",
+            "aksi_instan": "Blok waktu 90 menit tanpa interupsi ponsel atau panggilan saat mengerjakan proyek besar.",
+            "strategi_siswa": "Siapkan air minum dan seluruh alat tulis di meja sebelum mulai agar alur fokusmu tidak terputus.",
+            "panduan_orang_tua": "Hindari memanggil anak untuk urusan kecil di tengah sesi fokus panjangnya.",
+            "panduan_sekolah": "Berikan alokasi waktu proyek mendalam (block scheduling) agar siswa bisa menuntaskan analisis secara utuh."
+          }
         }
       }
     },
-    "Growth Mindset": {
-      "judul_dimensi": "Growth Mindset (Pola Pikir Kemampuan)",
-      "deskripsi_umum": "Mengukur kepercayaan siswa bahwa kecerdasan dan kemampuan berpikir dapat terus berkembang melalui usaha, latihan, dan strategi yang tepat.",
-      "analisis_tingkat_skor": {
-        "Tinggi (61% - 100%)": {
-          "kondisi": "Growth Mindset Matang",
-          "interpretasi": "Siswa meyakini bahwa bakat hanyalah titik awal. Menganggap usaha keras dan kritik sebagai sarana utama untuk tumbuh cerdas.",
-          "dampak_akademik": "Sangat terbuka pada masukan, menyukai tantangan baru, dan tidak takut terlihat salah dalam proses belajar.",
-          "saran_pengembangan": "Pertahankan pola pikir ini saat menghadapi materi-materi abstrak tingkat tinggi."
+    "Structure": {
+      "judul_dimensi": "Structure (Struktur & Regulasi Alur Belajar)",
+      "deskripsi": "Memetakan kebutuhan terhadap rutinitas baku, fleksibilitas otonomi, dorongan tenggat waktu (deadline-driven), dan kecepatan mandiri (self-paced).",
+      "peran_neurokognitif": "Menggambarkan peran fungsi eksekutif (executive function) dalam merencanakan, memulai, dan menuntaskan tugas.",
+      "sub_dimensi": {
+        "Rutinitas Tetap": {
+          "indikator": "Jadwal Belajar Teratur & Prediktif",
+          "dampak_neurokognitif": "Kebiasaan terpola mengotomatiskan inisiasi tugas sehingga mengurangi kelelahan pengambilan keputusan (decision fatigue).",
+          "skor_tinggi": {
+            "label_kondisi": "Sangat Terbantu oleh Rutinitas & Jadwal Baku",
+            "analisis_psikologis": "Kepastian jadwal harian memberi rasa aman psikologis dan membuat Anda langsung masuk ke mode belajar tanpa perlu banyak tawar-menawar dengan diri sendiri.",
+            "aksi_instan": "Tetapkan jam belajar yang sama setiap hari dan pasang jadwal mingguan di depan meja.",
+            "strategi_siswa": "Gunakan ritual pembuka 2 menit (merapikan meja + membuka daftar target) setiap kali memulai jam belajar.",
+            "panduan_orang_tua": "Bantu anak menyusun jadwal harian yang konsisten dan jaga keteraturan jam makan serta istirahat di rumah.",
+            "panduan_sekolah": "Berikan silabus, jadwal ujian, dan aturan penilaian yang jelas serta konsisten sejak awal semester."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Terstruktur secara Moderat",
+            "analisis_psikologis": "Anda menyukai adanya kerangka jadwal mingguan, namun tetap nyaman menyesuaikan urutan tugas sesuai prioritas harian.",
+            "aksi_instan": "Buat daftar 3 prioritas utama setiap hari tanpa mengikat jam secara terlalu kaku.",
+            "strategi_siswa": "Review daftar tugas setiap malam sebelum tidur untuk menyiapkan fokus esok hari.",
+            "panduan_orang_tua": "Sepakati target mingguan bersama anak tanpa mengontrol setiap menit jadwalnya.",
+            "panduan_sekolah": "Sampaikan garis besar rencana pembelajaran mingguan di awal pekan."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Resistensi terhadap Rutinitas Kaku",
+            "analisis_psikologis": "Jadwal yang terlalu kaku dan repetitif membuat Anda merasa terkekang dan kehilangan motivasi intrinsik.",
+            "aksi_instan": "Gunakan target berbasis hasil (output-based) daripada jadwal berbasis jam (clock-based).",
+            "strategi_siswa": "Ganti sistem jadwal jam kaku dengan daftar 'Menu Tugas' agar kamu bebas memilih urutan pengerjaan sesuai energi saat itu.",
+            "panduan_orang_tua": "Fokus pada penuntasan target harian anak alih-alih memaksanya duduk di jam yang persis sama setiap hari.",
+            "panduan_sekolah": "Berikan variasi metode dan pilihan topik tugas untuk menjaga antusiasme siswa."
+          }
         },
-        "Sedang (41% - 60%)": {
-          "kondisi": "Mindset Campuran",
-          "interpretasi": "Percaya kecerdasan bisa berkembang pada pelajaran tertentu (misal Bahasa), tetapi menganggap diri tidak berbakat pada pelajaran lain (misal Matematika).",
-          "dampak_akademik": "Usaha belajar tidak seimbang; cenderung menghindari pelajaran yang dianggap 'bukan bidangnya'.",
-          "saran_pengembangan": "Ubah kalimat 'Saya tidak bisa pelajaran ini' menjadi 'Saya BELUM bisa pelajaran ini, tapi bisa dilatih'."
+        "Jadwal Fleksibel": {
+          "indikator": "Otonomi Mengatur Waktu & Urutan Belajar",
+          "dampak_neurokognitif": "Otonomi yang dirasakan meningkatkan dopamin motivasi intrinsik dan rasa kepemilikan terhadap proses belajar.",
+          "skor_tinggi": {
+            "label_kondisi": "Otonomi Tinggi / Butuh Fleksibilitas Mengatur Ritme",
+            "analisis_psikologis": "Anda bekerja paling optimal ketika diberi kendali penuh untuk mengatur kapan harus mengebut dan kapan harus mengambil jeda.",
+            "aksi_instan": "Gunakan sistem blok target mingguan dan beri diri sendiri kebebasan memilih urutan pengerjaannya.",
+            "strategi_siswa": "Buktikan tanggung jawabmu dengan selalu menuntaskan target sebelum tenggat agar kebebasan belajarmu tetap dipercaya.",
+            "panduan_orang_tua": "Berikan ruang negosiasi jadwal kepada anak selama kesepakatan hasil belajarnya terpenuhi.",
+            "panduan_sekolah": "Berikan rentang waktu pengumpulan tugas yang fleksibel untuk proyek-proyek mandiri."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Fleksibilitas Terarah",
+            "analisis_psikologis": "Anda nyaman dengan kebebasan mengatur jam belajar di rumah selama tetap ada rambu-rambu mingguan dari sekolah atau orang tua.",
+            "aksi_instan": "Tetapkan jam inti belajar wajib, lalu biarkan sisa waktu diatur secara fleksibel.",
+            "strategi_siswa": "Gunakan waktu fleksibel untuk mendalami mata pelajaran yang paling kamu minati.",
+            "panduan_orang_tua": "Terapkan batas pagar yang jelas namun beri keleluasaan di dalamnya.",
+            "panduan_sekolah": "Sediakan pilihan jalur tugas (misalnya esai, presentasi, atau poster) pada proyek kelas."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Kurang Nyaman dengan Kebebasan Tanpa Arahan",
+            "analisis_psikologis": "Terlalu banyak kebebasan mengatur waktu sendiri justru membuat Anda bingung harus mulai dari mana dan berisiko menunda tugas.",
+            "aksi_instan": "Minta pembimbing atau orang tua membantu membagi jadwal harian menjadi langkah-langkah konkret.",
+            "strategi_siswa": "Gunakan template jadwal harian yang sudah terstruktur sehingga kamu tinggal mengikuti alurnya.",
+            "panduan_orang_tua": "Jangan melepas anak sepenuhnya tanpa jadwal pendampingan yang jelas.",
+            "panduan_sekolah": "Berikan panduan langkah demi langkah (scaffolding) dan jadwal cek progres berkala."
+          }
         },
-        "Rendah (0% - 40%)": {
-          "kondisi": "Fixed Mindset Dominan",
-          "interpretasi": "Siswa menganggap kecerdasan adalah bawaan lahir yang tidak bisa diubah. Menganggap usaha keras sebagai bukti bahwa seseorang tidak pintar.",
-          "dampak_akademik": "Sangat takut dinilai bodoh, menghindari tantangan, dan cepat menyerah agar tidak terlihat gagal.",
-          "saran_pengembangan": "Bantu siswa memahami konsep neuroplastisitas otak: bahwa otak bekerja seperti otot yang makin kuat jika dilatih."
+        "Deadline-driven": {
+          "indikator": "Lonjakan Fokus pada Batas Tenggat Waktu",
+          "dampak_neurokognitif": "Tekanan waktu yang terukur memicu pelepasan adrenalin-noradrenalin yang mempertajam atensi mendadak.",
+          "skor_tinggi": {
+            "label_kondisi": "Deadline-Driven (Terpacu oleh Batas Waktu Tegas)",
+            "analisis_psikologis": "Adrenalin mendekati tenggat waktu menyalakan fokus super-tajam Anda. Tanpa batas waktu yang jelas, tugas sering terasa kurang mendesak untuk segera dimulai.",
+            "aksi_instan": "Pasang timer hitung mundur (countdown) pada setiap sesi belajar dan buat tenggat waktu buatan 24 jam lebih awal.",
+            "strategi_siswa": "Pecah tugas besar menjadi 3 mini-deadline bersama teman atau orang tua agar kamu tidak menumpuk semua beban di malam terakhir.",
+            "panduan_orang_tua": "Bantu anak menetapkan target cek progres bertahap (misalnya: Senin kerangka, Rabu draf, Jumat final) daripada membiarkannya mengebut di akhir.",
+            "panduan_sekolah": "Berikan tenggat waktu yang tegas dengan pengingat bertahap pada proyek jangka panjang."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Responsif Wajar terhadap Tenggat Waktu",
+            "analisis_psikologis": "Anda menghormati tenggat waktu sekolah dengan baik tanpa harus menunggu kondisi panik di menit terakhir.",
+            "aksi_instan": "Tandai seluruh tanggal tenggat ujian/tugas di kalender dinding atau gawai.",
+            "strategi_siswa": "Biasakan menyelesaikan tugas minimal H-1 sebelum hari pengumpulan.",
+            "panduan_orang_tua": "Lakukan pengingat ringan H-3 sebelum tugas besar dikumpulkan.",
+            "panduan_sekolah": "Jaga konsistensi jadwal pengumpulan tugas agar ritme siswa tetap stabil."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Sensitif Tekanan / Cenderung Menuntaskan Lebih Awal",
+            "analisis_psikologis": "Tekanan tenggat waktu mendadak justru memicu kecemasan yang memblokir kejernihan berpikir Anda. Anda jauh lebih tenang jika mencicil tugas sejak awal.",
+            "aksi_instan": "Mulai kerjakan tugas pada hari yang sama saat tugas diberikan, meskipun baru 20% pertama.",
+            "strategi_siswa": "Hindari kebiasaan menunda karena sistem kognitifmu tidak dirancang untuk bekerja optimal di bawah kepanikan.",
+            "panduan_orang_tua": "Hindari memberikan ancaman waktu mendadak; bantu anak menyicil persiapan ujian sejak jauh hari.",
+            "panduan_sekolah": "Umumkan jadwal ujian dan kriteria tugas jauh-jauh hari agar siswa dapat mempersiapkan diri dengan tenang."
+          }
+        },
+        "Self-paced": {
+          "indikator": "Kecepatan Belajar Berbasis Penguasaan Diri",
+          "dampak_neurokognitif": "Mengurangi kecemasan kognitif akibat tuntutan kecepatan eksternal dan memperkuat konsolidasi pemahaman mendalam.",
+          "skor_tinggi": {
+            "label_kondisi": "Self-Paced Learner (Butuh Kendali Kecepatan Mandiri)",
+            "analisis_psikologis": "Anda mencapai penguasaan konsep sejati ketika diizinkan melambat pada bab yang rumit dan mempercepat langkah pada bab yang sudah dikuasai.",
+            "aksi_instan": "Gunakan modul belajar mandiri, buku referensi, atau video yang bisa dijeda dan diulang sesuka hati.",
+            "strategi_siswa": "Jangan panik jika kecepatan belajarmu berbeda dengan teman kelas; fokus pada kedalaman pemahamanmu sendiri.",
+            "panduan_orang_tua": "Hargai proses pemahaman anak tanpa membandingkan kecepatan belajarnya dengan saudara atau teman sebayanya.",
+            "panduan_sekolah": "Sediakan modul pengayaan dan latihan mandiri bertingkat sesuai kecepatan penguasaan siswa."
+          },
+          "skor_sedang": {
+            "label_kondisi": "Adaptif terhadap Ritme Kelas maupun Mandiri",
+            "analisis_psikologis": "Anda mampu mengikuti tempo pengajaran guru di kelas sekaligus melengkapinya dengan belajar mandiri di rumah.",
+            "aksi_instan": "Catat bagian pelajaran kelas yang terasa terlalu cepat untuk diulang 15 menit di rumah.",
+            "strategi_siswa": "Gunakan latihan soal bertingkat untuk mengukur kesiapanmu sebelum berpindah bab.",
+            "panduan_orang_tua": "Dukung keseimbangan antara jadwal sekolah dan waktu pendalaman pribadi anak.",
+            "panduan_sekolah": "Berikan rangkuman transisi antar-bab agar siswa mudah menyesuaikan tempo."
+          },
+          "skor_rendah": {
+            "label_kondisi": "Membutuhkan Panduan Tempo dari Luar (External Pacing)",
+            "analisis_psikologis": "Jika dibiarkan mengatur kecepatan belajar sepenuhnya sendiri, Anda cenderung kehilangan momentum atau bingung menentukan kapan harus berpindah topik.",
+            "aksi_instan": "Ikuti kurikulum terstruktur, jadwal bimbingan, atau rencana belajar harian yang sudah ditentukan temponya.",
+            "strategi_siswa": "Gunakan aplikasi atau buku latihan yang sudah membagi target belajar per hari.",
+            "panduan_orang_tua": "Bantu anak membagi target bab menjadi porsi harian yang jelas agar progresnya terus bergerak.",
+            "panduan_sekolah": "Berikan panduan tempo mingguan dan cek pemahaman berkala di dalam kelas."
+          }
         }
       }
     }
   },
-  "analisis_kombinasi_afektif": [
+  "matriks_kondisi_ekstrem_dan_kombinasi": [
     {
-      "nama_pola": "High Curiosity with High Test Anxiety (Penasaran Tinggi tapi Cemas Ujian)",
-      "kriteria": "Interest & Curiosity ≥ 65% DAN Emotional Regulation ≤ 40%",
-      "analisis_klinis": "Siswa memiliki rasa ingin tahu dan kegemaran belajar yang sangat tinggi. Namun, potensinya terhalang oleh kecemasan tes yang parah. Siswa sangat menikmati belajar harian, tetapi mendadak 'blank' dan panik saat lembar ujian dibagikan.",
-      "rekomendasi_intervensi": "Lakukan latihan simulasi tes bertahap tanpa tekanan nilai, serta ajarkan teknik relaksasi fisik dan afirmasi positif sebelum tes."
+      "id_pola": "quiet_solitary_digital",
+      "nama_pola": "Quiet Solitary Digital Learner (Pembelajar Digital Mandiri & Hening)",
+      "julukan_singkat": "The Deep-Focus Digital Architect",
+      "kriteria_deskripsi": "Sensitivitas Suara ≥ 65% (Butuh Hening) + Soliter Mandiri ≥ 65% + Digital Environment ≥ 65%",
+      "analisis_klinis": "Anda berkembang sangat pesat dalam ekosistem mandiri yang hening dan ditopang perangkat digital terstruktur. Dalam kondisi ini, kapasitas pemrosesan mendalam Anda bekerja pada efisiensi puncak. Sebaliknya, diskusi kelompok yang bising dan metode ceramah satu arah tanpa media visual justru memicu kebocoran fokus yang cepat.",
+      "kekuatan_utama": "Kemandirian riset tinggi, daya tahan fokus mendalam pada materi kompleks, dan kecakapan mengolah informasi digital.",
+      "titik_rentan": "Mudah lelah secara mental jika dipaksa belajar di ruang ramai atau terlibat dalam kerja kelompok tanpa pembagian peran yang jelas.",
+      "rekomendasi_siswa": "Amankan zona hening 60–90 menit setiap hari, gunakan headphone peredam suara, dan jadikan AI/LMS sebagai mitra belajar utamamu.",
+      "rekomendasi_orang_tua": "Sediakan ruang belajar pribadi yang tenang dengan akses internet dan perangkat belajar yang memadai tanpa interupsi mendadak.",
+      "rekomendasi_sekolah": "Berikan otonomi penyelesaian tugas berbasis modul digital/LMS dan hindari memaksakan kerja kelompok di ruangan yang bising."
     },
     {
-      "nama_pola": "High Growth Mindset with Low Self-Efficacy (Paham Konsep Tumbuh tapi Ragu Diri)",
-      "kriteria": "Growth Mindset ≥ 65% DAN Self-Efficacy ≤ 40%",
-      "analisis_klinis": "Siswa paham secara teori bahwa kecerdasan bisa dilatih. Namun, secara emosional ia masih menyimpan keraguan besar pada kemampuan dirinya sendiri saat ini akibat riwayat kegagalan masa lalu.",
-      "rekomendasi_intervensi": "Bantu siswa mencatat jejak kemajuan belajar sekecil apa pun (progress journal) untuk membuktikan pada dirinya bahwa kemampuannya benar-benar bertumbuh."
+      "id_pola": "collaborative_interactive",
+      "nama_pola": "Collaborative Interactive Learner (Pembelajar Sosial & Diskusi Aktif)",
+      "julukan_singkat": "The Peer-Energized Communicator",
+      "kriteria_deskripsi": "Berpasangan/Kelompok Kecil ≥ 65% + Toleransi Suara Ramai (Suara ≤ 45%)",
+      "analisis_klinis": "Sistem kognitif Anda aktif dan tajam melalui interaksi sosial, pertukaran gagasan, dan verbalisasi materi. Belajar sendirian di kamar yang hening total justru membuat pikiran Anda pasif, jenuh, dan mudah mengantuk.",
+      "kekuatan_utama": "Kemampuan artikulasi gagasan, kecerdasan interpersonal dalam tim, dan daya ingat kuat melalui diskusi lisan.",
+      "titik_rentan": "Penurunan motivasi drastis saat harus menjalani isolasi belajar mandiri dalam jangka panjang.",
+      "rekomendasi_siswa": "Gunakan teknik Feynman (menjelaskan materi ke teman) dan bentuk kelompok belajar kecil berisi 2–4 orang yang disiplin.",
+      "rekomendasi_orang_tua": "Izinkan anak berdiskusi dengan teman sebaya atau mengajak Anda berdialog singkat tentang materi yang sedang ia pelajari.",
+      "rekomendasi_sekolah": "Libatkan siswa sebagai pemimpin diskusi kelompok kecil, tutor sebaya (peer tutoring), atau presenter kelas."
     },
     {
-      "nama_pola": "High Value-Driven with Low Grit (Paham Pentingnya Belajar tapi Cepat Menyerah)",
-      "kriteria": "Identified Motivation ≥ 65% DAN Persistence & Grit ≤ 40%",
-      "analisis_klinis": "Siswa sangat paham bahwa belajar itu penting bagi masa depannya. Namun, ia tidak memiliki stamina ketekunan harian untuk mewujudkannya dalam tindakan nyata. Terdapat jarak antara niat dan pelaksanaan.",
-      "rekomendasi_intervensi": "Bantu siswa menyusun jadwal rutinitas mikro yang sangat jelas (misal: tepat jam 19.00 membuka buku selama 20 menit) untuk membangun kebiasaan tanpa tergantung pada niat emosional."
+      "id_pola": "deadline_night_owl",
+      "nama_pola": "Deadline-Driven Night-Owl (Tipe Puncak Adrenalin Larut Malam)",
+      "julukan_singkat": "The Nocturnal Sprint Strategist",
+      "kriteria_deskripsi": "Malam Hari ≥ 65% + Deadline-Driven ≥ 65%",
+      "analisis_klinis": "Anda memiliki irama sirkadian yang baru mencapai ketajaman analitis di malam hari serta sangat terpacu ketika mendekati batas waktu. Kombinasi ini menghasilkan daya ledak produktivitas tinggi dalam waktu singkat, namun menyimpan risiko utang tidur (sleep debt) jika tidak dikendalikan.",
+      "kekuatan_utama": "Kecepatan eksekusi di bawah tekanan dan ketajaman analisis pada suasana malam yang tenang.",
+      "titik_rentan": "Kelelahan pagi hari di sekolah akibat begadang dan lonjakan stres mendadak jika tenggat tugas menumpuk.",
+      "rekomendasi_siswa": "Ciptakan tenggat waktu buatan pukul 21.30 setiap malam agar kamu tetap mendapat dorongan adrenalin tanpa mengorbankan jam tidur.",
+      "rekomendasi_orang_tua": "Bantu anak memecah proyek besar menjadi target-target kecil bertenggat harian pada awal malam.",
+      "rekomendasi_sekolah": "Hindari memberikan tugas mendadak berbeban berat yang harus dikumpulkan keesokan paginya."
+    },
+    {
+      "id_pola": "structured_morning_scholar",
+      "nama_pola": "Structured Morning Deep-Scholar (Pembelajar Teratur Puncak Pagi)",
+      "julukan_singkat": "The Disciplined Dawn Scholar",
+      "kriteria_deskripsi": "Pagi vs. Siang/Sore ≥ 65% + Rutinitas Tetap ≥ 65%",
+      "analisis_klinis": "Anda memiliki keselarasan luar biasa antara ritme biologis pagi hari dan keteraturan struktur. Ketika jadwal pagi tertata rapi, Anda mampu menyerap materi tersulit dengan tingkat kesalahan yang sangat rendah.",
+      "kekuatan_utama": "Konsistensi jangka panjang, kedisiplinan tinggi, dan ketahanan menghadapi kurikulum padat.",
+      "titik_rentan": "Terganggu apabila jadwal harian berubah mendadak atau dipaksa belajar berat hingga larut malam.",
+      "rekomendasi_siswa": "Kunci slot waktu emas pukul 06.00–10.00 untuk mata pelajaran paling menantang dan jaga jam tidur tetap konsisten.",
+      "rekomendasi_orang_tua": "Pertahankan keteraturan rutinitas pagi di rumah serta pastikan lingkungan sarapan dan persiapan sekolah berjalan tenang.",
+      "rekomendasi_sekolah": "Optimalkan potensi siswa pada mata pelajaran analitis di jam pelajaran pertama dan berikan silabus terstruktur."
+    },
+    {
+      "id_pola": "kinesthetic_sprint_explorer",
+      "nama_pola": "Kinesthetic Sprint Explorer (Pembelajar Dinamis & Eksperimental)",
+      "julukan_singkat": "The Active Hands-On Explorer",
+      "kriteria_deskripsi": "Fleksibilitas Posisi Tubuh (Posisi Tubuh ≤ 45%) + Short Sprint ≥ 60% atau Simulations ≥ 60%",
+      "analisis_klinis": "Otak Anda memproses informasi paling efektif melalui gerakan, variasi posisi, eksplorasi aktif, dan siklus fokus singkat yang dinamis. Duduk diam terlalu lama mendengarkan teori pasif justru mematikan atensi Anda.",
+      "kekuatan_utama": "Kreativitas pemecahan masalah, antusiasme tinggi pada praktikum/simulasi, dan kelincahan berpikir.",
+      "titik_rentan": "Cepat gelisah atau kehilangan fokus pada sesi ceramah panjang yang monoton.",
+      "rekomendasi_siswa": "Gunakan ritme Pomodoro 25/5, belajar sambil berdiri atau mengganti posisi duduk, dan manfaatkan simulasi interaktif.",
+      "rekomendasi_orang_tua": "Beri kebebasan posisi belajar di rumah (lesehan, standing desk, atau papan tulis kecil) selama target harian tercapai.",
+      "rekomendasi_sekolah": "Libatkan siswa dalam aktivitas praktik langsung, demonstrasi kelas, dan jeda gerak singkat di tengah pelajaran."
+    },
+    {
+      "id_pola": "mentored_guided_learner",
+      "nama_pola": "Mentored & Guided Mastery Learner (Pembelajar Terbimbing Personal)",
+      "julukan_singkat": "The Guided Mastery Apprentice",
+      "kriteria_deskripsi": "Mentor ≥ 65% + (Rutinitas Tetap ≥ 60% atau Kelompok Besar ≤ 45%)",
+      "analisis_klinis": "Anda mencapai pemahaman mendalam dan kepercayaan diri akademik melalui bimbingan personal yang terarah. Umpan balik langsung dari figur pengajar yang suportif menghilangkan keraguan kognitif Anda dengan cepat.",
+      "kekuatan_utama": "Cepat menyerap koreksi, tekun mengikuti arahan terstruktur, dan mampu membangun penguasaan konsep yang solid.",
+      "titik_rentan": "Mudah merasa buntu atau cemas jika dilepas sepenuhnya tanpa panduan langkah demi langkah.",
+      "rekomendasi_siswa": "Jangan ragu bertanya langsung kepada guru/tutor dan selalu siapkan daftar pertanyaan spesifik sebelum sesi bimbingan.",
+      "rekomendasi_orang_tua": "Sediakan pendampingan belajar rutin atau guru privat yang komunikatif untuk mata pelajaran yang membutuhkan penguatan.",
+      "rekomendasi_sekolah": "Berikan umpan balik personal berkala serta akses konsultasi guru di luar jam pelajaran."
+    },
+    {
+      "id_pola": "autonomous_self_paced_architect",
+      "nama_pola": "Autonomous Self-Paced Architect (Arsitek Belajar Mandiri & Fleksibel)",
+      "julukan_singkat": "The Self-Directed Navigator",
+      "kriteria_deskripsi": "Self-Paced ≥ 65% + Jadwal Fleksibel ≥ 65%",
+      "analisis_klinis": "Anda memiliki dorongan otonomi yang kuat untuk mengatur kecepatan dan urutan penguasaan materi sesuai pemahaman diri. Anda melaju sangat cepat ketika dipercaya mengelola jalur belajar sendiri.",
+      "kekuatan_utama": "Regulasi diri mandiri, kemampuan belajar sepanjang hayat (lifelong learning), dan kesiapan tinggi untuk pendidikan tinggi/PJJ.",
+      "titik_rentan": "Resistensi emosional apabila dikontrol secara mikro atau dipaksa mengikuti tempo kelas yang terlalu lambat.",
+      "rekomendasi_siswa": "Gunakan pelacak progres mingguan (tracker) agar otonomimu tetap menghasilkan pencapaian yang terukur.",
+      "rekomendasi_orang_tua": "Berperanlah sebagai mitra diskusi yang menghargai kemandirian anak dalam mengatur jadwal belajarnya.",
+      "rekomendasi_sekolah": "Fasilitasi modul belajar mandiri dan proyek berbasis pilihan topik sesuai minat siswa."
+    },
+    {
+      "id_pola": "sensory_sensitive_sanctuary",
+      "nama_pola": "High-Sensitivity Sanctuary Seeker (Pencari Ekosistem Hening & Terlindungi)",
+      "julukan_singkat": "The Focused Sanctuary Learner",
+      "kriteria_deskripsi": "Ruang Pribadi ≥ 65% + (Suara ≥ 65% atau Cahaya ≥ 65% atau Temperatur ≥ 65%)",
+      "analisis_klinis": "Sistem saraf Anda memiliki kepekaan tinggi terhadap kualitas ruang fisik. Ketika privasi, akustik, dan kenyamanan sensorik terjaga, kejernihan konsentrasi Anda sangat luar biasa; namun gangguan fisik kecil sekalipun langsung menguras energi mental.",
+      "kekuatan_utama": "Ketelitian tinggi dan kedalaman refleksi ketika berada di ruang belajar yang tertata rapi.",
+      "titik_rentan": "Rentan mengalami kelelahan sensorik (sensory overload) di lingkungan publik yang bising dan padat.",
+      "rekomendasi_siswa": "Jadikan penataan meja dan pengurangan distraksi sensorik sebagai ritual wajib sebelum mulai belajar.",
+      "rekomendasi_orang_tua": "Lindungi area belajar anak dari kebisingan rumah tangga dan lalu-lalang anggota keluarga saat jam belajar.",
+      "rekomendasi_sekolah": "Tempatkan siswa di area kelas yang paling tenang, stabil suhunya, dan jauh dari pintu masuk."
+    },
+    {
+      "id_pola": "visual_simulation_builder",
+      "nama_pola": "Visual & Experiential Digital Builder (Pembelajar Visual & Simulasi)",
+      "julukan_singkat": "The Visual Concept Modeler",
+      "kriteria_deskripsi": "Video & Audio ≥ 65% + Simulations ≥ 65%",
+      "analisis_klinis": "Anda membangun pemahaman dengan cara 'melihat cara kerja sesuatu'. Kombinasi media audiovisual dan simulasi interaktif membuat konsep abstrak langsung masuk akal dan bertahan lama dalam memori Anda.",
+      "kekuatan_utama": "Pemahaman konseptual yang kuat pada sains, teknologi, desain, dan sistem kompleks.",
+      "titik_rentan": "Cepat jenuh jika hanya diberi buku teks monokrom tanpa ilustrasi atau contoh penerapan nyata.",
+      "rekomendasi_siswa": "Ubah catatan teks menjadi peta pikiran visual (mind map) dan gunakan aplikasi simulasi sebelum menghafal rumus.",
+      "rekomendasi_orang_tua": "Dukung akses ke sumber belajar visual berkualitas dan perangkat lunak edukasi interaktif.",
+      "rekomendasi_sekolah": "Gunakan demonstrasi visual, diagram alur, dan laboratorium virtual dalam penyampaian materi."
+    },
+    {
+      "id_pola": "versatile_adaptive_allrounder",
+      "nama_pola": "Versatile Adaptive All-Rounder (Pembelajar Resilien Multi-Ekosistem)",
+      "julukan_singkat": "The Resilient Cognitive All-Rounder",
+      "kriteria_deskripsi": "Profil Seimbang tanpa kontradiksi ekstrem antar dimensi utama",
+      "analisis_klinis": "Anda memiliki profil ekosistem belajar yang seimbang dan fleksibel. Anda mampu beradaptasi baik saat belajar mandiri maupun berkelompok, menggunakan media digital maupun cetak, serta menjaga stabilitas fokus di berbagai kondisi ruang.",
+      "kekuatan_utama": "Ketangguhan adaptasi (cognitive resilience) tinggi di berbagai situasi akademik dan perubahan metode ajar.",
+      "titik_rentan": "Terkadang kurang menyadari faktor mikro yang diam-diam mencuri 15–20% efisiensi fokus karena merasa 'baik-baik saja' di semua kondisi.",
+      "rekomendasi_siswa": "Gunakan 2 Optimal Triggers tertinggimu sebagai akselerator khusus saat menghadapi ujian atau materi dengan tingkat kesulitan tinggi.",
+      "rekomendasi_orang_tua": "Berikan dukungan ekosistem standar yang rapi sambil tetap mengoptimalkan pemicu puncak yang terdeteksi pada matriks sub-dimensi.",
+      "rekomendasi_sekolah": "Siswa dapat ditempatkan secara fleksibel pada berbagai konfigurasi kelas dan menjadi penyeimbang dalam kerja tim."
     }
-  ]
+  ],
+  "deteksi_paradoks_internal": [
+    {
+      "id_paradoks": "paradoks_kronobiologi_sekolah",
+      "nama_paradoks": "Paradoks Kronobiologi (Night-Owl vs. Jadwal Sekolah Pagi)",
+      "dinamika_konflik": "Puncak energi kognitif Anda muncul di malam hari, sementara sistem pendidikan formal menuntut kesiagaan penuh sejak pagi hari.",
+      "risiko_jika_diabaikan": "Utang tidur kronis (sleep debt) yang memicu kabut otak (brain fog) pada pelajaran jam pertama dan kelelahan emosional di akhir pekan.",
+      "solusi_resolusi": "Gunakan sesi malam maksimal hingga pukul 22.00 untuk analisis berat, lalu terapkan paparan cahaya matahari pagi dan sarapan berprotein untuk menggeser ritme sirkadian secara bertahap."
+    },
+    {
+      "id_paradoks": "paradoks_sosial_akustik",
+      "nama_paradoks": "Paradoks Sosial-Akustik (Butuh Diskusi vs. Sensitif Suara)",
+      "dinamika_konflik": "Anda membutuhkan interaksi diskusi dengan partner atau kelompok kecil untuk memahami materi, tetapi suara bising di sekitar langsung memecah fokus Anda.",
+      "risiko_jika_diabaikan": "Belajar kelompok di kafe atau ruang ramai justru berakhir dengan kelelahan mental tanpa hasil pemahaman.",
+      "solusi_resolusi": "Lakukan diskusi kelompok kecil secara terstruktur di ruang privat yang tenang (seperti ruang diskusi perpustakaan) dengan aturan berbicara bergantian."
+    },
+    {
+      "id_paradoks": "paradoks_adrenalin_struktur",
+      "nama_paradoks": "Paradoks Adrenalin-Struktur (Deadline-Driven vs. Minim Rutinitas)",
+      "dinamika_konflik": "Anda baru merasakan lonjakan fokus saat tenggat waktu mendekat, namun kurang menyukai rutinitas harian yang terpola.",
+      "risiko_jika_diabaikan": "Pola kerja 'kebut semalam' yang memicu lonjakan hormon stres kortisol dan menurunkan kualitas ketelitian tugas.",
+      "solusi_resolusi": "Gunakan teknik 'Artificial Micro-Deadlines': pecah tugas besar menjadi target 30 menit dengan timer hitung mundur agar adrenalin fokus muncul tanpa perlu menunggu hari terakhir."
+    },
+    {
+      "id_paradoks": "paradoks_mandiri_digital",
+      "nama_paradoks": "Paradoks Otonomi Analog (Self-Paced Tinggi vs. Digital Rendah)",
+      "dinamika_konflik": "Anda sangat membutuhkan kebebasan mengatur kecepatan belajar sendiri, tetapi ekosistem digital/LMS yang terlalu ramai justru membuat Anda cepat lelah.",
+      "risiko_jika_diabaikan": "Kesulitan mengikuti kelas daring mandiri karena kewalahan oleh navigasi aplikasi meski sebenarnya Anda adalah pembelajar mandiri yang kuat.",
+      "solusi_resolusi": "Cetak materi dan modul dari platform digital ke bentuk fisik, lalu kelola kecepatan belajar mandiri menggunakan buku kerja dan agenda kertas."
+    },
+    {
+      "id_paradoks": "paradoks_maraton_fisik",
+      "nama_paradoks": "Paradoks Stamina Maraton vs. Kenyamanan Fisik",
+      "dinamika_konflik": "Daya tahan fokus mental Anda mampu bertahan dalam sesi panjang, namun tubuh Anda sensitif terhadap posisi duduk atau suhu ruang.",
+      "risiko_jika_diabaikan": "Alur fokus mendalam sering terputus di tengah jalan karena rasa pegal, kedinginan, atau gerah.",
+      "solusi_resolusi": "Lakukan 'pre-flight physical check' (atur suhu, kursi, air minum, dan jaket) sebelum memulai sesi belajar panjang 90 menit."
+    },
+    {
+      "id_paradoks": "paradoks_mentor_privasi",
+      "nama_paradoks": "Paradoks Mentor-Privasi (Butuh Bimbingan Personal vs. Butuh Ruang Privat)",
+      "dinamika_konflik": "Anda sangat responsif terhadap bimbingan 1-on-1 dari mentor, tetapi merasa tertekan jika diawasi secara terbuka di depan banyak orang.",
+      "risiko_jika_diabaikan": "Cenderung diam dan menahan pertanyaan di kelas besar sehingga potensi akademis tidak terlihat.",
+      "solusi_resolusi": "Manfaatkan sesi konsultasi privat 1-on-1 dengan guru/tutor di ruang yang tenang dan tertutup dari pengamatan teman sebaya."
+    }
+  ],
+  "evaluasi_beban_kognitif_burnout": {
+    "rendah": {
+      "level": "RENDAH",
+      "label_status": "RISIKO KELELAHAN MENTAL RENDAH (RESILIENSI STABIL)",
+      "analisis_risiko": "Profil Anda memiliki sedikit penghambat ekstrem dan toleransi lingkungan yang baik. Sistem kognitif Anda relatif terlindungi dari stres akibat perubahan situasi belajar.",
+      "early_warning_signs": [
+        "Mulai menunda tugas karena merasa terlalu nyaman dengan rutinitas santai",
+        "Penurunan ketelitian ringan saat jam belajar melewati batas stamina normal",
+        "Rasa bosan pada materi yang terlalu repetitif"
+      ],
+      "protokol_reset_10_menit": [
+        "Berdiri dan lakukan peregangan bahu-leher selama 3 menit tanpa melihat layar",
+        "Minum segelas air putih dan ubah sudut pandang ke area luar ruangan",
+        "Tulis 1 target mikro spesifik untuk 25 menit berikutnya sebelum duduk kembali"
+      ]
+    },
+    "sedang": {
+      "level": "SEDANG",
+      "label_status": "RISIKO KELELAHAN MENTAL MODERAT (WASPADA GESEKAN LINGKUNGAN)",
+      "analisis_risiko": "Terdapat beberapa faktor lingkungan yang menguras energi fokus Anda secara diam-diam. Jika faktor pemicu distraksi dibiarkan menumpuk selama ujian, stamina mental Anda akan merosot lebih cepat.",
+      "early_warning_signs": [
+        "Membaca kalimat yang sama berulang kali tanpa memahami isinya",
+        "Mudah merasa kesal atau terganggu oleh suara/gerakan kecil di sekitar",
+        "Mendadak merasa sangat mengantuk begitu membuka buku pelajaran berat"
+      ],
+      "protokol_reset_10_menit": [
+        "Hentikan paksaan membaca dan eliminasi 1 sumber distraksi utama di sekitar meja",
+        "Lakukan teknik pernapasan 4-4-6 (tarik 4 detik, tahan 4 detik, hembuskan 6 detik) sebanyak 5 siklus",
+        "Ganti moda belajar selama 15 menit (misalnya dari membaca diam menjadi mencoret-coret peta konsep)"
+      ]
+    },
+    "tinggi": {
+      "level": "TINGGI",
+      "label_status": "RISIKO KELELAHAN MENTAL TINGGI (SENSITIVITAS EKOSISTEM TINGGI)",
+      "analisis_risiko": "Banyaknya penghambat kognitif (Distracting Triggers) membuat otak Anda menghabiskan energi besar hanya untuk bertahan di lingkungan yang kurang sesuai. Penataan ulang ruang dan ritme belajar adalah kebutuhan mendesak.",
+      "early_warning_signs": [
+        "Sakit kepala ringan, tegang di area tengkuk, atau mata cepat lelah saat belajar",
+        "Pikiran mendadak kosong (blank) saat mengerjakan soal yang sebenarnya sudah dipelajari",
+        "Resistensi emosional kuat atau rasa cemas setiap kali mendekati meja belajar"
+      ],
+      "protokol_reset_10_menit": [
+        "Segera tinggalkan meja belajar selama 10 menit dan masuk ke ruang tenang dengan pencahayaan lembut",
+        "Basuh wajah dengan air dingin untuk menurunkan ketegangan sistem saraf simpatis",
+        "Rapikan meja hingga hanya tersisa 1 buku/alat tulis untuk satu tugas terkecil"
+      ]
+    }
+  },
+  "matriks_format_belajar_dan_pjj": {
+    "kuadran_rekomendasi": {
+      "full_remote_self_paced": {
+        "kode": "KUADRAN_1",
+        "judul": "OPTIMAL UNTUK PEMBELAJARAN JARAK JAUH (PJJ) & SELF-PACED DIGITAL",
+        "ikon": "💻",
+        "deskripsi": "Anda memiliki kesiapan teknologi (Digital ≥ 65%) dan regulasi kecepatan mandiri (Self-Paced ≥ 65%) yang sangat solid. Kelas daring, kursus online, dan modul digital mandiri justru memaksimalkan efisiensi belajar Anda.",
+        "syarat_sukses": "Pastikan ruang belajar di rumah bebas dari interupsi anggota keluarga dan gunakan pelacak jadwal mingguan."
+      },
+      "hybrid_terbimbing": {
+        "kode": "KUADRAN_2",
+        "judul": "OPTIMAL UNTUK MODEL HYBRID TERSTRUKTUR & TERBIMBING",
+        "ikon": "🔄",
+        "deskripsi": "Anda mampu memanfaatkan media digital dengan baik, namun masih membutuhkan struktur jadwal eksternal atau sesi tanya jawab berkala agar ritme belajar tidak mengendur.",
+        "syarat_sukses": "Kombinasikan akses materi digital di rumah dengan sesi tatap muka atau mentoring mingguan untuk evaluasi progres."
+      },
+      "tatap_muka_interaktif": {
+        "kode": "KUADRAN_3",
+        "judul": "OPTIMAL UNTUK PEMBELAJARAN TATAP MUKA KOLABORATIF",
+        "ikon": "🏫",
+        "deskripsi": "Interaksi langsung di kelas, diskusi rekan sebaya, dan kehadiran fisik pengajar menjadi bahan bakar utama motivasi Anda. Kelas daring pasif berisiko menurunkan keterlibatan fokus Anda.",
+        "syarat_sukses": "Pilih kelas tatap muka yang aktif berdiskusi dan hindari isolasi belajar daring dalam durasi panjang."
+      },
+      "privat_intensif_1on1": {
+        "kode": "KUADRAN_4",
+        "judul": "OPTIMAL UNTUK PENDAMPINGAN TATAP MUKA / PRIVAT 1-ON-1",
+        "ikon": "🎯",
+        "deskripsi": "Anda memperoleh hasil terbaik melalui bimbingan personal tatap muka yang terstruktur dan minim gangguan digital maupun keramaian kelas besar.",
+        "syarat_sukses": "Gunakan buku/modul fisik terstruktur dan jadwalkan sesi pendampingan langsung bersama tutor atau orang tua."
+      }
+    }
+  },
+  "cetak_biru_ruang_belajar": {
+    "Cahaya": {
+      "tinggi": {
+        "spesifikasi_ideal": "Lampu belajar LED Cool Daylight (5000K–6500K, minimal 500 lux) di sisi berlawanan tangan menulis + akses cahaya jendela alami.",
+        "opsi_hemat_biaya": "Geser meja belajar tepat ke samping jendela dan ganti bohlam kamar dengan LED putih daya lebih terang."
+      },
+      "rendah": {
+        "spesifikasi_ideal": "Pencahayaan tidak langsung (indirect) Warm-Neutral (3000K–4000K) dengan kap lampu anti-silau + mode layar redup hangat.",
+        "opsi_hemat_biaya": "Arahkan lampu meja ke dinding putih (pantulan lembut) dan aktifkan filter cahaya biru bawaan perangkat."
+      }
+    },
+    "Suara": {
+      "tinggi": {
+        "spesifikasi_ideal": "Ruang tertutup berinsulasi baik + headphone Active Noise-Cancelling (ANC) dengan audio brown noise / binaural fokus.",
+        "opsi_hemat_biaya": "Gunakan earplug busa lembut seharga terjangkau dan pasang peredam celah bawah pintu menggunakan kain/handuk gulung."
+      },
+      "rendah": {
+        "spesifikasi_ideal": "Area belajar semi-terbuka dengan latar akustik ringan atau musik instrumental lo-fi/klasik volume 30–40%.",
+        "opsi_hemat_biaya": "Belajar di ruang keluarga yang tenang atau putar suara hujan/kafe ambient gratis dari perangkat."
+      }
+    },
+    "Temperatur": {
+      "tinggi": {
+        "spesifikasi_ideal": "Suhu ruang terkontrol sejuk di kisaran 20°C–23°C dengan sirkulasi udara segar yang konstan.",
+        "opsi_hemat_biaya": "Gunakan kipas sirkulasi udara mengarah ke langit-langit, buka ventilasi silang, dan sediakan botol air dingin di meja."
+      },
+      "rendah": {
+        "spesifikasi_ideal": "Suhu ruang nyaman hangat (24°C–26°C) dengan ventilasi alami tanpa hembusan pendingin langsung.",
+        "opsi_hemat_biaya": "Sediakan cardigan/sweater khusus di kursi belajar dan gunakan alas kaki hangat."
+      }
+    },
+    "Posisi Tubuh": {
+      "tinggi": {
+        "spesifikasi_ideal": "Kursi ergonomis bersandaran lumbal (sudut lutut 90°) + meja belajar bersih seluas minimal 100x60 cm.",
+        "opsi_hemat_biaya": "Tambahkan bantal penyangga punggung bawah pada kursi yang ada dan singkirkan semua barang non-belajar dari meja."
+      },
+      "rendah": {
+        "spesifikasi_ideal": "Zona belajar multi-postur: meja lipat lantai + karpet empuk serta opsi meja berdiri (standing desk) untuk berganti posisi.",
+        "opsi_hemat_biaya": "Gunakan meja lipat portabel di atas karpet bersih atau tumpukan boks kokoh di atas meja untuk berdiri sesekali."
+      }
+    },
+    "Ruang Pribadi": {
+      "tinggi": {
+        "spesifikasi_ideal": "Kamar belajar privat tertutup dengan posisi meja membelakangi pintu atau menghadap dinding netral.",
+        "opsi_hemat_biaya": "Pasang partisi lipat sederhana atau tirai pembatas sudut kamar dan tempel tanda jadwal fokus di pintu."
+      },
+      "rendah": {
+        "spesifikasi_ideal": "Meja belajar terbuka di area komunal rumah dengan pencahayaan merata dan akses interaksi mudah.",
+        "opsi_hemat_biaya": "Manfaatkan salah satu sisi meja makan atau ruang tengah yang bersih saat jam belajar."
+      }
+    }
+  },
+  "simulasi_jadwal_kronobiologi": {
+    "morning_lark": {
+      "nama_profil_waktu": "Pola Kronobiologi Puncak Pagi (Morning Cognitive Peak)",
+      "slot_harian": [
+        {
+          "waktu": "06.00 – 07.30",
+          "zona_energi": "ZONA EMAS #1 (Kejernihan Puncak)",
+          "aktivitas_optimal": "Meninjau konsep tersulit (Matematika, Fisika, Hafalan Inti) sebelum aktivitas sekolah.",
+          "catatan_ritme": "Otak berada pada kondisi paling segar; hindari membuka media sosial di jam ini."
+        },
+        {
+          "waktu": "07.30 – 14.30",
+          "zona_energi": "ZONA AKTIF SEKOLAH / KAMPUS",
+          "aktivitas_optimal": "Menyerap materi kelas, mencatat poin kunci, dan menuntaskan diskusi akademik utama.",
+          "catatan_ritme": "Manfaatkan jam pelajaran pagi untuk bertanya bagian materi yang paling rumit."
+        },
+        {
+          "waktu": "15.30 – 17.30",
+          "zona_energi": "ZONA SEDANG (Latihan Terapan)",
+          "aktivitas_optimal": "Mengerjakan PR, latihan soal rutin, dan merapikan catatan harian.",
+          "catatan_ritme": "Pastikan sudah beristirahat dan makan siang sebelumnya."
+        },
+        {
+          "waktu": "19.30 – 21.00",
+          "zona_energi": "ZONA RINGAN & PENUTUPAN",
+          "aktivitas_optimal": "Review ringan 20 menit, menyiapkan tas/jadwal besok, lalu relaksasi bebas layar.",
+          "catatan_ritme": "Targetkan tidur sebelum pukul 22.00 untuk menjaga puncak fokus esok pagi."
+        }
+      ]
+    },
+    "night_owl": {
+      "nama_profil_waktu": "Pola Kronobiologi Puncak Malam (Evening/Night-Owl Peak)",
+      "slot_harian": [
+        {
+          "waktu": "06.30 – 07.30",
+          "zona_energi": "ZONA PEMANASAN BIOLOGIS",
+          "aktivitas_optimal": "Paparan cahaya matahari pagi, sarapan berprotein, dan review ringkasan ringan.",
+          "catatan_ritme": "Jangan memaksakan analisis rumus berat tepat setelah bangun tidur."
+        },
+        {
+          "waktu": "07.30 – 14.30",
+          "zona_energi": "ZONA KETERLIBATAN AKTIF KELAS",
+          "aktivitas_optimal": "Mencatat kerangka materi dan menandai bagian yang perlu didalami pada malam hari.",
+          "catatan_ritme": "Gunakan pencatatan aktif agar tetap terjaga pada jam pelajaran pertama."
+        },
+        {
+          "waktu": "16.00 – 18.00",
+          "zona_energi": "ZONA PEMULIHAN & TUGAS RINGAN",
+          "aktivitas_optimal": "Istirahat sore (power nap maksimal 20 menit), olahraga ringan, dan tugas administratif.",
+          "catatan_ritme": "Mengisi ulang energi sebelum memasuki jam puncak kognitif malam."
+        },
+        {
+          "waktu": "19.30 – 22.00",
+          "zona_energi": "ZONA EMAS UTAMA (Deep Focus Malam)",
+          "aktivitas_optimal": "Analisis materi berat, pemecahan soal kompleks, dan penulisan esai/proyek.",
+          "catatan_ritme": "Pasang batas wajib berhenti pukul 22.15 agar tidak memicu utang tidur sekolah."
+        }
+      ]
+    },
+    "balanced_steady": {
+      "nama_profil_waktu": "Pola Kronobiologi Seimbang Sepanjang Hari (Steady Rhythm)",
+      "slot_harian": [
+        {
+          "waktu": "06.30 – 07.30",
+          "zona_energi": "ZONA KESIAPAN PAGI",
+          "aktivitas_optimal": "Membaca kerangka materi hari ini dan menyiapkan daftar 3 prioritas utama.",
+          "catatan_ritme": "Membangun momentum fokus yang tenang sejak awal hari."
+        },
+        {
+          "waktu": "07.30 – 15.00",
+          "zona_energi": "ZONA PEMBELAJARAN INTI",
+          "aktivitas_optimal": "Mengikuti kelas, diskusi aktif, dan menyelesaikan tugas terstruktur.",
+          "catatan_ritme": "Stamina fokus Anda stabil sehingga efektif mengikuti alur kelas."
+        },
+        {
+          "waktu": "16.00 – 18.00",
+          "zona_energi": "ZONA EMAS LATIHAN & PENDALAMAN",
+          "aktivitas_optimal": "Mengerjakan latihan soal, merangkum bab, dan memperdalam topik sulit.",
+          "catatan_ritme": "Waktu sore sangat efektif untuk mengunci pemahaman pelajaran hari itu."
+        },
+        {
+          "waktu": "19.30 – 21.15",
+          "zona_energi": "ZONA KONSOLIDASI MALAM",
+          "aktivitas_optimal": "Uji pemahaman diri (self-quiz) dan persiapan kebutuhan belajar esok hari.",
+          "catatan_ritme": "Akhiri sesi dengan waktu istirahat yang cukup dan berkualitas."
+        }
+      ]
+    }
+  },
+  "metode_belajar_dan_tech_stack": {
+    "Digital Environment": {
+      "tinggi": {
+        "teknik_belajar_utama": "Active Digital Recall + Dual-Coding Audiovisual + Socratic AI Tutoring",
+        "rekomendasi_tools": "Notion / OneNote (arsip terstruktur), Anki / Quizizz (spaced repetition), PhET / GeoGebra (simulasi), AI Tutor untuk latihan tanya-jawab konsep.",
+        "lakukan_ini": "Gunakan aplikasi kuis berumpan balik instan dan minta AI menguji pemahamanmu dengan studi kasus bertingkat.",
+        "hindari_ini": "Menonton video pembelajaran berjam-jam secara pasif tanpa membuat catatan aktif atau latihan soal."
+      },
+      "rendah": {
+        "teknik_belajar_utama": "Pen-and-Paper Cornell Notes + Mind-Mapping Cetak + Verbal Summarization",
+        "rekomendasi_tools": "Buku binder berkode warna, kartu indeks fisik (physical flashcards), timer meja analog, dan modul cetak.",
+        "lakukan_ini": "Cetak materi penting dan gunakan pulpen warna-warni untuk memetakan hubungan antar konsep di atas kertas.",
+        "hindari_ini": "Membuka terlalu banyak tab peramban dan aplikasi catatan digital yang justru memicu kelelahan layar."
+      }
+    },
+    "Social Environment": {
+      "tinggi": {
+        "teknik_belajar_utama": "Feynman Peer-Teaching + Study-Buddy Accountability + Guided Questioning",
+        "rekomendasi_tools": "Papan tulis kecil untuk menjelaskan konsep, jadwal diskusi berpasangan 30 menit, dan sesi konsultasi mentor.",
+        "lakukan_ini": "Jelaskan kembali inti bab kepada teman atau mentor dengan bahasamu sendiri untuk menguji kedalaman pemahaman.",
+        "hindari_ini": "Mengurung diri belajar sendirian selama berjam-jam tanpa ruang diskusi atau umpan balik."
+      },
+      "rendah": {
+        "teknik_belajar_utama": "Deep Solitary Immersion + Self-Explanation Journaling",
+        "rekomendasi_tools": "Headphone peredam suara, buku referensi lengkap, dan jurnal refleksi pemahaman mandiri.",
+        "lakukan_ini": "Kuasai materi secara utuh dalam sesi mandiri hening sebelum berinteraksi dalam forum kelas.",
+        "hindari_ini": "Menghabiskan waktu belajar di kelompok besar yang tidak terstruktur dan penuh obrolan."
+      }
+    },
+    "Structure": {
+      "tinggi": {
+        "teknik_belajar_utama": "Time-Blocked Mastery + Checklist Berbasis Milestone",
+        "rekomendasi_tools": "Kalender mingguan dinding, aplikasi pelacak kebiasaan/tugas, dan silabus target per bab.",
+        "lakukan_ini": "Pecah target ujian menjadi jadwal harian yang terprediksi dan rayakan setiap checklist yang selesai.",
+        "hindari_ini": "Belajar secara acak tanpa daftar prioritas sehingga energi habis pada tugas yang kurang penting."
+      },
+      "rendah": {
+        "teknik_belajar_utama": "Kanban Menu-Based Learning + Adaptive Sprint",
+        "rekomendasi_tools": "Papan Kanban (To-Do / Doing / Done) dengan sticky notes yang bebas dipindah urutannya.",
+        "lakukan_ini": "Pilih urutan mata pelajaran berdasarkan tingkat energi saat itu selama seluruh target mingguan tuntas.",
+        "hindari_ini": "Membuat jadwal kaku per jam yang terlalu detail hingga memicu rasa tertekan dan pemberontakan."
+      }
+    }
+  },
+  "skrip_komunikasi_dan_seating": {
+    "skrip_orang_tua": [
+      {
+        "situasi": "Saat anak sensitif suara (skor Suara tinggi) dan mudah marah ketika rumah ramai",
+        "hindari_kalimat": "\"Kamu ini belajar gitu aja manja banget, suara TV pelan begini aja terganggu!\"",
+        "gunakan_skrip": "\"Ibu/Ayah paham otakmu memproses suara sekitar lebih tajam saat sedang mikir berat. Yuk kita sepakati jam 19.00–20.30 jadi jam hening rumah biar fokusmu maksimal.\""
+      },
+      {
+        "situasi": "Saat anak lebih suka belajar lesehan/berpindah posisi (skor Posisi Tubuh rendah)",
+        "hindari_kalimat": "\"Duduk yang tegak di kursi! Belajar di lantai begitu nggak bakal masuk ilmunya.\"",
+        "gunakan_skrip": "\"Kalau belajar di karpet bikin pikiranmu lebih jalan, silakan dipakai ya. Syaratnya satu: target 20 soal hari ini tetap tuntas tepat waktu.\""
+      },
+      {
+        "situasi": "Saat anak bertipe Night-Owl atau Deadline-Driven (skor Malam/Deadline tinggi)",
+        "hindari_kalimat": "\"Kenapa sih selalu nunggu mepet baru ngerjain? Kalau siang kerjanya santai terus!\"",
+        "gunakan_skrip": "\"Otakmu memang paling tajam saat suasana tenang dan ada target waktu jelas. Yuk kita pasang target cek progres jam 20.30 biar adrenalin fokusmu keluar tanpa harus begadang lewat jam 22.00.\""
+      }
+    ],
+    "rekomendasi_seating_kelas": {
+      "sensitif_suara_atau_kelas_besar": "Baris 1–2 di lajur tengah atau sisi dalam kelas (jauh dari pintu masuk, jendela koridor, dan keramaian sudut belakang).",
+      "butuh_cahaya_terang": "Lajur dekat jendela dengan pencahayaan alami merata tanpa silau langsung ke papan tulis.",
+      "sosial_kolaboratif_tinggi": "Area tengah kelas yang memudahkan rotasi diskusi berpasangan (Think-Pair-Share) maupun kelompok kecil 3–4 orang.",
+      "adaptif_umum": "Posisi strategis baris 2–3 yang memberi pandangan jelas ke papan tulis sekaligus akses mudah untuk interaksi kelas."
+    }
+  },
+  "protokol_ujian_tekanan_tinggi": {
+    "H_minus_14": {
+      "fase": "Fase Pemetaan & Sterilisasi Ekosistem (H-14 s.d. H-4)",
+      "langkah_aksi": [
+        "Audit ruang belajar: singkirkan seluruh pemicu distraksi utama yang terdeteksi pada Bagian II laporan ini.",
+        "Uji coba simulasi pengerjaan soal pada jam yang sama dengan jadwal ujian resmi agar ritme biologis beradaptasi.",
+        "Gunakan metode belajar utama sesuai profil (mandiri hening, study-buddy, atau simulasi visual) untuk menutup celah materi lemah."
+      ]
+    },
+    "H_minus_3": {
+      "fase": "Fase Konsolidasi & Perlindungan Stamina (H-3 s.d. H-1)",
+      "langkah_aksi": [
+        "Hentikan mempelajari topik baru yang belum pernah disentuh; fokus pada penguatan ringkasan dan pola kesalahan umum.",
+        "Jaga durasi tidur 7,5–8 jam penuh (terutama bagi tipe Night-Owl dan Deadline-Driven agar tidak mengalami drop memori kerja).",
+        "Siapkan seluruh perlengkapan ujian (alat tulis, pakaian nyaman sesuai sensitivitas suhu, kartu ujian) sejak sore H-1."
+      ]
+    },
+    "hari_H": {
+      "fase": "Fase Eksekusi Puncak Hari-H Ujian",
+      "langkah_aksi": [
+        "Hindari diskusi panik atau tebak-tebakan soal bersama teman di depan pintu ruang ujian (terutama bagi profil sensitif suara & ruang pribadi).",
+        "Lakukan 3 siklus pernapasan dalam sebelum membuka lembar soal untuk mengaktifkan fokus korteks prefrontal.",
+        "Terapkan ritme waktu sesuai profil: kerjakan soal pasti lebih dulu untuk membangun momentum dopamin sebelum memecahkan soal analisis berat."
+      ]
+    }
+  },
+  "rencana_aksi_7_hari": [
+    {
+      "hari": 1,
+      "fokus_tema": "Audit & Eliminasi Distraktor Utama",
+      "tugas_konkret": "Singkirkan penghambat kognitif nomor satu dari area belajar Anda (misalnya: pasang peredam suara, atur ulang lampu, atau aktifkan mode fokus ponsel).",
+      "indikator_berhasil": "Meja dan ruang belajar bebas dari gangguan teratas selama minimal 45 menit."
+    },
+    {
+      "hari": 2,
+      "fokus_tema": "Kalibrasi Kenyamanan Fisik & Spasial",
+      "tugas_konkret": "Terapkan spesifikasi Cetak Biru Ruang Belajar untuk pencahayaan, suhu, dan postur duduk/gerak yang paling sesuai dengan skor fisik Anda.",
+      "indikator_berhasil": "Tidak muncul keluhan pegal, silau, atau kantuk dini pada 30 menit pertama belajar."
+    },
+    {
+      "hari": 3,
+      "fokus_tema": "Penyelarasan Jam Emas Kronobiologi",
+      "tugas_konkret": "Jadwalkan satu materi tersulit tepat pada Zona Emas (Pagi atau Malam sesuai profil waktu Anda).",
+      "indikator_berhasil": "Pemahaman konsep terasa lebih cepat dibanding jam belajar biasa."
+    },
+    {
+      "hari": 4,
+      "fokus_tema": "Uji Coba Ritme Durasi Sesi",
+      "tugas_konkret": "Jalankan pola durasi ideal Anda (Sprint 25/5, Deep-Work 45/10, atau Maraton 90 menit) menggunakan timer terukur.",
+      "indikator_berhasil": "Menuntaskan 2 blok sesi penuh tanpa terdistraksi berpindah-pindah aplikasi."
+    },
+    {
+      "hari": 5,
+      "fokus_tema": "Aktivasi Konfigurasi Sosial Ideal",
+      "tugas_konkret": "Terapkan mode sosial terbaik Anda (sesi hening mandiri penuh, diskusi 1-on-1 study-buddy, atau konsultasi mentor).",
+      "indikator_berhasil": "Minimal satu topik sulit berhasil dipahami tuntas melalui pola interaksi tersebut."
+    },
+    {
+      "hari": 6,
+      "fokus_tema": "Optimasi Media & Metode Belajar",
+      "tugas_konkret": "Gunakan metode belajar rekomendasi (misalnya AI Socratic Quiz, Simulasi Visual, atau Cornell Notes cetak) untuk menguji daya ingat aktif.",
+      "indikator_berhasil": "Mampu menjelaskan kembali inti materi tanpa melihat buku catatan."
+    },
+    {
+      "hari": 7,
+      "fokus_tema": "Evaluasi Mingguan & Penguncian Kebiasaan",
+      "tugas_konkret": "Evaluasi perubahan fokus selama 6 hari terakhir bersama orang tua/mentor dan kunci 3 aturan ekosistem permanen untuk minggu berikutnya.",
+      "indikator_berhasil": "Terbentuk standar ruang dan rutinitas belajar personal yang siap dijalankan secara konsisten."
+    }
+  ],
+  "glosarium_dan_etika_psikometri": {
+    "istilah_kunci": [
+      {
+        "istilah": "Indeks Preferensi & Sensitivitas (%)",
+        "penjelasan": "Skor terstandarisasi 0%–100% yang menunjukkan tingkat ketergantungan dan kenyamanan kognitif individu terhadap suatu faktor lingkungan."
+      },
+      {
+        "istilah": "T-Score (Skor Standar)",
+        "penjelasan": "Konversi skor terstandarisasi dengan rata-rata populasi (Mean) = 50 dan simpangan baku (SD) = 10. Skor T ≥ 63 menunjukkan kebutuhan/sensitivitas yang sangat menonjol secara klinis."
+      },
+      {
+        "istilah": "Optimal Triggers (Enabler)",
+        "penjelasan": "Faktor lingkungan dengan indeks ≥ 61% yang bertindak sebagai katalis utama pemrosesan informasi dan daya tahan konsentrasi."
+      },
+      {
+        "istilah": "Distracting Triggers (Inhibitor)",
+        "penjelasan": "Faktor lingkungan dengan indeks ≤ 40% yang berpotensi memicu gesekan kognitif, kebocoran atensi, atau kelelahan mental apabila tidak dikelola."
+      }
+    ],
+    "catatan_etika": "Laporan ini disusun berdasarkan respons pelaporan mandiri (self-report) peserta pada instrumen APACA Learning Environment Inventory (KS14). Hasil asesmen menggambarkan preferensi dan sensitivitas ekosistem belajar saat ini, bukan diagnosis gangguan klinis medis. Untuk kebutuhan penyesuaian pendidikan khusus yang kompleks, disarankan berkonsultasi lebih lanjut bersama psikolog pendidikan atau konselor sekolah."
+  }
 }
