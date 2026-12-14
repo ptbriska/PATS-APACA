@@ -1331,6 +1331,7 @@
   <script src="../../assets/js/pdf-exporter.js"></script>
   <script src="scoring.js"></script>
   <script>
+    <script>
     // Register Chart.js DataLabels Plugin globally
     if (typeof Chart !== "undefined" && typeof ChartDataLabels !== "undefined") {
       Chart.register(ChartDataLabels);
@@ -1350,7 +1351,108 @@
       return `<ul class="clean-list">${items.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ul>`;
     }
 
+    // =========================================================================
+    // HELPER MODE UJI DEMO (?demo=1 s.d. ?demo=4) - TANPA SUBMIT KE SPREADSHEET
+    // =========================================================================
+    const KU1_DEMO_PRESETS = {
+      // ?demo=1 -> The Resilient Master (Grit 70%, Mindset 68% + Gap Internal terlihat jelas)
+      "1": {
+        label: "The Resilient Master",
+        nama: "Andi Pratama Wijaya (DEMO)",
+        scores: {
+          "Consistency of Interest": [3, 3, 2, 3, 2, 3, 3, 2, 3, 2],
+          "Perseverance of Effort":  [4, 4, 3, 4, 3, 4, 3, 4, 3, 4],
+          "Belief in Malleability":  [4, 3, 4, 4, 3, 4, 3, 4, 3, 3],
+          "Response to Challenge":   [3, 2, 3, 3, 2, 3, 2, 3, 3, 2]
+        }
+      },
+      // ?demo=2 -> The Fragile Perfectionist (Grit Tinggi, Mindset Fixed)
+      "2": {
+        label: "The Fragile Perfectionist",
+        nama: "Nadia Kusuma Putri (DEMO)",
+        scores: {
+          "Consistency of Interest": [4, 3, 4, 3, 4, 3, 4, 3, 3, 3],
+          "Perseverance of Effort":  [4, 4, 3, 4, 4, 3, 4, 4, 3, 3],
+          "Belief in Malleability":  [2, 2, 3, 2, 2, 3, 2, 2, 2, 2],
+          "Response to Challenge":   [2, 1, 2, 2, 1, 2, 2, 1, 2, 2]
+        }
+      },
+      // ?demo=3 -> The Idle Idealist (Grit Rendah/Moderat, Mindset Growth)
+      "3": {
+        label: "The Idle Idealist",
+        nama: "Raka Mahendra (DEMO)",
+        scores: {
+          "Consistency of Interest": [2, 2, 1, 2, 2, 2, 1, 2, 2, 2],
+          "Perseverance of Effort":  [2, 3, 2, 2, 3, 2, 2, 3, 2, 2],
+          "Belief in Malleability":  [4, 4, 3, 4, 3, 4, 4, 3, 4, 3],
+          "Response to Challenge":   [3, 4, 3, 3, 4, 3, 3, 4, 3, 3]
+        }
+      },
+      // ?demo=4 -> The Defensive Stagnator (Grit Rendah, Mindset Fixed)
+      "4": {
+        label: "The Defensive Stagnator",
+        nama: "Dina Lestari (DEMO)",
+        scores: {
+          "Consistency of Interest": [2, 1, 2, 2, 1, 2, 2, 1, 2, 2],
+          "Perseverance of Effort":  [2, 2, 1, 2, 2, 2, 1, 2, 2, 1],
+          "Belief in Malleability":  [2, 2, 1, 2, 2, 1, 2, 2, 1, 2],
+          "Response to Challenge":   [2, 1, 2, 1, 2, 2, 1, 2, 1, 2]
+        }
+      }
+    };
+
+    function getDemoUserSession(presetKey) {
+      const preset = KU1_DEMO_PRESETS[presetKey] || KU1_DEMO_PRESETS["1"];
+      return {
+        nama_lengkap: preset.nama,
+        kode_akses: `DEMO-KU1-P${presetKey}`,
+        jenis_kelamin: presetKey === "2" || presetKey === "4" ? "Perempuan" : "Laki-laki",
+        asal_instansi: "APACA Assessment Center (Mode Uji Demo)",
+        asal_kabupaten: "Makassar",
+        asal_provinsi: "Sulawesi Selatan"
+      };
+    }
+
+    function generateDemoAnswers(soalData, presetKey) {
+      const preset = KU1_DEMO_PRESETS[presetKey] || KU1_DEMO_PRESETS["1"];
+      const fallbackPattern = [3, 2, 4, 3, 2, 3, 4, 2, 3, 3];
+      const dimCounters = {};
+      const demoAnswers = {};
+
+      if (soalData && Array.isArray(soalData.questions)) {
+        soalData.questions.forEach(q => {
+          const dim = q.dimensi;
+          const idx = dimCounters[dim] || 0;
+          dimCounters[dim] = idx + 1;
+
+          const pattern = preset.scores[dim] || fallbackPattern;
+          const targetItemScore = pattern[idx % pattern.length];
+
+          // Konversi balik ke pilihan asli peserta (1-4) sesuai favorable/unfavorable
+          demoAnswers[q.id] = q.is_favorable ? targetItemScore : (5 - targetItemScore);
+        });
+      }
+
+      return demoAnswers;
+    }
+
     document.addEventListener("DOMContentLoaded", async () => {
+      // Deteksi Link Rahasia Mode Uji Demo (?demo=1, ?demo=2, ?demo=3, ?demo=4)
+      const urlParams = new URLSearchParams(window.location.search);
+      const demoParam = urlParams.get("demo");
+      const isDemoMode = Object.prototype.hasOwnProperty.call(KU1_DEMO_PRESETS, demoParam);
+
+      if (isDemoMode) {
+        const topBar = document.querySelector(".top-bar");
+        if (topBar) {
+          const demoBanner = document.createElement("div");
+          demoBanner.className = "no-print";
+          demoBanner.style.cssText = "background:#fef3c7;color:#92400e;border-bottom:1px solid #fde68a;padding:8px 16px;text-align:center;font-size:0.8rem;font-weight:700;";
+          demoBanner.innerHTML = `MODE UJI DEMO AKTIF (?demo=${escapeHTML(demoParam)} &mdash; ${escapeHTML(KU1_DEMO_PRESETS[demoParam].label)}) &bull; Menggunakan Data Dummy &bull; Submit ke Google Spreadsheet DINONAKTIFKAN`;
+          topBar.insertAdjacentElement("afterend", demoBanner);
+        }
+      }
+
       // 0. Format Tanggal Laporan
       const today = new Date();
       const formattedDate = today.toLocaleDateString("id-ID", {
@@ -1371,10 +1473,12 @@
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 2. Data Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
-        ? PATS_AUTH.getSession()
-        : null;
+      // 2. Data Peserta (Gunakan Dummy jika Mode Demo)
+      const user = isDemoMode
+        ? getDemoUserSession(demoParam)
+        : ((typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+            ? PATS_AUTH.getSession()
+            : null);
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -1392,8 +1496,8 @@
       }
 
       // 3. Muat Data Jawaban, Soal, dan Rubrik KU1
-      const rawAnswers = sessionStorage.getItem("pats_answers_KU1");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      const rawAnswers = isDemoMode ? null : sessionStorage.getItem("pats_answers_KU1");
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -1407,6 +1511,11 @@
 
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
+
+        // Generate 40 jawaban dummy jika Mode Demo aktif
+        if (isDemoMode) {
+          answers = generateDemoAnswers(soalData, demoParam);
+        }
 
         // 4. Evaluasi Engine KU1 v2.0 (pass user untuk personalisasi Executive Brief)
         const result = KU1_Scoring.evaluate(answers, soalData, rubrikData, user);
@@ -1425,9 +1534,11 @@
           return;
         }
 
-        // Kirim Rekap ke GAS
-        if (user && typeof KU1_Scoring.sendRekapToGAS === "function") {
+        // Kirim Rekap ke GAS (DIBLOKIR otomatis saat Mode Demo)
+        if (!isDemoMode && user && typeof KU1_Scoring.sendRekapToGAS === "function") {
           KU1_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info(`[MODE DEMO KU1 ?demo=${demoParam}] Pengiriman rekap ke Google Apps Script dilewati.`);
         }
 
         // 5. Render Validitas & Executive Brief
@@ -1845,5 +1956,3 @@
       }
     });
   </script>
-</body>
-</html>
