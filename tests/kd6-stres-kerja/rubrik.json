@@ -1,106 +1,466 @@
 {
   "kode_tes": "KD6",
   "nama_tes": "APACA Work Burnout & Stress Indication Test (WBSIT)",
+  "versi_rubrik": "2.0-Executive",
   "psikolog_penanggung_jawab": {
-    "nama": "Bagus Primohadi",
+    "nama": "Tim Asesmen APACA",
     "sipp": "-"
+  },
+  "catatan_validitas_pengerjaan": {
+    "valid": {
+      "label": "Pola Respons Valid & Konsisten",
+      "deskripsi": "Distribusi jawaban pada seluruh butir pernyataan menunjukkan variasi yang wajar dan lolos uji konsistensi respons (invariance check). Profil hasil ini layak dijadikan pijakan awal untuk evaluasi kondisi stres kerja serta perencanaan pemulihan Anda saat ini."
+    },
+    "invalid_invariance": {
+      "label": "Indikasi Respons Seragam (Perlu Pengisian Ulang)",
+      "deskripsi": "Sistem mendeteksi pola jawaban yang identik pada seluruh butir pernyataan. Kondisi ini umumnya terjadi akibat pengisian tergesa-gesa atau kelelahan saat mengisi tes, sehingga profil psikometris tidak dapat diinterpretasikan secara akurat."
+    }
   },
   "rubrik_deskripsi_dimensi": {
     "Work Anxiety": {
       "judul_dimensi": "Work Anxiety (Kecemasan Kerja)",
+      "nama_singkat": "Kecemasan Kerja",
+      "poros_faktor": "Internal",
       "deskripsi_umum": "Dimensi ini mengukur derajat reaksi kognitif, emosional, dan somatis Anda terhadap evaluasi kinerja, tekanan target, ancaman stabilitas karier, serta ketakutan akan kegagalan profesional.",
       "analisis_tingkat_skor": {
         "Rendah (0% - 35%)": {
           "kondisi": "Ketenangan Emosional & Keyakinan Performa",
-          "deskripsi_spesifik": "Anda memiliki ketenangan mental yang tinggi saat berhadapan dengan evaluasi kerja, ulasan kinerja, atau target yang kompleks. Kritik dari manajemen dipandang sebagai masukan konstruktif, bukan ancaman terhadap harga diri.",
-          "dampak_organisasional": "Mampu berpikir jernih di bawah tekanan, memiliki komunikasi yang stabil dengan atasan, dan jarang mengalami kepanikan saat terjadi ketidakpastian organisasi.",
-          "rekomendasi_pengembangan": "Pertahankan resiliensi kognitif ini dan bagikan strategi *coping* Anda sebagai mentor bagi rekan kerja yang memiliki tingkat kecemasan tinggi."
+          "deskripsi_spesifik": "Anda memiliki regulasi kognitif yang sangat stabil saat berhadapan dengan evaluasi kinerja, target menantang, maupun perubahan arah organisasi. Umpan balik atau kritik dari pimpinan cenderung Anda proses secara objektif sebagai data perbaikan kerja, bukan sebagai ancaman terhadap nilai diri Anda secara personal.",
+          "manifestasi_harian": [
+            "Fisik: Ritme napas dan ketegangan otot tetap terjaga stabil menjelang rapat penting atau tenggat waktu.",
+            "Pikiran: Mampu memisahkan antara kesalahan teknis pekerjaan dengan penilaian terhadap harga diri.",
+            "Perilaku: Berani menyampaikan pendapat, melaporkan kendala lebih awal, dan tidak menghindar dari sesi evaluasi."
+          ],
+          "coping_trap": "Terlalu meremehkan sinyal bahaya kecil di lingkungan kerja atau mengasumsikan semua rekan tim memiliki ketahanan mental yang sama dengan Anda, sehingga kurang peka saat rekan lain mulai kewalahan.",
+          "dampak_organisasional": "Mampu berpikir jernih di bawah tekanan, menjaga kualitas pengambilan keputusan saat krisis, serta menjadi jangkar kestabilan emosi bagi rekan satu tim.",
+          "pertanyaan_refleksi": "Kebiasaan berpikir apa yang selama ini paling membantu Anda tetap tenang di situasi genting, dan bagaimana Anda bisa menularkannya ke lingkungan kerja Anda?",
+          "rekomendasi_pengembangan": "Pertahankan resiliensi kognitif ini dan bagikan strategi pengelolaan tekanan Anda sebagai mentor atau sparring partner bagi rekan kerja yang rentan mengalami kecemasan performa.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Catat 2 pola pikir kunci yang membuat Anda tetap tenang saat menghadapi target mendesak minggu ini agar bisa direplikasi secara sadar.",
+              "Luangkan 15 menit untuk mendengarkan kendala rekan tim yang tampak tertekan tanpa langsung menghakimi."
+            ],
+            "fase_30_hari": [
+              "Ambil peran aktif dalam proyek strategis dengan ketidakpastian tinggi sebagai sarana mengasah kepemimpinan di bawah tekanan.",
+              "Evaluasi berkala apakah ketenangan Anda berasal dari kesiapan matang atau justru karena target kerja saat ini sudah terlalu berada di zona nyaman."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Membantu menyelaraskan ekspektasi tim saat situasi kerja memanas",
+            "contoh_kalimat": "Saya melihat target ini cukup ketat dan wajar jika tim merasa tertekan. Mari kita petakan dulu dua risiko terbesarnya dan sepakati langkah mitigasi yang paling realistis hari ini."
+          }
         },
         "Sedang (36% - 65%)": {
           "kondisi": "Kecemasan Kondisional / Situasional",
-          "deskripsi_spesifik": "Anda mengalami ketegangan atau kekhawatiran pada momen-momen tertentu, seperti jelang *performance appraisal*, presentasi direksi, atau penentuan target kuartalan. Namun, ketegangan ini umumnya masih bisa Anda kendalikan.",
-          "dampak_organisasional": "Kadang mengalami penurunan konsentrasi sementara atau gangguan tidur ringan saat periode penilaian kerja, tetapi fungsi operasional harian tetap berjalan.",
-          "rekomendasi_pengembangan": "Terapkan teknik *cognitive reframing* dan *anxiety grounding* sebelum rapat evaluasi. Batasi memikirkan asumsi buruk terkait ketidakpastian karier yang belum tentu terjadi."
+          "deskripsi_spesifik": "Anda merasakan ketegangan mental dan kekhawatiran pada momen-momen spesifik, seperti menjelang penilaian kinerja, presentasi di hadapan pimpinan, atau saat muncul ketidakpastian target. Meski belum melumpuhkan fungsi harian, kecemasan ini diam-diam menyedot sebagian energi fokus Anda di luar jam kerja.",
+          "manifestasi_harian": [
+            "Fisik: Sesekali mengalami ketegangan di area leher atau bahu serta tidur kurang nyenyak menjelang hari kerja yang krusial.",
+            "Pikiran: Muncul skenario 'bagaimana jika gagal' berulang kali sebelum rapat evaluasi atau saat pesan atasan belum jelas maksudnya.",
+            "Perilaku: Cenderung mengecek ulang pekerjaan secara berlebihan (over-checking) untuk memastikan tidak ada celah kesalahan."
+          ],
+          "coping_trap": "Perfeksionisme kompensatif: terus menunda pengiriman hasil kerja demi mengejar kesempurnaan mutlak, yang justru mempersempit waktu istirahat dan memicu kecemasan baru.",
+          "dampak_organisasional": "Terjadi fluktuasi konsentrasi saat masa penilaian kinerja dan sedikit kelambatan pengambilan keputusan pada tugas yang instruksinya masih abu-abu, namun performa operasional harian tetap terjaga.",
+          "pertanyaan_refleksi": "Dari seluruh kekhawatiran karier yang sering melintas di pikiran Anda bulan ini, berapa persen yang merupakan fakta nyata dan berapa persen yang masih berupa asumsi?",
+          "rekomendasi_pengembangan": "Terapkan teknik cognitive reframing dan anxiety grounding sebelum rapat evaluasi. Latih diri membedakan antara kewaspadaan produktif dengan asumsi buruk yang belum terjadi.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Lakukan teknik 'Worry Dump' selama 10 menit di akhir jam kerja: tulis seluruh kekhawatiran kerja di kertas, lalu tandai mana yang bisa ditindaklanjuti besok dan mana yang di luar kendali Anda.",
+              "Terapkan jeda pernapasan 4-4-6 (tarik 4 detik, tahan 4 detik, embuskan 6 detik) sebanyak 5 siklus sebelum membuka rapat atau evaluasi penting."
+            ],
+            "fase_30_hari": [
+              "Ubah standar 'sempurna' menjadi 'cukup kuat untuk dieksekusi' pada tugas operasional rutin agar energi kognitif tidak habis di detail minor.",
+              "Jadwalkan sesi sinkronisasi singkat (check-in 15 menit) dengan atasan setiap dua minggu agar ekspektasi kerja terukur jelas dan tidak memicu tebak-tebakan."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Meminta kejelasan ekspektasi atasan untuk meredam kecemasan akibat instruksi yang ambigu",
+            "contoh_kalimat": "Agar hasil kerja saya tepat sasaran sesuai ekspektasi Bapak/Ibu, bolehkah saya konfirmasi ulang 2 indikator keberhasilan utama yang paling diprioritaskan pada proyek ini?"
+          }
         },
         "Tinggi (66% - 100%)": {
           "kondisi": "Kecemasan Performa Akut & Antisipatif",
-          "deskripsi_spesifik": "Anda berada dalam kondisi waspada berlebih (*hypervigilance*). Muncul ketakutan intens akan pemutusan hubungan kerja (PHK), kegagalan target, serta reaksi fisio-somatis (jantung berdebar, tegang otot) saat menerima instruksi atasan.",
-          "dampak_organisasional": "Menurunnya efisiensi pengambilan keputusan, munculnya perilaku penghindaran (*avoidant behavior*), serta risiko kelelahan mental yang cepat akibat stres berlanjut.",
-          "rekomendasi_pengembangan": "Disarankan melakukan restrukturisasi pola pikir bersama konselor/HR melalui program EAP. Tetapkan batasan tegas antara jam kerja dan jam istirahat untuk memutus rantai cemas antisipatif."
+          "deskripsi_spesifik": "Sistem kewaspadaan psikologis Anda berada dalam mode siaga berlebih (hypervigilance). Anda mengalami ketakutan intens terhadap kemungkinan gagal, dinilai buruk, atau kehilangan stabilitas karier. Pikiran Anda sulit benar-benar 'mati' setelah jam kantor selesai karena terus mengantisipasi masalah yang bahkan belum muncul.",
+          "manifestasi_harian": [
+            "Fisik: Jantung berdebar saat menerima notifikasi pesan kerja, gangguan lambung, sesak ringan, atau sulit tidur (insomnia) karena pikiran berputar.",
+            "Pikiran: Katastropisasi—satu kesalahan kecil atau nada bicara atasan yang datar langsung diterjemahkan sebagai sinyal bahaya besar bagi karier.",
+            "Perilaku: Muncul perilaku menghindar (menunda membuka email atau laporan sulit) atau sebaliknya bekerja kompulsif hingga larut demi meredam rasa takut."
+          ],
+          "coping_trap": "Mencari rasa aman dengan terus memantau pesan kerja 24 jam atau mengiyakan semua permintaan mendadak, padahal perilaku ini justru mengunci sistem saraf dalam mode ancaman permanen.",
+          "dampak_organisasional": "Menurunnya ketajaman pengambilan keputusan, terhambatnya kreativitas karena takut salah, meningkatnya perilaku penghindaran, serta percepatan kelelahan mental menyeluruh.",
+          "pertanyaan_refleksi": "Jika skenario terburuk yang paling Anda takutkan di pekerjaan benar-benar terjadi, langkah realistis apa yang sebenarnya masih bisa Anda ambil untuk bangkit?",
+          "rekomendasi_pengembangan": "Prioritaskan penurunan aktivasi sistem saraf dan restrukturisasi pola pikir bersama konselor atau psikolog profesional. Bangun batas tegas antara jam kerja dan ruang aman di luar kantor.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Terapkan aturan 'Digital Sunset': matikan notifikasi grup kerja minimal 2 jam sebelum tidur agar otak menerima sinyal aman untuk beristirahat.",
+              "Saat panik muncul akibat instruksi kerja, gunakan teknik grounding 5-4-3-2-1 sebelum membalas pesan agar respons Anda lahir dari logika, bukan kepanikan.",
+              "Pecah satu tugas yang paling membuat Anda cemas menjadi langkah mikro berdurasi 15 menit untuk memutus siklus penghindaran."
+            ],
+            "fase_30_hari": [
+              "Buat 'Evidence Log' (Jurnal Bukti Nyata): setiap kali pikiran katastropik muncul, tuliskan 3 bukti objektif keberhasilan Anda di masa lalu untuk menandingi asumsi negatif.",
+              "Pertimbangkan sesi konseling kognitif-perilaku (CBT) bersama psikolog untuk mengurai akar kecemasan performa dan ketakutan akan penilaian negatif."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Mengelola instruksi mendadak tanpa terjebak kepanikan atau komitmen yang tidak realistis",
+            "contoh_kalimat": "Terima kasih atas arahannya. Saya catat poin tugas ini terlebih dahulu dan izin waktu 30 menit untuk memetakan dampaknya terhadap jadwal kerja saya hari ini, lalu saya kirimkan estimasi penyelesaian yang paling akurat."
+          }
         }
       }
     },
     "Emotional Exhaustion": {
       "judul_dimensi": "Emotional Exhaustion (Kelelahan Emosional Kerja)",
-      "deskripsi_umum": "Dimensi ini mengukur tingkat pengurasan energi psikologis dan fisik akibat akumulasi beban kerja, jam kerja panjang (*overtime*), serta tuntutan peran yang melampaui kapasitas adaptasi diri.",
+      "nama_singkat": "Kelelahan Emosional",
+      "poros_faktor": "Internal",
+      "deskripsi_umum": "Dimensi ini mengukur tingkat pengurasan cadangan energi psikologis dan fisik akibat akumulasi beban kerja, jam kerja panjang, serta tuntutan peran yang melampaui kapasitas pemulihan diri.",
       "analisis_tingkat_skor": {
         "Rendah (0% - 35%)": {
           "kondisi": "Kapasitas Energi Optimal & Pemulihan Efektif",
-          "deskripsi_spesifik": "Kapasitas cadangan energi psikologis Anda berada pada tingkat yang sangat memadai. Anda bangun pagi dengan kesegaran mental dan memiliki sistem pemulihan energi (*recovery system*) yang berfungsi sangat baik pasca-jam kerja.",
-          "dampak_organisasional": "Menunjukkan vitalitas tinggi, daya tahan kerja yang stabil, serta fleksibilitas emosional yang baik saat menghadapi krisis operasional.",
-          "rekomendasi_pengembangan": "Jaga konsistensi pola tidur, nutrisi, serta *work-life balance* yang saat ini sudah berjalan efektif agar kapasitas vitalitas ini tidak tergerus dalam jangka panjang."
+          "deskripsi_spesifik": "Cadangan energi emosional dan fisik Anda berada pada level yang sehat dan berkelanjutan. Sistem pemulihan tubuh maupun pikiran Anda bekerja efektif pasca-jam kerja, sehingga Anda mampu memulai hari kerja berikutnya dengan kesegaran dan daya fokus yang utuh.",
+          "manifestasi_harian": [
+            "Fisik: Bangun pagi dengan tubuh terasa pulih dan stamina stabil hingga menjelang akhir jam kerja.",
+            "Pikiran: Daya konsentrasi terjaga tanpa kabut otak (brain fog) saat menyelesaikan pekerjaan analitis.",
+            "Perilaku: Masih memiliki sisa energi untuk kehidupan personal, keluarga, hobi, atau aktivitas sosial setelah bekerja."
+          ],
+          "coping_trap": "Merasa kebal terhadap kelelahan sehingga mudah mengambil beban tambahan secara impulsif tanpa menghitung kapasitas jangka panjang.",
+          "dampak_organisasional": "Menunjukkan vitalitas kerja yang konsisten, daya tahan tinggi saat menghadapi fase sibuk, serta kesabaran emosional yang baik dalam kolaborasi tim.",
+          "pertanyaan_refleksi": "Ritual pemulihan energi harian apa yang selama ini paling menjaga baterai mental Anda tetap penuh, dan bagaimana cara melindunginya saat jadwal mulai padat?",
+          "rekomendasi_pengembangan": "Pertahankan ritme tidur, jeda istirahat mikro, serta keseimbangan peran yang sudah berjalan efektif agar cadangan vitalitas ini tidak tergerus secara perlahan.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Pertahankan jadwal tidur dan bangun yang konsisten, termasuk di akhir pekan, untuk menjaga ritme sirkadian.",
+              "Sisipkan jeda 5 menit tanpa layar setiap 90 menit kerja fokus agar kelelahan mikro tidak menumpuk."
+            ],
+            "fase_30_hari": [
+              "Lakukan peninjauan kapasitas kerja setiap awal bulan sebelum menerima tanggung jawab lintas-divisi tambahan.",
+              "Jaga minimal 2 aktivitas non-kerja per minggu yang murni memberi rasa senang tanpa target produktivitas."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Menjaga kapasitas kerja tetap sehat saat diminta membantu proyek tambahan",
+            "contoh_kalimat": "Saya siap mendukung inisiatif ini. Supaya kualitas pekerjaan utama tetap optimal, saya bisa mengalokasikan kontribusi pada bagian X mulai hari Rabu depan."
+          }
         },
         "Sedang (36% - 65%)": {
           "kondisi": "Kelelahan Kumulatif Terbatas",
-          "deskripsi_spesifik": "Anda mulai merasakan pengurasan energi psikologis, terutama di akhir pekan kerja atau saat *peak season*. Tubuh dan pikiran membutuhkan waktu pemulihan yang lebih lama dari biasanya untuk merasa benar-benar segar.",
-          "dampak_organisasional": "Mudah merasa lelah di sore hari, menurunnya kesabaran dalam menghadapi masalah interaksional, serta penurunan stamina fisik secara bertahap.",
-          "rekomendasi_pengembangan": "Lakukan pemetaan alokasi energi (*energy audit*). Kurangi komitmen kerja non-esensial dan manfaatkan hak cuti untuk memulihkan kelelahan emosional sebelum berubah menjadi burnout parah."
+          "deskripsi_spesifik": "Anda sedang mengalami defisit energi yang menumpuk secara perlahan. Anda masih mampu menuntaskan kewajiban kerja, tetapi biaya energi yang dikeluarkan terasa jauh lebih besar dibandingkan sebelumnya. Waktu istirahat normal mulai terasa kurang cukup untuk mengembalikan kesegaran mental secara penuh.",
+          "manifestasi_harian": [
+            "Fisik: Penurunan energi drastis di sore hari (afternoon crash) dan ketergantungan meningkat pada kafein atau gula untuk bertahan fokus.",
+            "Pikiran: Lebih mudah kehilangan kesabaran terhadap detail kecil atau instruksi yang berulang.",
+            "Perilaku: Begitu pulang kerja langsung kehabisan tenaga untuk berinteraksi dengan orang terdekat dan hanya ingin menatap layar secara pasif."
+          ],
+          "coping_trap": "Revenge bedtime procrastination: menunda tidur hingga larut malam demi merasa punya 'waktu pribadi', yang justru memperparah defisit energi keesokan harinya.",
+          "dampak_organisasional": "Stamina fokus menurun pada paruh kedua jam kerja, kualitas ketelitian rawan meleset di akhir pekan kerja, dan gesekan emosional ringan lebih mudah terpicu.",
+          "pertanyaan_refleksi": "Aktivitas kerja apa dalam seminggu terakhir yang paling menyedot energi Anda namun sebenarnya memberikan dampak terkecil terhadap hasil utama?",
+          "rekomendasi_pengembangan": "Lakukan audit energi (energy audit) untuk memangkas kebocoran tenaga pada komitmen non-esensial dan jadwalkan pemulihan aktif sebelum memasuki fase kelelahan kronis.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Lakukan pemetaan 3 aktivitas kerja paling menguras energi minggu ini dan jadwalkan jeda pemulihan 15 menit tepat setelahnya.",
+              "Ganti 30 menit scrolling pasif sebelum tidur dengan pemulihan kualitas tidur nyata agar fase tidur dalam (deep sleep) meningkat."
+            ],
+            "fase_30_hari": [
+              "Ajukan minimal 1-2 hari cuti terencana yang benar-benar bebas dari pemantauan email atau pesan kantor (true disconnection).",
+              "Terapkan metode time-blocking: kerjakan tugas kognitif terberat di 3 jam pertama saat energi puncak, dan kelompokkan rapat/administrasi di jam energi rendah."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Menegosiasikan ulang prioritas saat beban kerja mulai melampaui kapasitas harian",
+            "contoh_kalimat": "Saat ini saya sedang menangani proyek A dan B yang keduanya memiliki tenggat minggu ini. Jika tugas C perlu diprioritaskan hari ini, mana dari kedua tugas sebelumnya yang bisa kita geser jadwalnya?"
+          }
         },
         "Tinggi (66% - 100%)": {
           "kondisi": "Kelelahan Emosional Ekstrem (Burnout Core)",
-          "deskripsi_spesifik": "Sumber daya emosional Anda berada pada titik nadir (terkuras total). Istirahat di akhir pekan atau tidur yang cukup tidak lagi mampu memulihkan kesegaran mental Anda. Gejala psikosomatis sering kali muncul secara rutin.",
-          "dampak_organisasional": "Penurunan drastis pada produktivitas, meningkatnya ketidakhadiran (*absenteeism*), emosi yang reaktif, dan risiko tinggi mengalami *nervous breakdown*.",
-          "rekomendasi_pengembangan": "Diperlukan intervensi manajemen segera! Ajukan negosiasi alokasi beban kerja (*workload re-balancing*) dengan pimpinan dan manfaatkan layanan konsultasi psikologis profesional."
+          "deskripsi_spesifik": "Cadangan energi psikologis dan emosional Anda telah mencapai titik kritis. Ini merupakan inti utama dari sindrom burnout: tubuh dan pikiran terasa 'kosong', bahkan tidur panjang atau libur akhir pekan tidak lagi memulihkan rasa lelah. Memulai aktivitas kerja terasa seperti mendorong beban berat tanpa bahan bakar.",
+          "manifestasi_harian": [
+            "Fisik: Kelelahan kronis sejak bangun pagi, sakit kepala tegang berulang, penurunan imunitas tubuh, atau gangguan pencernaan yang sering kambuh.",
+            "Pikiran: Kabut otak (brain fog), kesulitan mengingat hal sederhana, serta kelelahan emosional sehingga merasa datar atau sebaliknya sangat mudah menangis/meledak.",
+            "Perilaku: Menarik diri dari interaksi sosial, sering menunda tugas karena merasa tidak sanggup memulai, dan dorongan kuat untuk bolos atau berhenti mendadak."
+          ],
+          "coping_trap": "Memaksakan lembur untuk 'mengejar ketertinggalan' di saat kapasitas kognitif tinggal 20%. Hasilnya, pekerjaan 1 jam memakan waktu 4 jam dan mempercepat kolaps fisik maupun mental.",
+          "dampak_organisasional": "Penurunan tajam pada produktivitas dan ketelitian, meningkatnya risiko kesalahan fatal, ketidakhadiran berulang, serta ancaman tinggi mengalami kelelahan saraf akut (nervous breakdown).",
+          "pertanyaan_refleksi": "Jika kondisi energi Anda saat ini diibaratkan baterai ponsel yang tersisa 5% dan tidak bisa diisi sambil terus dipakai, beban apa yang harus dihentikan hari ini juga agar sistem tidak mati total?",
+          "rekomendasi_pengembangan": "Diperlukan intervensi pemulihan segera dan penyesuaian beban kerja bersama pimpinan. Kondisi ini tidak cukup diselesaikan dengan sekadar motivasi diri; dibutuhkan istirahat terstruktur dan dukungan profesional.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Hentikan seluruh komitmen kerja lembur dan tugas sukarela non-esensial selama 7 hari ke depan untuk menghentikan pendarahan energi.",
+              "Lakukan 'Minimum Viable Day': tentukan maksimal 2 prioritas wajib per hari dan izinkan diri menunda hal di luar daftar tersebut secara terkomunikasi.",
+              "Segera jadwalkan konsultasi dengan Psikolog Klinis atau dokter untuk mengevaluasi gejala kelelahan fisik dan gangguan tidur."
+            ],
+            "fase_30_hari": [
+              "Ajukan sesi penyesuaian beban kerja sementara (temporary workload re-balancing) atau cuti pemulihan yang terstruktur bersama atasan/HR.",
+              "Bangun ulang ritme pemulihan fisik dasar secara bertahap: tidur minimal 7 jam, paparan cahaya matahari pagi, dan aktivitas fisik berintensitas rendah (seperti jalan kaki 20 menit)."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Menyampaikan kondisi kelelahan secara profesional kepada atasan/HR untuk meminta penyesuaian beban sementara",
+            "contoh_kalimat": "Saya berkomitmen menjaga kualitas kerja saya di tim ini, namun beban beberapa minggu terakhir berdampak signifikan pada kapasitas fokus dan kesehatan saya. Saya perlu berdiskusi tentang penataan ulang prioritas tugas selama 2 minggu ke depan agar performa saya dapat pulih secara berkelanjutan."
+          }
         }
       }
     },
     "Depersonalization / Cynicism": {
-      "judul_dimensi": "Depersonalization / Cynicism (Kejenuhan & Cynicism Kerja)",
-      "deskripsi_umum": "Dimensi ini menilai tingkat penarikan diri secara emosional, munculnya sikap sinis, apatis terhadap tujuan organisasi, serta penurunan rasa keterikatan (*job engagement*) dan komitmen profesional.",
+      "judul_dimensi": "Depersonalization / Cynicism (Kejenuhan & Sinisme Kerja)",
+      "nama_singkat": "Sinisme & Kejenuhan",
+      "poros_faktor": "Eksternal / Relasional",
+      "deskripsi_umum": "Dimensi ini menilai tingkat penarikan diri secara emosional, tumbuhnya sikap sinis atau apatis terhadap tujuan organisasi, serta lunturnya rasa bermakna dan keterikatan profesional.",
       "analisis_tingkat_skor": {
         "Rendah (0% - 35%)": {
           "kondisi": "Keterikatan Tinggi & Kebanggaan Profesional",
-          "deskripsi_spesifik": "Anda memiliki keterikatan emosional (*engagement*) yang kuat dengan rutinitas dan tujuan organisasi. Pekerjaan dihayati sebagai aktivitas yang bermakna, penuh nilai kepuasan personal, dan patut diperjuangkan.",
-          "dampak_organisasional": "Mendorong iklim kerja positif, menunjukkan kepedulian tinggi pada rekan tim, serta memiliki empati yang utuh dalam merespons permasalahan organisasi.",
-          "rekomendasi_pengembangan": "Pertahankan nilai-nilai personal (*core values*) Anda dan jadilah agen pembawa budaya kerja positif di divisi Anda."
+          "deskripsi_spesifik": "Anda memiliki ikatan emosional yang sehat dan otentik terhadap peran serta tujuan pekerjaan Anda. Aktivitas harian masih Anda hayati sebagai ruang kontribusi yang bermakna, sekaligus Anda tetap mampu menjaga empati tulus terhadap rekan kerja maupun klien.",
+          "manifestasi_harian": [
+            "Fisik: Ekspresi dan bahasa tubuh tetap terbuka serta antusias saat berdiskusi atau berkolaborasi.",
+            "Pikiran: Melihat kontribusi peran sendiri terhubung langsung dengan manfaat nyata bagi tim atau pelanggan.",
+            "Perilaku: Proaktif memberi ide perbaikan dan bersedia membantu rekan tim tanpa rasa terpaksa."
+          ],
+          "coping_trap": "Over-identification: terlalu melekatkan seluruh identitas diri pada pekerjaan sehingga jika terjadi kekecewaan terhadap organisasi di masa depan, luka emosionalnya bisa terasa sangat dalam.",
+          "dampak_organisasional": "Menjadi motor penggerak budaya kerja yang positif, memperkuat kohesi tim, dan mendorong standar pelayanan maupun kualitas kerja yang tinggi.",
+          "pertanyaan_refleksi": "Nilai personal apa yang paling terpenuhi melalui pekerjaan Anda saat ini, dan bagaimana Anda menjaga keseimbangan agar dedikasi tersebut tetap sehat?",
+          "rekomendasi_pengembangan": "Rawat sumber makna kerja Anda dan jaga diversifikasi sumber kebahagiaan di luar pekerjaan agar keterikatan tinggi Anda tetap berkelanjutan dalam jangka panjang.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Identifikasi satu momen paling bermakna di pekerjaan minggu ini untuk memperkuat kesadaran akan dampak positif kontribusi Anda.",
+              "Apresiasi satu rekan kerja secara spesifik atas bantuannya guna merawat iklim saling mendukung."
+            ],
+            "fase_30_hari": [
+              "Susun peta pengembangan diri 6 bulan ke depan bersama atasan agar rasa bermakna Anda terus tumbuh seiring tantangan baru.",
+              "Pastikan Anda tetap memiliki sumber kebanggaan dan identitas di luar jabatan pekerjaan."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Mengusulkan ruang kontribusi atau inovasi baru agar keterikatan kerja tetap terjaga",
+            "contoh_kalimat": "Saya melihat ada peluang perbaikan pada alur kerja bagian X yang bisa menghemat waktu tim. Apakah memungkinkan jika saya menyusun draf usulan singkatnya minggu depan?"
+          }
         },
         "Sedang (36% - 65%)": {
           "kondisi": "Apatisme Operasional Terisolasi",
-          "deskripsi_spesifik": "Anda mulai memandang beberapa tugas sekadar sebagai kewajiban formalitas. Ada benih skeptisisme terhadap kebijakan perusahaan atau niat baik manajemen, meskipun Anda masih menjaga profesionalisme dasar.",
-          "dampak_organisasional": "Menurunnya inisiatif untuk berkontribusi lebih (*organizational citizenship behavior*), keterlibatan rapat yang pasif, serta hubungan dengan tim yang cenderung transaksional.",
-          "rekomendasi_pengembangan": "Temukan kembali *meaning of work* dengan mengidentifikasi aspek pekerjaan yang paling memberi rasa pencapaian. Diskusikan dengan atasan mengenai variasi tugas baru."
+          "deskripsi_spesifik": "Benih jarak emosional mulai tumbuh. Anda masih menjalankan tanggung jawab profesional dasar dengan baik, tetapi sebagian tugas mulai terasa seperti rutinitas mekanis tanpa makna. Mulai muncul keraguan atau sikap skeptis terhadap kebijakan organisasi maupun efektivitas kerja tim.",
+          "manifestasi_harian": [
+            "Fisik: Rasa berat dan enggan yang muncul spesifik saat melihat jadwal rapat tertentu atau membaca pengumuman kebijakan baru.",
+            "Pikiran: Sering bergumam dalam hati 'buat apa repot-repot mengusulkan ide, ujungnya sama saja'.",
+            "Perilaku: Menjadi lebih pasif dalam rapat, mengerjakan tugas sebatas deskripsi formal (bare minimum), dan mengurangi inisiatif sukarela."
+          ],
+          "coping_trap": "Membiarkan kekecewaan mengendap tanpa dikomunikasikan sambil terus melontarkan sarkasme ringan di belakang layar—pola ini perlahan mengeras menjadi kepahitan kronis.",
+          "dampak_organisasional": "Menurunnya perilaku kontribusi ekstra (organizational citizenship behavior), komunikasi tim berubah menjadi transaksional, serta potensi kreativitas tidak termanfaatkan optimal.",
+          "pertanyaan_refleksi": "Apakah jarak emosional yang Anda rasakan saat ini muncul karena jenis pekerjaannya tidak lagi menantang, atau karena ada ekspektasi dan kekecewaan yang belum pernah dibicarakan?",
+          "rekomendasi_pengembangan": "Lakukan penyelarasan ulang makna kerja (job crafting) dengan memetakan aspek tugas yang masih memberi kepuasan, serta buka dialog konstruktif tentang variasi peran atau kejelasan arah karier.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Lakukan latihan 'Job Crafting Mini': pisahkan daftar tugas Anda ke dalam kolom 'Memberi Energi' dan 'Mematikan Semangat', lalu lihat bagian mana yang bisa diubah cara pengerjaannya.",
+              "Kurangi keterlibatan dalam obrolan keluh-kesah tanpa solusi di kantor selama 7 hari dan amati perubahannya terhadap suasana hati Anda."
+            ],
+            "fase_30_hari": [
+              "Jadwalkan diskusi karier atau evaluasi peran dengan atasan untuk membahas peluang tugas baru, rotasi proyek, atau pengembangan keterampilan.",
+              "Tetapkan satu proyek kecil yang benar-benar selaras dengan minat keahlian Anda untuk mengembalikan rasa kepemilikan (sense of ownership)."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Membuka dialog tentang pengembangan peran atau kejelasan arah kontribusi bersama atasan",
+            "contoh_kalimat": "Dalam beberapa bulan terakhir saya banyak mengerjakan rutinitas operasional. Untuk kuartal depan, saya ingin berdiskusi apakah ada ruang proyek atau tanggung jawab baru di mana saya bisa berkembang dan memberi dampak lebih nyata."
+          }
         },
         "Tinggi (66% - 100%)": {
           "kondisi": "Depersonalisasi & Apatisme Total",
-          "deskripsi_spesifik": "Anda telah membangun benteng pertahanan psikologis berupa isolasi emosional total. Anda merasa pekerjaan sama sekali sia-sia, bersikap sinis mendalam terhadap atasan/rekan, dan kehilangan komitmen karier.",
-          "dampak_organisasional": "Berpotensi merusak iklim kerja tim (*toxic cynicism*), penurunan kualitas luaran kerja secara signifikan, serta keinginan kuat untuk berhenti bekerja (*turnover intention*).",
-          "rekomendasi_pengembangan": "Kondisi ini menandakan pertahanan diri psikologis yang terluka. Diperlukan konseling karir intensif atau pendampingan psikoterapi untuk mengurai akar kekecewaan terhadap organisasi."
+          "deskripsi_spesifik": "Anda telah membangun tembok pertahanan psikologis berupa penarikan diri secara emosional. Sikap sinis atau mati rasa ini pada dasarnya adalah mekanisme perlindungan otak agar Anda tidak terus-menerus kecewa. Akibatnya, pekerjaan terasa hampa, hubungan dengan atasan atau rekan terasa kaku, dan dorongan untuk meninggalkan peran saat ini sangat kuat.",
+          "manifestasi_harian": [
+            "Fisik: Merasa mati rasa atau tegang dingin saat berinteraksi dengan kolega, klien, atau membicarakan topik pekerjaan.",
+            "Pikiran: Keyakinan kuat bahwa usaha sekeras apa pun tidak akan dihargai dan sistem organisasi tidak mungkin membaik.",
+            "Perilaku: Menarik diri secara tegas dari interaksi tim, bersikap dingin atau sinis saat merespons permintaan, serta aktif mencari jalan keluar karier secara diam-diam."
+          ],
+          "coping_trap": "Bertahan terlalu lama dalam kondisi apatis total tanpa mengambil keputusan apa pun (tidak memperbaiki kondisi dan tidak pula menyiapkan langkah transisi), sehingga perlahan merusak rasa percaya diri dan reputasi profesional Anda sendiri.",
+          "dampak_organisasional": "Risiko tinggi menyebarkan iklim sinisme dalam tim, penurunan tajam pada kualitas interaksi layanan maupun kolaborasi, serta niat keluar kerja (turnover intention) yang sangat kuat.",
+          "pertanyaan_refleksi": "Jika Anda jujur pada diri sendiri, apakah luka kekecewaan terhadap peran atau organisasi saat ini masih bisa dipulihkan melalui perubahan tertentu, atau sebenarnya Anda sudah membutuhkan ekosistem baru?",
+          "rekomendasi_pengembangan": "Sinisme berat adalah sinyal bahwa batas nilai atau kapasitas keadilan psikologis Anda telah terlanggar. Diperlukan pendampingan konseling karier atau psikolog untuk mengurai akar kekecewaan dan menyusun keputusan strategis secara jernih.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Tuliskan secara jujur (hanya untuk diri sendiri) 3 sumber kekecewaan terbesar Anda di pekerjaan saat ini agar emosi tidak bercampur aduk menjadi kemarahan kabur.",
+              "Pisahkan antara 'menjaga integritas profesional diri sendiri' dengan 'rasa kecewa terhadap organisasi' agar keputusan harian tetap melindungi reputasi Anda."
+            ],
+            "fase_30_hari": [
+              "Lakukan sesi konseling karier atau coaching profesional untuk mengevaluasi secara objektif dua opsi: negosiasi ulang peran/divisi di dalam perusahaan atau menyusun rencana transisi karier terukur.",
+              "Perbarui portofolio keahlian dan jaringan profesional Anda secara tenang untuk mengembalikan rasa kendali (sense of agency) atas masa depan Anda."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Menyampaikan masukan atas ketidakselarasan kerja secara objektif dan tetap menjaga profesionalisme",
+            "contoh_kalimat": "Saya ingin menyampaikan evaluasi jujur agar kolaborasi kita lebih efektif. Ada beberapa ketidakselarasan terkait ekspektasi dan dukungan kerja yang mulai memengaruhi efektivitas saya. Bisakah kita jadwalkan diskusi tertutup untuk mencari titik temunya?"
+          }
         }
       }
     },
     "Workplace Pressure Source": {
       "judul_dimensi": "Workplace Pressure Source (Sumber Tekanan Lingkungan)",
-      "deskripsi_umum": "Dimensi ini mengukur sejauh mana persepsi Anda terhadap ekosistem kerja—seperti ekspektasi atasan, deadline ketat, dinamika politik kantor, dan persaingan antar rekan—menjadi sumber stresor utama.",
+      "nama_singkat": "Tekanan Lingkungan",
+      "poros_faktor": "Eksternal / Relasional",
+      "deskripsi_umum": "Dimensi ini mengukur sejauh mana persepsi Anda terhadap ekosistem kerja—meliputi ekspektasi atasan, tenggat waktu ketat, dinamika politik kantor, kejelasan peran, dan persaingan antar rekan—menjadi sumber stresor utama.",
       "analisis_tingkat_skor": {
         "Rendah (0% - 35%)": {
           "kondisi": "Lingkungan Kerja Kondusif & Suportif",
-          "deskripsi_spesifik": "Anda mengartikan lingkungan kerja sebagai ekosistem yang aman secara psikologis (*psychologically safe*). Tekanan target dilihat sebagai tantangan positif (*eustress*) yang realistis untuk dicapai.",
-          "dampak_organisasional": "Komunikasi antar lini berjalan lancar, minim konflik peransial, serta mendukung terciptanya kolaborasi tim yang efisien dan minim gesekan.",
-          "rekomendasi_pengembangan": "Gunakan lingkungan yang kondusif ini untuk mengoptimalkan potensi inovasi diri dan mengambil peran kepemimpinan dalam proyek-proyek strategis."
+          "deskripsi_spesifik": "Anda memersepsikan ekosistem kerja sebagai ruang yang aman secara psikologis (psychologically safe). Ekspektasi atasan, distribusi beban, serta relasi antar kolega terasa adil dan terukur, sehingga tekanan target lebih sering Anda alami sebagai tantangan yang menyehatkan (eustress).",
+          "manifestasi_harian": [
+            "Fisik: Merasa rileks dan nyaman secara fisik saat memasuki ruang kerja atau memulai rapat tim.",
+            "Pikiran: Tidak perlu membuang energi mental untuk mencurigai motif tersembunyi rekan atau atasan.",
+            "Perilaku: Komunikasi terbuka berjalan lancar dan konflik kerja dapat diselesaikan langsung pada substansinya."
+          ],
+          "coping_trap": "Menjadi kurang siap beradaptasi jika sewaktu-waktu terjadi restrukturisasi organisasi, pergantian pimpinan, atau perubahan dinamika politik kantor.",
+          "dampak_organisasional": "Kolaborasi lintas lini berjalan efisien, konflik peran sangat minim, dan tercipta ruang aman untuk inovasi serta pembelajaran tim.",
+          "pertanyaan_refleksi": "Elemen apa dari lingkungan kerja Anda sekarang yang paling berkontribusi pada rasa aman tersebut, dan bagaimana peran Anda dalam menjaganya tetap lestari?",
+          "rekomendasi_pengembangan": "Manfaatkan stabilitas lingkungan yang suportif ini untuk mengakselerasi kompetensi profesional, mengambil proyek bernilai tinggi, dan memperkuat jaringan kolaborasi.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Gunakan ruang aman psikologis di tim untuk meminta umpan balik jujur atas satu keterampilan yang ingin Anda tingkatkan.",
+              "Dokumentasikan praktik kerja kolaboratif terbaik di tim Anda agar menjadi standar bersama."
+            ],
+            "fase_30_hari": [
+              "Ambil inisiatif memimpin sesi berbagi pengetahuan (sharing session) atau proyek lintas-fungsi untuk memperluas pengaruh profesional.",
+              "Bangun fleksibilitas adaptif dengan melatih diri tetap tenang menghadapi perubahan kebijakan mendadak."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Memperkuat kolaborasi terbuka di lingkungan kerja yang kondusif",
+            "contoh_kalimat": "Saya sangat menghargai keterbukaan tim sejauh ini. Agar proyek berikutnya berjalan lebih mulus, mari kita sepakati pembagian peran dan alur eskalasi kendala sejak awal."
+          }
         },
         "Sedang (36% - 65%)": {
           "kondisi": "Tekanan Lingkungan Moderat",
-          "deskripsi_spesifik": "Anda merasakan adanya gesekan dinamika politik kantor, persaingan rekan kerja, atau instruksi atasan yang kadang kontradiktif. Namun, tuntutan tersebut masih dalam rentang batas kemampuan kendali Anda.",
-          "dampak_organisasional": "Kadang memicu gesekan emosional ringan saat *deadline* memuncak, namun koordinasi tugas antar lini organisasi masih dapat dipertahankan.",
-          "rekomendasi_pengembangan": "Tingkatkan keterampilan komunikasi asertif. Pelajari cara menetapkan batasan profesional (*professional boundaries*) terhadap tenggat waktu dan beban kerja yang tidak realistis."
+          "deskripsi_spesifik": "Anda merasakan adanya gesekan nyata dari ekosistem kerja—baik berupa tenggat waktu yang saling bertabrakan, instruksi yang sesekali berubah mendadak, maupun dinamika politik dan persaingan antar rekan. Tekanan ini masih dapat Anda navigasi, tetapi membutuhkan energi ekstra untuk menjaga batas profesional.",
+          "manifestasi_harian": [
+            "Fisik: Ketegangan muncul secara berkala pada momen puncak tenggat atau setelah berinteraksi dengan pihak tertentu di kantor.",
+            "Pikiran: Sesekali terdistraksi memikirkan dinamika relasi kantor atau cara menyikapi prioritas atasan yang kontradiktif.",
+            "Perilaku: Harus sering melakukan penyesuaian jadwal mendadak demi mengakomodasi permintaan pihak lain."
+          ],
+          "coping_trap": "Menjadi 'people pleaser' di kantor—selalu mengiyakan permintaan tambahan demi menghindari konflik, yang akhirnya membuat jadwal sendiri kacau dan memicu kekesalan terpendam.",
+          "dampak_organisasional": "Gesekan koordinasi ringan muncul saat periode sibuk dan sebagian waktu produktif terserap untuk mengelola dinamika komunikasi, meski luaran kerja utama tetap tersampaikan.",
+          "pertanyaan_refleksi": "Batasan profesional apa yang paling sering dilanggar oleh lingkungan kerja Anda belakangan ini, dan apakah Anda sudah pernah menyatakannya secara eksplisit?",
+          "rekomendasi_pengembangan": "Asah keterampilan komunikasi asertif dan dokumentasi kerja tertulis. Tetapkan batas profesional yang tegas namun sopan terhadap tenggat dan permintaan yang tidak realistis.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Biasakan membuat ringkasan tertulis singkat (via email/chat) setiap selesai rapat penting untuk mengunci kesepakatan prioritas dan mencegah perubahan sepihak.",
+              "Latih satu penolakan asertif bersyarat ketika menerima permintaan mendadak yang di luar jalur prioritas."
+            ],
+            "fase_30_hari": [
+              "Petakan pemangku kepentingan utama (stakeholder mapping) di kantor agar Anda tahu mana dinamika yang perlu direspons dan mana yang cukup diabaikan secara elegan.",
+              "Bangun ritme laporan progres mingguan (weekly status update) agar transparansi beban kerja Anda terlihat jelas oleh pimpinan."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Menetapkan batasan profesional saat menghadapi permintaan mendadak atau instruksi yang saling bertabrakan",
+            "contoh_kalimat": "Saya sudah menerima permintaan tugas tambahan ini. Karena saat ini saya sedang menuntaskan target X yang tenggatnya pukul 16.00, tugas baru ini baru dapat saya mulai besok pagi. Mohon konfirmasi jika urutannya perlu ditukar."
+          }
         },
         "Tinggi (66% - 100%)": {
           "kondisi": "Ekosistem Kerja Bertekanan Tinggi (High-Stress Environment)",
-          "deskripsi_spesifik": "Anda merasa terkepung oleh lingkungan kerja yang sangat menekan—mulai dari ekspektasi atasan yang tidak realistis, persaingan tidak sehat, *deadline* ekstrem, hingga perubahan aturan yang mendadak.",
-          "dampak_organisasional": "Tingkat ketegangan harian yang tinggi, menurunkan efektivitas komunikasi, memicu iklim kerja defensif, serta mempercepat proses pemogokan energi emosional.",
-          "rekomendasi_pengembangan": "Lakukan pemetaan *Circle of Control* (fokus pada hal yang bisa Anda kendalikan, lepaskan yang tidak). Minta sesi klarifikasi ekspektasi kerja bersama atasan langsung."
+          "deskripsi_spesifik": "Anda merasa berada dalam lingkungan kerja yang sangat menekan dan kurang memberi rasa aman psikologis. Sumber tekanan datang bertubi-tubi dari luar—mulai dari ekspektasi tidak realistis, budaya kerja serba darurat, perubahan aturan sepihak, hingga dinamika politik atau persaingan yang tidak sehat.",
+          "manifestasi_harian": [
+            "Fisik: Tubuh langsung menegang saat membuka perangkat kerja atau memasuki area kantor (reaksi defensif otomatis).",
+            "Pikiran: Merasa terkepung, selalu harus berjaga-jaga dari kemungkinan disalahkan, dan sulit mempercayai dukungan sistem di sekitar.",
+            "Perilaku: Bekerja dalam mode bertahan (defensif), sibuk mendokumentasikan bukti pengaman diri, atau terus-menerus memadamkan krisis mendadak (firefighting)."
+          ],
+          "coping_trap": "Mencoba menyelesaikan masalah struktural organisasi sendirian dengan mengorbankan kesehatan pribadi—padahal tidak ada teknik relaksasi yang mampu mengimbangi ekosistem yang terus-menerus toksik tanpa perubahan batas.",
+          "dampak_organisasional": "Iklim komunikasi menjadi defensif, tingkat stres harian kronis, efektivitas kolaborasi merosot, dan risiko percepatan burnout ekstrem sangat tinggi.",
+          "pertanyaan_refleksi": "Dari seluruh sumber tekanan eksternal yang Anda hadapi sekarang, mana yang masih bisa dinegosiasikan batasannya dan mana yang merupakan karakter permanen lingkungan kerja tersebut?",
+          "rekomendasi_pengembangan": "Terapkan pemetaan Circle of Control secara ketat, lindungi diri dengan dokumentasi kerja yang rapi, dan lakukan klarifikasi formal atas ekspektasi serta dukungan sumber daya bersama pimpinan atau HR.",
+          "rencana_aksi": {
+            "fase_7_hari": [
+              "Buat batas tegas antara ruang kerja dan ruang pribadi: pisahkan perangkat atau profil akun kerja agar stresor kantor tidak masuk ke ruang pemulihan di rumah.",
+              "Terapkan prinsip dokumentasi faktual (paper trail) untuk seluruh instruksi, perubahan tenggat, dan eskalasi kendala agar Anda memiliki pijakan objektif."
+            ],
+            "fase_30_hari": [
+              "Minta sesi klarifikasi ekspektasi, kewenangan, dan dukungan sumber daya secara formal dengan atasan langsung atau HRBP.",
+              "Evaluasi secara rasional keberlanjutan jangka panjang Anda di ekosistem tersebut: tetapkan indikator perbaikan yang jelas dalam 60-90 hari ke depan sebagai dasar keputusan karier."
+            ]
+          },
+          "panduan_komunikasi": {
+            "konteks": "Mengeskalasi ketidakseimbangan beban dan ekspektasi secara objektif berbasis data",
+            "contoh_kalimat": "Berdasarkan rekap 3 minggu terakhir, volume permintaan mendadak meningkat signifikan di luar perencanaan awal sehingga memengaruhi kapasitas penyelesaian target utama. Saya membutuhkan kesepakatan tertulis mengenai batas prioritas dan mekanisme eskalasi agar kualitas hasil tetap terjaga."
+          }
         }
       }
+    }
+  },
+  "profil_dinamika_lintas_dimensi": {
+    "exhausted_achiever": {
+      "kode_profil": "PROFIL-A",
+      "nama_profil": "The Exhausted Achiever",
+      "julukan": "Terkuras Energi, Namun Masih Sangat Peduli",
+      "ringkasan_pola": "Kelelahan Emosional tinggi, sementara Sinisme / Depersonalisasi masih rendah hingga sedang.",
+      "dinamika_psikologis": "Ini adalah pola klasik dari pekerja berdedikasi tinggi. Anda sebenarnya masih mencintai peran Anda, peduli pada kualitas hasil, dan memiliki rasa tanggung jawab besar terhadap tim. Namun justru karena kepedulian itulah Anda terus memaksa diri bekerja melampaui batas kapasitas fisik dan emosional. Anda belum kehilangan makna kerja, melainkan kehabisan bahan bakar untuk mempertahankannya.",
+      "blind_spot": "Karena Anda masih merasa peduli dan termotivasi, Anda sering menyangkal bahwa diri Anda sedang menuju burnout berat. Jika dibiarkan, kelelahan ekstrem ini lambat laun akan memaksa pikiran membangun tembok sinisme sebagai mekanisme bertahan.",
+      "prioritas_intervensi": "Fokus utama bukan mencari motivasi baru, melainkan menghentikan kebocoran energi, mengurangi perfeksionisme berlebihan, dan memulihkan ritme istirahat serta batas beban kerja secara disiplin."
+    },
+    "disillusioned_quiet_quitter": {
+      "kode_profil": "PROFIL-B",
+      "nama_profil": "The Disillusioned Professional",
+      "julukan": "Energi Masih Tersedia, Namun Ikatan Makna Terputus",
+      "ringkasan_pola": "Sinisme / Depersonalisasi tinggi, sementara Kelelahan Emosional berada pada taraf rendah hingga sedang.",
+      "dinamika_psikologis": "Secara fisik dan energi dasar, Anda sebenarnya belum kolaps. Sumber krisis utama Anda bukanlah volume pekerjaan semata, melainkan keterputusan makna, rasa tidak dihargai, ketidakselarasan nilai, atau kebosanan struktural (boreout). Anda telah menarik keterlibatan emosional Anda dan bekerja dalam mode otomatis demi melindungi diri dari rasa kecewa.",
+      "blind_spot": "Cuti panjang atau sekadar tidur lebih banyak tidak akan menyelesaikan akar masalah pada profil ini. Begitu kembali ke meja kerja, rasa hampa dan sinis akan langsung muncul kembali jika persoalan makna dan keselarasan peran tidak disentuh.",
+      "prioritas_intervensi": "Fokus utama adalah konseling karier, evaluasi keselarasan nilai personal dengan organisasi, job crafting, atau pengambilan keputusan strategis mengenai masa depan peran Anda."
+    },
+    "hypervigilant_perfectionist": {
+      "kode_profil": "PROFIL-C",
+      "nama_profil": "The Hyper-Vigilant Perfectionist",
+      "julukan": "Alarm Kecemasan Internal Lebih Keras dari Tekanan Nyata",
+      "ringkasan_pola": "Kecemasan Kerja tinggi, sementara Tekanan Lingkungan berada pada taraf rendah hingga sedang.",
+      "dinamika_psikologis": "Ekosistem kerja Anda sebenarnya tidak sepenuhnya bermusuhan atau mustahil diatasi, tetapi sistem alarm internal di pikiran Anda menyala terlalu sensitif. Standar diri yang terlalu kaku, ketakutan berlebihan terhadap kritik, atau kekhawatiran antisipatif akan kegagalan membuat tugas normal terasa seperti ancaman besar yang terus menghantui bahkan setelah jam kantor selesai.",
+      "blind_spot": "Anda mungkin mengira solusi masalahnya adalah bekerja lebih keras lagi agar tidak membuat kesalahan apa pun. Padahal semakin keras Anda mengejar kesempurnaan mutlak, semakin tinggi pula standar kecemasan yang Anda ciptakan sendiri.",
+      "prioritas_intervensi": "Fokus utama adalah restrukturisasi pola pikir (cognitive reframing), latihan regulasi sistem saraf (grounding), dan mengkalibrasi ulang hubungan Anda dengan kesalahan serta evaluasi kinerja."
+    },
+    "high_pressure_responder": {
+      "kode_profil": "PROFIL-D",
+      "nama_profil": "The High-Pressure Responder",
+      "julukan": "Mental Cukup Tangguh, Namun Terkepung Ekosistem Berat",
+      "ringkasan_pola": "Tekanan Lingkungan tinggi, sementara Kecemasan Kerja berada pada taraf rendah hingga sedang.",
+      "dinamika_psikologis": "Anda memiliki ketahanan kognitif dan kestabilan mental yang relatif baik—Anda tidak mudah panik oleh pikiran sendiri. Stres yang Anda alami saat ini jauh lebih banyak bersumber dari realitas objektif lingkungan kerja: target yang tidak proporsional, instruksi kontradiktif, minimnya dukungan sumber daya, atau politik kantor yang menguras tenaga.",
+      "blind_spot": "Menyalahkan ketahanan mental diri sendiri padahal sumber masalahnya bersifat struktural. Ketangguhan mental tetap memiliki batas daya tampung jika terus digempur ekosistem kerja yang tidak sehat dalam jangka panjang.",
+      "prioritas_intervensi": "Fokus utama adalah manajemen batas profesional (assertive boundaries), dokumentasi kerja berbasis data, negosiasi sumber daya bersama manajemen, serta evaluasi objektif kelayakan lingkungan kerja."
+    },
+    "full_spectrum_burnout": {
+      "kode_profil": "PROFIL-E",
+      "nama_profil": "Full-Spectrum Burnout Syndrome",
+      "julukan": "Kelelahan Menyeluruh Lintas Dimensi",
+      "ringkasan_pola": "Mayoritas dimensi (3 hingga 4 dimensi) berada pada tingkat risiko tinggi secara bersamaan.",
+      "dinamika_psikologis": "Anda sedang menghadapi badai stres kerja yang saling memperkuat: tekanan lingkungan yang berat memicu kecemasan konstan, menguras habis cadangan energi emosional, dan akhirnya mendorong Anda menarik diri secara sinis untuk bertahan hidup. Pada fase ini, sistem pemulihan alami tubuh tidak lagi mampu mengimbangi laju tekanan harian.",
+      "blind_spot": "Menganggap kondisi ini sekadar 'kurang bersyukur' atau 'kurang tangguh' dan terus memaksa diri bertahan tanpa bantuan. Menunda intervensi pada fase ini berisiko tinggi memicu gangguan psikosomatis berat atau depresi klinis.",
+      "prioritas_intervensi": "Diperlukan langkah darurat terpadu: penyesuaian beban kerja segera bersama atasan/HR, penghentian sementara seluruh beban non-esensial, dan pendampingan langsung bersama Psikolog Klinis."
+    },
+    "resilient_thriving": {
+      "kode_profil": "PROFIL-F",
+      "nama_profil": "Resilient & Thriving Performer",
+      "julukan": "Keseimbangan Mental Prima & Kapasitas Adaptasi Tinggi",
+      "ringkasan_pola": "Seluruh dimensi stres kerja berada pada kategori rendah dan terkendali.",
+      "dinamika_psikologis": "Anda berada dalam zona keseimbangan psikologis yang ideal. Terdapat keselarasan sehat antara kapasitas internal Anda, pemaknaan terhadap pekerjaan, serta daya dukung ekosistem kerja. Tekanan yang muncul mampu Anda olah menjadi dorongan bertumbuh tanpa menggerus ketenangan maupun energi harian.",
+      "blind_spot": "Terlena oleh stabilitas saat ini sehingga lupa melakukan pengecekan rutin terhadap tanda-tanda kelelahan halus ketika fase tanggung jawab karier meningkat di masa mendatang.",
+      "prioritas_intervensi": "Fokus utama adalah pemeliharaan gaya hidup sehat, pengayaan peran (growth challenge), serta memanfaatkan kematangan psikologis Anda untuk mendukung ketahanan tim."
+    },
+    "transitional_strain": {
+      "kode_profil": "PROFIL-G",
+      "nama_profil": "Transitional Stress & Adaptive Strain",
+      "julukan": "Fase Ketegangan Menengah (Titik Persimpangan)",
+      "ringkasan_pola": "Sebaran skor berada pada rentang moderat atau kombinasi bervariasi tanpa ekstremitas tunggal yang terlalu kontras.",
+      "dinamika_psikologis": "Anda berada pada fase persimpangan yang sangat menentukan. Beban psikologis dan tekanan peran mulai terasa nyata dan menimbulkan kelelahan berkala, tetapi fondasi resiliensi serta keterikatan kerja Anda masih cukup kuat untuk melakukan pemulihan mandiri. Keputusan pengelolaan ritme kerja dalam 1 hingga 3 bulan ke depan akan menentukan apakah Anda kembali ke zona stabil atau meluncur ke arah burnout.",
+      "blind_spot": "Merasa kondisi 'masih bisa ditahan' sehingga menunda perbaikan kebiasaan kerja sampai gejala benar-benar berubah menjadi krisis.",
+      "prioritas_intervensi": "Fokus utama adalah mengintervensi dimensi dengan skor tertinggi lebih dulu melalui perbaikan manajemen energi, penajaman prioritas kerja, dan komunikasi ekspektasi yang lebih tegas."
+    }
+  },
+  "analisis_sumber_tekanan": {
+    "dominan_internal": {
+      "label": "Dominan Faktor Internal (Kognitif & Manajemen Energi)",
+      "interpretasi": "Proporsi skor pada poros Internal (Kecemasan Kerja dan Kelelahan Emosional) lebih tinggi dibandingkan poros Eksternal/Relasional. Artinya, meskipun tekanan kerja tetap ada, sebagian besar beban stres saat ini diperberat oleh cara pikiran Anda memproses tuntutan, standar perfeksionisme, atau kebiasaan pemulihan energi yang belum optimal.",
+      "fokus_penanganan": "Intervensi paling efektif dimulai dari dalam: restrukturisasi pola pikir terhadap evaluasi dan kesalahan, disiplin memutus jam kerja (digital disconnection), serta audit kualitas tidur dan pemulihan energi."
+    },
+    "dominan_eksternal": {
+      "label": "Dominan Faktor Eksternal / Relasional (Ekosistem & Makna Kerja)",
+      "interpretasi": "Proporsi skor pada poros Eksternal/Relasional (Tekanan Lingkungan dan Sinisme Kerja) lebih menonjol dibandingkan poros Internal. Ini menunjukkan bahwa gesekan utama bersumber dari dinamika sistem kerja, kejelasan peran, ekspektasi pimpinan, atau ketidakselarasan nilai antara Anda dan lingkungan organisasi.",
+      "fokus_penanganan": "Intervensi paling efektif berfokus pada strategi relasional dan struktural: penetapan batasan profesional yang asertif, klarifikasi prioritas tertulis bersama atasan, job crafting, serta evaluasi objektif daya dukung ekosistem kerja."
+    },
+    "seimbang_moderat_tinggi": {
+      "label": "Tekanan Ganda (Interaksi Internal & Eksternal)",
+      "interpretasi": "Skor poros Internal dan Eksternal/Relasional sama-sama berada pada taraf sedang hingga tinggi dengan selisih yang tipis. Kondisi ini menandakan terjadinya efek umpan balik: tekanan dari ekosistem kerja menguras energi serta memicu kecemasan Anda, sementara kelelahan internal membuat gesekan lingkungan terasa jauh lebih berat dari biasanya.",
+      "fokus_penanganan": "Diperlukan pendekatan dua arah secara paralel: menurunkan beban tekanan eksternal melalui negosiasi prioritas/beban kerja, sekaligus memulihkan kapasitas fisik dan ketenangan pikiran secara terstruktur."
+    },
+    "seimbang_rendah": {
+      "label": "Harmonis & Terkendali (Internal Maupun Eksternal Sehat)",
+      "interpretasi": "Baik poros Internal maupun poros Eksternal/Relasional sama-sama berada pada rentang rendah. Tidak ditemukan ketimpangan beban maupun konflik signifikan antara kapasitas diri Anda dengan tuntutan lingkungan kerja.",
+      "fokus_penanganan": "Pertahankan keseimbangan komunikasi terbuka di lingkungan kerja serta disiplin pemeliharaan energi personal sebagai benteng pencegahan jangka panjang."
     }
   },
   "norma_kategorisasi_global": [
@@ -108,42 +468,81 @@
       "rentang_skor_persen": "0% - 25%",
       "kategori": "Normal (Resiliensi Tinggi)",
       "label_status": "OPTIMAL",
-      "deskripsi_kondisi": "Kondisi kesehatan mental kerja sangat prima. Anda memiliki mekanisme koping stres yang sangat matang, resiliensi tinggi, dan mampu menjadikan tekanan sebagai sumber motivasi tumbuh (*eustress*).",
-      "implikasi_klinis_organisasi": "Risiko burnout sangat rendah. Produktivitas dan keterikatan kerja berada pada tahap puncak.",
-      "tindakan_lanjutan": "Pencegahan rutin melalui pemeliharaan gaya hidup sehat dan pembagian beban kerja yang seimbang."
+      "deskripsi_kondisi": "Kondisi kesehatan mental kerja Anda berada pada taraf sangat prima. Anda memiliki mekanisme koping stres yang matang, cadangan energi emosional yang sehat, serta mampu mengolah tekanan target menjadi energi bertumbuh (eustress).",
+      "implikasi_klinis_organisasi": "Risiko burnout sangat rendah. Produktivitas, ketajaman berpikir, dan keterikatan kerja berada pada fase optimal.",
+      "tindakan_lanjutan": "Pertahankan ritme keseimbangan kerja dan kehidupan personal, jaga kualitas tidur, serta jadwalkan evaluasi mandiri berkala setiap 6 bulan saat tanggung jawab karier meningkat.",
+      "rekomendasi_hr_organisasi": [
+        "Pertahankan lingkungan kerja yang aman secara psikologis serta berikan apresiasi terukur atas konsistensi kinerja karyawan.",
+        "Libatkan karyawan dalam program mentoring, proyek pengembangan strategis, atau pengayaan peran untuk menjaga kurva pertumbuhan.",
+        "Lakukan pemantauan rutin kapasitas kerja saat periode puncak bisnis agar beban tidak melonjak mendadak tanpa dukungan."
+      ],
+      "urgensi_konsultasi": "Tidak diperlukan intervensi klinis. Cukup lakukan pemeliharaan preventif dan pengembangan potensi karier."
     },
     {
       "rentang_skor_persen": "26% - 50%",
       "kategori": "Stres Ringan (Mild Stress)",
       "label_status": "STABIL",
-      "deskripsi_kondisi": "Anda mengalami ketegangan emosional wajar yang terikat pada periode sibuk (*peak season*). Fungsi kognitif, produktivitas, dan kendali emosi harian Anda secara umum masih berada dalam taraf terjaga dengan baik.",
-      "implikasi_klinis_organisasi": "Terdapat fluktuasi energi harian, tetapi belum mengganggu kinerja operasional secara masif.",
-      "tindakan_lanjutan": "Optimalkan waktu istirahat di luar jam kerja dan lakukan hobi pemulihan energi secara teratur."
+      "deskripsi_kondisi": "Anda mengalami ketegangan emosional wajar yang umumnya terikat pada periode sibuk, perubahan target, atau dinamika kerja tertentu. Fungsi kognitif, produktivitas, dan kendali emosi harian Anda secara umum masih terjaga dengan baik.",
+      "implikasi_klinis_organisasi": "Terdapat fluktuasi energi harian dan ketegangan situasional, tetapi belum mengganggu kinerja operasional secara signifikan.",
+      "tindakan_lanjutan": "Optimalkan batas waktu istirahat di luar jam kerja, terapkan teknik manajemen prioritas harian, dan perhatikan dimensi dengan skor tertinggi agar tidak terakumulasi.",
+      "rekomendasi_hr_organisasi": [
+        "Fasilitasi sesi check-in berkala antara atasan langsung dan karyawan untuk memastikan kejelasan prioritas dan hambatan operasional.",
+        "Dorong pemanfaatan hak cuti serta budaya kerja yang menghormati jam istirahat di luar operasional darurat.",
+        "Sediakan pelatihan praktis terkait manajemen energi, komunikasi asertif, dan prioritas kerja berbasis dampak."
+      ],
+      "urgensi_konsultasi": "Intervensi klinis belum mendesak. Disarankan menerapkan panduan pemulihan mandiri 7-30 hari pada laporan ini dan melakukan evaluasi ulang dalam 3 bulan."
     },
     {
       "rentang_skor_persen": "51% - 75%",
       "kategori": "Stres Sedang (Moderate Stress)",
       "label_status": "PERINGATAN",
-      "deskripsi_kondisi": "Menunjukkan indikasi kelelahan emosional dan kecemasan kerja yang konsisten. Keterikatan kerja (*job engagement*) serta produktivitas mulai mengalami penurunan secara perlahan namun pasti.",
-      "implikasi_klinis_organisasi": "Risiko komplikasi kesehatan fisik (psikosomatis ringan) dan penurunan efisiensi kerja jika tidak ditangani segera.",
-      "tindakan_lanjutan": "Perlu dilakukan sesi *workload balancing* bersama atasan, pelatihan manajemen waktu, serta intervensi manajemen stres melalui Employee Assistance Program (EAP)."
+      "deskripsi_kondisi": "Hasil menunjukkan indikasi konsisten dari akumulasi kelelahan emosional, kecemasan kerja, atau gesekan lingkungan yang mulai menggerus kapasitas adaptasi Anda. Keterikatan kerja dan efisiensi fokus berisiko menurun secara bertahap apabila dibiarkan tanpa penyesuaian.",
+      "implikasi_klinis_organisasi": "Risiko tinggi munculnya gejala psikosomatis ringan hingga sedang, penurunan kualitas ketelitian, serta eskalasi menuju burnout berat jika beban bertahan.",
+      "tindakan_lanjutan": "Segera lakukan penataan ulang beban dan prioritas kerja bersama atasan, terapkan fase pemulihan 7 hari pada laporan ini, dan manfaatkan sesi konseling preventif bersama psikolog atau program EAP.",
+      "rekomendasi_hr_organisasi": [
+        "Lakukan sesi evaluasi beban kerja (workload balancing) bersama pimpinan langsung untuk memetakan ulang target serta tenggat yang saling bertabrakan.",
+        "Sediakan akses sesi konseling preventif melalui Employee Assistance Program (EAP) atau psikolog mitra perusahaan.",
+        "Evaluasi kejelasan peran, dukungan sumber daya, serta pola komunikasi supervisor di unit kerja terkait.",
+        "Jadwalkan asesmen ulang dalam 30 hingga 60 hari pasca-penyesuaian untuk memantau efektivitas pemulihan."
+      ],
+      "urgensi_konsultasi": "Disarankan menjadwalkan sesi konseling preventif bersama Psikolog atau Konselor Kerja dalam 1 hingga 2 minggu ke depan agar ketegangan tidak berkembang menjadi burnout kronis."
     },
     {
       "rentang_skor_persen": "76% - 100%",
       "kategori": "Stres Berat (Work Burnout)",
       "label_status": "RED FLAG",
-      "deskripsi_kondisi": "Anda berada dalam fase kelelahan emosional ekstrem, apatis total terhadap pekerjaan, serta rentan mengalami gangguan psikosomatis serius dan krisis mental profesional (*workplace burnout*).",
-      "implikasi_klinis_organisasi": "Kondisi darurat kesehatan mental kerja. Berisiko tinggi memicu depresi kerja, keluhan fisik berat, serta kecenderungan keluar dari pekerjaan (*turnover*).",
-      "tindakan_lanjutan": "PROTOKOL RED FLAG: Wajib menjalani sesi konseling individual bersama HR / Psikolog Klinis maksimal 2x24 jam pasca-tes dan penyesuaian darurat terhadap beban kerja harian."
+      "deskripsi_kondisi": "Anda berada pada fase indikasi burnout berat yang ditandai oleh pengurasan energi emosional ekstrem, ketegangan psikologis tinggi, dan/atau penarikan diri secara menyeluruh dari pekerjaan. Kapasitas pemulihan alami Anda sedang terlampaui dan membutuhkan intervensi terstruktur segera.",
+      "implikasi_klinis_organisasi": "Kondisi prioritas kesehatan mental kerja. Berisiko tinggi memicu gangguan psikosomatis berat, kelelahan saraf, penurunan performa tajam, serta kecenderungan mengundurkan diri (turnover).",
+      "tindakan_lanjutan": "PROTOKOL PRIORITAS: Hentikan lembur dan beban non-esensial segera, jadwalkan sesi konseling individual bersama Psikolog Klinis/Konselor maksimal dalam 2x24 jam, serta komunikasikan kebutuhan penyesuaian beban kerja sementara bersama atasan atau HR.",
+      "rekomendasi_hr_organisasi": [
+        "Aktifkan protokol pendampingan prioritas: fasilitasi sesi konseling individual bersama Konselor/Psikolog Klinis dalam tenggat maksimal 2x24 jam pasca-asesmen.",
+        "Lakukan penyesuaian beban kerja darurat sementara (temporary workload adjustment) atau fasilitasi cuti pemulihan terstruktur sesuai kebutuhan klinis.",
+        "Sediakan opsi rujukan medis atau psikologis lanjutan apabila ditemukan keluhan psikosomatis berat atau gangguan tidur kronis.",
+        "Lakukan audit faktor stresor struktural pada unit kerja terkait guna mencegah paparan burnout berulang."
+      ],
+      "urgensi_konsultasi": "Sangat dianjurkan segera berkonsultasi dengan Psikolog Klinis atau tenaga kesehatan profesional dalam waktu 2x24 jam untuk pendampingan pemulihan terarah."
     }
   ],
+  "panduan_batas_klinis": {
+    "judul": "Kapan Anda Perlu Berkonsultasi Langsung dengan Profesional?",
+    "pengantar": "Terlepas dari skor angka pada laporan ini, segera pertimbangkan untuk berkonsultasi langsung dengan Psikolog Klinis, Psikiater, atau Dokter apabila dalam 2 minggu terakhir Anda mengalami salah satu atau beberapa tanda berikut secara menetap:",
+    "tanda_bahaya_klinis": [
+      "Gangguan tidur berat (sulit memulai tidur, sering terbangun dengan jantung berdebar, atau tidur panjang namun tetap lelah ekstrem) yang berlangsung lebih dari 2 minggu berturut-turut.",
+      "Keluhan fisik berulang tanpa penyebab medis jelas (nyeri dada, sesak napas, asam lambung kronis, migrain berat, atau nyeri otot menetap) yang memburuk saat memikirkan pekerjaan.",
+      "Serangan panik mendadak atau gelombang kecemasan hebat yang membuat Anda kesulitan menjalankan aktivitas dasar harian.",
+      "Kehilangan minat dan rasa senang secara menyeluruh (anhedonia), bahkan pada hobi, keluarga, atau aktivitas di luar pekerjaan yang biasanya Anda nikmati.",
+      "Muncul rasa putus asa yang mendalam, perasaan tidak berharga, atau dorongan menyakiti diri sendiri (segera cari pertolongan medis atau layanan krisis terdekat)."
+    ],
+    "catatan_disclaimer": "Laporan APACA WBSIT (KD6) ini merupakan instrumen asesmen psikometris untuk pemetaan indikasi stres kerja dan burnout, bukan pengganti diagnosis medis atau klinis formal. Interpretasi terbaik diperoleh melalui diskusi hasil bersama psikolog atau konselor profesional dengan mempertimbangkan konteks kehidupan secara menyeluruh."
+  },
   "protokol_intervensi_klinis": {
     "red_flag_threshold": 76,
+    "pesan_darurat": "Hasil asesmen menunjukkan tingkat Work Burnout / Stres Berat (di atas 75%). Mengacu pada standar administrasi WBSIT KD6, peserta berada pada fase kelelahan psikologis tinggi yang memerlukan perhatian segera. Sangat disarankan menjadwalkan sesi konseling individual (one-on-one counseling) bersama Psikolog/Konselor atau tim HR dalam tenggat 2x24 jam serta melakukan penyesuaian beban kerja sementara.",
     "prosedur_penanganan": [
-      "Sistem memberikan notifikasi khusus pada laporan individu karyawan dan dasbor HR.",
-      "Tim HR / Konselor Perusahaan wajib menjadwalkan sesi *one-on-one counseling* dalam waktu 2x24 jam.",
-      "Pemberian opsi rujukan medis/psikologis ke Psikolog Klinis / Psikiater jika ditemukan gejala psikosomatis berat.",
-      "Evaluasi dan penyesuaian darurat atas alokasi tugas harian (*temporary workload adjustment*)."
+      "Sistem memberikan notifikasi prioritas pada laporan individu peserta dan rekap asesmen.",
+      "Penjadwalan sesi konseling individual (one-on-one counseling) dalam waktu maksimal 2x24 jam.",
+      "Pemberian opsi rujukan medis atau psikologis ke Psikolog Klinis / Psikiater apabila ditemukan gejala psikosomatis berat.",
+      "Evaluasi dan penyesuaian darurat atas alokasi beban tugas harian (temporary workload adjustment)."
     ]
   }
 }
