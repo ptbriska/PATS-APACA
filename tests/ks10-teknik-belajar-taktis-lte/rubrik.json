@@ -1,204 +1,901 @@
 {
   "kode_tes": "KS10",
   "nama_tes": "APACA Learning Technique Inventory (LTE)",
+  "versi_rubrik": "2.0 - Comprehensive Clinical Insight",
   "psikolog_penanggung_jawab": {
     "nama": "Tim Asesmen APACA",
     "sipp": "-"
   },
   "informasi_umum": "APACA Learning Technique Inventory (LTE) mengukur, mengidentifikasi, dan memetakan repertoar teknik belajar konkret (tindakan atau prosedur taktis) yang digunakan individu serta tingkat efektivitas kognitifnya dalam aktivitas belajar sehari-hari.",
+  "catatan_etik_psikometri": "Laporan ini menggambarkan pola kebiasaan dan strategi belajar peserta pada saat asesmen dilakukan, bukan label kecerdasan statis (IQ). Teknik belajar bersifat dinamis dan sangat dapat dilatih. Re-asesmen disarankan setelah 3 hingga 6 bulan penerapan program pendampingan untuk mengukur efektivitas perkembangan.",
+  "validitas_profil": {
+    "tinggi": {
+      "label": "Valid & Konsisten",
+      "warna": "#059669",
+      "deskripsi": "Pola respons peserta menunjukkan konsistensi internal yang baik. Profil hasil tes dapat digunakan secara penuh sebagai dasar pengambilan keputusan coaching dan strategi belajar."
+    },
+    "sedang": {
+      "label": "Valid dengan Catatan Variasi",
+      "warna": "#d97706",
+      "deskripsi": "Profil dapat diinterpretasikan secara valid, namun terdapat sedikit fluktuasi kebiasaan belajar antar situasi (misalnya berbeda saat menghadapi pelajaran favorit dibanding pelajaran sulit)."
+    },
+    "rendah": {
+      "label": "Perlu Klarifikasi Konsistensi",
+      "warna": "#dc2626",
+      "deskripsi": "Terdeteksi inkonsistensi respons pada beberapa butir pemeriksaan kebiasaan. Disarankan untuk mengonfirmasi hasil secara lisan melalui sesi wawancara singkat bersama guru, orang tua, atau konselor."
+    }
+  },
+  "kategori_indeks_global": [
+    {
+      "min": 81,
+      "max": 100,
+      "label": "Strategis & Mandiri (Elite Learner)",
+      "warna": "#059669",
+      "ringkasan": "Peserta telah memiliki ekosistem teknik belajar berbasis sains kognitif yang sangat matang. Fokus pengembangan bukan lagi membangun dasar, melainkan efisiensi waktu, integrasi antar-teknik, dan kesiapan kompetisi akademik tingkat lanjut."
+    },
+    {
+      "min": 61,
+      "max": 80,
+      "label": "Efektif & Berkembang (Proficient Learner)",
+      "warna": "#0284c7",
+      "ringkasan": "Pondasi strategi belajar sudah terbentuk dengan baik dan produktif. Dengan menutup 2-3 celah teknik spesifik (blind spots), performa akademik peserta berpotensi melonjak signifikan tanpa perlu menambah durasi jam belajar."
+    },
+    {
+      "min": 41,
+      "max": 60,
+      "label": "Transisional & Selektif (Developing Learner)",
+      "warna": "#d97706",
+      "ringkasan": "Peserta telah mengenal beberapa teknik belajar, namun penerapannya belum merata atau masih didominasi kebiasaan pasif. Diperlukan penataan ulang ritme dan pergeseran ke teknik aktif agar usaha belajar terkonversi optimal menjadi nilai."
+    },
+    {
+      "min": 21,
+      "max": 40,
+      "label": "Pasif & Rentan Hambatan (At-Risk Learner)",
+      "warna": "#f97316",
+      "ringkasan": "Sebagian besar repertoar teknik belajar efektif masih jarang digunakan. Peserta berisiko mengalami kelelahan belajar tanpa hasil sepadan (banyak waktu terbuang atau mudah lupa saat ujian) sehingga membutuhkan pendampingan terstruktur."
+    },
+    {
+      "min": 0,
+      "max": 20,
+      "label": "Membutuhkan Intervensi Fondasi (Foundational Needs)",
+      "warna": "#ef4444",
+      "ringkasan": "Peserta belum memiliki prosedur belajar yang terpola secara sadar. Diperlukan bimbingan langkah demi langkah mulai dari pembentukan kebiasaan mikro harian dan pendampingan intensif dari guru/orang tua."
+    }
+  ],
+  "pilar_kognitif": {
+    "definisi": [
+      {
+        "id": "input_ekstraksi",
+        "nama": "Pilar 1: Input & Ekstraksi",
+        "dimensi": ["Reading Techniques", "Organisasi Informasi"],
+        "peran": "Mengukur efektivitas cara peserta menyerap bacaan, memilah inti materi, dan merapikan informasi menjadi struktur catatan yang mudah dibaca ulang."
+      },
+      {
+        "id": "pemrosesan_mendalam",
+        "nama": "Pilar 2: Pemrosesan Mendalam",
+        "dimensi": ["Elaborasi & Pemahaman"],
+        "peran": "Mengukur kemampuan otak mengolah teori abstrak menjadi pemahaman bermakna melalui analogi, logika sebab-akibat, dan penyederhanaan konsep."
+      },
+      {
+        "id": "retensi_eksekusi",
+        "nama": "Pilar 3: Retensi & Eksekusi",
+        "dimensi": ["Retrieval & Memory", "Spacing", "Practice & Problem Solving"],
+        "peran": "Mengukur kekuatan mengunci materi di memori jangka panjang serta ketangguhan mengeksekusi soal di bawah tekanan waktu ujian."
+      },
+      {
+        "id": "regulasi_kontrol",
+        "nama": "Pilar 4: Regulasi & Kontrol Diri",
+        "dimensi": ["Time Management", "Monitoring & Metakognisi"],
+        "peran": "Mengukur kendali atas jadwal belajar, manajemen energi fokus, serta kesadaran mengevaluasi bagian mana yang benar-benar sudah atau belum dikuasai."
+      }
+    ],
+    "rasio_input_output": {
+      "input_dominan": {
+        "judul": "Ketimpangan Input-Berat (Over-Consumption, Under-Retrieval)",
+        "deskripsi": "Energi belajar peserta terlalu banyak terkuras pada fase memasukkan informasi (membaca, menggarisbawahi, merangkum rapi), tetapi porsi memanggil ulang ingatan dan melatih soal masih tertinggal. Akibatnya, peserta sering merasa 'sudah belajar lama', namun ingatan mudah menguap saat ujian."
+      },
+      "output_dominan": {
+        "judul": "Orientasi Eksekusi Tinggi (Action-Heavy, Low-Structuring)",
+        "deskripsi": "Peserta sangat tangkas langsung berhadapan dengan latihan soal dan uji ingatan, namun cenderung melewatkan tahap ekstraksi bacaan dan penataan catatan. Risiko utamanya adalah celah pada materi teoritis atau detail konseptual yang jarang keluar di latihan soal dasar."
+      },
+      "seimbang_tinggi": {
+        "judul": "Keseimbangan Kognitif Optimal (High-Efficiency Cycle)",
+        "deskripsi": "Siklus antara menyerap informasi (Input) dan mengunci ingatan/latihan soal (Output) berjalan harmonis di level tinggi. Ini adalah pola pembelajar berefisiensi tinggi di mana setiap jam belajar menghasilkan retensi maksimal."
+      },
+      "seimbang_rendah": {
+        "judul": "Kapasitas Input & Output Belum Terbangun",
+        "deskripsi": "Baik tahap penyerapan materi maupun tahap pengujian memori sama-sama masih berada pada tingkat dasar. Prioritas pertama adalah membangun rutinitas belajar harian yang ringan namun aktif sebelum menambah target beban materi."
+      }
+    }
+  },
+  "arketipe_pembelajar": {
+    "tactical_master": {
+      "nama": "The Tactical Master",
+      "julukan": "Pembelajar Strategis & Terstruktur",
+      "ringkasan_eksekutif": "Memiliki repertoar teknik belajar yang lengkap, sadar akan cara kerja memorinya, dan mampu menyeimbangkan penyerapan materi dengan latihan aktif.",
+      "narasi_psikolog": "Profil ini mencerminkan kematangan strategi belajar yang jarang dimiliki secara alami tanpa kesadaran tinggi. Peserta tidak sekadar 'rajin' secara durasi, melainkan paham bagaimana otak menyimpan dan memanggil kembali informasi secara efektif. Tantangan di tahap ini bukan lagi memperbaiki kebiasaan buruk, melainkan menjaga stamina mental agar tidak terjebak perfeksionisme serta mulai menggabungkan beberapa teknik lanjutan secara simultan untuk materi berlevel tinggi.",
+      "kekuatan_khas": "Mampu beradaptasi cepat terhadap berbagai jenis mata pelajaran (hafalan maupun hitungan) dengan tingkat kecemasan ujian yang relatif terkendali.",
+      "rem_tangan_utama": "Potensi kejenuhan bila terlalu terpaku pada sistem yang kaku, atau mengabaikan celah kecil pada teknik dengan skor terendah di daftar Bottom 3.",
+      "potensi_lonjakan": "Dapat mencapai performa akademik puncak dengan durasi belajar 20-30% lebih singkat dibanding teman sebaya, menyisakan ruang untuk pengembangan minat, olimpiade, atau riset mandiri.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Berikan otonomi dan kepercayaan penuh dalam mengatur jadwal serta metode belajarnya sendiri.",
+          "Ajak berdiskusi tentang tantangan tingkat lanjut (soal HOTS, proyek kreatif, atau menjadi tutor sebaya) agar antusiasmenya terjaga.",
+          "Apresiasi proses efisiensi dan konsistensinya, bukan hanya angka rapor atau IPK."
+        ],
+        "hindari": [
+          "Melakukan mikromanajemen jam belajar yang justru merusak ritme mandiri yang sudah efektif.",
+          "Membebani dengan ekspektasi perfeksionis yang memicu stres berlebihan saat menghadapi satu kegagalan kecil."
+        ]
+      }
+    },
+    "diligent_illusionist": {
+      "nama": "The Diligent Illusionist",
+      "julukan": "Pencatat Tekun yang Rentan Lupa",
+      "ringkasan_eksekutif": "Sangat rapi dalam membaca, menandai, dan menyusun catatan, namun masih kurang menguji ingatan secara tertutup tanpa melihat buku.",
+      "narasi_psikolog": "Secara kasat mata, peserta terlihat sangat rajin dan tekun: buku penuh stabilo, catatan terstruktur rapi, dan jam duduk di meja belajar cukup panjang. Namun di balik kerajinan tersebut terdapat fenomena psikologis bernama 'Illusion of Competence'—otak merasa akrab saat melihat tulisan sendiri, lalu mengira materi sudah dikuasai. Begitu buku ditutup saat ujian, jalur pemanggilan memori ternyata belum terlatih. Kabar baiknya, fondasi disiplin sudah ada; tinggal menggeser 30% waktu mencatat menjadi waktu menguji diri sendiri.",
+      "kekuatan_khas": "Kedisiplinan visual, kerapian mengorganisasi informasi kompleks, dan ketahanan membaca teks panjang.",
+      "rem_tangan_utama": "Ketergantungan pada catatan terbuka saat merevisi materi sehingga otot memori jangka panjang (retrieval) jarang dipaksa bekerja.",
+      "potensi_lonjakan": "Begitu teknik Active Recall dan latihan soal mandiri ditambahkan setelah selesai mencatat, nilai ujian umumnya meningkat tajam dalam hitungan minggu tanpa perlu menambah jam belajar.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Minta peserta menutup bukunya setelah selesai membaca, lalu ajak bercerita ulang 3 poin penting dengan bahasanya sendiri.",
+          "Gunakan catatan rapi buatannya sebagai bahan kuis lisan interaktif, bukan sekadar dibaca ulang diam-diam.",
+          "Puji keberaniannya menebak jawaban meski salah saat latihan, karena kesalahan saat latihan justru memperkuat memori."
+        ],
+        "hindari": [
+          "Menilai efektivitas belajar semata-mata dari tebalnya catatan atau lamanya waktu duduk membaca buku.",
+          "Meminta peserta menyalin ulang catatan berkali-kali menjelang ujian."
+        ]
+      }
+    },
+    "adrenaline_sprinter": {
+      "nama": "The Adrenaline Sprinter",
+      "julukan": "Pejuang Kebut Semalam (SKS)",
+      "ringkasan_eksekutif": "Memiliki daya dobrak tinggi saat berhadapan dengan latihan soal atau tenggat mepet, tetapi lemah dalam penjadwalan berjarak (spacing) dan konsistensi harian.",
+      "narasi_psikolog": "Peserta sebenarnya memiliki kapasitas kognitif dan ketangkasan eksekusi soal yang kuat saat fokusnya menyala. Masalah utamanya terletak pada pola energi yang meledak hanya ketika tekanan ujian sudah di depan mata. Secara neurologis, belajar maraton semalam suntuk hanya menaruh informasi di memori kerja jangka pendek—cukup untuk melewati ulangan esok hari, tetapi menguap 70% dalam sepekan. Akibatnya, saat menghadapi ujian komprehensif (UTS/UAS/UTBK), peserta harus mengulang semuanya dari nol dengan tingkat kelelahan tinggi.",
+      "kekuatan_khas": "Cepat menangkap pola soal di bawah tekanan, berani langsung mencoba latihan, dan memiliki daya fokus intens jangka pendek.",
+      "rem_tangan_utama": "Penundaan (prokrastinasi) hingga mendekati tenggat serta absennya pengulangan berkala (Spaced Repetition).",
+      "potensi_lonjakan": "Jika energi fokusnya dipecah menjadi potongan singkat 25-30 menit per hari sejak H-7, retensi materi akan bertahan berbulan-bulan dan kualitas tidur menjelang ujian membaik drastis.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Bantu memecah target ujian besar menjadi target mikro harian yang terlihat ringan (misal cukup 5 soal atau 1 sub-bab per sore).",
+          "Pasang kalender hitung mundur visual di ruang belajar agar tenggat terasa nyata jauh sebelum H-1.",
+          "Terapkan aturan 'mulai 10 menit saja' untuk mematahkan hambatan memulai belajar."
+        ],
+        "hindari": [
+          "Mengomeli soal kebiasaan menunda tepat di malam sebelum ujian karena hanya menambah kepanikan kognitif.",
+          "Membiarkan peserta begadang semalaman sebelum ujian—tidur adalah fase wajib konsolidasi memori otak."
+        ]
+      }
+    },
+    "deep_thinker": {
+      "nama": "The Deep Thinker",
+      "julukan": "Pemikir Konseptual & Analitis",
+      "ringkasan_eksekutif": "Unggul dalam memahami 'mengapa' di balik suatu konsep, membuat analogi, dan menjelaskan ide, namun sering terkendala pada kecepatan eksekusi soal ujian atau kedisiplinan jadwal.",
+      "narasi_psikolog": "Peserta adalah pembelajar sejati yang membutuhkan pemahaman makna sebelum mau menerima suatu materi. Ia cenderung tidak puas hanya menghafal rumus atau definisi tanpa tahu logikanya—ini merupakan modal intelektual luar biasa untuk pendidikan tinggi dan pemecahan masalah nyata. Namun di sistem evaluasi sekolah/kampus yang serba dibatasi waktu, kelemahan pada latihan soal terukur dan simulasi ujian sering membuat nilainya tidak mencerminkan kecerdasan aslinya.",
+      "kekuatan_khas": "Pemahaman mendalam, kemampuan menghubungkan teori dengan kehidupan nyata, dan daya nalar kritis yang kuat.",
+      "rem_tangan_utama": "Terlalu lama tenggelam mendalami satu sub-topik sambil melupakan porsi latihan soal berbatas waktu (Exam Simulation & Deliberate Practice).",
+      "potensi_lonjakan": "Dengan menambahkan latihan soal bertimer secara rutin di akhir setiap sesi pemahaman konsep, akurasi dan kecepatan pengerjaan ujiannya akan melonjak drastis.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Jadilah 'pendengar aktif' saat peserta mencoba menjelaskan konsep yang baru dipelajarinya (validasi gaya Feynman-nya).",
+          "Latih pembatasan waktu secara bertahap menggunakan timer saat mengerjakan paket soal latihan agar terbiasa dengan ritme ujian.",
+          "Arahkan untuk membuat 'Error Log' agar ketidaktelitian teknis saat mengerjakan soal tidak menggerus nilai pemahamannya."
+        ],
+        "hindari": [
+          "Memaksa peserta menghafal mentah-mentah tanpa menjelaskan konteks atau alasan logis di baliknya.",
+          "Meremehkan kebiasaannya bertanya 'kenapa' karena itu adalah mesin utama pemahamannya."
+        ]
+      }
+    },
+    "rote_memorizer": {
+      "nama": "The Rote Memorizer",
+      "julukan": "Penghafal Tangkas Berbasis Repetisi",
+      "ringkasan_eksekutif": "Kuat dalam menguji ingatan, menghafal istilah, atau menggunakan kartu hafalan, namun kurang mendalami hubungan sebab-akibat dan penjelasan konseptual.",
+      "narasi_psikolog": "Peserta memiliki daya ingat mekanis yang terlatih dengan baik dan terbiasa melakukan pengulangan untuk menaklukkan materi hafalan. Strategi ini sangat ampuh untuk soal pilihan ganda faktual atau definisi langsung. Namun begitu menghadapi soal penalaran tingkat tinggi (HOTS), studi kasus, atau soal yang redaksinya diputar sedikit dari buku teks, peserta cenderung kebingungan karena informasi tersimpan sebagai potongan hafalan terpisah, belum terikat oleh jaring pemahaman yang kokoh.",
+      "kekuatan_khas": "Kecepatan menghafal kosakata, rumus dasar, tanggal, dan istilah teknis melalui pengulangan aktif.",
+      "rem_tangan_utama": "Minimnya elaborasi mendalam (mempertanyakan 'mengapa' dan 'bagaimana') sehingga pemahaman mudah goyah saat bentuk soal berubah.",
+      "potensi_lonjakan": "Menambahkan satu langkah sederhana—menjelaskan arti di balik setiap hafalan dengan bahasa sendiri (Feynman Technique)—akan mengubah hafalan rapuh menjadi penguasaan konsep permanen.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Setelah peserta berhasil menghafal sebuah definisi atau rumus, tambahkan satu pertanyaan: 'Coba kasih contoh nyatanya di kehidupan sehari-hari.'",
+          "Dorong pembuatan peta konsep (Mind Mapping) untuk melihat hubungan antar-istilah yang sudah dihafalkan.",
+          "Pertahankan kebiasaan kuis/flashcard-nya, namun ubah isi kartunya dari 'Apa definisi X?' menjadi 'Mengapa X menyebabkan Y?'."
+        ],
+        "hindari": [
+          "Mematikan kebiasaan latihan hafalannya—cukup perkaya dengan pertanyaan pemahaman, jangan dihapus.",
+          "Memberikan soal hafalan berulang tanpa pernah menyisipkan soal aplikasi kasus."
+        ]
+      }
+    },
+    "unstructured_explorer": {
+      "nama": "The Unstructured Explorer",
+      "julukan": "Penjelajah Potensial Tanpa Kompas",
+      "ringkasan_eksekutif": "Sudah mencoba beragam cara belajar secara situasional, namun lemah dalam manajemen waktu dan pemantauan diri (metakognisi) sehingga hasil belajar naik-turun.",
+      "narasi_psikolog": "Peserta bukan tidak mampu belajar—beberapa teknik efektif sebenarnya sudah pernah digunakannya. Namun aktivitas belajarnya masih sangat bergantung pada suasana hati (mood) dan tidak memiliki sistem evaluasi mandiri. Tanpa jadwal yang jelas dan catatan pemantauan kesalahan, peserta sering kali belajar hal yang sebenarnya sudah ia kuasai (karena terasa nyaman) sambil tanpa sadar menghindari bab yang sulit hingga terlambat.",
+      "kekuatan_khas": "Fleksibel, terbuka mencoba berbagai teknik baru, dan tidak kaku pada satu metode tunggal.",
+      "rem_tangan_utama": "Lemahnya struktur waktu (Time Management) dan radar pemantauan kemajuan (Monitoring & Metakognisi).",
+      "potensi_lonjakan": "Memasang 'kompas sederhana' berupa jadwal blok waktu tetap + checklist bab yang belum dikuasai akan langsung menstabilkan nilai akademiknya secara konsisten.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Bantu menyepakati jam belajar tetap setiap hari (Time Blocking) beserta durasi istirahat yang jelas agar tidak terasa mengekang.",
+          "Ajak membuat daftar centang (checklist) sederhana berisi topik 'Sudah Paham' vs 'Masih Bingung' setiap akhir pekan.",
+          "Mulai sesi belajar dengan 15 menit Pomodoro agar hambatan mood lebih mudah diatasi."
+        ],
+        "hindari": [
+          "Memberi instruksi umum seperti 'Ayo belajar yang rajin!' tanpa target konkret materi apa yang harus diselesaikan hari itu.",
+          "Menyalahkan sifat 'malas' padahal akar masalahnya adalah ketiadaan sistem dan struktur."
+        ]
+      }
+    },
+    "emerging_builder": {
+      "nama": "The Emerging Builder",
+      "julukan": "Perintis Fondasi Strategi Belajar",
+      "ringkasan_eksekutif": "Sebagian besar teknik belajar berbasis sains kognitif belum menjadi rutinitas. Ini adalah titik awal yang bersih untuk membangun sistem belajar yang tepat sejak dini.",
+      "narasi_psikolog": "Saat ini peserta belum memiliki perangkat teknik belajar yang terstruktur—aktivitas belajar kemungkinan besar masih terbatas pada mengerjakan PR sekadar selesai atau membaca ulang sekilas menjelang ulangan. Kondisi ini sangat umum ditemui karena di sekolah jarang diajarkan mata pelajaran khusus tentang 'cara belajar'. Justru karena belum banyak kebiasaan keliru yang mengakar, peserta berada di posisi ideal untuk segera diperkenalkan pada 2-3 teknik paling berdampak tinggi secara bertahap tanpa harus merasa kewalahan.",
+      "kekuatan_khas": "Ruang pertumbuhan (upside potential) yang sangat besar; sedikit perbaikan pada metode dasar akan langsung menghasilkan perubahan rasa percaya diri yang nyata.",
+      "rem_tangan_utama": "Belum terbiasa dengan prosedur belajar aktif, mudah terdistraksi, dan belum tahu cara mengevaluasi pemahaman sendiri.",
+      "potensi_lonjakan": "Berfokus hanya pada 3 kebiasaan mikro selama 30 hari (Pomodoro 20 menit, Active Recall 3 poin, dan latihan soal bertahap) sudah cukup untuk mengubah total pengalaman belajarnya.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Dampingi secara hangat selama 2 minggu pertama untuk membangun rutinitas (bukan mengawasi seperti polisi, melainkan menjadi partner).",
+          "Fokus melatih SATU teknik kecil per minggu (ikuti Roadmap 30 Hari di laporan ini) agar peserta tidak kewalahan.",
+          "Ciptakan lingkungan meja belajar bebas distraksi ponsel saat sesi belajar singkat berlangsung."
+        ],
+        "hindari": [
+          "Langsung menuntut durasi belajar berjam-jam sekaligus karena akan memicu penolakan emosional terhadap belajar.",
+          "Membandingkan kebiasaan belajarnya dengan saudara atau teman sekelasnya."
+        ]
+      }
+    }
+  },
+  "blind_spots": [
+    {
+      "id": "illusion_of_competence",
+      "nama": "Jebakan Ilusi Pemahaman (Illusion of Competence)",
+      "tagline": "Rajin Membaca & Mencatat, Tapi Mendadak Blank Saat Ujian",
+      "tingkat_risiko": "Tinggi",
+      "gejala_sehari_hari": "Peserta merasa sudah sangat hafal saat membaca ulang buku atau melihat catatan berwarna-warni, namun saat berhadapan dengan kertas ujian kosong, jawaban terasa 'di ujung lidah' dan sulit ditarik keluar.",
+      "mekanisme_kognitif": "Otak mencampuradukkan rasa 'akrab melihat materi' (familiarity) dengan 'kemampuan memanggil informasi' (retrieval). Membaca ulang hanya mengaktifkan memori pengenalan pasif, bukan jalur saraf pemanggilan memori jangka panjang.",
+      "koreksi_cepat": "Terapkan aturan 50:50—setiap selesai 15 menit membaca atau merangkum, wajib tutup buku selama 5 menit dan tuliskan semua poin yang diingat di kertas buram (Blurting)."
+    },
+    {
+      "id": "cramming_syndrome",
+      "nama": "Sindrom Kebut Semalam (Cramming & Forgetting Curve)",
+      "tagline": "Cepat Masuk Sebelum Ulangan, Cepat Hilang Seminggu Kemudian",
+      "tingkat_risiko": "Tinggi",
+      "gejala_sehari_hari": "Belajar intensif baru dimulai 1-2 hari menjelang ujian. Nilai ulangan harian mungkin cukup baik, tetapi kesulitan besar saat menghadapi ujian semester atau materi lanjutan yang memakai konsep sebelumnya.",
+      "mekanisme_kognitif": "Menurut Kurva Kelupaan Ebbinghaus, tanpa jeda pengulangan (spacing), otak membuang hingga 70% informasi baru dalam 24-48 jam. Konsolidasi memori jangka panjang membutuhkan siklus tidur di antara sesi belajar yang terpisah hari.",
+      "koreksi_cepat": "Pasang jadwal pengulangan mini H+1 (5 menit), H+3 (10 menit), dan H+7 (15 menit) tepat setelah materi diajarkan di kelas agar tidak perlu begadang saat H-1."
+    },
+    {
+      "id": "rote_learning_trap",
+      "nama": "Jebakan Hafalan Rapuh (Rote Learning Trap)",
+      "tagline": "Hafal Persis Kata di Buku, Bingung Saat Soal Dimodifikasi",
+      "tingkat_risiko": "Sedang-Tinggi",
+      "gejala_sehari_hari": "Lancar menjawab soal definisi atau rumus langsung, tetapi langsung macet ketika guru mengganti angka, membalik alur cerita soal, atau memberikan soal studi kasus (HOTS).",
+      "mekanisme_kognitif": "Informasi disimpan sebagai potongan memori dangkal yang tidak terhubung dengan jaringan pengetahuan lain (skema kognitif). Tanpa elaborasi sebab-akibat, otak gagal mentransfer pengetahuan ke konteks baru.",
+      "koreksi_cepat": "Setiap selesai menghafal satu konsep, wajib jelaskan konsep tersebut dengan bahasa sendiri yang bisa dimengerti anak SD (Feynman Technique) dan sebutkan 1 contoh nyatanya."
+    },
+    {
+      "id": "execution_gap",
+      "nama": "Kesenjangan Eksekusi (Execution & Transfer Gap)",
+      "tagline": "Paham Saat Dijelaskan Guru, Kehabisan Waktu atau Salah Hitung Saat Ujian",
+      "tingkat_risiko": "Sedang-Tinggi",
+      "gejala_sehari_hari": "Sangat paham alur teori saat berdiskusi atau mendengarkan penjelasan, namun sering merasa gugup, ragu memilih rumus, atau kehabisan waktu ketika mengerjakan paket soal ujian sesungguhnya.",
+      "mekanisme_kognitif": "Memahami teori (declarative knowledge) menggunakan sistem otak yang berbeda dengan keterampilan menyelesaikan masalah cepat (procedural fluency). Keduanya hanya menyatu melalui latihan soal mandiri berbatas waktu.",
+      "koreksi_cepat": "Sisihkan minimal 2 sesi per minggu khusus mengerjakan soal campuran tanpa membuka catatan dengan timer menyala (Exam Simulation), lalu bedah setiap nomor yang salah."
+    },
+    {
+      "id": "cognitive_burnout_risk",
+      "nama": "Risiko Kelelahan Kognitif (Cognitive Fatigue & Burnout)",
+      "tagline": "Usaha Belajar Sudah Besar, Tapi Ritme Istirahat & Fokus Tidak Terkelola",
+      "tingkat_risiko": "Sedang",
+      "gejala_sehari_hari": "Sering merasa lelah mental, mengantuk di tengah sesi belajar, sulit memulai karena merasa tugas terlalu menumpuk, atau belajar berjam-jam namun 30 menit terakhir sudah tidak ada yang masuk.",
+      "mekanisme_kognitif": "Korteks prefrontal (pusat fokus) mengalami penurunan efisiensi drastis setelah 35-50 menit fokus tanpa jeda. Tanpa blok waktu dan istirahat terencana, otak masuk ke mode 'sibuk tapi tidak produktif'.",
+      "koreksi_cepat": "Gunakan ritme Pomodoro (25 menit fokus penuh tanpa ponsel + 5 menit jeda fisik berdiri/minum air) dan jadwalkan waktu selesai belajar yang tegas setiap malam."
+    },
+    {
+      "id": "metacognitive_blindness",
+      "nama": "Belajar Tanpa Kompas (Metacognitive Blindness)",
+      "tagline": "Tidak Menyadari Bagian Mana yang Belum Dikuasai Hingga Nilai Keluar",
+      "tingkat_risiko": "Tinggi",
+      "gejala_sehari_hari": "Sering terkejut melihat hasil nilai ujian lebih rendah dari perkiraan sendiri, atau menghabiskan waktu mengulang bab yang sudah disukai sambil melewatkan kelemahan sebenarnya.",
+      "mekanisme_kognitif": "Lemahnya kalibrasi metakognisi membuat otak gagal membedakan antara 'merasa tahu' dan 'benar-benar tahu'. Tanpa pencatatan riwayat kesalahan, pola kekeliruan yang sama terus berulang dari ujian ke ujian.",
+      "koreksi_cepat": "Mulai buku/lembar 'Error Log' sederhana: setiap ada soal latihan yang salah, catat 1 kalimat alasan kenapa salah (kurang teliti, salah konsep, atau lupa rumus) dan beri skor keyakinan 1-3."
+    }
+  ],
   "rubrik_dimensi": {
     "Retrieval & Memory": {
+      "pilar": "retensi_eksekusi",
       "deskripsi": "Prosedur menguji dan memanggil kembali informasi dari ingatan jangka panjang (long-term memory) secara aktif tanpa bergantung pada catatan.",
+      "interpretasi_dimensi": {
+        "tinggi": "Peserta sudah menguasai prinsip paling kuat dalam sains belajar: memaksa otak memanggil kembali informasi secara aktif. Ini membuat retensi memori jangka panjangnya jauh di atas rata-rata.",
+        "sedang": "Peserta mulai menerapkan uji ingatan mandiri, namun sering kali masih tergoda untuk cepat-cepat mengintip buku saat merasa buntu. Konsistensi penutupan catatan perlu diperkuat.",
+        "rendah": "Ini adalah area paling krusial untuk segera diperbaiki. Proses belajar masih sangat bergantung pada membaca ulang pasif sehingga informasi cepat hilang saat menghadapi ujian tanpa buku."
+      },
       "sub_dimensi": {
         "Active Recall": {
           "deskripsi_teknik": "Menguji ingatan secara aktif dengan menutup buku/catatan dan mengingat kembali konsep utama secara lisan atau tertulis.",
           "efek_kognitif": "Memperkuat jejak memori (memory trace) dan mempermudah akses ingatan saat ujian.",
-          "rekomendasi_taktis": "Lakukan penutupan materi secara berkala setiap selesai membaca satu bab, lalu sebutkan 3-5 poin kunci utama."
+          "rekomendasi_taktis": "Lakukan penutupan materi secara berkala setiap selesai membaca satu bab, lalu sebutkan 3-5 poin kunci utama.",
+          "analisis_level": {
+            "tinggi": "Kebiasaan uji ingatan tertutup sudah sangat solid. Naikkan levelnya dengan menunda sesi recall 24 jam setelah membaca materi agar otak bekerja lebih keras memperkuat jejak saraf.",
+            "sedang": "Sudah dipraktikkan sesekali, namun belum otomatis. Jadikan aturan wajib: tidak boleh pindah ke sub-bab baru sebelum berhasil menyebut minimal 3 poin kunci tanpa melihat buku.",
+            "rendah": "Peserta masih dominan membaca dengan buku terbuka terus-menerus. Mulailah secara ringan: tutup buku setiap selesai 1 halaman dan tanyakan ke diri sendiri 'tadi halaman ini bahas apa ya?'."
+          },
+          "leverage_kekuatan": "Gunakan Active Recall sebagai penutup wajib setiap sesi belajar; kombinasikan dengan Spaced Repetition untuk efek retensi 3x lipat.",
+          "dampak_jika_diabaikan": "Materi terasa paham saat dibaca, tetapi mendadak hilang saat mengerjakan soal esai atau isian singkat.",
+          "langkah_mikro_5_menit": "Setelah selesai membaca 1 sub-bab hari ini, tutup buku selama 2 menit lalu ucapkan keras-keras 3 poin utamanya.",
+          "kebiasaan_harian_tracker": "Tutup buku & sebutkan 3 poin inti setelah membaca"
         },
         "Practice Testing": {
           "deskripsi_teknik": "Mengerjakan latihan soal mandiri tanpa melihat kunci jawaban sebagai sarana utama merevisi materi.",
           "efek_kognitif": "Mengidentifikasi celah pemahaman (knowledge gaps) dan membiasakan pola pikir saat menghadapi soal.",
-          "rekomendasi_taktis": "Gunakan bank soal tahun-tahun sebelumnya dan kerjakan secara mandiri sebelum membuka pembahasan."
+          "rekomendasi_taktis": "Gunakan bank soal tahun-tahun sebelumnya dan kerjakan secara mandiri sebelum membuka pembahasan.",
+          "analisis_level": {
+            "tinggi": "Sangat terampil menggunakan latihan soal sebagai alat belajar utama. Tingkatkan tantangannya dengan mengerjakan soal berlevel lebih sulit (HOTS/UTBK) dan membatasi waktu.",
+            "sedang": "Sudah rutin berlatih soal, namun perhatikan apakah masih sering melihat contoh/kunci jawaban terlalu cepat. Tahan minimal 3 menit berpikir sebelum membuka pembahasan.",
+            "rendah": "Latihan soal sering kali baru disentuh mendekati hari ujian. Ubah pola pikir: soal latihan bukan sekadar alat ukur akhir, melainkan cara tercepat untuk mempelajari bab baru."
+          },
+          "leverage_kekuatan": "Jadikan pengerjaan 5-10 soal di awal sesi (pre-test) untuk mendeteksi langsung bagian mana dari bab yang benar-benar perlu dipelajari ulang.",
+          "dampak_jika_diabaikan": "Kaget dengan format pertanyaan ujian yang berbeda dari urutan penjelasan di buku paket.",
+          "langkah_mikro_5_menit": "Kerjakan 3 soal latihan di akhir bab hari ini dengan buku dan kunci jawaban benar-benar tertutup.",
+          "kebiasaan_harian_tracker": "Kerjakan minimal 3-5 soal mandiri tanpa kunci"
         },
         "Flashcards": {
           "deskripsi_teknik": "Menggunakan kartu kilat (fisik atau aplikasi digital seperti Anki/Quizlet) berisi kata kunci di satu sisi dan definisi di sisi lain.",
           "efek_kognitif": "Sangat efektif untuk otomatisasi ingatan istilah asing, rumus, atau kosa kata.",
-          "rekomendasi_taktis": "Pisahkan kartu yang sudah dikuasai dan kartu yang sering salah agar pengulangan lebih fokus pada materi sulit."
+          "rekomendasi_taktis": "Pisahkan kartu yang sudah dikuasai dan kartu yang sering salah agar pengulangan lebih fokus pada materi sulit.",
+          "analisis_level": {
+            "tinggi": "Sangat efektif memanfaatkan kartu kilat. Optimalkan dengan prinsip '1 kartu = 1 konsep atomik' dan sisipkan gambar atau pertanyaan aplikasi agar tidak sekadar hafalan teks.",
+            "sedang": "Sudah mengenal manfaat kartu kilat, tinggal merutinkan pemakaian di waktu luang (5-10 menit di perjalanan atau sebelum tidur) agar tumpukan kartu tidak terbengkalai.",
+            "rendah": "Belum memanfaatkan alat bantu pengulangan cepat untuk materi hafalan. Coba buat 5 kartu fisik kecil atau pakai aplikasi Quizlet/Anki khusus untuk istilah/rumus yang paling sering lupa."
+          },
+          "leverage_kekuatan": "Manfaatkan 'waktu mati' (menunggu jemputan atau istirahat siang) untuk meninjau 10-15 kartu kilat agar beban belajar malam jauh lebih ringan.",
+          "dampak_jika_diabaikan": "Kesulitan mengingat cepat istilah ilmiah, rumus, kosakata bahasa asing, atau fakta sejarah saat ujian.",
+          "langkah_mikro_5_menit": "Tulis 5 istilah atau rumus tersulit minggu ini di potongan kertas kecil (depan: soal, belakang: jawaban).",
+          "kebiasaan_harian_tracker": "Review 10 kartu kilat (fisik/aplikasi) di waktu luang"
         },
         "Free Recall & Blurting": {
           "deskripsi_teknik": "Menuliskan seluruh informasi yang diingat pada kertas kosong secepat mungkin, kemudian mencocokkannya dengan catatan utama.",
           "efek_kognitif": "Melatih pemanggilan memori dalam jumlah besar sekaligus mengevaluasi tingkat kelengkapan ingatan.",
-          "rekomendasi_taktis": "Sediakan kertas kosong sehabis sesi belajar, tuliskan semua hal yang diingat selama 5 menit, lalu beri stabilo pada bagian yang terlewat."
+          "rekomendasi_taktis": "Sediakan kertas kosong sehabis sesi belajar, tuliskan semua hal yang diingat selama 5 menit, lalu beri stabilo pada bagian yang terlewat.",
+          "analisis_level": {
+            "tinggi": "Kemampuan menumpahkan kembali peta materi secara utuh sudah sangat terlatih. Gunakan dua warna pulpen berbeda (hitam untuk yang diingat, merah untuk yang terlewat) agar celah memori langsung terlihat jelas.",
+            "sedang": "Mulai terbiasa menulis ulang dari ingatan. Pastikan proses mencocokkan dengan buku sumber selalu dilakukan di akhir agar ingatan yang keliru segera dikoreksi.",
+            "rendah": "Peserta jarang menguji seberapa utuh ingatannya tanpa pancingan pertanyaan. Metode kertas kosong (Blurting) adalah cara tercepat untuk mengetes kesiapan sebelum ulangan."
+          },
+          "leverage_kekuatan": "Lakukan satu sesi Blurting 10 menit pada H-2 ujian untuk langsung memetakan 20% materi yang masih bolong tanpa harus membaca ulang seluruh buku.",
+          "dampak_jika_diabaikan": "Kesulitan menyusun jawaban uraian/esai yang runtut dan lengkap karena tidak terbiasa merangkai informasi dari nol.",
+          "langkah_mikro_5_menit": "Ambil selembar kertas kosong, pasang timer 3 menit, dan tulis semua yang kamu ingat tentang pelajaran hari ini.",
+          "kebiasaan_harian_tracker": "Lakukan 1 sesi kertas kosong (Blurting) 5 menit"
         }
       }
     },
     "Spacing": {
+      "pilar": "retensi_eksekusi",
       "deskripsi": "Strategi pembagian alokasi waktu pengulangan materi dan pengacakan topik untuk mencegah forgetting curve.",
+      "interpretasi_dimensi": {
+        "tinggi": "Manajemen interval belajar sangat matang. Peserta memanfaatkan cara kerja alami memori biologis sehingga materi bertahan lama tanpa stres kebut semalam.",
+        "sedang": "Sudah ada upaya mencicil belajar sebelum ujian, namun jadwal pengulangan sering terputus saat tugas sekolah menumpuk. Perlu kalender revisi visual yang sederhana.",
+        "rendah": "Sinyal kuat adanya pola belajar menumpuk menjelang ujian (SKS). Materi mungkin masuk sementara, tetapi menguap cepat dan menguras stamina fisik maupun mental."
+      },
       "sub_dimensi": {
         "Spaced Repetition": {
           "deskripsi_teknik": "Mengulang pengulasan materi dengan interval waktu yang kian bertambah (misal: H+1, H+3, H+7, H+30).",
           "efek_kognitif": "Mencegah kelupaan eksponensial dan memindahkan informasi ke memori jangka panjang.",
-          "rekomendasi_taktis": "Buat kalender revisi berkala untuk menandai kapan suatu bab harus diulas kembali secara bertahap."
+          "rekomendasi_taktis": "Buat kalender revisi berkala untuk menandai kapan suatu bab harus diulas kembali secara bertahap.",
+          "analisis_level": {
+            "tinggi": "Disiplin pengulangan berjarak sudah terbentuk. Tingkatkan akurasinya dengan metode 'Retrospective Timetable' (mencatat tanggal belajar tiap bab dan memberi warna merah/kuning/hijau sesuai tingkat penguasaan).",
+            "sedang": "Sudah pernah mengulang materi beberapa hari kemudian, namun belum terjadwal tetap. Tetapkan satu hari khusus di akhir pekan (misal Sabtu pagi 30 menit) sebagai 'Sesi Ulang Mingguan'.",
+            "rendah": "Materi yang dipelajari hari ini biasanya baru dilihat lagi tepat sebelum UTS/UAS. Mulailah aturan paling sederhana: ulas singkat catatan hari ini selama 5 menit besok sore (H+1)."
+          },
+          "leverage_kekuatan": "Padukan jadwal Spaced Repetition dengan Flashcards atau 3 soal latihan singkat agar tiap sesi pengulangan hanya butuh 10 menit.",
+          "dampak_jika_diabaikan": "Harus mengulang belajar dari nol setiap menjelang ujian akhir karena seluruh materi awal semester sudah lupa.",
+          "langkah_mikro_5_menit": "Tulis di kalender tanggal hari ini + 3 hari ke depan untuk mengulang 1 topik penting selama 10 menit.",
+          "kebiasaan_harian_tracker": "Ulas ulang 1 materi lama (pola H+1 / H+3)"
         },
         "Distributed Practice": {
-          "deskripsi_teknik": "Membagi alokasi waktu belajar menjadi potongan-potongan kecil dalam beberapa hari dibanding sistem kebutuhan semalam (SKS).",
+          "deskripsi_teknik": "Membagi alokasi waktu belajar menjadi potongan-potongan kecil dalam beberapa hari dibanding sistem kebut semalam (SKS).",
           "efek_kognitif": "Menjaga daya tahan konsentrasi dan meningkatkan konsolidasi memori saat tidur.",
-          "rekomendasi_taktis": "Jadwalkan sesi belajar 30-45 menit setiap hari ketimbang maraton 4 jam sekaligus dalam semalam."
+          "rekomendasi_taktis": "Jadwalkan sesi belajar 30-45 menit setiap hari ketimbang maraton 4 jam sekaligus dalam semalam.",
+          "analisis_level": {
+            "tinggi": "Ritme belajar harian yang terbagi rata sudah sangat sehat. Pertahankan kebiasaan mencicil ini karena secara ilmiah 30 menit x 4 hari jauh lebih unggul dibanding 2 jam dalam 1 malam.",
+            "sedang": "Masih sering maju-mundur antara mencicil dan maraton saat tugas menumpuk. Kuncinya adalah memperkecil target harian agar tetap bisa dijalankan meski sedang sibuk.",
+            "rendah": "Pola belajar masih cenderung maraton panjang di waktu mepet. Pecah target belajar minggu ini menjadi sesi super singkat 20 menit per hari agar otak tidak menolak di awal."
+          },
+          "leverage_kekuatan": "Gunakan sesi belajar harian yang konsisten untuk menjaga kualitas tidur minimal 7-8 jam—tidur adalah saat otak menyimpan permanen hasil belajar harian.",
+          "dampak_jika_diabaikan": "Kelelahan kronis, penurunan daya fokus saat ujian berlangsung, dan kecemasan tinggi di malam sebelum tes.",
+          "langkah_mikro_5_menit": "Bagi 1 bab ujian yang akan datang menjadi 4 bagian kecil, lalu jadwalkan 1 bagian per hari.",
+          "kebiasaan_harian_tracker": "Cicil materi 20-30 menit hari ini (anti SKS)"
         },
         "Interleaving": {
           "deskripsi_teknik": "Mengacak dan mencampur beberapa topik atau subjek pelajaran berbeda dalam satu sesi belajar.",
           "efek_kognitif": "Melatih fleksibilitas kognitif dan kemampuan membedakan jenis masalah secara cepat.",
-          "rekomendasi_taktis": "Campur latihan soal dari beberapa bab berbeda dalam satu sesi latihan agar otak terbiasa berpindah konteks."
+          "rekomendasi_taktis": "Campur latihan soal dari beberapa bab berbeda dalam satu sesi latihan agar otak terbiasa berpindah konteks.",
+          "analisis_level": {
+            "tinggi": "Fleksibilitas berpindah konteks soal sudah sangat baik. Terapkan teknik ini terutama pada 2 minggu terakhir sebelum ujian besar agar otak terbiasa menebak rumus/konsep apa yang tepat untuk tiap soal.",
+            "sedang": "Biasanya belajar masih per satu bab utuh sampai selesai (blocking). Mulai campurkan 2 topik sejenis dalam satu sesi latihan soal untuk melatih ketajaman identifikasi pola.",
+            "rendah": "Belajar masih sangat terkotak-kotak per bab sehingga saat ujian gabungan peserta sering salah memilih rumus. Coba acak 6 soal dari 2 bab berbeda dalam satu kali pengerjaan."
+          },
+          "leverage_kekuatan": "Sangat ampuh diterapkan pada pelajaran Matematika, Fisika, Kimia, dan Tata Bahasa agar tidak tertipu oleh variasi soal ujian gabungan.",
+          "dampak_jika_diabaikan": "Bisa mengerjakan soal jika tahu sedang belajar bab apa, tapi langsung bingung saat soal dari berbagai bab dicampur dalam ujian akhir.",
+          "langkah_mikro_5_menit": "Pilih 2 soal dari bab kemarin dan 2 soal dari bab hari ini, lalu kerjakan secara bergantian.",
+          "kebiasaan_harian_tracker": "Campur latihan dari 2 topik berbeda dalam 1 sesi"
         }
       }
     },
     "Elaborasi & Pemahaman": {
+      "pilar": "pemrosesan_mendalam",
       "deskripsi": "Teknik menghubungkan materi baru dengan pengetahuan yang sudah ada melalui pemaknaan mendalam dan penjelasannya kembali.",
+      "interpretasi_dimensi": {
+        "tinggi": "Kapasitas pemrosesan mendalam sangat istimewa. Peserta tidak sekadar menghafal permukaan, tetapi membangun pemahaman logis yang kokoh dan tahan banting terhadap soal variasi.",
+        "sedang": "Pemahaman konsep sudah cukup baik pada materi yang disukai, namun cenderung kembali ke pola hafalan mentah ketika materi terasa abstrak atau rumit.",
+        "rendah": "Materi baru masih cenderung diterima apa adanya tanpa diolah kembali menjadi bahasa sendiri. Hal ini membuat pelajaran cepat terasa membosankan dan sulit diterapkan pada soal analisis."
+      },
       "sub_dimensi": {
         "Feynman Technique": {
           "deskripsi_teknik": "Menjelaskan konsep rumit menggunakan bahasa paling sederhana seolah-olah mengajarinya kepada anak kecil atau orang awam.",
           "efek_kognitif": "Membongkar jargon kompleks dan mendeteksi secara presisi bagian mana dari materi yang belum benar-benar dipahami.",
-          "rekomendasi_taktis": "Tuliskan penjelasan materi dalam 1 paragraf sederhana tanpa menggunakan kata-kata ilmiah yang rumit."
+          "rekomendasi_taktis": "Tuliskan penjelasan materi dalam 1 paragraf sederhana tanpa menggunakan kata-kata ilmiah yang rumit.",
+          "analisis_level": {
+            "tinggi": "Keahlian menyederhanakan konsep rumit sudah sangat terasah. Manfaatkan kemampuan ini untuk membuat rangkuman 'bahasa manusia' 1 halaman sebelum ujian atau menjadi tutor sebaya.",
+            "sedang": "Kadang sudah mencoba menjelaskan ulang, tapi masih sering mengulang istilah buku tanpa benar-benar menguraikannya. Tantang diri: jelaskan konsep itu tanpa memakai kata-kata definisi dari buku.",
+            "rendah": "Peserta cenderung menghafal kalimat utuh dari buku teks. Coba ambil satu konsep tersulit hari ini dan jelaskan dengan suara lantang seolah mengajari adik kelas 5 SD."
+          },
+          "leverage_kekuatan": "Setiap kali menemui bab yang terasa ruwet, gunakan Feynman Technique sebagai 'detektor kebocoran'—titik di mana penjelasanmu mulai terbata-bata adalah titik yang wajib dibaca ulang.",
+          "dampak_jika_diabaikan": "Terjebak menghafal istilah sulit tanpa paham inti maknanya, sehingga mudah terkecoh oleh soal analisis.",
+          "langkah_mikro_5_menit": "Tulis penjelasan 1 istilah sulit hari ini dalam 3 kalimat santai tanpa jargon buku.",
+          "kebiasaan_harian_tracker": "Jelaskan 1 konsep sulit dengan bahasa sederhana"
         },
         "Elaborative Interrogation": {
           "deskripsi_teknik": "Secara aktif mengajukan pertanyaan 'mengapa fakta ini benar?' dan 'bagaimana proses ini terjadi?' saat membaca.",
           "efek_kognitif": "Membangun struktur sebab-akibat logis di dalam otak sehingga materi tidak sekadar dihafal mati.",
-          "rekomendasi_taktis": "Setiap menemukan pernyataan fakta di buku, tuliskan minimal satu alasan logis mengapa fakta tersebut terjadi."
+          "rekomendasi_taktis": "Setiap menemukan pernyataan fakta di buku, tuliskan minimal satu alasan logis mengapa fakta tersebut terjadi.",
+          "analisis_level": {
+            "tinggi": "Rasa ingin tahu analitis sangat hidup. Jaga agar pertanyaan tetap fokus pada inti silabus dengan mencatat poin 'Mengapa & Bagaimana' langsung di pinggir catatan.",
+            "sedang": "Pertanyaan kritis kadang muncul pada topik menarik, tetapi jarang dipakai pada pelajaran yang dianggap membosankan. Jadikan pertanyaan 'Kenapa harus begini?' sebagai kebiasaan wajib di semua mapel.",
+            "rendah": "Cenderung menerima fakta di buku secara pasif. Mulai tambahkan kata 'mengapa' di sebelah setiap poin penting saat membaca untuk memaksa otak menyambungkan logika sebab-akibat."
+          },
+          "leverage_kekuatan": "Sangat kuat untuk menaklukkan mata pelajaran Sejarah, Biologi, Ekonomi, dan Sosiologi karena mengubah daftar fakta terpisah menjadi alur cerita yang logis.",
+          "dampak_jika_diabaikan": "Materi terasa seperti daftar fakta acak yang berat untuk diingat karena tidak ada benang merahnya.",
+          "langkah_mikro_5_menit": "Pilih 2 fakta dari catatan hari ini dan jawab secara singkat: 'Mengapa hal ini bisa terjadi?'",
+          "kebiasaan_harian_tracker": "Ajukan minimal 2 pertanyaan 'Mengapa/Bagaimana' saat belajar"
         },
         "Self-Explanation": {
           "deskripsi_teknik": "Menjelaskan alur berpikir dan langkah penalaran pribadi secara eksplisit saat menyelesaikan soal atau membaca teks.",
           "efek_kognitif": "Meningkatkan kesadaran metakognitif dan mengurangi kesalahan akibat ketidaktelitian.",
-          "rekomendasi_taktis": "Tuliskan keterangan singkat di samping tiap langkah pengerjaan soal hitungan/logika."
+          "rekomendasi_taktis": "Tuliskan keterangan singkat di samping tiap langkah pengerjaan soal hitungan/logika.",
+          "analisis_level": {
+            "tinggi": "Penalaran langkah demi langkah sudah sangat sadar dan terstruktur. Ini meminimalkan kesalahan ceroboh; pertahankan kebiasaan menarasikan alasan di balik pemilihan rumus.",
+            "sedang": "Sudah cukup paham alur pengerjaan, namun sering melompati langkah di kepala saat terburu-buru. Saat berlatih soal baru, biasakan membisikkan alasan di tiap langkah perhitungan.",
+            "rendah": "Cenderung meniru rumus secara mekanis tanpa menjelaskan ke diri sendiri kenapa langkah itu dipilih. Coba tulis 3-4 kata keterangan di samping tiap baris jawaban soal hitungan."
+          },
+          "leverage_kekuatan": "Menjadi tameng ampuh melawan 'salah langkah di tengah jalan' saat mengerjakan soal uraian Matematika, Fisika, atau Akuntansi.",
+          "dampak_jika_diabaikan": "Sering bingung melanjutkan langkah kedua atau ketiga saat bentuk soal sedikit diubah dari contoh guru.",
+          "langkah_mikro_5_menit": "Saat mengerjakan 1 soal hitungan, beri catatan singkat di samping tiap baris: 'pakai rumus ini karena...'.",
+          "kebiasaan_harian_tracker": "Narasi-kan alasan tiap langkah pada 2 soal latihan"
         },
         "Analogy & Concrete Examples": {
           "deskripsi_teknik": "Membuat perumpamaan analogi konteks dan mencari contoh penerapan nyata dari suatu teori abstrak.",
           "efek_kognitif": "Menjangkar konsep abstrak dengan pengalaman sensori riil yang sudah dikenal.",
-          "rekomendasi_taktis": "Cari fenomena di kehidupan sehari-hari yang prinsip kerjanya mirip dengan teori yang sedang dipelajari."
+          "rekomendasi_taktis": "Cari fenomena di kehidupan sehari-hari yang prinsip kerjanya mirip dengan teori yang sedang dipelajari.",
+          "analisis_level": {
+            "tinggi": "Sangat kreatif menjembatani teori abstrak dengan dunia nyata. Pastikan juga untuk mengecek batas analogi (di mana kemiripannya berhenti) agar tidak terjadi salah konsep ilmiah.",
+            "sedang": "Bisa memahami analogi yang diberikan guru, namun belum rutin menciptakannya sendiri. Coba buat 1 perumpamaan versimu sendiri di bagian bawah setiap catatan bab.",
+            "rendah": "Konsep abstrak sering terasa melayang dan sulit dibayangkan. Setiap belajar teori baru, biasakan mencari 1 contoh benda atau peristiwa nyata di sekitar rumah yang menerapkan teori tersebut."
+          },
+          "leverage_kekuatan": "Ubah konsep abstrak (seperti arus listrik, sel tubuh, atau hukum ekonomi) menjadi analogi visual sehari-hari agar ingatan menempel permanen.",
+          "dampak_jika_diabaikan": "Cepat bosan dan merasa pelajaran sekolah terlalu abstrak serta tidak berguna di dunia nyata.",
+          "langkah_mikro_5_menit": "Cari 1 contoh nyata di kehidupan sehari-hari yang menggambarkan topik pelajaran hari ini.",
+          "kebiasaan_harian_tracker": "Tulis 1 contoh nyata atau analogi dari materi baru"
         },
         "Teaching Others": {
           "deskripsi_teknik": "Mengajarkan kembali materi yang baru dipelajari kepada teman sebaya atau kelompok belajar.",
           "efek_kognitif": "Memaksa pembentukan struktur informasi yang sistematis dan meningkatkan retensi pemahaman hingga titik tertinggi.",
-          "rekomendasi_taktis": "Manfaatkan kerja kelompok untuk saling bertukar peran menjadi pengajar bagi topik yang dikuasai."
+          "rekomendasi_taktis": "Manfaatkan kerja kelompok untuk saling bertukar peran menjadi pengajar bagi topik yang dikuasai.",
+          "analisis_level": {
+            "tinggi": "Memanfaatkan 'Protégé Effect' (efek mengajar) dengan sangat baik. Jaga agar sesi belajar bersama tetap fokus dengan membagi topik secara adil—setiap orang kebagian 10 menit mengajar.",
+            "sedang": "Sesekali berdiskusi dengan teman, namun belum terstruktur sebagai sesi saling mengajar. Coba jadwalkan 15 menit diskusi berdua (study buddy) sebelum ulangan untuk saling menjelaskan bab berbeda.",
+            "rendah": "Cenderung selalu belajar sendirian secara sunyi. Jika tidak ada teman belajar, coba ajarkan materi kepada orang tua, adik, atau rekam penjelasan suara selama 2 menit di ponsel."
+          },
+          "leverage_kekuatan": "Mengajar adalah bentuk uji ingatan sekaligus elaborasi tertinggi—apa yang berhasil kamu ajarkan kepada orang lain hampir mustahil dilupakan saat ujian.",
+          "dampak_jika_diabaikan": "Kehilangan sudut pandang alternatif dan pertanyaan kritis dari orang lain yang sering kali mengungkap celah pemahaman kita sendiri.",
+          "langkah_mikro_5_menit": "Ceritakan 1 hal menarik yang baru kamu pelajari hari ini kepada teman, orang tua, atau rekam di voice note.",
+          "kebiasaan_harian_tracker": "Ajarkan/ceritakan ulang 1 topik ke orang lain atau voice note"
         }
       }
     },
     "Organisasi Informasi": {
+      "pilar": "input_ekstraksi",
       "deskripsi": "Teknik menata, merangkum, dan memetakan struktur hubungan antarkonsep secara hierarkis maupun visual.",
+      "interpretasi_dimensi": {
+        "tinggi": "Sangat terampil merapikan informasi yang banyak menjadi struktur ringkas dan visual. Catatan peserta berfungsi efektif sebagai peta navigasi saat mengulang materi.",
+        "sedang": "Sudah memiliki kebiasaan mencatat, namun sering kali masih berupa salinan panjang kata per kata dari guru/buku sehingga kurang cepat saat dipakai merevisi menjelang ujian.",
+        "rendah": "Catatan cenderung tercecer, terlalu padat teks, atau jarang dirangkum ulang. Hal ini menyulitkan otak melihat 'gambaran besar' hubungan antar sub-bab."
+      },
       "sub_dimensi": {
         "Mind / Concept Mapping": {
           "deskripsi_teknik": "Membuat bagan visual, skema, atau peta pikiran non-linear yang menghubungkan ide-ide utama dan cabang turunan.",
           "efek_kognitif": "Memudahkan pemahaman hubungan spasial dan asosiasi antar variabel secara holistik.",
-          "rekomendasi_taktis": "Gunakan warna dan simbol berbeda untuk tiap cabang topik utama pada peta konsep."
+          "rekomendasi_taktis": "Gunakan warna dan simbol berbeda untuk tiap cabang topik utama pada peta konsep.",
+          "analisis_level": {
+            "tinggi": "Sangat kuat dalam pemetaan visual. Naikkan levelnya dengan menggambar Mind Map dari ingatan (buku tertutup) setelah selesai satu bab, bukan sambil menyalin dari buku.",
+            "sedang": "Sudah sesekali membuat bagan, tinggal membiasakan pemakaian kata kunci singkat (bukan kalimat panjang) dan panah hubungan sebab-akibat agar otak langsung menangkap strukturnya.",
+            "rendah": "Catatan masih serba baris lurus (linear). Coba rangkum 1 bab penuh ke dalam 1 lembar kertas A4 mendatar berbentuk cabang diagram agar gambaran besarnya langsung terlihat sekali pandang."
+          },
+          "leverage_kekuatan": "Sangat efektif untuk melihat struktur utuh sebuah bab tebal hanya dalam 1 lembar kertas menjelang ujian akhir.",
+          "dampak_jika_diabaikan": "Sulit menghubungkan bagaimana satu sub-bab berkaitan dengan sub-bab lainnya dalam satu tema besar.",
+          "langkah_mikro_5_menit": "Gambar 1 peta cabang sederhana (judul bab di tengah + 3-4 cabang utama) di kertas kosong.",
+          "kebiasaan_harian_tracker": "Buat 1 skema/diagram ringkas untuk topik utama"
         },
         "Outlining & Cornell": {
           "deskripsi_teknik": "Merangkum catatan terstruktur menggunakan format poin hirarki atau sistem kolom catat Cornell (kolom kata kunci, catatan utama, dan ringkasan).",
           "efek_kognitif": "Mendorong pemrosesan informasi secara rapi dan mempermudah ulasan cepat saat persiapan ujian.",
-          "rekomendasi_taktis": "Bagi kertas menjadi 2 kolom: kolom kiri untuk kata kunci/pertanyaan dan kolom kanan untuk catatan penjelasan."
+          "rekomendasi_taktis": "Bagi kertas menjadi 2 kolom: kolom kiri untuk kata kunci/pertanyaan dan kolom kanan untuk catatan penjelasan.",
+          "analisis_level": {
+            "tinggi": "Struktur pencatatan sangat rapi dan sistematis. Pastikan kolom kiri (kata kunci/pertanyaan) benar-benar dimanfaatkan untuk menutup kolom kanan dan menguji diri sendiri.",
+            "sedang": "Sudah menggunakan poin-poin rapi, namun belum menyisakan kolom pertanyaan di sisi kiri. Tambahkan kolom sempit di pinggir kiri catatan khusus berisi pertanyaan kuis untuk diri sendiri.",
+            "rendah": "Catatan masih berupa paragraf padat atau salinan papan tulis tanpa hierarki jelas. Mulai gunakan garis pembagi Cornell sederhana pada 1 mata pelajaran mulai minggu ini."
+          },
+          "leverage_kekuatan": "Format Cornell mengubah buku catatan biasa menjadi alat Active Recall otomatis—cukup tutup bagian kanan dengan kertas dan jawab pertanyaan di kolom kiri.",
+          "dampak_jika_diabaikan": "Membuang banyak waktu mencari informasi penting di tumpukan catatan yang tidak terstruktur saat mendekati ujian.",
+          "langkah_mikro_5_menit": "Tarik garis vertikal di sisi kiri kertas catatanmu hari ini, lalu tulis 3 pertanyaan kunci di kolom kiri tersebut.",
+          "kebiasaan_harian_tracker": "Gunakan format poin hierarki / kolom pertanyaan Cornell"
         },
         "Summarization & Categorization": {
           "deskripsi_teknik": "Menuliskan ulang intisari materi menggunakan kalimat sendiri serta mengelompokkan data berdasarkan kriteria kesamaan.",
           "efek_kognitif": "Menyaring informasi non-esensial dan melatih sintesis data secara ringkas.",
-          "rekomendasi_taktis": "Batasi ringkasan satu bab menjadi maksimal satu lembar kertas dengan fokus hanya pada poin vital."
+          "rekomendasi_taktis": "Batasi ringkasan satu bab menjadi maksimal satu lembar kertas dengan fokus hanya pada poin vital.",
+          "analisis_level": {
+            "tinggi": "Kemampuan menyaring esensi materi sangat tajam. Padukan dengan tabel perbandingan (membandingkan persamaan & perbedaan dua konsep mirip) untuk mencegah tertukar saat ujian.",
+            "sedang": "Sudah terbiasa meringkas, namun sering kali ringkasannya masih terlalu panjang (hampir menyalin ulang buku). Beri batasan ketat: rangkum 1 sub-bab hanya dalam 3-4 kalimat buatan sendiri.",
+            "rendah": "Masih sulit membedakan mana informasi inti dan mana detail tambahan. Latih diri menggunakan teknik '3 Kalimat Inti' di bagian paling bawah setiap halaman catatan."
+          },
+          "leverage_kekuatan": "Pembuatan tabel kategorisasi (misal: jenis, ciri khas, kelebihan, contoh) adalah senjata pamungkas untuk menguasai materi perbandingan.",
+          "dampak_jika_diabaikan": "Otak kewalahan (cognitive overload) karena mencoba mengingat setiap detail kecil tanpa menyaring ide utamanya.",
+          "langkah_mikro_5_menit": "Tulis ringkasan pelajaran hari ini maksimal dalam 3 kalimat menggunakan bahasamu sendiri.",
+          "kebiasaan_harian_tracker": "Tulis ringkasan 3 kalimat inti di akhir sesi belajar"
         }
       }
     },
     "Reading Techniques": {
+      "pilar": "input_ekstraksi",
       "deskripsi": "Prosedur sistematis dalam mengekstraksi informasi dan mempertahankan fokus dari teks bacaan.",
+      "interpretasi_dimensi": {
+        "tinggi": "Peserta adalah pembaca aktif yang strategis—mampu menavigasi teks panjang secara cepat dan menangkap ide pokok tanpa kehilangan fokus.",
+        "sedang": "Mampu membaca materi dengan cukup baik, namun terkadang mata hanya 'melewati baris kalimat' tanpa sadar saat bacaan panjang dan membosankan.",
+        "rendah": "Cara membaca masih pasif dari awal sampai akhir tanpa peta tujuan. Hal ini membuat proses membaca buku paket terasa lama, mengantuk, dan sering harus diulang-ulang."
+      },
       "sub_dimensi": {
         "SQ3R / SQ4R": {
           "deskripsi_teknik": "Menerapkan tahapan membaca terstruktur: Survey (tinjau), Question (tanya), Read (baca), Recite (sebutkan), Review (ulas).",
           "efek_kognitif": "Meningkatkan pemahaman bacaan mendalam dan efisiensi waktu membaca.",
-          "rekomendasi_taktis": "Selalu baca pertanyaan akhir bab terlebih dahulu sebelum mulai membaca teks utama."
+          "rekomendasi_taktis": "Selalu baca pertanyaan akhir bab terlebih dahulu sebelum mulai membaca teks utama.",
+          "analisis_level": {
+            "tinggi": "Prosedur membaca terstruktur sudah sangat mantap. Pertahankan tahap 'Recite' (menyebutkan ulang per sub-bab) karena di situlah nilai kognitif terbesar dari SQ3R berada.",
+            "sedang": "Sering kali hanya melakukan tahap Read (membaca) dan melewatkan Survey atau Recite. Biasakan 2 menit di awal untuk memindai seluruh sub-judul bab sebelum mulai membaca paragraf pertama.",
+            "rendah": "Terbiasa langsung membaca kata pertama tanpa tahu arah bab tersebut. Coba versi ringkasnya: baca rangkuman & soal di akhir bab DULU, baru baca isi bab untuk mencari jawabannya."
+          },
+          "leverage_kekuatan": "Mengubah membaca buku teks yang menjenuhkan menjadi 'misi mencari jawaban' sehingga fokus terjaga dan waktu baca jauh lebih singkat.",
+          "dampak_jika_diabaikan": "Sudah membaca 10 halaman tapi tidak ingat apa inti paragraf pertama karena otak tidak diberi target sebelum membaca.",
+          "langkah_mikro_5_menit": "Sebelum membaca bab baru, baca judul sub-bab dan soal latihan di akhir bab terlebih dahulu selama 2 menit.",
+          "kebiasaan_harian_tracker": "Terapkan tinjau judul & soal akhir bab sebelum membaca"
         },
         "Previewing & Questioning": {
           "deskripsi_teknik": "Membaca sekilas judul, grafik, dan kesimpulan serta merumuskan pertanyaan tebakan sebelum membaca utuh.",
           "efek_kognitif": "Mengaktifkan pengetahuan awal (prior knowledge) dan memberikan arah fokus pembacaan.",
-          "rekomendasi_taktis": "Ubah setiap judul sub-bab menjadi kalimat pertanyaan sebelum paragrafnya dibaca."
+          "rekomendasi_taktis": "Ubah setiap judul sub-bab menjadi kalimat pertanyaan sebelum paragrafnya dibaca.",
+          "analisis_level": {
+            "tinggi": "Sangat efektif memanaskan otak sebelum membaca teks berat. Lanjutkan dengan menebak isi grafik/tabel terlebih dahulu sebelum membaca keterangan teksnya.",
+            "sedang": "Sudah sesekali melihat judul dan gambar, tapi belum mengubahnya menjadi pertanyaan sadar. Biasakan menulis 1 pertanyaan dengan pensil di sebelah judul sub-bab sebelum membaca.",
+            "rendah": "Langsung masuk ke isi teks tanpa pemanasan kognitif. Coba ubah judul sub-bab (misal: 'Faktor Fotosintesis') menjadi pertanyaan ('Apa saja faktor yang memengaruhi fotosintesis?') lalu cari jawabannya."
+          },
+          "leverage_kekuatan": "Otak manusia secara alami lebih peka menangkap informasi saat sedang mencari jawaban atas pertanyaan yang dirumuskannya sendiri.",
+          "dampak_jika_diabaikan": "Pikiran mudah melamun di tengah paragraf panjang karena otak tidak memiliki 'radar pencari' informasi.",
+          "langkah_mikro_5_menit": "Ubah 2 judul sub-bab di buku paketmu hari ini menjadi kalimat tanya sebelum membacanya.",
+          "kebiasaan_harian_tracker": "Ubah judul sub-bab jadi pertanyaan sebelum membaca"
         },
         "Annotation & Skimming": {
           "deskripsi_teknik": "Memberikan garis bawah, stiker penanda, catatan pinggir, serta membaca cepat menyapu halaman untuk ide pokok.",
           "efek_kognitif": "Mempertahankan keterlibatan aktif kinestetik saat membaca teks tebal.",
-          "rekomendasi_taktis": "Tuliskan 2-3 kata rangkuman di margin samping setiap paragraf yang selesai dibaca."
+          "rekomendasi_taktis": "Tuliskan 2-3 kata rangkuman di margin samping setiap paragraf yang selesai dibaca.",
+          "analisis_level": {
+            "tinggi": "Membaca dengan tangan aktif sudah menjadi kebiasaan bagus. Pastikan stabilo tidak melebihi 20% teks dalam satu halaman dan selalu disertai catatan pinggir singkat buatan sendiri.",
+            "sedang": "Mungkin sudah sering menggarisbawahi/stabilo, namun hati-hati jika terlalu banyak kalimat diwarnai tanpa catatan pinggir. Batasi hanya menandai kata kunci lalu tulis komentar 3 kata di tepi halaman.",
+            "rendah": "Cenderung membaca hanya dengan mata tanpa pulpen/pensil di tangan. Pegang pensil saat membaca dan beri tanda bintang (*) pada poin penting atau tanda tanya (?) pada bagian yang masih membingungkan."
+          },
+          "leverage_kekuatan": "Sistem simbol pinggir halaman (* penting, ? belum paham, ! contoh soal) membuat sesi review menjelang ujian menjadi 4x lebih cepat.",
+          "dampak_jika_diabaikan": "Harus membaca ulang seluruh halaman dari awal saat merevisi karena tidak ada penanda struktur ide pokok.",
+          "langkah_mikro_5_menit": "Tulis 2-3 kata inti di pinggir tiap paragraf yang kamu baca hari ini dengan pensil.",
+          "kebiasaan_harian_tracker": "Beri catatan pinggir singkat (2-3 kata) saat membaca"
         }
       }
     },
     "Practice & Problem Solving": {
+      "pilar": "retensi_eksekusi",
       "deskripsi": "Penerapan taktis dalam menyelesaikan soal, evaluasi kesalahan, dan pengondisian situasi ujian.",
+      "interpretasi_dimensi": {
+        "tinggi": "Ketangguhan eksekusi dan mental ujian sangat terlatih. Peserta mampu menerjemahkan pemahaman menjadi akurasi jawaban secara tenang dan sistematis.",
+        "sedang": "Sudah berlatih mengerjakan soal, namun sering kali berhenti di soal bertipe mudah/sedang dan kurang mendalam saat mengevaluasi letak kesalahan.",
+        "rendah": "Kesenjangan antara belajar teori dan latihan soal cukup lebar. Peserta rentan gugup, kehabisan waktu, atau mengulang kesalahan yang sama pada saat ujian berlangsung."
+      },
       "sub_dimensi": {
         "Deliberate Practice": {
           "deskripsi_teknik": "Fokus latihan intensif secara spesifik pada area atau jenis soal yang paling terasa sulit hingga mahir.",
           "efek_kognitif": "Mendorong batas kemampuan kognitif dan memperbaiki kelemahan spesifik.",
-          "rekomendasi_taktis": "Kumpulkan jenis soal yang paling sering membuat Anda salah, lalu kerjakan secara berturut-turut."
+          "rekomendasi_taktis": "Kumpulkan jenis soal yang paling sering membuat Anda salah, lalu kerjakan secara berturut-turut.",
+          "analisis_level": {
+            "tinggi": "Mentalitas latihan terarah sangat kuat—berani menyerang titik kelemahan sendiri. Pastikan diselingi istirahat cukup karena latihan di batas kemampuan membutuhkan energi mental tinggi.",
+            "sedang": "Masih ada kecenderungan menghabiskan waktu di tipe soal yang sudah bisa dikerjakan karena terasa nyaman. Alokasikan 70% waktu latihan khusus untuk 2 tipe soal yang paling dihindari.",
+            "rendah": "Cenderung menghindari tipe soal sulit dan berharap soal itu tidak keluar di ujian. Mulai dari 1 jenis soal yang paling sering salah, pelajari polanya, lalu ulangi 3 variasi soal sejenis hingga lancar."
+          },
+          "leverage_kekuatan": "Satu jam Deliberate Practice pada bab tersulit menghasilkan kenaikan skor ujian lebih besar daripada 5 jam mengulang bab yang sudah dikuasai.",
+          "dampak_jika_diabaikan": "Nilai ujian mandek di angka yang sama terus-menerus karena titik kelemahan utama tidak pernah benar-benar disembuhkan.",
+          "langkah_mikro_5_menit": "Pilih 1 tipe soal yang paling kamu benci/sering salah minggu ini, lalu bedah dan coba kerjakan 2 nomor.",
+          "kebiasaan_harian_tracker": "Latih khusus 2 soal dari tipe yang paling sulit"
         },
         "Worked Examples": {
           "deskripsi_teknik": "Mempelajari langkah-langkah penyelesaian dari contoh soal yang sudah terpecahkan sebelum mencoba mengerjakan soal baru.",
           "efek_kognitif": "Mengurangi beban kerja memori (cognitive load) pada tahap awal pemahaman prosedur.",
-          "rekomendasi_taktis": "Amati 2-3 contoh soal terpecahkan, pahami polanya, baru kemudian kerjakan latihan mandiri."
+          "rekomendasi_taktis": "Amati 2-3 contoh soal terpecahkan, pahami polanya, baru kemudian kerjakan latihan mandiri.",
+          "analisis_level": {
+            "tinggi": "Sangat cerdas memanfaatkan contoh soal terpecahkan untuk memotong waktu belajar prosedur baru. Gunakan teknik 'fading': tutup separuh langkah terakhir dari contoh soal lalu selesaikan sendiri.",
+            "sedang": "Sudah melihat contoh soal, namun sering hanya dibaca sekilas tanpa mencoba menirunya secara tertutup. Setelah paham 1 contoh soal, langsung tutup dan kerjakan ulang soal yang sama dari nol.",
+            "rendah": "Sering langsung menabrak soal sulit tanpa memahami pola penyelesaian dasarnya sehingga cepat frustrasi. Luangkan 5 menit membedah 2 contoh soal lengkap sebelum mulai mengerjakan tugas."
+          },
+          "leverage_kekuatan": "Efek Worked Example sangat ampuh untuk tahap pemula di bab Matematika, Fisika, Kimia, dan Pemrograman agar tidak kehabisan energi kognitif di awal.",
+          "dampak_jika_diabaikan": "Cepat menyerah atau bingung memulai ketika berhadapan dengan bab hitungan yang benar-benar baru.",
+          "langkah_mikro_5_menit": "Pahami 1 contoh soal lengkap di buku, tutup jawabannya, lalu coba kerjakan ulang soal yang sama secara mandiri.",
+          "kebiasaan_harian_tracker": "Bedah 1 contoh soal lalu kerjakan ulang tanpa melihat"
         },
         "Problem Solving & Mixed": {
           "deskripsi_teknik": "Mengerjakan kombinasi variasi soal acak secara langsung tanpa bantuan petunjuk atau kunci jawaban.",
           "efek_kognitif": "Membangun ketangkasan analisis dan kemandirian penyelesaian masalah.",
-          "rekomendasi_taktis": "Kerjakan latihan soal secara acak tanpa melihat rumus di lembar terpisah."
+          "rekomendasi_taktis": "Kerjakan latihan soal secara acak tanpa melihat rumus di lembar terpisah.",
+          "analisis_level": {
+            "tinggi": "Kemandirian memecahkan masalah acak sangat baik. Pertahankan dengan rutin mengerjakan paket latihan komprehensif atau soal olimpiade/UTBK lintas topik.",
+            "sedang": "Mampu mengerjakan soal mandiri jika topiknya sudah jelas, namun masih sering mengintip catatan rumus. Buat sesi khusus 'tanpa lembar rumus' agar otak terbiasa menggali strategi sendiri.",
+            "rendah": "Masih terlalu bergantung pada bantuan rumus terbuka atau contoh di sebelah soal. Mulai latih kemandirian dengan mengerjakan 3 soal acak tanpa bantuan apa pun, meski awalnya terasa lambat."
+          },
+          "leverage_kekuatan": "Melatih 'insting diagnostik'—kemampuan membaca 2 kalimat soal dan langsung tahu alat/rumus mana yang harus diambil dari memori.",
+          "dampak_jika_diabaikan": "Sering mengalami 'blank strategi' di ruang ujian meski sebenarnya hafal rumus-rumusnya.",
+          "langkah_mikro_5_menit": "Kerjakan 3 soal acak dari halaman belakang bab tanpa membuka daftar rumus.",
+          "kebiasaan_harian_tracker": "Kerjakan 3 soal acak tanpa melihat catatan rumus"
         },
         "Error Analysis": {
           "deskripsi_teknik": "Menganalisis kembali letak dan penyebab kesalahan pada tugas atau ujian masa lalu.",
           "efek_kognitif": "Mencegah pengulangan pola kesalahan serupa di masa mendatang.",
-          "rekomendasi_taktis": "Buat buku jurnal kesalahan (Error Log) yang mencatat soal salah, jawaban benar, dan alasan kekeliruannya."
+          "rekomendasi_taktis": "Buat buku jurnal kesalahan (Error Log) yang mencatat soal salah, jawaban benar, dan alasan kekeliruannya.",
+          "analisis_level": {
+            "tinggi": "Sangat matang dalam belajar dari kesalahan—inilah ciri utama pembelajar berprestasi. Kelompokkan kesalahan ke 3 kategori (salah konsep, salah baca soal, salah hitung) agar perbaikannya presisi.",
+            "sedang": "Biasanya melihat jawaban benarnya saja lalu lewat begitu saja tanpa menganalisis akar kesalahannya. Wajib tulis 1 kalimat 'Kenapa tadi aku salah?' di sebelah setiap soal yang keliru.",
+            "rendah": "Kertas ulangan atau latihan yang salah sering langsung disimpan/dilupakan karena rasa kecewa. Ubah cara pandang: setiap kesalahan latihan adalah 'emas gratis' yang menyelamatkan nilaimu di ujian asli."
+          },
+          "leverage_kekuatan": "Meninjau kembali kumpulan Error Analysis pada H-1 ujian jauh lebih efektif meningkatkan nilai daripada membaca ulang seluruh buku paket.",
+          "dampak_jika_diabaikan": "Terus-menerus jatuh di lubang kesalahan yang sama (misal salah tanda minus atau salah konversi satuan) dari satu ujian ke ujian berikutnya.",
+          "langkah_mikro_5_menit": "Ambil 2 soal yang salah dari tugas/ulangan terakhir, lalu tulis penyebab spesifik kenapa bisa salah.",
+          "kebiasaan_harian_tracker": "Bedah & catat penyebab setiap soal latihan yang salah"
         },
         "Exam Simulation": {
           "deskripsi_teknik": "Melakukan simulasi kondisi ujian lengkap dengan durasi waktu ketat, keheningan, dan tanpa catatan.",
           "efek_kognitif": "Melatih desensitisasi kecemasan ujian dan manajemen alokasi waktu ujian riil.",
-          "rekomendasi_taktis": "Pasang timer pengatur waktu dan jauhkan ponsel saat mengerjakan paket try-out."
+          "rekomendasi_taktis": "Pasang timer pengatur waktu dan jauhkan ponsel saat mengerjakan paket try-out.",
+          "analisis_level": {
+            "tinggi": "Kesiapan mental dan manajemen tempo ujian sangat baik. Pertahankan minimal 1x simulasi penuh setiap H-3 sebelum ujian penting untuk menjaga ritme dan ketenangan.",
+            "sedang": "Latihan soal sering dikerjakan santai sambil diselingi melihat ponsel atau tanpa batas waktu. Mulailah memasang timer ketat (misal 15 menit untuk 10 soal) agar otak terbiasa dengan tekanan waktu.",
+            "rendah": "Peserta jarang membiasakan diri dengan atmosfer ujian sebelum hari-H, sehingga mudah gugup atau kehabisan waktu. Mulailah simulasi mini 15 menit dengan meja bersih dan timer menyala."
+          },
+          "leverage_kekuatan": "Menurunkan kecemasan ujian secara fisiologis karena otak sudah merasa 'akrab' dengan tekanan waktu sebelum masuk ruang ujian sungguhan.",
+          "dampak_jika_diabaikan": "Panik saat melihat jam ujian, terjebak terlalu lama di satu soal sulit, dan kehabisan waktu untuk nomor-nomor terakhir yang sebenarnya mudah.",
+          "langkah_mikro_5_menit": "Pasang timer 10 menit, jauhkan ponsel, dan kerjakan 5 soal latihan seolah sedang di ruang ujian.",
+          "kebiasaan_harian_tracker": "Lakukan mini-simulasi ujian bertimer (10-15 menit)"
         }
       }
     },
     "Time Management": {
+      "pilar": "regulasi_kontrol",
       "deskripsi": "Pengaturan ritme kerja kognitif, alokasi jam belajar, dan pembagian interval istirahat.",
+      "interpretasi_dimensi": {
+        "tinggi": "Disiplin ritme belajar dan pengelolaan energi fokus sangat terjaga. Peserta tahu kapan harus fokus penuh dan kapan harus beristirahat sebelum kelelahan mental.",
+        "sedang": "Jadwal belajar mulai terbentuk, namun masih mudah buyar oleh distraksi gawai, rasa lelah, atau perubahan kegiatan mendadak.",
+        "rendah": "Aktivitas belajar belum memiliki pagar waktu yang jelas—sering tertunda tanpa sadar atau justru dipaksakan terus-menerus hingga jenuh dan tidak efektif."
+      },
       "sub_dimensi": {
         "Pomodoro Technique": {
           "deskripsi_teknik": "Menerapkan sesi belajar fokus berdurasi pendek (misal 25 menit) yang diselingi istirahat singkat (5 menit).",
           "efek_kognitif": "Menjaga kesegaran otak dan mencegah kelelahan mental akibat fokus terlalu lama.",
-          "rekomendasi_taktis": "Gunakan aplikasi pengatur waktu Pomodoro dan patuhi interval istirahat secara ketat."
+          "rekomendasi_taktis": "Gunakan aplikasi pengatur waktu Pomodoro dan patuhi interval istirahat secara ketat.",
+          "analisis_level": {
+            "tinggi": "Pengaturan siklus fokus-istirahat sangat baik. Jika sedang masuk kondisi 'deep flow' pada soal analisis, boleh sesuaikan menjadi ritme 40/10 menit asal jeda tetap dijaga.",
+            "sedang": "Pernah mencoba timer fokus, namun saat jeda 5 menit sering kebablasan membuka media sosial sampai 30 menit. Aturan emas: saat jeda 5 menit, JANGAN sentuh ponsel—minum air atau regangkan badan saja.",
+            "rendah": "Sering merasa berat memulai belajar karena membayangkan durasi panjang. Gunakan Pomodoro versi pemula (20 menit fokus + 5 menit istirahat) dengan ponsel ditaruh di luar jangkauan tangan."
+          },
+          "leverage_kekuatan": "Senjata paling efektif untuk menghancurkan rasa malas memulai (prokrastinasi)—otak jauh lebih mudah menyetujui 'fokus 20 menit saja' daripada 'belajar sampai malam'.",
+          "dampak_jika_diabaikan": "Fokus cepat pecah, sering mengecek notifikasi setiap 3 menit, dan belajar 2 jam terasa seperti cuma efektif 20 menit.",
+          "langkah_mikro_5_menit": "Pasang timer 20 menit hari ini, taruh ponsel dalam mode hening di ruangan lain, dan fokus hanya pada 1 tugas.",
+          "kebiasaan_harian_tracker": "Selesaikan minimal 2 sesi Pomodoro tanpa distraksi ponsel"
         },
         "Time Blocking": {
           "deskripsi_teknik": "Memblokir alokasi jam tertentu pada kalender harian khusus untuk subjek tertentu tanpa gangguan.",
           "efek_kognitif": "Meminimalkan kebingungan keputusan (decision fatigue) terkait materi apa yang harus dipelajari.",
-          "rekomendasi_taktis": "Tentukan jam pasti di agenda harian untuk belajar dan perlakukan sebagai janji penting."
+          "rekomendasi_taktis": "Tentukan jam pasti di agenda harian untuk belajar dan perlakukan sebagai janji penting.",
+          "analisis_level": {
+            "tinggi": "Struktur kalender belajar sangat terencana. Pastikan selalu menyisakan 1 blok waktu 'penyangga' (buffer time) per minggu untuk menampung tugas mendadak tanpa merusak jadwal utama.",
+            "sedang": "Biasanya hanya punya niat belajar di jam tertentu tanpa menuliskan mapel spesifik apa yang mau dikerjakan. Tulis detailnya sejak malam sebelumnya (misal: '19.30-20.00: Latihan Matematika Bab 3').",
+            "rendah": "Waktu belajar bergantung sepenuhnya pada sisa waktu luang dan mood. Tetapkan satu 'Jam Sakral' minimal 30 menit di jam yang sama setiap hari agar terbentuk otomatisasi kebiasaan."
+          },
+          "leverage_kekuatan": "Menghilangkan drama 'nanti habis ini belajar deh' karena jadwal sudah ditentukan sebelumnya secara objektif.",
+          "dampak_jika_diabaikan": "Waktu sore dan malam habis tanpa sadar untuk hiburan, lalu baru panik saat larut malam.",
+          "langkah_mikro_5_menit": "Tulis jadwal spesifik 1 blok waktu 30 menit untuk besok lengkap dengan nama mata pelajarannya.",
+          "kebiasaan_harian_tracker": "Patuhi 1 blok jadwal belajar tetap yang sudah ditulis"
         },
         "Study Sprint & Breaks": {
           "deskripsi_teknik": "Sesi belajar intensif berdurasi sedang diimbangi aturan istirahat terencana untuk peregangan fisik.",
           "efek_kognitif": "Menjaga stamina kognitif serta stabilitas mood sepanjang hari.",
-          "rekomendasi_taktis": "Lakukan gerakan fisik atau peregangan ringan saat jeda istirahat untuk melancarkan sirkulasi."
+          "rekomendasi_taktis": "Lakukan gerakan fisik atau peregangan ringan saat jeda istirahat untuk melancarkan sirkulasi.",
+          "analisis_level": {
+            "tinggi": "Kesadaran menjaga stamina fisik-kognitif sangat baik. Pertahankan jeda aktif (berjalan, minum air, melihat jauh ke luar jendela) karena oksigenasi otak mempercepat penyimpanan memori.",
+            "sedang": "Sudah mengambil jeda istirahat, namun sering kali jedanya dipakai menatap layar ponsel yang justru tetap melelahkan otak. Ganti istirahat layar dengan istirahat fisik 5 menit.",
+            "rendah": "Cenderung memaksakan duduk terus tanpa jeda sampai lelah atau justru berhenti terlalu lama. Bangun dari kursi setiap 30-45 menit untuk peregangan ringan selama 3-5 menit."
+          },
+          "leverage_kekuatan": "Menjaga mood tetap stabil dan mencegah sakit kepala/mengantuk saat menghadapi minggu ujian yang padat.",
+          "dampak_jika_diabaikan": "Penurunan tajam kualitas konsentrasi setelah 1 jam belajar (otak terasa 'penuh' dan mudah emosi).",
+          "langkah_mikro_5_menit": "Berdiri dari kursi setelah 30 menit belajar, lakukan peregangan bahu 2 menit, dan minum segelas air putih.",
+          "kebiasaan_harian_tracker": "Ambil jeda fisik/peregangan 5 menit tanpa layar gadget"
         }
       }
     },
     "Monitoring & Metakognisi": {
+      "pilar": "regulasi_kontrol",
       "deskripsi": "Prosedur mengawasi, menilai, dan merefleksikan sejauh mana efektivitas dan pemahaman belajar telah dicapai.",
+      "interpretasi_dimensi": {
+        "tinggi": "Kesadaran metakognitif sangat matang—peserta memiliki 'kompas internal' yang akurat untuk tahu bagian mana yang sudah dikuasai dan bagian mana yang butuh perbaikan segera.",
+        "sedang": "Peserta cukup sadar saat menemui kesulitan besar, tetapi belum memiliki pencatatan sistematis untuk memantau kemajuan topik dari minggu ke minggu.",
+        "rendah": "Belajar masih berjalan secara autopilot tanpa pengecekan pemahaman di tengah jalan. Risiko salah perkiraan kesiapan ujian tergolong tinggi."
+      },
       "sub_dimensi": {
         "Self-questioning": {
           "deskripsi_teknik": "Memeriksa pemahaman pribadi melalui pertanyaan reflektif mandiri di tengah-tengah sesi belajar.",
           "efek_kognitif": "Mencegah ilusi pemahaman (illusion of competence) saat sekadar membaca.",
-          "rekomendasi_taktis": "Tanyakan pada diri sendiri di tengah membaca: 'Apakah saya bisa menjelaskan paragraf ini tanpa mengintip?'."
+          "rekomendasi_taktis": "Tanyakan pada diri sendiri di tengah membaca: 'Apakah saya bisa menjelaskan paragraf ini tanpa mengintip?'.",
+          "analisis_level": {
+            "tinggi": "Radar pengecekan pemahaman diri sangat tajam. Kembangkan dengan pertanyaan evaluasi strategi di akhir sesi: 'Teknik belajar apa yang paling berhasil untukku hari ini?'",
+            "sedang": "Pengecekan diri baru dilakukan jika muncul soal yang tidak bisa dijawab. Biasakan berhenti sebentar di tengah sesi baca untuk mengetes kejujuran pemahaman sendiri.",
+            "rendah": "Sering terus membaca atau mengerjakan tugas tanpa sadar apakah materinya benar-benar masuk ke otak. Tempel sticky note di meja bertuliskan: 'Sudah benar-benar paham, atau cuma familiar?'"
+          },
+          "leverage_kekuatan": "Menjadi rem darurat seketika saat otak mulai masuk ke mode membaca pasif atau melamun.",
+          "dampak_jika_diabaikan": "Merasa sudah selesai belajar berjam-jam, padahal separuh materinya belum benar-benar dipahami.",
+          "langkah_mikro_5_menit": "Di akhir sesi belajar hari ini, tanyakan pada diri sendiri: 'Bagian mana yang masih paling bikin bingung?' lalu tandai.",
+          "kebiasaan_harian_tracker": "Cek diri di akhir sesi: 'Apa yang masih belum paham?'"
         },
         "Error Log & Tracking": {
           "deskripsi_teknik": "Mencatat dan memantau riwayat topik yang belum dikuasai dalam jurnal khusus secara berkala.",
           "efek_kognitif": "Memberikan gambaran terukur mengenai kemajuan belajar pribadi.",
-          "rekomendasi_taktis": "Bikin daftar centang (checklist) bab yang belum paham dan perbarui statusnya setiap minggu."
+          "rekomendasi_taktis": "Bikin daftar centang (checklist) bab yang belum paham dan perbarui statusnya setiap minggu.",
+          "analisis_level": {
+            "tinggi": "Pelacakan kemajuan sangat sistematis dan terukur. Gunakan kode warna lampu lalu lintas (Merah = belum paham, Kuning = ragu, Hijau = mantap) agar prioritas belajar sebelum ujian langsung terlihat dalam 5 detik.",
+            "sedang": "Tahu secara samar bab mana yang lemah, tetapi hanya disimpan di kepala tanpa ditulis. Pindahkan ke 1 lembar checklist daftar bab agar fokus belajar selalu tertuju pada area 'Merah'.",
+            "rendah": "Belum memiliki peta pelacakan kemajuan materi. Buat daftar isi bab sederhana di halaman depan buku tulis lalu beri tanda centang atau silang di setiap sub-bab setelah berlatih."
+          },
+          "leverage_kekuatan": "Memberikan rasa kendali psikologis dan bukti nyata kemajuan belajar yang langsung meningkatkan motivasi internal.",
+          "dampak_jika_diabaikan": "Bingung harus mulai belajar dari mana saat minggu ujian tiba karena tidak tahu peta kekuatan dan kelemahan sendiri.",
+          "langkah_mikro_5_menit": "Buat daftar 5 sub-bab ujian terdekat dan beri tanda warna (Hijau/Kuning/Merah) sesuai tingkat penguasaanmu saat ini.",
+          "kebiasaan_harian_tracker": "Perbarui checklist status bab (Merah/Kuning/Hijau)"
         },
         "Confidence Rating": {
           "deskripsi_teknik": "Menilai tingkat kepastian dan keyakinan atas keakuratan jawaban sebelum mengumpulkannya.",
           "efek_kognitif": "Mengasah kalibrasi metakognitif antara apa yang dirasa tahu dengan apa yang benar-benar diketahui.",
-          "rekomendasi_taktis": "Beri skala keyakinan 1-3 pada tiap nomor soal latihan untuk menandai nomor yang butuh ulasan ulang."
+          "rekomendasi_taktis": "Beri skala keyakinan 1-3 pada tiap nomor soal latihan untuk menandai nomor yang butuh ulasan ulang.",
+          "analisis_level": {
+            "tinggi": "Kalibrasi keyakinan diri sangat akurat. Perhatikan khusus kategori 'Yakin Benar tapi Ternyata Salah' (Hypercorrection Effect)—mengkoreksi kesalahan jenis ini menghasilkan lonjakan memori paling kuat.",
+            "sedang": "Sudah memiliki perkiraan soal mana yang ragu, namun belum ditandai secara eksplisit saat latihan. Biasakan menulis angka 1 (nebak), 2 (ragu), atau 3 (yakin) kecil di samping nomor soal sebelum cek kunci.",
+            "rendah": "Sering menebak jawaban latihan lalu lupa bahwa nomor itu sebenarnya hanya kebetulan benar. Dengan memberi tanda 'Tebak/Ragu', nomor yang kebetulan benar tetap akan masuk daftar belajar ulang."
+          },
+          "leverage_kekuatan": "Mencegah 'keberuntungan palsu' saat latihan pilihan ganda—jika jawaban benar tapi ditandai 'Ragu', berarti materi itu tetap wajib diulas kembali.",
+          "dampak_jika_diabaikan": "Terlalu percaya diri pada konsep yang ternyata keliru (overconfidence) atau sebaliknya terlalu ragu pada jawaban sendiri yang sudah benar.",
+          "langkah_mikro_5_menit": "Pada 5 soal latihan hari ini, tulis kode Y (Yakin) atau R (Ragu) di samping jawabanmu sebelum mengecek kunci.",
+          "kebiasaan_harian_tracker": "Beri tanda Yakin/Ragu di tiap soal latihan sebelum cek kunci"
         }
       }
     }
+  },
+  "resep_mata_pelajaran": [
+    {
+      "id": "hitungan_logika",
+      "nama": "Materi Hitungan, Logika, & Pemecahan Masalah",
+      "contoh_mapel": "Matematika, Fisika, Kimia Hitungan, Akuntansi, Statistika, Pemrograman",
+      "sub_dimensi_kunci": [
+        "Worked Examples",
+        "Deliberate Practice",
+        "Self-Explanation",
+        "Error Analysis",
+        "Interleaving"
+      ],
+      "deskripsi_status": {
+        "tinggi": "Profil teknikmu sangat kompatibel untuk menaklukkan mata pelajaran eksakta dan logika. Tantangan selanjutnya adalah kecepatan tempo lewat simulasi waktu dan latihan soal campuran lintas bab.",
+        "sedang": "Cukup siap mengikuti pelajaran hitungan dasar, namun berisiko melambat atau tersandung pada soal modifikasi. Perkuat tahap analisis kesalahan (Error Analysis) dan latihan mandiri tanpa melihat contoh.",
+        "rendah": "Mata pelajaran hitungan cenderung terasa berat karena strategi utamanya belum terbangun. Jangan menghafal rumus mati; mulai selalu dari membedah 2 contoh soal lengkap lalu meniru prosedurnya tanpa mengintip."
+      },
+      "kombinasi_teknik_rekomendasi": "Worked Examples (pahami pola) -> Self-Explanation (tulis alasan tiap baris) -> Deliberate Practice pada soal sulit -> Error Analysis.",
+      "kesalahan_umum": "Hanya membaca ulang rumus dan melihat contoh soal sambil mengangguk paham tanpa pernah mencobanya sendiri di atas kertas."
+    },
+    {
+      "id": "padat_hafalan",
+      "nama": "Materi Padat Konsep, Istilah, & Hafalan",
+      "contoh_mapel": "Biologi, Geografi, Sejarah, PPKn, Bahasa Asing, Anatomi/Kedokteran, Hukum",
+      "sub_dimensi_kunci": [
+        "Active Recall",
+        "Flashcards",
+        "Spaced Repetition",
+        "Mind / Concept Mapping",
+        "Free Recall & Blurting"
+      ],
+      "deskripsi_status": {
+        "tinggi": "Sangat siap menguasai materi bervolume besar dalam jangka panjang. Pastikan tetap menyelipkan analogi agar hafalan tidak kaku saat bertemu soal penalaran.",
+        "sedang": "Mampu mengingat materi untuk jangka pendek, tetapi berisiko lupa sebagian besar istilah saat ujian akhir semester. Kunci utamanya adalah menambah pengulangan berjarak (H+1, H+3, H+7).",
+        "rendah": "Beban hafalan sering terasa menumpuk dan cepat menguap. Segera ganti kebiasaan membaca ulang berulang-ulang dengan Flashcards dan sesi tutup buku (Active Recall) berdurasi singkat setiap hari."
+      },
+      "kombinasi_teknik_rekomendasi": "Mind Mapping (lihat gambaran besar) -> Flashcards/Active Recall (uji ingatan tertutup) -> Spaced Repetition (jadwal ulang H+1, H+3, H+7).",
+      "kesalahan_umum": "Membaca buku paket berulang kali sambil menstabilo hampir seluruh paragraf satu malam sebelum ulangan."
+    },
+    {
+      "id": "bacaan_analisis",
+      "nama": "Materi Bacaan Panjang, Esai, & Analisis Kasus",
+      "contoh_mapel": "Bahasa Indonesia, Sosiologi, Ekonomi, Sastra, Manajemen, Jurnal Ilmiah",
+      "sub_dimensi_kunci": [
+        "SQ3R / SQ4R",
+        "Feynman Technique",
+        "Summarization & Categorization",
+        "Elaborative Interrogation",
+        "Outlining & Cornell"
+      ],
+      "deskripsi_status": {
+        "tinggi": "Unggul dalam mengekstraksi argumen dari teks tebal dan menyusunnya menjadi pemikiran kritis yang terstruktur. Sangat siap untuk tugas esai, debat, dan soal studi kasus.",
+        "sedang": "Mampu menangkap isi teks secara umum, namun terkadang masih bingung menyusun jawaban uraian yang tajam. Biasakan membuat ringkasan 3 kalimat dengan bahasa sendiri setelah membaca.",
+        "rendah": "Teks panjang mudah membuat mengantuk atau sulit ditarik intisarinya. Terapkan teknik membaca berarah (ubah judul jadi pertanyaan dulu) dan tulis catatan pinggir 2-3 kata di tiap paragraf."
+      },
+      "kombinasi_teknik_rekomendasi": "Previewing & Questioning -> Annotation pinggir halaman -> Outlining/Cornell -> Feynman Technique (jelaskan argumen utama dengan bahasa sendiri).",
+      "kesalahan_umum": "Membaca dari halaman pertama sampai terakhir secara pasif tanpa tujuan pertanyaan dan menyalin mentah definisi buku saat menjawab esai."
+    }
+  ],
+  "roadmap_30_hari_template": {
+    "pengantar": "Perubahan kebiasaan belajar tidak terjadi dalam semalam. Program 4 minggu ini disusun otomatis dari 3 area terlemah (Bottom 3) dan pola diagnosa profilmu. Fokus hanya pada SATU target mikro per minggu agar otak tidak kewalahan.",
+    "minggu": [
+      {
+        "nomor": 1,
+        "judul": "Minggu 1: Menutup Kebocoran Terbesar & Menata Ritme",
+        "fokus_peran": "Target Prioritas #1 (dari Bottom 3) + Pembentukan Jam Belajar Tetap",
+        "target_keberhasilan": "Melakukan langkah mikro harian minimal 5 hari dalam seminggu tanpa menuntut hasil sempurna."
+      },
+      {
+        "nomor": 2,
+        "judul": "Minggu 2: Aktivasi Memori & Penghapusan Kebiasaan Pasif",
+        "fokus_peran": "Target Prioritas #2 (dari Bottom 3) + Penerapan Immediate Fix Blind Spot",
+        "target_keberhasilan": "Menggeser minimal 30% durasi membaca/mencatat pasif menjadi aktivitas uji ingatan aktif."
+      },
+      {
+        "nomor": 3,
+        "judul": "Minggu 3: Pendalaman & Penggabungan Teknik Unggulan",
+        "fokus_peran": "Target Prioritas #3 (dari Bottom 3) + Integrasi dengan Senjata Utama (Top 1)",
+        "target_keberhasilan": "Mampu mengombinasikan 1 teknik baru dengan teknik terkuat yang sudah dimiliki pada 2 mata pelajaran utama."
+      },
+      {
+        "nomor": 4,
+        "judul": "Minggu 4: Kalibrasi, Simulasi, & Evaluasi Kemajuan",
+        "fokus_peran": "Audit Error Log + Mini Exam Simulation (15-20 menit bertimer)",
+        "target_keberhasilan": "Merasakan peningkatan akurasi ingatan, berkurangnya kepanikan saat berhadapan dengan soal acak, dan tersusunnya jadwal revisi mandiri."
+      }
+    ]
   },
   "norma_kategori": [
     {
       "skor_indeks_persen": "81% - 100%",
       "t_score": "T ≥ 63",
       "kategori": "Sangat Tinggi (Mastery)",
-      "deskripsi": "Teknik ini menjadi senjata utama yang sangat sering dan efektif digunakan siswa secara konsisten.",
+      "deskripsi": "Teknik ini menjadi senjata utama yang sangat sering dan efektif digunakan peserta secara konsisten.",
       "tindakan": "Pertahankan penerapan teknik ini dan kombinasikan dengan strategi canggih lainnya."
     },
     {
@@ -213,25 +910,57 @@
       "t_score": "45 ≤ T < 55",
       "kategori": "Sedang (Emerging)",
       "deskripsi": "Teknik kadang digunakan, namun belum konsisten atau belum dioptimalkan secara penuh.",
-      "tindakan": "Berikan panduan taktis agar siswa lebih percaya diri menerapkan teknik ini."
+      "tindakan": "Berikan panduan taktis agar peserta lebih percaya diri menerapkan teknik ini."
     },
     {
       "skor_indeks_persen": "21% - 40%",
       "t_score": "37 ≤ T < 45",
       "kategori": "Rendah (Underused)",
-      "deskripsi": "Jarang diterapkan; siswa mungkin belum menguasai prosedur teknis penggunaannya.",
+      "deskripsi": "Jarang diterapkan; peserta mungkin belum menguasai prosedur teknis penggunaannya.",
       "tindakan": "Perlu pembekalan atau coaching taktis untuk mengenalkan manfaat teknik ini."
     },
     {
       "skor_indeks_persen": "0% - 20%",
       "t_score": "T < 37",
       "kategori": "Sangat Rendah (Absent)",
-      "deskripsi": "Teknik tidak pernah digunakan atau dianggap tidak efektif oleh siswa.",
+      "deskripsi": "Teknik tidak pernah digunakan atau dianggap tidak efektif oleh peserta.",
       "tindakan": "Evaluasi alasan ketidakgunaan dan kenalkan secara bertahap jika relevan."
     }
   ],
   "protokol_coaching_remediasi": {
-    "cut_off_retrieval_practice": "Jika skor Indeks Retrieval & Memory < 60%, siswa wajib mengikuti coaching teknik uji ingatan aktif (Active Recall & Flashcards).",
-    "cut_off_spacing": "Jika skor Indeks Spacing < 50%, siswa berisiko tinggi melakukan Sistem Kebut Semalam (SKS) dan membutuhkan pendampingan pembuatan jadwal revisi bertahap."
+    "cut_off_retrieval_practice": "Jika skor Indeks Retrieval & Memory < 60%, peserta wajib mengikuti coaching teknik uji ingatan aktif (Active Recall, Blurting, & Flashcards) agar tidak terjebak ilusi pemahaman.",
+    "cut_off_spacing": "Jika skor Indeks Spacing < 50%, peserta berisiko tinggi melakukan Sistem Kebut Semalam (SKS) dan membutuhkan pendampingan pembuatan jadwal revisi bertahap (H+1, H+3, H+7).",
+    "matriks_intervensi": {
+      "darurat": {
+        "level": "Prioritas 1 — Coaching Remediasi Terstruktur",
+        "warna": "#dc2626",
+        "kriteria": "Terdeteksi cut-off kritis pada Retrieval (<60%), Spacing (<50%), atau Indeks Global <50%.",
+        "agenda_sesi": [
+          "Sesi 1 (Audit Kebiasaan): Membedah cara belajar minggu lalu dan mengidentifikasi pemicu prokrastinasi atau belajar pasif.",
+          "Sesi 2 (Instalasi 2 Teknik Inti): Praktik langsung Active Recall & jadwal Spaced Repetition menggunakan buku pelajaran asli peserta.",
+          "Sesi 3 (Pendampingan 14 Hari): Pemantauan Habit Tracker bersama guru BK / wali kelas / orang tua."
+        ]
+      },
+      "penguatan": {
+        "level": "Prioritas 2 — Penguatan & Penghapusan Blind Spot",
+        "warna": "#d97706",
+        "kriteria": "Fondasi utama cukup aman, namun masih ditemukan 1-2 Blind Spot lintas dimensi atau skor Pilar belum merata.",
+        "agenda_sesi": [
+          "Sesi Fokus Blind Spot: Menutup kesenjangan spesifik antara Input, Elaborasi, dan Eksekusi soal.",
+          "Penerapan Error Log & Confidence Rating selama 3 minggu untuk meningkatkan ketelitian ujian.",
+          "Evaluasi hasil ulangan harian berikutnya guna memvalidasi peningkatan efisiensi waktu belajar."
+        ]
+      },
+      "akselerasi": {
+        "level": "Jalur Akselerasi — Optimalisasi & Pengayaan Prestasi",
+        "warna": "#059669",
+        "kriteria": "Tidak memerlukan remediasi darurat; repertoar teknik belajar sudah kuat dan seimbang.",
+        "agenda_sesi": [
+          "Integrasi Lanjutan: Menggabungkan Interleaving + Deliberate Practice + Exam Simulation untuk target ujian kompetitif (Olimpiade, UTBK/SNBT, Beasiswa).",
+          "Peer-Tutoring: Melibatkan peserta sebagai mentor sebaya untuk mempertajam penguasaan konseptual (Teaching Others).",
+          "Manajemen Keseimbangan Hidup: Memastikan efisiensi belajar dimanfaatkan untuk tidur berkualitas, olahraga, dan pengembangan proyek minat."
+        ]
+      }
+    }
   }
 }
