@@ -833,6 +833,21 @@
     </div>
   </div>
 
+  <!-- Banner Indikator Uji Demo (Hanya tampil jika ?demo=1 / ?demo=risk / ?demo=invalid, tidak ikut tercetak PDF) -->
+  <div id="demo-mode-banner" class="no-print" style="display: none; background-color: #fffbeb; border-bottom: 2px solid #f59e0b; padding: 10px 0;">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; max-width: 1040px; margin: 0 auto; padding: 0 16px; font-size: 0.82rem; color: #92400e;">
+      <div>
+        <strong>MODE UJI DEMO AKTIF</strong> — Menggunakan data simulasi dummy. Pengiriman data ke Spreadsheet (GAS) dinonaktifkan.
+      </div>
+      <div style="display: flex; gap: 6px; align-items: center;">
+        <span style="font-weight: 700;">Skenario:</span>
+        <a href="?demo=1" style="background: #0f766e; color: #ffffff; text-decoration: none; padding: 4px 10px; border-radius: 5px; font-weight: 700;">Valid (Default)</a>
+        <a href="?demo=risk" style="background: #d97706; color: #ffffff; text-decoration: none; padding: 4px 10px; border-radius: 5px; font-weight: 700;">Risk Flag</a>
+        <a href="?demo=invalid" style="background: #be123c; color: #ffffff; text-decoration: none; padding: 4px 10px; border-radius: 5px; font-weight: 700;">Invalid</a>
+      </div>
+    </div>
+  </div>
+
   <main class="container" style="padding: 32px 16px;">
     <div id="report-paper" class="report-paper">
 
@@ -1123,7 +1138,89 @@
         .replace(/"/g, "&quot;");
     }
 
+    /**
+     * Generator Jawaban Dummy untuk Mode Uji Demo (?demo=1 / ?demo=risk / ?demo=invalid)
+     * Membaca langsung struktur soal.json agar sinkron dengan KU2_Scoring tanpa menyentuh GAS/Spreadsheet
+     */
+    function generateDemoAnswers(soalData, mode) {
+      const dummyAnswers = {};
+      if (!soalData || !Array.isArray(soalData.questions)) return dummyAnswers;
+
+      const targetEthicalByDim = mode === "risk"
+        ? {
+            "Kejujuran": 6,
+            "Keandalan": 7,
+            "Kepatuhan Aturan": 5,
+            "Risiko Perilaku Kontra-produktif": 4
+          }
+        : {
+            "Kejujuran": 9,
+            "Keandalan": 8,
+            "Kepatuhan Aturan": 7,
+            "Risiko Perilaku Kontra-produktif": 8
+          };
+
+      const dimCounter = {};
+      const questionMap = new Map(soalData.questions.map(q => [q.id, q]));
+
+      // 1. Item 1 - 40 (4 Dimensi Utama)
+      for (let i = 1; i <= 40; i++) {
+        const q = questionMap.get(i);
+        if (!q || !Array.isArray(q.options) || q.options.length === 0) continue;
+
+        const dim = q.dimensi;
+        dimCounter[dim] = (dimCounter[dim] || 0) + 1;
+        const targetCount = targetEthicalByDim[dim] !== undefined ? targetEthicalByDim[dim] : 8;
+        const wantEthical = dimCounter[dim] <= targetCount;
+
+        const matchedOpt = q.options.find(opt => Boolean(opt.is_ethical) === wantEthical) || q.options[0];
+        dummyAnswers[i] = matchedOpt.code;
+      }
+
+      // 2. Item 41 - 45 (Lie Scale Index / LSI)
+      const targetLieCount = mode === "invalid" ? 4 : 1;
+      for (let i = 41; i <= 45; i++) {
+        const q = questionMap.get(i);
+        if (!q || !Array.isArray(q.options) || q.options.length === 0) continue;
+
+        const wantLie = (i - 40) <= targetLieCount;
+        const matchedOpt = q.options.find(opt => Boolean(opt.is_lie) === wantLie) || q.options[0];
+        dummyAnswers[i] = matchedOpt.code;
+      }
+
+      // 3. Item 46 - 50 (Consistency Check Index / CCI)
+      const pairs = (typeof KU2_Scoring !== "undefined" && Array.isArray(KU2_Scoring.consistencyPairs))
+        ? KU2_Scoring.consistencyPairs
+        : [
+            { itemCross: 46, itemTarget: 5 },
+            { itemCross: 47, itemTarget: 14 },
+            { itemCross: 48, itemTarget: 23 },
+            { itemCross: 49, itemTarget: 32 },
+            { itemCross: 50, itemTarget: 10 }
+          ];
+
+      pairs.forEach(pair => {
+        const qCross = questionMap.get(pair.itemCross);
+        const qTarget = questionMap.get(pair.itemTarget);
+        if (!qCross || !qTarget) return;
+
+        const targetCode = dummyAnswers[pair.itemTarget];
+        const targetOpt = qTarget.options.find(opt => opt.code === targetCode);
+        const targetEthical = targetOpt ? Boolean(targetOpt.is_ethical) : true;
+
+        const matchedCross = qCross.options.find(opt => Boolean(opt.is_ethical) === targetEthical) || qCross.options[0];
+        dummyAnswers[pair.itemCross] = matchedCross.code;
+      });
+
+      return dummyAnswers;
+    }
+
     document.addEventListener("DOMContentLoaded", async () => {
+      // 0. Deteksi Mode Uji Demo via Link Rahasia (?demo=1 | ?demo=risk | ?demo=invalid)
+      const urlParams = new URLSearchParams(window.location.search);
+      const demoParam = urlParams.get("demo");
+      const isDemoMode = ["1", "risk", "invalid"].includes(demoParam);
+
       // 1. Kop Laporan
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -1135,8 +1232,23 @@
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 2. Data Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && PATS_AUTH.getSession) ? PATS_AUTH.getSession() : null;
+      // 2. Data Peserta (Gunakan Dummy jika Mode Demo Aktif)
+      let user = (typeof PATS_AUTH !== "undefined" && PATS_AUTH.getSession) ? PATS_AUTH.getSession() : null;
+
+      if (isDemoMode) {
+        const demoBanner = document.getElementById("demo-mode-banner");
+        if (demoBanner) demoBanner.style.display = "block";
+
+        user = {
+          nama_lengkap: "Budi Santoso (Peserta Demo)",
+          kode_akses: `DEMO-KU2-${demoParam.toUpperCase()}`,
+          jenis_kelamin: "Laki-laki",
+          asal_instansi: "PT Simulasi Integritas Nusantara",
+          asal_kabupaten: "Kota Makassar",
+          asal_provinsi: "Sulawesi Selatan"
+        };
+      }
+
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
         document.getElementById("r-kode").innerText = user.kode_akses || user.kode_kegiatan || "-";
@@ -1154,7 +1266,7 @@
 
       // 3. Muat Data Jawaban, Soal, dan Rubrik KU2
       const rawAnswers = sessionStorage.getItem("pats_answers_KU2");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -1165,11 +1277,19 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
 
+        // Inject jawaban dummy saat mode demo aktif (tanpa menyentuh sessionStorage asli)
+        if (isDemoMode) {
+          answers = generateDemoAnswers(soalData, demoParam);
+        }
+
         // 4. Evaluasi Scoring Engine v2.0
         const result = KU2_Scoring.evaluate(answers, soalData, rubrikData);
 
-        if (user && typeof KU2_Scoring.sendRekapToGAS === "function") {
+        // Kirim rekap ke GAS HANYA jika BUKAN mode demo
+        if (!isDemoMode && user && typeof KU2_Scoring.sendRekapToGAS === "function") {
           KU2_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info(`[KU2 DEMO MODE: ?demo=${demoParam}] Pengiriman rekap ke Spreadsheet (GAS) dinonaktifkan.`);
         }
 
         // Metadata & Penanggung Jawab
