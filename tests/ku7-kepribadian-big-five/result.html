@@ -1152,6 +1152,47 @@
         .replace(/'/g, "&#039;");
     }
 
+    /**
+     * Generator Jawaban Dummy untuk Link Rahasia Uji Demo (?demo=1)
+     * Menyesuaikan otomatis ID & tipe Favorable/Unfavorable dari soal.json
+     */
+    function buildDemoDummyAnswers(soalData) {
+      const dummyAnswers = {};
+      if (!soalData || !Array.isArray(soalData.questions)) return dummyAnswers;
+
+      // Pola skor target pasca-skoring (RS 10..40) agar menghasilkan profil
+      // Valid & Konsisten (Top-2: Openness + Conscientiousness, Resiliensi Tinggi)
+      const targetPatterns = {
+        Openness:          [4, 3, 4, 3, 4, 3, 3, 4, 3, 3], // RS=34 -> T-68 (Sangat Tinggi)
+        Conscientiousness: [3, 4, 3, 3, 4, 3, 3, 3, 3, 3], // RS=32 -> T-64 (Tinggi)
+        Extraversion:      [3, 3, 2, 3, 3, 3, 3, 2, 3, 3], // RS=28 -> T-56 (Tinggi)
+        Agreeableness:     [3, 2, 3, 3, 2, 3, 2, 3, 2, 3], // RS=26 -> T-52 (Sedang)
+        Neuroticism:       [2, 2, 1, 2, 2, 2, 1, 2, 2, 2]  // RS=18 -> T-36 (Rendah / Resiliensi)
+      };
+
+      const dimCounters = {
+        Openness: 0,
+        Conscientiousness: 0,
+        Extraversion: 0,
+        Agreeableness: 0,
+        Neuroticism: 0
+      };
+
+      soalData.questions.forEach(q => {
+        const dim = q.kategori;
+        const pattern = targetPatterns[dim] || [3, 2, 3, 3, 2];
+        const idx = dimCounters[dim] || 0;
+        const targetScore = pattern[idx % pattern.length];
+        dimCounters[dim] = idx + 1;
+
+        dummyAnswers[q.id] = (q.type === "Unfavorable")
+          ? (5 - targetScore)
+          : targetScore;
+      });
+
+      return dummyAnswers;
+    }
+
     function exportExecutivePDF() {
       const namaElem = document.getElementById("r-nama");
       const rawName = (namaElem && namaElem.innerText !== "-") ? namaElem.innerText.trim() : "Peserta";
@@ -1175,6 +1216,21 @@
     }
 
     document.addEventListener("DOMContentLoaded", async () => {
+      // 0. Deteksi Link Rahasia Uji Demo (?demo=1)
+      const urlParams = new URLSearchParams(window.location.search);
+      const isDemoMode = urlParams.get("demo") === "1";
+
+      if (isDemoMode) {
+        const toolbarStatus = document.querySelector(".toolbar-status");
+        if (toolbarStatus) {
+          const demoBadge = document.createElement("span");
+          demoBadge.style.cssText =
+            "background:#f59e0b;color:#0b1120;font-weight:800;font-size:0.7rem;padding:2px 8px;border-radius:4px;letter-spacing:0.05em;";
+          demoBadge.innerText = "MODE DEMO (GAS NONAKTIF)";
+          toolbarStatus.appendChild(demoBadge);
+        }
+      }
+
       // 1. Tanggal Cetak Resmi
       const now = new Date();
       const dateStr = now.toLocaleDateString("id-ID", {
@@ -1196,10 +1252,19 @@
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 3. Load Sesi Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
-        ? PATS_AUTH.getSession()
-        : null;
+      // 3. Load Sesi Peserta (Gunakan Biodata Dummy jika Mode Demo ?demo=1)
+      const user = isDemoMode
+        ? {
+            nama_lengkap: "Budi Santoso (Demo)",
+            kode_akses: "DEMO-KU7-001",
+            jenis_kelamin: "Laki-laki",
+            asal_instansi: "PT Nusantara Maju Bersama",
+            asal_kabupaten: "Kota Makassar",
+            asal_provinsi: "Sulawesi Selatan"
+          }
+        : ((typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+            ? PATS_AUTH.getSession()
+            : null);
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -1219,7 +1284,7 @@
 
       // 4. Load Jawaban KU7 & Master JSON
       const rawAnswers = sessionStorage.getItem("pats_answers_KU7");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -1230,6 +1295,11 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
         const testInfo = soalData.test_info || {};
+
+        // Isi jawaban dummy otomatis jika Mode Demo (?demo=1) aktif
+        if (isDemoMode) {
+          answers = buildDemoDummyAnswers(soalData);
+        }
 
         if (rubrikData.nama_resmi || testInfo.nama_resmi) {
           const officialTitle = rubrikData.nama_resmi || testInfo.nama_resmi;
@@ -1244,9 +1314,11 @@
           return;
         }
 
-        // 6. Kirim Rekap Otomatis ke Google Sheets
-        if (user && typeof KU7_Scoring.sendRekapToGAS === "function") {
+        // 6. Kirim Rekap Otomatis ke Google Sheets (DINONAKTIFKAN saat Mode Demo ?demo=1)
+        if (!isDemoMode && user && typeof KU7_Scoring.sendRekapToGAS === "function") {
           KU7_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info("MODE DEMO (?demo=1): Pengiriman rekap ke Google Sheets (GAS) dinonaktifkan.");
         }
 
         // 7. Render Bab I: Validitas Respon & Arketipe Utama
