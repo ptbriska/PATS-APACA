@@ -907,6 +907,9 @@
   <div class="top-toolbar no-print">
     <div class="toolbar-inner">
       <a href="../../index.html" class="btn-toolbar btn-back">&larr; Kembali ke Portal</a>
+      <span id="demo-mode-badge" style="display: none; background: rgba(245, 158, 11, 0.18); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.5); padding: 6px 12px; border-radius: 999px; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.5px;">
+        MODE DEMO (?demo=1) • TANPA SUBMIT GAS
+      </span>
       <button onclick="PATS_PDF.exportToPDF('report-paper', 'Laporan_Eksekutif_KU6_Enneagram.pdf')" class="btn-toolbar btn-export">
         <span>Unduh / Cetak Laporan Lengkap (PDF)</span>
       </button>
@@ -1428,6 +1431,15 @@
     }
 
     document.addEventListener("DOMContentLoaded", async () => {
+      // 0. Deteksi Mode Uji Demo Rahasia (?demo=1)
+      const urlParams = new URLSearchParams(window.location.search);
+      const isDemoMode = urlParams.get("demo") === "1";
+
+      if (isDemoMode) {
+        const demoBadge = document.getElementById("demo-mode-badge");
+        if (demoBadge) demoBadge.style.display = "inline-flex";
+      }
+
       // 1. Kop Laporan Instansi
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -1448,7 +1460,16 @@
       });
       document.getElementById("r-tanggal").innerText = tanggalFormat;
 
-      const user = (typeof PATS_AUTH !== "undefined") ? PATS_AUTH.getSession() : null;
+      const sessionUser = (typeof PATS_AUTH !== "undefined") ? PATS_AUTH.getSession() : null;
+      const user = isDemoMode ? {
+        nama_lengkap: "Budi Santoso (Peserta Uji Demo)",
+        kode_akses: "DEMO-KU6-001",
+        jenis_kelamin: "Laki-laki",
+        asal_instansi: "PT APACA Simulasi Nusantara",
+        asal_kabupaten: "Kota Makassar",
+        asal_provinsi: "Sulawesi Selatan"
+      } : sessionUser;
+
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
         document.getElementById("r-kode").innerText = user.kode_akses || user.kode_kegiatan || "-";
@@ -1466,7 +1487,7 @@
 
       // 3. Muat Jawaban, Soal, dan Rubrik v2.0
       const rawAnswers = sessionStorage.getItem("pats_answers_KU6");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -1477,6 +1498,26 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
 
+        // Bangun 36 jawaban dummy otomatis saat ?demo=1 (mengikuti struktur soal.json)
+        if (isDemoMode && soalData && Array.isArray(soalData.questions)) {
+          answers = {};
+          const demoRank = { 3: 9, 2: 8, 8: 7, 7: 6, 1: 5, 6: 4, 5: 3, 9: 2, 4: 1 };
+          soalData.questions.forEach((q, idx) => {
+            if (Array.isArray(q.options) && q.options.length >= 2) {
+              const [optA, optB] = q.options;
+              const rankA = demoRank[Number(optA.type)] || 0;
+              const rankB = demoRank[Number(optB.type)] || 0;
+              const flip = (idx === 5 || idx === 17 || idx === 28);
+              const chosen = flip
+                ? (rankA >= rankB ? optB : optA)
+                : (rankA >= rankB ? optA : optB);
+              answers[String(q.id)] = chosen.code;
+            } else if (Array.isArray(q.options) && q.options.length === 1) {
+              answers[String(q.id)] = q.options[0].code;
+            }
+          });
+        }
+
         // 4. Jalankan Scoring Engine KU6 v2.0
         const result = KU6_Scoring.evaluate(answers, soalData, rubrikData);
 
@@ -1485,8 +1526,11 @@
           return;
         }
 
-        if (user && typeof KU6_Scoring.sendRekapToGAS === "function") {
-          KU6_Scoring.sendRekapToGAS(answers, user, result);
+        // Lewati submit ke Google Apps Script jika berada dalam Mode Demo (?demo=1)
+        if (!isDemoMode && sessionUser && typeof KU6_Scoring.sendRekapToGAS === "function") {
+          KU6_Scoring.sendRekapToGAS(answers, sessionUser, result);
+        } else if (isDemoMode) {
+          console.info("Mode Demo KU6 aktif (?demo=1): Pengiriman rekap ke Google Apps Script dinonaktifkan.");
         }
 
         const mainDet = result.mainDetail;
