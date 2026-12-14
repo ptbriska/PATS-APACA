@@ -1,155 +1,968 @@
 {
   "kode_tes": "KS5",
-  "nama_tes": "Learning Style Preference Test (LSP) - Executive Profiler",
+  "nama_tes": "Learning Style Preference Test (LSP) - Executive Student Profiler",
+  "versi_instrumen": "KS5 - LSP Versi Edu 2.0 (SD-SMA)",
+  "target_audiens": "Siswa SD - SMA",
   "psikolog_penanggung_jawab": {
-    "nama": "Tim Ahli Psikometri APACA",
-    "sipp": "Lisensi Edu-Assessment 2026"
+    "nama": "Tim Asesmen APACA",
+    "sipp": "-"
   },
-  "informasi_kognitif": "Instrumen ini memetakan preferensi dan orkestrasi gaya belajar, bukan mengukur kapasitas intelektual (IQ). Pemetaan ini digunakan untuk mendesain strategi diferensiasi pembelajaran (differentiated instruction) yang paling selaras dengan arsitektur kognitif siswa.",
+  "informasi_kognitif": "Instrumen ini memetakan preferensi dan arsitektur gaya belajar siswa, BUKAN mengukur tingkat kecerdasan (IQ) maupun menentukan pintar atau tidaknya seorang anak. Setiap gaya belajar memiliki keunggulan dan tantangannya sendiri. Hasil asesmen ini dirancang sebagai peta navigasi bagi siswa, orang tua, dan guru untuk menerapkan strategi pembelajaran terdiferensiasi yang paling selaras dengan cara kerja alami otak siswa, sekaligus melatih kelenturan kognitif secara bertahap.",
+  "panduan_validitas": {
+    "tinggi": {
+      "label": "VALIDITAS TINGGI (SANGAT KONSISTEN)",
+      "kode_warna": "teal",
+      "deskripsi": "Pola jawaban siswa menunjukkan konsistensi internal yang sangat baik dan tingkat ketelitian tinggi dari awal hingga akhir pengerjaan. Hasil profil ini sangat representatif untuk dijadikan acuan strategi belajar utama."
+    },
+    "moderat": {
+      "label": "VALIDITAS MODERAT (CUKUP KONSISTEN)",
+      "kode_warna": "amber",
+      "deskripsi": "Pola jawaban secara umum konsisten, namun terdapat sedikit fluktuasi pada beberapa pernyataan situasi belajar. Hal ini wajar terjadi pada siswa yang sedang berada dalam masa transisi kebiasaan belajar atau menyesuaikan diri dengan tuntutan mata pelajaran yang berbeda."
+    },
+    "perlu_verifikasi": {
+      "label": "PERLU VERIFIKASI LANJUT",
+      "kode_warna": "rose",
+      "deskripsi": "Terdeteksi variasi respon yang kurang stabil pada butir kontrol konsistensi atau kecenderungan menjawab terlalu seragam. Hasil tetap dapat dibaca sebagai gambaran awal, namun disarankan untuk didiskusikan kembali bersama orang tua atau guru BK guna memastikan kecocokannya dengan keseharian siswa."
+    }
+  },
+  "profil_fleksibilitas_modalitas": {
+    "unimodal": {
+      "judul": "Spesialis Kanal Tunggal (Unimodal Tajam)",
+      "deskripsi": "Siswa memiliki satu jalur penyerapan informasi yang jauh lebih menonjol dibandingkan tiga jalur lainnya. Ketika materi sekolah disajikan lewat jalur ini, kecepatan paham dan daya ingat siswa melonjak tajam.",
+      "kelebihan": "Mudah menemukan metode belajar andalan yang cepat memicu fokus tanpa perlu banyak eksperimen.",
+      "risiko": "Rentan cepat bosan, lelah mental, atau merasa 'tidak nyambung' apabila guru mengajar dengan metode yang berbeda dari kanal utamanya.",
+      "saran_utama": "Jadikan kanal utama sebagai senjata inti saat menghadapi materi sulit atau ulangan, namun latih secara bertahap satu kanal pendukung agar lebih tangguh menghadapi berbagai karakter guru."
+    },
+    "bimodal": {
+      "judul": "Pembelajar Jalur Ganda (Bimodal Seimbang)",
+      "deskripsi": "Siswa memiliki dua kanal utama yang sama kuat dan saling melengkapi. Kombinasi dua jalur ini memberi keunggulan besar karena otak dapat menyimpan satu informasi melalui dua 'pintu memori' sekaligus.",
+      "kelebihan": "Memiliki fleksibilitas tinggi di kelas dan mampu menggabungkan dua teknik belajar agar ingatan bertahan jauh lebih lama.",
+      "risiko": "Terkadang bingung menentukan prioritas metode saat waktu persiapan ujian mepet jika kedua kanal tidak dipadukan dalam satu rutinitas.",
+      "saran_utama": "Gabungkan kedua modalitas terkuat dalam satu sesi belajar (misalnya mencatat visual lalu menjelaskannya secara lisan) untuk efek penguncian memori maksimal."
+    },
+    "multimodal": {
+      "judul": "Pembelajar Adaptif Lintas Kanal (Multimodal)",
+      "deskripsi": "Siswa memiliki kelenturan kognitif tinggi dan mampu menyerap pelajaran melalui tiga hingga empat saluran indra secara efektif. Siswa tidak terlalu bergantung pada satu format penyampaian guru.",
+      "kelebihan": "Cepat beradaptasi dengan perubahan gaya mengajar guru, jenis mata pelajaran yang beragam, maupun variasi soal ujian.",
+      "risiko": "Butuh disiplin memilih metode yang paling efisien agar tidak membuang waktu terlalu lama mencoba terlalu banyak cara sekaligus saat dikejar tenggat waktu.",
+      "saran_utama": "Sesuaikan metode dengan sifat mata pelajaran: gunakan visual/kinestetik untuk sains dan praktik, serta verbal/auditori untuk bahasa, sejarah, atau hafalan konsep."
+    },
+    "eksploratif": {
+      "judul": "Tahap Eksplorasi & Pembentukan Pola",
+      "deskripsi": "Skor seluruh modalitas berada di rentang menengah hingga rendah tanpa satu puncak dominan. Ini sering menandakan siswa belum menemukan ritual belajar yang benar-benar klik atau masih mencari kenyamanan gaya belajarnya.",
+      "kelebihan": "Masih sangat terbuka dan lentur untuk dibentuk kebiasaan belajarnya tanpa hambatan pola lama yang kaku.",
+      "risiko": "Mudah kehilangan arah saat belajar mandiri di rumah karena belum memiliki 'rumus belajar' andalan.",
+      "saran_utama": "Gunakan dua modalitas dengan skor relatif tertinggi sebagai eksperimen fokus selama 30 hari ke depan untuk melihat mana yang paling cepat menaikkan rasa percaya diri siswa."
+    }
+  },
+  "kamus_arketipe": {
+    "Visual + Concrete": {
+      "gelar": "The Practical Blueprint Designer",
+      "tagline": "Cepat paham saat melihat contoh nyata dalam bentuk diagram, tabel, dan langkah terukur.",
+      "narasi_inti": "Siswa memiliki kombinasi kuat antara ketajaman visual dan pola pikir realistis. Ia tidak suka teori mengawang-awang; otaknya langsung 'klik' ketika konsep pelajaran ditampilkan dalam wujud gambar nyata, infografis langkah demi langkah, grafik data, atau demonstrasi konkret di papan tulis.",
+      "kekuatan_super": "Sangat rapi memetakan proses teknis, unggul membaca grafik/peta, dan teliti menghubungkan gambar dengan fakta lapangan.",
+      "tantangan_khas": "Cepat kehilangan minat pada pelajaran penuh teks panjang tanpa ilustrasi atau teori abstrak yang tidak jelas manfaat nyatanya."
+    },
+    "Visual + Intuitive": {
+      "gelar": "The Imaginative Pattern Visionary",
+      "tagline": "Menangkap pola rahasia dan ide kreatif melalui gambaran mental yang kaya.",
+      "narasi_inti": "Siswa menyerap informasi seperti menyusun film di dalam kepalanya. Ia cepat melihat pola tersembunyi, mudah menangkap hubungan antar-bab melalui warna dan sketsa, serta sering memunculkan ide orisinal yang tidak terpikirkan teman sebayanya.",
+      "kekuatan_super": "Kreatif memecahkan soal non-rutin, cepat melihat pola visual rumit, dan unggul dalam proyek desain, peta konsep, atau presentasi visual.",
+      "tantangan_khas": "Sering melompati langkah perhitungan detail atau kurang teliti pada aturan teknis kecil karena pikiran sudah melaju jauh ke gambaran ide."
+    },
+    "Visual + Global": {
+      "gelar": "The Big-Picture Visual Architect",
+      "tagline": "Perlu melihat peta besar materi secara utuh sebelum menyelami detail tiap bab.",
+      "narasi_inti": "Otak siswa bekerja seperti kamera drone: ia harus melihat peta keseluruhan terlebih dahulu agar detail-detail kecil masuk akal. Bagan alur satu bab penuh, mind map terstruktur, dan ringkasan visual di awal pembelajaran adalah kunci utama pemahamannya.",
+      "kekuatan_super": "Mampu merangkum satu buku tebal ke dalam satu lembar peta konsep dan mudah menghubungkan topik dari berbagai mata pelajaran.",
+      "tantangan_khas": "Bingung saat guru langsung menyuruh menghafal rumus atau detail kecil di awal pelajaran tanpa menjelaskan gambaran besar tujuannya."
+    },
+    "Visual + Reflective": {
+      "gelar": "The Analytical Visual Strategist",
+      "tagline": "Mengamati dengan cermat, menyusun struktur visual rapi, dan menganalisis mendalam.",
+      "narasi_inti": "Siswa memadukan kepekaan mata dengan kedalaman analisis internal. Ia gemar mengamati grafik, catatan terstruktur, dan perbandingan tabel secara tenang, lalu mencernanya dalam diam hingga benar-benar yakin sebelum berbicara atau menjawab soal.",
+      "kekuatan_super": "Ketelitian tinggi, struktur catatan yang luar biasa sistematis, dan kemampuan mendeteksi kesalahan detail yang sering luput dari orang lain.",
+      "tantangan_khas": "Cenderung menghabiskan waktu terlalu lama mempercantik catatan atau ragu-ragu memulai jawaban saat ujian berbatas waktu ketat."
+    },
+    "Auditori + Concrete": {
+      "gelar": "The Grounded Story Listener",
+      "tagline": "Belajar optimal dari penjelasan lisan yang jelas disertai contoh kisah nyata.",
+      "narasi_inti": "Siswa menyerap pelajaran paling kuat lewat telinga, terutama ketika guru menjelaskan dengan intonasi hidup dan contoh kejadian sehari-hari. Penjelasan lisan yang runtut dan faktual jauh lebih mudah ia ingat dibandingkan membaca buku teks sendirian.",
+      "kekuatan_super": "Daya ingat kuat terhadap contoh kasus yang diceritakan guru, cekatan mengikuti instruksi verbal, dan tangkas dalam tanya jawab faktual.",
+      "tantangan_khas": "Kesulitan memahami buku pelajaran yang bahasanya terlalu kaku, abstrak, dan minim penjelasan lisan atau diskusi."
+    },
+    "Auditori + Intuitive": {
+      "gelar": "The Expressive Idea Resonator",
+      "tagline": "Menangkap inspirasi dan makna tersirat lewat dialog, ritme suara, dan analogi.",
+      "narasi_inti": "Siswa sangat peka terhadap nada bicara, perumpamaan, dan alur diskusi terbuka. Percakapan interaktif sering memicu percikan ide cerdas di kepalanya. Ia belajar paling cepat ketika boleh bertanya 'bagaimana jika...' dan mendiskusikan kemungkinan baru.",
+      "kekuatan_super": "Luwes menangkap pesan tersirat, pandai membuat analogi unik saat menjelaskan materi, dan hidup dalam forum diskusi kelas.",
+      "tantangan_khas": "Mudah terdistraksi oleh suara bising sekitar dan cepat bosan dengan latihan soal yang seragam dan terlalu repetitif."
+    },
+    "Auditori + Global": {
+      "gelar": "The Narrative Context Synthesizer",
+      "tagline": "Menyatukan berbagai konsep menjadi satu alur cerita besar yang mudah diingat.",
+      "narasi_inti": "Siswa melihat pelajaran sebagai sebuah narasi utuh yang saling berhubungan. Ia paling mudah memahami bab baru apabila mendengar rangkuman besarnya terlebih dahulu, seperti mendengarkan sinopsis cerita sebelum membaca detail per halaman.",
+      "kekuatan_super": "Hebat dalam menceritakan ulang inti pelajaran secara runtut, unggul pada presentasi lisan, dan mudah melihat benang merah antar-materi.",
+      "tantangan_khas": "Sering kehilangan fokus jika penjelasan guru terlalu terpotong-potong pada detail teknis tanpa menjelaskan kaitannya dengan topik utama."
+    },
+    "Auditori + Reflective": {
+      "gelar": "The Thoughtful Acoustic Analyst",
+      "tagline": "Menyimak penjelasan dengan penuh perhatian lalu merenungkannya secara mendalam.",
+      "narasi_inti": "Siswa adalah pendengar yang tajam dan pemikir yang hati-hati. Ia merekam penjelasan lisan guru dengan baik, kemudian memutar ulang dan menimbang informasi tersebut di dalam pikirannya sendiri hingga terbentuk pemahaman yang matang.",
+      "kekuatan_super": "Mampu menghasilkan argumen lisan maupun tulisan yang berbobot, runtut, dan jarang terjebak menjawab secara terburu-buru.",
+      "tantangan_khas": "Cenderung terdiam saat ditanya mendadak di kelas—bukan karena tidak tahu, melainkan karena butuh waktu sejenak menyusun kalimat terbaik."
+    },
+    "Verbal / Textual + Concrete": {
+      "gelar": "The Precision Text Researcher",
+      "tagline": "Menguasai materi lewat bacaan terstruktur, definisi akurat, dan catatan faktual.",
+      "narasi_inti": "Siswa merasa paling aman dan cerdas ketika berhadapan dengan teks yang jelas, daftar poin, dan bukti nyata. Menulis ulang materi pelajaran ke dalam ringkasan sistematis dengan contoh konkret adalah cara terampuhnya mengunci pemahaman.",
+      "kekuatan_super": "Unggul dalam ujian uraian/esai, teliti membaca syarat soal cerita, dan rapi menyusun rangkuman materi menjelang ujian.",
+      "tantangan_khas": "Bisa merasa tidak nyaman jika tugas sekolah hanya diberikan secara lisan tanpa panduan tertulis atau tanpa contoh jawaban yang jelas."
+    },
+    "Verbal / Textual + Intuitive": {
+      "gelar": "The Conceptual Wordsmith",
+      "tagline": "Mengeksplorasi gagasan mendalam lewat membaca luas dan merangkai kata orisinal.",
+      "narasi_inti": "Siswa memiliki kecintaan alami pada gagasan yang dituangkan dalam bahasa. Ia cepat menangkap makna mendalam di balik bacaan dan mampu merumuskan ulang teori rumit dengan pilihan kata yang segar serta sudut pandang baru.",
+      "kekuatan_super": "Kuat dalam menulis esai argumentatif, memahami bacaan tingkat tinggi (literasi), dan menghubungkan berbagai sumber referensi secara kreatif.",
+      "tantangan_khas": "Kadang terlalu asyik mengeksplorasi bacaan tambahan hingga lupa menyelesaikan latihan prosedural atau detail hafalan wajib."
+    },
+    "Verbal / Textual + Global": {
+      "gelar": "The Master Knowledge Editor",
+      "tagline": "Menyaring informasi luas menjadi kerangka tulisan dan intisari yang menyeluruh.",
+      "narasi_inti": "Siswa unggul dalam membedah literatur dari sudut pandang makro. Sebelum menghafal isi bab, ia terbiasa melihat judul, sub-bab, dan kesimpulan agar dapat menyusun peta pengetahuan tertulis yang saling terhubung secara logis.",
+      "kekuatan_super": "Cepat menemukan ide pokok paragraf, mahir membuat ringkasan eksekutif per bab, dan kuat menyusun kerangka makalah atau laporan.",
+      "tantangan_khas": "Kurang sabar jika dipaksa membaca atau menyalin detail kecil secara mekanis tanpa melihat gambaran besar mengapa hal itu dipelajari."
+    },
+    "Verbal / Textual + Reflective": {
+      "gelar": "The Deep Literary Thinker",
+      "tagline": "Mencerna bacaan secara tenang, kritis, dan menuangkannya dalam tulisan matang.",
+      "narasi_inti": "Siswa memiliki laboratorium berpikir yang kuat di balik pena dan bukunya. Ia belajar terbaik saat diberi ruang membaca dengan tenang, membuat catatan pinggir, dan merenungkan logika di balik teks sebelum menarik kesimpulan.",
+      "kekuatan_super": "Analisis bacaan sangat tajam, jarang terjebak soal jebakan (HOTS), dan mampu menulis jawaban uraian yang sangat meyakinkan.",
+      "tantangan_khas": "Membutuhkan ritme kerja yang tidak terburu-buru; pada ujian pilihan ganda berkecepatan tinggi, ia perlu latihan mengatur alokasi waktu per soal."
+    },
+    "Kinestetik + Concrete": {
+      "gelar": "The Empirical Hands-On Builder",
+      "tagline": "Paham paling cepat lewat praktik langsung, eksperimen nyata, dan uji coba.",
+      "narasi_inti": "Bagi siswa, belajar berarti 'mencoba dan membuktikan sendiri'. Duduk diam mendengar teori panjang cepat membuatnya jenuh, tetapi begitu ia memegang alat peraga, melakukan percobaan, atau mengerjakan simulasi kasus nyata, fokus dan kecerdasannya langsung menyala penuh.",
+      "kekuatan_super": "Sangat tangguh pada praktikum, proyek nyata, olahraga, keterampilan teknis, dan pemecahan masalah berbasis situasi dunia nyata.",
+      "tantangan_khas": "Sangat cepat mengantuk atau gelisah dalam sesi ceramah satu arah yang panjang dan sarat teori abstrak tanpa aktivitas fisik."
+    },
+    "Kinestetik + Intuitive": {
+      "gelar": "The Agile Creative Experimenter",
+      "tagline": "Menemukan solusi cerdas lewat eksplorasi aktif, simulasi, dan keberanian mencoba.",
+      "narasi_inti": "Siswa belajar lewat aksi yang dipadu imajinasi. Ia menyukai tantangan terbuka di mana ia boleh bereksperimen, memodifikasi cara kerja, bermain peran (role-play), atau membuat prototipe untuk menemukan cara baru memahami materi.",
+      "kekuatan_super": "Adaptif, kreatif saat menghadapi masalah mendadak, penuh energi dalam proyek kolaboratif, dan berani mencoba pendekatan baru.",
+      "tantangan_khas": "Mudah merasa terkekang oleh aturan kelas yang terlalu kaku dan tugas menyalin berulang-ulang yang tidak melibatkan gerak maupun kreasi."
+    },
+    "Kinestetik + Global": {
+      "gelar": "The Dynamic Project Navigator",
+      "tagline": "Menguasai gambaran besar materi melalui keterlibatan langsung dalam proyek utuh.",
+      "narasi_inti": "Siswa memahami pelajaran ketika melihat tujuan akhir sebuah proyek dan langsung terjun menggerakkannya. Alih-alih menghafal bagian kecil secara terpisah, ia lebih cepat menguasai konsep ketika diberi misi nyata yang utuh dari awal hingga akhir.",
+      "kekuatan_super": "Mampu menggerakkan tim proyek sekolah, menghubungkan teori kelas dengan aktivitas nyata, dan cepat mengerti alur sistem secara menyeluruh.",
+      "tantangan_khas": "Cepat frustrasi pada latihan mikro yang terasa terpisah-pisah dan tidak jelas hubungannya dengan praktik nyata."
+    },
+    "Kinestetik + Reflective": {
+      "gelar": "The Deliberate Craft Practitioner",
+      "tagline": "Belajar mendalam lewat praktik mandiri yang tenang lalu mengevaluasi hasilnya.",
+      "narasi_inti": "Siswa menggabungkan kebutuhan untuk praktik langsung dengan kebiasaan merenung yang teliti. Ia suka mencoba sendiri suatu eksperimen atau latihan soal langkah demi langkah, lalu diam sejenak mengevaluasi letak kesalahannya hingga benar-benar terampil.",
+      "kekuatan_super": "Keterampilan praktik sangat presisi, cepat belajar dari kesalahan (trial-and-error terukur), dan konsisten memperbaiki kualitas kerjanya.",
+      "tantangan_khas": "Kurang nyaman jika disuruh mempraktikkan sesuatu di depan banyak orang sebelum ia sempat berlatih dan mengevaluasinya secara mandiri."
+    }
+  },
+  "dinamika_paradoks": [
+    {
+      "id": "kelompok_vs_quiet",
+      "judul": "Paradoks Sosial-Hening (Butuh Diskusi, Tapi Rentan Bising)",
+      "syarat_ringkas": "Interaksi Kelompok Tinggi + Lingkungan Quiet Tinggi",
+      "narasi_psikologis": "Siswa sebenarnya sangat terbantu oleh pertukaran ide bersama teman, namun di saat yang sama sistem sarafnya sensitif terhadap keramaian. Belajar kelompok di tempat ramai seperti kantin atau kelas gaduh justru akan menguras energinya dengan cepat.",
+      "strategi_penyeimbang": "Bentuk kelompok belajar mikro (cukup 2 hingga 3 teman yang serius) di ruang tenang seperti perpustakaan atau ruang belajar rumah, dengan pembagian waktu jelas antara sesi diskusi dan sesi fokus hening."
+    },
+    {
+      "id": "global_vs_structured",
+      "judul": "Sinergi Arsitek Teratur (Makro Sekaligus Sistematis)",
+      "syarat_ringkas": "Pemrosesan Global Tinggi + Lingkungan Structured Tinggi",
+      "narasi_psikologis": "Siswa membutuhkan pemahaman tujuan besar terlebih dahulu, namun juga membutuhkan jadwal dan aturan yang jelas untuk merasa tenang. Jika hanya diberi daftar tugas rinci tanpa tahu tujuannya, ia bingung; sebaliknya jika diberi tugas terlalu bebas tanpa pedoman, ia bisa macet memulai.",
+      "strategi_penyeimbang": "Selalu mulai belajar dengan dua langkah berurutan: (1) baca ringkasan/tujuan bab selama 5 menit, lalu (2) pecah menjadi daftar cek harian yang terjadwal jelas."
+    },
+    {
+      "id": "kinestetik_vs_indoor",
+      "judul": "Tarik-Menarik Gerak di Ruang Formal",
+      "syarat_ringkas": "Modalitas Kinestetik Tinggi + Lingkungan Indoor Tinggi",
+      "narasi_psikologis": "Tubuh siswa butuh gerak untuk menyalakan konsentrasi otak, tetapi secara psikologis ia justru merasa paling aman dan fokus di dalam ruangan tertutup yang terkendali, bukan di luar ruangan yang banyak distraksi.",
+      "strategi_penyeimbang": "Ciptakan 'zona gerak mini' di kamar belajar: gunakan papan tulis kecil sambil berdiri, berjalan pelan di dalam kamar saat menghafal, atau lakukan peregangan 3 menit setiap selesai 1 sesi Pomodoro."
+    },
+    {
+      "id": "reflective_vs_kelompok",
+      "judul": "Pemikir Dalam di Tengah Kolaborasi",
+      "syarat_ringkas": "Pemrosesan Reflective Tinggi + Interaksi Kelompok Tinggi",
+      "narasi_psikologis": "Siswa menikmati kebersamaan belajar dengan teman, namun cara otaknya memproses informasi tetap membutuhkan jeda hening. Dalam diskusi cepat yang saling potong pembicaraan, ide briliannya sering terlambat keluar.",
+      "strategi_penyeimbang": "Baca materi 15 menit secara mandiri sebelum kerja kelompok dimulai, lalu ambil peran sebagai perangkum atau pemberi evaluasi akhir yang menyempurnakan ide kelompok."
+    },
+    {
+      "id": "mandiri_vs_mentor",
+      "judul": "Otonomi Terarah (Mandiri Tapi Butuh Validasi Ahli)",
+      "syarat_ringkas": "Interaksi Mandiri Tinggi + Interaksi Guru/Mentor Tinggi",
+      "narasi_psikologis": "Siswa paling produktif mengerjakan tugas sendiri tanpa diganggu teman sebaya, tetapi ia sangat menghargai kepastian arah dan umpan balik dari guru atau orang dewasa yang kompeten agar yakin langkahnya tepat.",
+      "strategi_penyeimbang": "Kerjakan draf awal PR atau proyek secara mandiri terlebih dahulu, lalu manfaatkan waktu bertanya langsung ke guru untuk mengecek arah jawaban sebelum diselesaikan tuntas."
+    },
+    {
+      "id": "concrete_vs_intuitive",
+      "judul": "Jembatan Realitas & Imajinasi (Dual-Processor)",
+      "syarat_ringkas": "Pemrosesan Concrete Tinggi + Pemrosesan Intuitive Tinggi",
+      "narasi_psikologis": "Ini adalah kombinasi langka yang kuat: siswa mampu berpijak pada data dan fakta nyata sekaligus sanggup melihat pola abstrak serta ide-ide kreatif di luar kebiasaan.",
+      "strategi_penyeimbang": "Gunakan kekuatan ganda ini pada soal HOTS dan karya ilmiah: pakai intuisi untuk menemukan ide utama, lalu pakai sisi konkret untuk memvalidasi langkah pembuktian dan hitungannya."
+    },
+    {
+      "id": "teknologi_vs_quiet",
+      "judul": "Fokus Digital Bebas Distraksi",
+      "syarat_ringkas": "Interaksi Teknologi Tinggi + Lingkungan Quiet Tinggi",
+      "narasi_psikologis": "Siswa melesat cepat saat belajar menggunakan perangkat digital, namun bunyi notifikasi chat, media sosial, atau iklan video langsung memutus fokus mendalamnya secara drastis.",
+      "strategi_penyeimbang": "Aktifkan mode Jangan Ganggu (Do Not Disturb) atau gunakan ekstensi pemblokir situs saat belajar di gawai/laptop agar teknologi murni bekerja sebagai akselerator belajar, bukan sumber gangguan."
+    },
+    {
+      "id": "visual_vs_auditori_seimbang",
+      "judul": "Penguat Memori Audio-Visual Ganda",
+      "syarat_ringkas": "Modalitas Visual Tinggi + Modalitas Auditori Tinggi",
+      "narasi_psikologis": "Siswa memiliki dua pintu masuk informasi terbaik untuk pembelajaran modern. Materi yang menggabungkan animasi, diagram jelas, dan penjelasan suara yang terstruktur akan terserap hampir dua kali lebih cepat.",
+      "strategi_penyeimbang": "Manfaatkan video pembelajaran edukatif yang memiliki ilustrasi papan tulis/grafik jelas, lalu tutup sesi dengan menjelaskan ulang diagram buatan sendiri menggunakan suara lantang."
+    }
+  ],
   "rubrik_deskripsi": {
     "Modalitas - Visual": {
       "judul_dimensi": "Visual (Spasial & Grafis)",
-      "deskripsi_umum": "Anda memiliki arsitektur kognitif yang merespons sangat kuat terhadap stimulus visual. Anda memproses dan merekam informasi secara optimal melalui tata letak spasial, hierarki warna, dan representasi gambar dibandingkan sekadar mendengarkan kata-kata.",
+      "klaster": "Modalitas",
+      "deskripsi_umum": "Siswa memiliki arsitektur kognitif yang merespons sangat kuat terhadap rangsangan penglihatan. Otaknya memproses, mengelompokkan, dan mengingat pelajaran secara optimal melalui tata letak halaman, kode warna, diagram, dan representasi gambar dibandingkan sekadar mendengarkan penjelasan lisan.",
       "karakteristik_belajar": [
-        "Mampu memanggil kembali memori akademis berdasarkan 'tata letak' informasi di halaman buku (photographic memory trace).",
-        "Unggul dalam memahami pola rumit jika disajikan melalui infografis, diagram, atau peta konsep."
+        "Sering mampu mengingat letak informasi di halaman buku catatan atau posisi tulisan di papan tulis saat mengerjakan ulangan.",
+        "Jauh lebih cepat menangkap hubungan materi rumit ketika disajikan lewat bagan alur, tabel perbandingan, grafik, atau peta konsep.",
+        "Lebih nyaman melihat contoh pengerjaan soal secara langsung daripada hanya mendengar petunjuk lisan.",
+        "Cepat terganggu jika tampilan catatan berantakan, penuh teks rapat tanpa jeda, atau visual presentasi tidak rapi."
       ],
-      "rekomendasi_strategi": "Gunakan teknik pemetaan pikiran (Mind Mapping) terstruktur. Terapkan sistem 'Color Coding' yang konsisten (misal: merah untuk definisi, biru untuk rumus) pada catatan Anda."
+      "jebakan_belajar": [
+        "Terjebak perfeksionisme menghias catatan (estetika warna-warni) hingga waktu habis, sementara inti konsepnya belum sempat dipahami atau dilatih.",
+        "Cepat kehilangan konsentrasi saat guru hanya berceramah panjang tanpa menulis poin atau menggambar bagan di papan tulis."
+      ],
+      "rekomendasi_strategi": "Gunakan teknik Mind Mapping terstruktur dan sistem Color Coding yang konsisten (misalnya biru untuk konsep inti, merah untuk rumus/kata kunci, hijau untuk contoh soal) agar mata langsung memetakan hierarki materi.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Bagi buku catatan menjadi dua kolom (metode Cornell) dan ubah paragraf panjang menjadi diagram panah, tabel, atau ikon sederhana.",
+        "Cara Mengulang: Tutup buku lalu gambar ulang peta konsep satu bab dari ingatan di kertas kosong untuk mengecek bagian mana yang masih kabur.",
+        "Cek Paham: Gunakan sistem kode warna maksimal 3 warna konsisten agar mata bisa memindai materi penting dalam hitungan detik."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Buat 'Satu Lembar Peta Besar' (One-Page Visual Sheet) untuk setiap bab ujian menggunakan bagan warna agar seluruh cakupan materi terlihat utuh.",
+        "h_min_1": "Pindai ulang bagan visual, grafik, dan kartu gambar (flashcard visual) tanpa membaca ulang buku teks tebal dari awal.",
+        "hari_h": "Saat menemui soal cerita panjang atau rumit, segera buat sketsa kecil, garis bilangan, atau diagram hubungan di kertas buram sebelum menghitung."
+      },
+      "narasi_friksi": "Siswa tidak menjadikan peta gambar rumit atau warna-warni catatan sebagai pintu utama pemahaman. Memaksa siswa membuat bagan visual yang rumit justru dapat memperlambat proses belajarnya dan terasa melelahkan secara mental.",
+      "strategi_konversi": "Saat materi sekolah dipenuhi grafik, peta, atau diagram padat, segera terjemahkan gambar tersebut ke modalitas terkuat siswa: ceritakan isi grafik dengan suara sendiri (jika Auditori), tulis dalam 3 kalimat ringkas (jika Verbal), atau praktikkan contohnya (jika Kinestetik).",
+      "ekosistem_ritual": "Pastikan meja belajar bebas dari tumpukan barang yang mengganggu pandangan mata, miliki pencahayaan meja yang terang, dan tempel ringkasan rumus/peta materi di dinding sejajar pandangan.",
+      "rekomendasi_tools": [
+        "Spidol warna / highlighter 3 warna & kertas A4 polos untuk mind map",
+        "Canva / Miro / XMind untuk membuat bagan konsep digital",
+        "Video edukasi bergrafis animasi (seperti Khan Academy / video sains visual)"
+      ],
+      "prompt_ai_belajar": "Ubah materi pelajaran [tulis topik bab] untuk tingkat [SD/SMP/SMA] berikut ini menjadi tabel perbandingan ringkas dan kerangka peta konsep (mind map) berjenjang dengan simbol panah hubungan sebab-akibat agar mudah dibayangkan secara visual.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Tunjukkan contoh nyata, gambar, atau tuliskan langkah-langkah instruksi di kertas/papan saat menjelaskan pelajaran.",
+          "Dukung penggunaan papan tulis kecil atau sticky notes warna di kamar belajar siswa."
+        ],
+        "hindari": [
+          "Memberi instruksi panjang secara lisan sambil memarahi anak saat ia lupa detail urutan.",
+          "Menilai catatan bergambar atau penuh warna sebagai 'main-main', karena itu adalah cara kerja alami otaknya."
+        ]
+      },
+      "aksi_mingguan": "Pilih 1 mata pelajaran tersulit minggu ini, lalu ubah 1 bab penuh menjadi satu lembar peta konsep berwarna dengan maksimal 3 warna konsisten."
     },
     "Modalitas - Auditori": {
       "judul_dimensi": "Auditori (Lisan & Akustik)",
-      "deskripsi_umum": "Kanal utama penyerapan informasi Anda berpusat pada frekuensi suara dan ritme lisan. Anda mengasimilasi materi pelajaran dengan sangat baik melalui diskusi interaktif, ceramah yang dinamis, dan penekanan intonasi.",
+      "klaster": "Modalitas",
+      "deskripsi_umum": "Jalur utama penyerapan informasi siswa berpusat pada suara, ritme bahasa, dan diskusi lisan. Otaknya mengolah dan menyimpan materi pelajaran dengan sangat baik melalui penjelasan guru yang dinamis, tanya jawab interaktif, serta pengulangan vokal.",
       "karakteristik_belajar": [
-        "Memiliki retensi memori yang kuat terhadap penjelasan verbal dan diskusi lisan yang pernah didengar.",
-        "Sering kali mengulang informasi secara vokal (self-talk) untuk memvalidasi pemahaman di dalam memori jangka panjang."
+        "Memiliki daya ingat kuat terhadap kalimat penjelasan guru, cerita contoh, atau diskusi kelas yang pernah didengar.",
+        "Sering menggerakkan bibir, bergumam pelan, atau membaca dengan suara terdengar (self-talk) agar lebih mudah memahami bacaan sulit.",
+        "Cepat menghafal materi jika diubah menjadi singkatan berirama, jembatan keledai (mnemonik), atau lagu pendek.",
+        "Lebih cepat paham ketika materi dijelaskan secara lisan dibandingkan hanya disuruh membaca buku teks dalam diam."
       ],
-      "rekomendasi_strategi": "Rekam penjelasan guru/dosen (dengan izin) dan dengarkan ulang sebagai pengganti membaca teks. Manfaatkan format audiobook atau podcast edukasi."
+      "jebakan_belajar": [
+        "Sangat rentan terpecah konsentrasinya oleh suara obrolan sekitar, TV, atau musik berlirik saat sedang belajar mandiri.",
+        "Merasa sudah paham saat mendengar penjelasan guru yang jelas di kelas, padahal belum tentu bisa mengerjakannya sendiri tanpa latihan ulang."
+      ],
+      "rekomendasi_strategi": "Terapkan metode Feynman (jelaskan ulang materi dengan suara lantang seolah-olah sedang mengajar teman), gunakan jembatan keledai lisan, dan manfaatkan rekaman suara rangkuman buatan sendiri.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Setelah jam sekolah, ceritakan ulang inti pelajaran hari itu dengan suara terdengar sambil merapikan poin catatan.",
+        "Cara Mengulang: Rekam suara sendiri saat membacakan rangkuman rumus/definisi (durasi 3-5 menit) lalu dengarkan ulang saat santai.",
+        "Cek Paham: Ajarkan satu sub-bab kepada orang tua, saudara, atau cermin tanpa melihat buku; bagian yang membuat gagap berarti perlu diulang."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Buat sesi tanya-jawab lisan (kuis verbal) bersama orang tua atau teman untuk menguji penguasaan konsep tiap bab.",
+        "h_min_1": "Dengarkan ulang rekaman rangkuman suara buatan sendiri dan ucapkan ulang poin-poin kunci tanpa bergadang membaca teks panjang.",
+        "hari_h": "Saat membaca soal cerita yang rumit di ruang ujian, 'dengarkan' kalimat soal dengan membacanya pelan di dalam hati sesuai jeda tanda baca agar intinya tertangkap."
+      },
+      "narasi_friksi": "Penjelasan lisan murni tanpa visual atau catatan tertulis cepat menguap dari memori jangka pendek siswa. Ceramah guru yang monoton sering membuat siswa merasa melamun meski sudah berusaha menyimak.",
+      "strategi_konversi": "Saat guru menjelaskan panjang lebar secara lisan, jangan hanya diam mendengar: segera tangkap kata kunci ke dalam catatan tulis/sketsa cepat, lalu setelah kelas selesai langsung baca ulang atau ubah menjadi tabel dan latihan soal konkret.",
+      "ekosistem_ritual": "Atur suasana akustik yang kondusif—bebas dari suara percakapan atau TV—dan sediakan ruang di mana siswa bebas membaca lantang atau melatih penjelasan lisan tanpa merasa malu.",
+      "rekomendasi_tools": [
+        "Aplikasi perekam suara (Voice Recorder) di ponsel untuk membuat 'Podcast Rangkuman Pribadi'",
+        "Fitur Read Aloud / Text-to-Speech untuk membacakan bahan bacaan panjang",
+        "Podcast edukasi & video penjelasan guru yang artikulasinya jelas"
+      ],
+      "prompt_ai_belajar": "Jelaskan materi [tulis topik bab] untuk siswa [SD/SMP/SMA] dengan gaya bercerita seperti guru privat yang hangat, lalu buatkan 5 pertanyaan kuis tanya-jawab lisan beserta singkatan jembatan keledai yang mudah diucapkan agar cepat hafal.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Ajak siswa berdialog santai tentang apa yang ia pelajari di sekolah hari ini—menjadi 'pendengar' bagi anak sangat membantu mengunci ingatannya.",
+          "Bantu menguji hafalan menjelang ulangan lewat sesi tanya-jawab lisan."
+        ],
+        "hindari": [
+          "Melarang anak bergumam atau membaca agak keras saat belajar di kamar, karena suara membantu otaknya mengolah informasi.",
+          "Menyalakan TV atau mengobrol keras di dekat area belajar anak."
+        ]
+      },
+      "aksi_mingguan": "Rekam rangkuman suara berdurasi 3 menit untuk 1 bab pelajaran yang akan diujikan, lalu praktikkan menjelaskan ulang materinya kepada orang tua atau teman."
     },
     "Modalitas - Verbal / Textual": {
-      "judul_dimensi": "Verbal / Textual (Read & Write)",
-      "deskripsi_umum": "Anda adalah pemikir sintaksis yang sangat mengandalkan teks tertulis. Anda menemukan kenyamanan intelektual yang mendalam dalam merangkai kata, membaca literatur padat, dan menstrukturkan ulang ide ke dalam catatan komprehensif.",
+      "judul_dimensi": "Verbal / Textual (Baca & Tulis)",
+      "klaster": "Modalitas",
+      "deskripsi_umum": "Siswa adalah pemikir berbasis bahasa dan tulisan yang kuat. Ia menemukan kejelasan intelektual saat membaca bacaan terstruktur, mengolah kata, membuat daftar poin, dan menulis ulang inti materi ke dalam bahasanya sendiri.",
       "karakteristik_belajar": [
-        "Mampu bertahan membaca literatur panjang tanpa gambar, serta ahli dalam merangkum intisari teks.",
-        "Merasa 'belum belajar' jika belum memindahkan materi ke dalam format tulisan atau catatan tangan yang sistematis."
+        "Mampu bertahan membaca buku pelajaran atau artikel panjang tanpa gambar dan tetap menangkap intisarinya dengan baik.",
+        "Merasa 'belum benar-benar belajar' sebelum mencatat ulang materi ke buku tulis atau membuat ringkasan kata-kata sendiri.",
+        "Menyukai instruksi tertulis yang jelas, daftar definisi, glosarium istilah, dan latihan soal berbentuk uraian.",
+        "Cenderung memiliki kosakata yang kaya serta teliti membaca kata kunci pada petunjuk soal."
       ],
-      "rekomendasi_strategi": "Biasakan menyusun ulang catatan kelas dengan bahasa Anda sendiri (paraphrasing). Buat glosarium atau daftar istilah khusus untuk setiap mata pelajaran berat."
+      "jebakan_belajar": [
+        "Terjebak menyalin mentah isi buku teks kata demi kata (transkripsi pasif) tanpa benar-benar mencerna makna di baliknya.",
+        "Cepat merasa lelah jika catatan terlalu penuh kalimat panjang sehingga sulit dibaca ulang saat waktu ujian sempit."
+      ],
+      "rekomendasi_strategi": "Biasakan meringkas dengan bahasa sendiri (parafrase) menggunakan daftar poin berjenjang, buat kamus mini istilah penting per bab, dan latih penguasaan materi dengan menulis jawaban uraian singkat.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Gunakan teknik parafrase—baca 1 paragraf, tutup buku, lalu tulis intinya dalam 1-2 kalimat buatan sendiri.",
+        "Cara Mengulang: Buat daftar '10 Pertanyaan Kunci & Jawaban Singkat' di akhir setiap catatan bab sebagai bahan tinjau cepat.",
+        "Cek Paham: Susun glosarium istilah sulit beserta definisi sederhana yang bisa dipahami anak yang lebih muda."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Susun lembar ringkasan teks (cheat sheet legal) berisi definisi, daftar rumus, dan langkah penyelesaian soal secara urut.",
+        "h_min_1": "Uji ingatan dengan metode 'Active Recall Tertulis': tulis ulang poin-poin penting dari ingatan di kertas kosong lalu cocokkan dengan ringkasan.",
+        "hari_h": "Garis bawahi kata kunci penting dalam soal (seperti 'kecuali', 'paling tepat', atau 'sebab utama') agar ketelitian bacanya bekerja maksimal."
+      },
+      "narasi_friksi": "Teks bacaan padat, buku teks tebal tanpa ilustrasi, dan tugas menulis rangkuman panjang cepat menguras stamina mental siswa. Siswa mungkin merasa sudah membaca satu halaman penuh tetapi tidak ada yang melekat.",
+      "strategi_konversi": "Jangan memaksa membaca buku teks dari awal sampai akhir sekaligus. Pecah bacaan menjadi potongan 1 paragraf, lalu langsung ubah ke gaya andalan: gambar alurnya, ceritakan keras-keras, atau langsung lihat contoh soal dan pembahasannya.",
+      "ekosistem_ritual": "Sediakan alat tulis yang nyaman, buku catatan khusus ringkasan yang terorganisir per mata pelajaran, dan daftar cek tertulis target belajar harian.",
+      "rekomendasi_tools": [
+        "Buku catatan terstruktur / binder dengan pembatas per mata pelajaran",
+        "Notion / Google Docs untuk merapikan ringkasan dan glosarium digital",
+        "Quizlet / Anki berbasis kartu tanya-jawab teks"
+      ],
+      "prompt_ai_belajar": "Rangkumkan materi [tulis topik bab] tingkat [SD/SMP/SMA] ke dalam 7 poin ringkas berstruktur, sertakan daftar glosarium istilah sulit dengan penjelasan sederhana, serta 5 soal uraian pendek beserta kunci jawabannya.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Berikan jadwal, target belajar, atau daftar tugas dalam bentuk tertulis agar siswa mudah memantau dan mencentangnya.",
+          "Apresiasi kebiasaan merangkum dengan mendorong anak memakai bahasanya sendiri, bukan sekadar menyalin buku."
+        ],
+        "hindari": [
+          "Hanya memberi penjelasan sambil lalu tanpa memberi kesempatan anak membaca petunjuk atau mencatatnya.",
+          "Memotong kebiasaan menulis catatan siswa karena menganggapnya membuang waktu."
+        ]
+      },
+      "aksi_mingguan": "Buat 1 lembar ringkasan parafrase (bahasa sendiri) beserta glosarium 10 istilah penting dari bab yang sedang dipelajari di sekolah."
     },
     "Modalitas - Kinestetik": {
-      "judul_dimensi": "Kinestetik (Eksperiensial & Somatik)",
-      "deskripsi_umum": "Sistem saraf Anda menuntut keterlibatan fisik untuk mengaktifkan fokus kognitif penuh. Pembelajaran bagi Anda adalah sebuah pengalaman nyata (experiential learning), bukan sekadar teori yang direnungkan.",
+      "judul_dimensi": "Kinestetik (Eksperiensial & Praktik)",
+      "klaster": "Modalitas",
+      "deskripsi_umum": "Sistem kognitif siswa menuntut keterlibatan fisik dan pengalaman langsung untuk menyalakan fokus penuh. Bagi siswa, belajar paling efektif ketika ia bisa menyentuh, mempraktikkan, bergerak, dan mengalami sendiri prosesnya, bukan sekadar duduk diam menyimak teori.",
       "karakteristik_belajar": [
-        "Pemahaman akademis mencapai puncaknya melalui simulasi, manipulasi objek nyata, dan metode trial-and-error.",
-        "Kerap membutuhkan mobilitas fisik ringan (seperti berjalan mondar-mandir atau mengetukkan jari) untuk menjaga konsentrasi pikiran."
+        "Pemahaman melonjak drastis saat melakukan percobaan laboratorium, menggunakan alat peraga, simulasi, atau langsung mengerjakan contoh soal.",
+        "Sering membutuhkan gerak ringan (mengetukkan pena, menggoyangkan kaki, atau berjalan pelan) justru untuk membantu otaknya tetap berkonsentrasi.",
+        "Lebih cepat belajar melalui proses mencoba dan memperbaiki kesalahan (trial-and-error) dibanding menghafal aturan panjang di awal.",
+        "Cepat merasa gelisah, bosan, atau mengantuk bila harus duduk tenang terlalu lama mendengar ceramah satu arah."
       ],
-      "rekomendasi_strategi": "Terapkan teknik 'Pomodoro' dengan jeda aktif (bergerak peregangan) setiap 25 menit. Konversikan materi teori menjadi proyek fisik atau studi kasus lapangan (role-play)."
+      "jebakan_belajar": [
+        "Sering disalahpahami sebagai anak yang 'tidak bisa diam' atau kurang fokus, padahal tubuhnya hanya sedang mencari stimulasi agar otak tetap aktif.",
+        "Cenderung terburu-buru langsung mengerjakan soal tanpa membaca petunjuk atau konsep dasar terlebih dahulu sehingga melakukan kesalahan ceroboh."
+      ],
+      "rekomendasi_strategi": "Gunakan teknik Pomodoro dengan jeda gerak aktif setiap 20-25 menit, ubah materi hafalan menjadi simulasi atau kartu fisik yang bisa dipindah-pindah, dan perbanyak belajar langsung melalui latihan soal bertahap.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Tulis sambil berdiri sesekali di papan tulis mini, atau gunakan kartu indeks fisik (flashcard) yang disortir dengan tangan menjadi tumpukan 'Paham' dan 'Belum Paham'.",
+        "Cara Mengulang: Belajar sambil berjalan pelan di dalam kamar saat menghafal konsep, atau peragakan alur proses (misalnya peredaran darah/sejarah) dengan gerakan tangan.",
+        "Cek Paham: Segera terjun mengerjakan 3-5 contoh soal praktik setelah membaca teori singkat 5 menit agar otak langsung 'merasakan' penerapannya."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Perbanyak simulasi latihan soal (drilling) dengan pengatur waktu sungguhan agar tubuh dan pikiran terbiasa dengan ritme pengerjaan ujian.",
+        "h_min_1": "Gunakan metode sortir kartu soal fisik (flashcard) sambil bergerak ringan; hindari duduk kaku membaca buku selama berjam-jam.",
+        "hari_h": "Lakukan peregangan ringan sebelum masuk ruang ujian. Di meja ujian, libatkan gerakan halus seperti menggarisbawahi kata kunci dan aktif mencoret-coret langkah di kertas buram."
+      },
+      "narasi_friksi": "Aktivitas fisik yang terlalu ramai, proyek prakarya rumit, atau kegiatan berpindah-pindah tempat justru bisa memecah fokus siswa. Siswa lebih nyaman memahami konsep secara rapi di meja belajar sebelum mempraktikkannya.",
+      "strategi_konversi": "Saat ada tugas praktikum atau proyek fisik yang terasa melelahkan, pelajari dulu panduan tertulis atau tonton video demonstrasinya sebelum mulai menyentuh alat, lalu bagi pekerjaan menjadi langkah-langkah kecil agar tetap tenang.",
+      "ekosistem_ritual": "Sediakan ruang untuk bergerak ringan di dekat meja belajar, gunakan alat bantu fokus tenang (seperti stress ball tanpa bunyi), dan pecah jam belajar menjadi sesi pendek 20-25 menit dengan jeda peregangan 5 menit.",
+      "rekomendasi_tools": [
+        "Kartu indeks fisik (flashcard) & papan tulis putih kecil di kamar",
+        "Simulasi interaktif online (seperti PhET Interactive Simulations untuk IPA/Matematika)",
+        "Timer Pomodoro untuk mengatur ritme fokus dan jeda gerak"
+      ],
+      "prompt_ai_belajar": "Ubah materi [tulis topik bab] tingkat [SD/SMP/SMA] menjadi 1 ide eksperimen mini atau permainan simulasi sederhana yang bisa saya praktikkan sendiri di rumah, plus 5 soal latihan bertahap dari mudah ke menantang untuk langsung saya coba.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Izinkan jeda gerak 5 menit setiap 20-25 menit belajar (minum air, peregangan, jalan sebentar) agar fokus anak terisi ulang.",
+          "Gunakan benda nyata di sekitar rumah sebagai alat peraga saat menjelaskan konsep matematika atau IPA."
+        ],
+        "hindari": [
+          "Memaksa anak duduk kaku selama 2 jam tanpa jeda, karena setelah 25 menit daya serapnya akan turun drastis.",
+          "Langsung menegur gerak kecil yang tidak mengganggu (seperti memainkan jari) saat ia sedang berpikir keras."
+        ]
+      },
+      "aksi_mingguan": "Terapkan belajar dengan timer 25 menit fokus + 5 menit jeda peregangan, dan buat 15 kartu flashcard fisik untuk menguji hafalan bab minggu ini."
     },
     "Pemrosesan - Concrete": {
       "judul_dimensi": "Concrete (Praktis & Faktual)",
-      "deskripsi_umum": "Anda adalah pembelajar pragmatis yang mencari jangkar realitas dalam setiap teori. Kognisi Anda menuntut bukti empiris, fakta konkret, dan relevansi langsung dengan dunia nyata sebelum bersedia memproses sebuah konsep.",
+      "klaster": "Pemrosesan",
+      "deskripsi_umum": "Siswa adalah pembelajar pragmatis yang membutuhkan bukti nyata dan contoh langsung agar sebuah teori masuk akal. Otaknya bekerja paling optimal ketika materi pelajaran dihubungkan dengan fakta sehari-hari, langkah kerja yang jelas, dan hasil yang bisa diamati.",
       "karakteristik_belajar": [
-        "Cenderung frustrasi terhadap teori abstrak yang tidak memiliki aplikasi nyata.",
-        "Sangat teliti dalam mengumpulkan data faktual dan unggul dalam penugasan yang menuntut observasi observasional empiris."
+        "Cepat memahami rumus atau konsep begitu melihat 1-2 contoh soal nyata dan penerapannya dalam kehidupan sehari-hari.",
+        "Sangat teliti mengumpulkan data faktual, menghafal detail konkret, dan mengikuti prosedur langkah demi langkah.",
+        "Sering bertanya 'pelajaran ini nanti dipakai buat apa di dunia nyata?' sebagai cara otak mencari relevansi.",
+        "Cenderung frustrasi menghadapi penjelasan teori yang terlalu abstrak tanpa contoh penerapan."
       ],
-      "rekomendasi_strategi": "Saat berhadapan dengan teori abstrak (seperti filsafat atau aljabar tingkat lanjut), selalulah mencari atau meminta guru memberikan 'Use Case' atau contoh implementasinya di industri nyata."
+      "jebakan_belajar": [
+        "Cepat bingung saat bentuk soal ujian dimodifikasi sedikit berbeda dari contoh latihan yang pernah dipelajari.",
+        "Kesulitan melihat pola tersembunyi di balik soal-soal penalaran abstrak (HOTS) bila belum terbiasa mengabstraksikan prinsip utamanya."
+      ],
+      "rekomendasi_strategi": "Selalu awali pemahaman bab baru dengan melihat contoh soal dan kasus nyata di sekitar sebelum mendalami teorinya. Catat rumus selalu berdampingan dengan 1 contoh penerapan konkret.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Pastikan setiap definisi atau rumus di buku catatan selalu diikuti kotak 'Contoh Nyata / Contoh Soal'.",
+        "Cara Mengulang: Kumpulkan variasi contoh soal dari yang paling dasar hingga yang dimodifikasi agar otak mengenali berbagai wujud penerapannya.",
+        "Cek Paham: Cari minimal 1 kejadian di kehidupan sehari-hari (di rumah, olahraga, belanja, atau game) yang mencerminkan teori yang sedang dipelajari."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Buat bank contoh soal per sub-bab beserta langkah pengerjaan yang runtut agar pola penyelesaian melekat kuat.",
+        "h_min_1": "Tinjau ulang kesalahan-kesalahan konkret dari ulangan atau latihan sebelumnya agar tidak mengulangi kekeliruan teknis yang sama.",
+        "hari_h": "Jika bertemu soal abstrak yang membingungkan, masukkan angka sederhana (misalnya angka 2 atau 10) atau bayangkan situasi nyatanya agar logika soal terlihat jelas."
+      },
+      "narasi_friksi": "Latihan hafalan fakta rinci yang terlalu teknis dan langkah prosedural berulang-ulang terasa membosankan bagi siswa. Ia lebih tertarik memahami prinsip dan ide besar daripada menghafal detail faktual satu per satu.",
+      "strategi_konversi": "Saat harus menghafal fakta konkret (seperti tanggal sejarah, unsur kimia, atau langkah prosedural), kelompokkan fakta tersebut berdasarkan pola besar atau sebab-akibatnya agar tidak terasa seperti daftar acak yang membosankan.",
+      "ekosistem_ritual": "Sediakan buku kumpulan contoh soal terbahas di meja belajar dan gunakan target belajar berbasis hasil nyata (misal: 'selesai 5 soal paham penuh', bukan sekadar 'belajar 1 jam').",
+      "rekomendasi_tools": [
+        "Buku bank soal & pembahasan bertahap",
+        "Aplikasi latihan soal adaptif sesuai kurikulum sekolah",
+        "Video demonstrasi eksperimen & penerapan sains di dunia nyata"
+      ],
+      "prompt_ai_belajar": "Berikan 3 contoh penerapan nyata dalam kehidupan sehari-hari anak sekolah untuk materi [tulis topik bab] tingkat [SD/SMP/SMA], lalu berikan 2 contoh soal lengkap dengan pembahasan langkah demi langkah yang jelas.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Berikan contoh nyata dan tunjukkan manfaat langsung setiap kali menjelaskan materi baru atau aturan belajar.",
+          "Latih siswa melihat 'mengapa langkah ini bekerja' supaya ia siap menghadapi variasi soal ujian."
+        ],
+        "hindari": [
+          "Menjelaskan konsep terlalu filosofis atau berputar-putar tanpa memberi contoh konkret.",
+          "Menganggap pertanyaan 'ini buat apa sih?' sebagai sikap membantah—itu adalah kebutuhan alami otaknya untuk mengaitkan materi."
+        ]
+      },
+      "aksi_mingguan": "Tambahkan minimal 1 contoh nyata kehidupan sehari-hari di sebelah setiap konsep utama pada catatan pelajaran minggu ini."
     },
     "Pemrosesan - Intuitive": {
-      "judul_dimensi": "Intuitive (Holistik & Konseptual)",
-      "deskripsi_umum": "Kekuatan kognitif Anda terletak pada lompatan logika dan pengenalan pola (pattern recognition). Anda memahami materi secara insting dan intuitif tanpa harus melalui proses pembuktian data yang melelahkan.",
+      "judul_dimensi": "Intuitive (Konseptual & Pengenal Pola)",
+      "klaster": "Pemrosesan",
+      "deskripsi_umum": "Kekuatan kognitif siswa terletak pada pengenalan pola cepat, daya imajinasi konseptual, dan lompatan logika. Ia sering mampu menangkap makna tersirat atau menemukan cara kreatif menyelesaikan soal tanpa harus selalu terpaku pada satu jalur baku.",
       "karakteristik_belajar": [
-        "Cepat menangkap makna tersirat dan unggul dalam menghasilkan gagasan-gagasan orisinal yang di luar kebiasaan (out-of-the-box).",
-        "Sering bosan dengan rutinitas repetitif atau tugas prosedural yang kaku."
+        "Cepat menangkap pola hubungan antar-konsep dan sering mendapatkan ide orisinal yang unik di kelas.",
+        "Menyukai soal tantangan, teka-teki logika, eksplorasi konsep baru, dan tugas yang memberi kebebasan berkreasi.",
+        "Sering merasa bosan jika disuruh mengerjakan puluhan soal sejenis yang polanya persis sama.",
+        "Terkadang langsung tahu jawaban akhirnya secara insting, meski harus berpikir sejenak untuk menuliskan urutan langkahnya."
       ],
-      "rekomendasi_strategi": "Bebaskan diri Anda untuk mengeksplorasi berbagai literatur secara non-linear. Percayai 'firasat' akademis Anda, namun latih diri untuk tetap mendokumentasikan langkah pembuktian agar dapat divalidasi secara ilmiah."
+      "jebakan_belajar": [
+        "Rentan melakukan kesalahan ceroboh pada hitungan dasar, tanda negatif, atau syarat kecil soal karena merasa materi sudah mudah.",
+        "Kehilangan poin pada soal uraian karena melompati langkah pembuktian tertulis yang diminta guru."
+      ],
+      "rekomendasi_strategi": "Beri ruang untuk mengeksplorasi 'mengapa' di balik rumus dan cari pola penghubung antar-bab, namun biasakan disiplin menuliskan langkah pembuktian dan mengecek ulang ketelitian di akhir pengerjaan.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Cari benang merah atau analogi kreatif untuk tiap konsep, bukan sekadar menghafal prosedur kaku.",
+        "Cara Mengulang: Pilih 5 soal dengan tingkat kesulitan bervariasi (termasuk soal HOTS) daripada mengerjakan 20 soal yang sama persis.",
+        "Cek Paham: Setelah menemukan jawaban cepat, latih diri menuliskan 3 langkah bukti logisnya agar aman saat ulangan uraian."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Fokus memetakan pola tipe soal yang sering keluar dan berlatih soal analisis/penalaran agar rasa ingin tahu tetap terjaga.",
+        "h_min_1": "Review konsep inti dan daftar 'kesalahan ceroboh langganan' (misal lupa satuan atau salah baca kata 'kecuali').",
+        "hari_h": "Sisakan 5-10 menit terakhir khusus sebagai 'Mode Detektif Ketelitian' untuk mengecek ulang angka, satuan, dan kelengkapan langkah jawaban."
+      },
+      "narasi_friksi": "Tugas terbuka tanpa panduan jelas atau soal yang menuntut menebak pola abstrak tanpa contoh nyata dapat membuat siswa ragu dan tidak percaya diri.",
+      "strategi_konversi": "Saat menghadapi tugas kreatif atau soal penalaran terbuka yang terasa mengambang, pecah menjadi pertanyaan konkret: 'Data apa saja yang diketahui?', 'Apa yang ditanyakan?', dan cari 1 contoh pola mirip yang pernah dipelajari sebelumnya.",
+      "ekosistem_ritual": "Sediakan buku sketsa ide atau ruang catatan bebas di samping buku pelajaran agar gagasan baru siswa bisa tertampung tanpa mengacaukan tugas utamanya.",
+      "rekomendasi_tools": [
+        "Buku kumpulan soal HOTS / olimpiade pemula sesuai jenjang",
+        "Aplikasi mind mapping & papan ide (Obsidian / Miro / papan tulis)",
+        "Permainan logika & teka-teki strategi untuk melatih pola"
+      ],
+      "prompt_ai_belajar": "Jelaskan pola besar dan rahasia cara kerja konsep [tulis topik bab] tingkat [SD/SMP/SMA] menggunakan analogi kreatif yang unik, lalu beri saya 3 soal tantangan penalaran (HOTS) untuk melatih logika saya.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Hargai cara unik siswa dalam menyelesaikan soal selama logikanya benar, lalu ingatkan dengan hangat untuk menuliskan langkah lengkapnya.",
+          "Berikan variasi tantangan agar anak tidak bosan dengan rutinitas latihan yang monoton."
+        ],
+        "hindari": [
+          "Memaksa anak mengerjakan soal repetitif dalam jumlah berlebihan setelah ia terbukti sudah menguasai konsepnya.",
+          "Menilai rendah kecerdasan anak hanya karena kesalahan hitung ceroboh—bantu ia membangun daftar cek ketelitian."
+        ]
+      },
+      "aksi_mingguan": "Terapkan aturan 'Cek 3 Menit Terakhir' di setiap latihan soal minggu ini khusus untuk memeriksa ketelitian angka, tanda baca, dan kelengkapan langkah."
     },
     "Pemrosesan - Global": {
-      "judul_dimensi": "Global (Pemikir Makro / Big Picture)",
-      "deskripsi_umum": "Sebagai pemikir makro, Anda memerlukan kerangka konteks atau 'gambaran besar' sebelum dapat menyelami detail teknis. Memahami 'Mengapa' jauh lebih penting bagi Anda daripada menghafal 'Bagaimana'.",
+      "judul_dimensi": "Global (Pemikir Gambaran Besar)",
+      "klaster": "Pemrosesan",
+      "deskripsi_umum": "Sebagai pemikir makro, siswa perlu memahami kerangka besar dan tujuan akhir sebuah materi sebelum mampu mencerna detail teknisnya. Memahami 'untuk apa bab ini dipelajari' dan bagaimana bagian-bagiannya saling terhubung adalah saklar utama pemahaman siswa.",
       "karakteristik_belajar": [
-        "Kesulitan memproses instruksi mikro yang bertahap jika tujuan akhirnya belum terdefinisikan secara jelas.",
-        "Unggul dalam menghubungkan teori-teori dari berbagai mata pelajaran (interdisipliner) menjadi satu benang merah."
+        "Kesulitan mencerna instruksi rinci bertahap apabila guru belum menjelaskan gambaran akhir atau tujuan bab tersebut.",
+        "Unggul menghubungkan materi dari satu bab ke bab lain, bahkan lintas mata pelajaran.",
+        "Sering mengalami momen 'tiba-tiba klik semua' (aha-moment) setelah melihat keseluruhan bab secara utuh, walau di awal sempat terasa membingungkan.",
+        "Lebih mudah mengingat kesimpulan besar dan alur cerita dibandingkan rincian kecil yang terpisah-pisah."
       ],
-      "rekomendasi_strategi": "Biasakan membaca daftar isi, sinopsis, atau bagian kesimpulan dari sebuah bab terlebih dahulu sebelum mulai membaca isi teknisnya secara berurutan."
+      "jebakan_belajar": [
+        "Merasa panik atau menganggap dirinya 'tidak bisa' di awal bab padahal otaknya hanya butuh melihat keseluruhan peta materi terlebih dahulu.",
+        "Kadang melewatkan detail kecil, aturan spesifik, atau hafalan mikro yang tetap ditanyakan pada ujian sekolah."
+      ],
+      "rekomendasi_strategi": "Selalu terapkan teknik 'Preview dari Belakang ke Depan': baca daftar isi, judul sub-bab, kotak rangkuman, dan contoh soal akhir bab selama 5 menit sebelum mulai membaca halaman pertama secara urut.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Mulai halaman baru setiap bab dengan kotak 'Peta Tujuan Bab' (3 hal besar yang akan dikuasai) sebelum menulis detail materi.",
+        "Cara Mengulang: Sambungkan materi hari ini dengan materi minggu lalu agar otak melihatnya sebagai satu rangkaian cerita utuh.",
+        "Cek Paham: Buat ringkasan satu paragraf yang merangkum seluruh isi bab, baru kemudian lengkapi detail rumus atau istilah pentingnya."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Buat peta seluruh bab yang diujikan di satu halaman agar tahu mana bab yang saling berkaitan dan mana yang paling berbobot.",
+        "h_min_1": "Baca ulang rangkuman besar tiap bab untuk menjaga gambaran utuh tetap segar, lalu cek daftar detail penting yang rawan terlupa.",
+        "hari_h": "Pindai cepat seluruh soal ujian selama 1-2 menit pertama untuk melihat peta kesulitan soal, kerjakan yang paling jelas dulu agar kepercayaan diri langsung terbangun."
+      },
+      "narasi_friksi": "Penjelasan yang melompat-lompat antar topik tanpa urutan kronologis yang jelas mudah membuat siswa bingung. Siswa merasa lebih nyaman membangun pemahaman satu batu bata demi satu batu bata secara berurutan.",
+      "strategi_konversi": "Jika guru melompat cepat ke gambaran besar yang terasa membingungkan, jangan panik: pecah materi menjadi daftar langkah bernomor (Langkah 1, 2, 3) dan kuasai satu sub-bagian kecil sampai tuntas sebelum pindah ke bagian berikutnya.",
+      "ekosistem_ritual": "Pasang daftar silabus atau daftar bab semester di dinding meja belajar agar siswa selalu tahu posisi belajarnya hari ini dalam perjalanan satu semester.",
+      "rekomendasi_tools": [
+        "Ringkasan peta konsep satu halaman per bab",
+        "Video ringkasan 5 menit (overview) sebelum masuk ke materi mendalam",
+        "Silabus / daftar isi buku teks yang diberi tanda kemajuan"
+      ],
+      "prompt_ai_belajar": "Berikan gambaran besar (big picture) tentang materi [tulis topik bab] tingkat [SD/SMP/SMA] dalam 1 paragraf sederhana, jelaskan mengapa materi ini penting dan bagaimana kaitannya dengan bab lain, baru setelah itu rincikan 4 sub-topik utamanya.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Jelaskan tujuan besar atau gambaran hasil akhir sebuah tugas terlebih dahulu sebelum masuk ke aturan detailnya.",
+          "Tenangkan anak jika di awal bab ia tampak lambat paham—begitu peta besarnya terbentuk, pemahamannya biasanya melesat cepat."
+        ],
+        "hindari": [
+          "Meminta anak menghafal rincian potongan kecil tanpa menjelaskan hubungan antar-bagiannya.",
+          "Terburu-buru menyimpulkan anak tidak paham di 10 menit pertama penjelasan materi baru."
+        ]
+      },
+      "aksi_mingguan": "Sebelum masuk kelas atau mulai belajar bab baru minggu ini, luangkan 5 menit untuk membaca judul sub-bab dan kotak rangkuman di akhir bab terlebih dahulu."
     },
     "Pemrosesan - Reflective": {
-      "judul_dimensi": "Reflective (Analitis & Introspektif)",
-      "deskripsi_umum": "Anda memproses informasi secara internal dan mendalam. Ruang kognisi Anda bertindak sebagai laboratorium tertutup; Anda menganalisis setiap variabel secara hati-hati sebelum bersedia membagikan kesimpulan ke dunia luar.",
+      "judul_dimensi": "Reflective (Analitis & Mendalam)",
+      "klaster": "Pemrosesan",
+      "deskripsi_umum": "Siswa memproses informasi secara internal, tenang, dan menyeluruh. Pikirannya bekerja layaknya laboratorium analisis: ia menimbang berbagai sudut pandang dan memeriksa logika secara hati-hati di dalam benak sebelum merasa siap menyampaikan jawaban.",
       "karakteristik_belajar": [
-        "Cenderung diam saat sesi tanya jawab awal untuk mensimulasikan perdebatan secara internal (internal deliberation).",
-        "Menghasilkan karya akademis yang sangat matang, minim kesalahan ceroboh, dan berakar pada logika solid."
+        "Cenderung diam dan menyimak terlebih dahulu di awal diskusi untuk mematangkan pemikiran sebelum angkat bicara.",
+        "Menghasilkan jawaban, tugas, dan tulisan yang matang, runtut, serta minim kesalahan ceroboh ketika diberi cukup waktu.",
+        "Suka merenungkan kembali materi setelah kelas selesai dan sering menemukan pertanyaan kritis yang sangat tajam.",
+        "Kurang nyaman jika dipaksa menjawab secara spontan dalam hitungan detik di depan banyak orang."
       ],
-      "rekomendasi_strategi": "Mintalah materi presentasi sebelum kelas dimulai agar Anda memiliki waktu jeda untuk mencerna secara mandiri. Jangan ragu meminta waktu berpikir sebelum merespons pertanyaan spontan."
+      "jebakan_belajar": [
+        "Terjebak overthinking atau terlalu lama ragu memilih antara dua opsi jawaban saat ujian berlangsung hingga kehabisan waktu.",
+        "Sering dikira pasif atau kurang paham oleh guru hanya karena tidak cepat mengacungkan tangan saat tanya-jawab kilat."
+      ],
+      "rekomendasi_strategi": "Terapkan strategi 'Baca Duluan Sebelum Kelas' (pre-reading 10 menit) agar punya waktu mencerna lebih awal, buat jurnal refleksi belajar singkat, dan latih batas waktu menjawab agar analisis tetap tajam sekaligus gesit.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Sisakan ruang di bagian bawah catatan untuk menulis 'Pertanyaan Kritis & Kesimpulan Pribadi' setelah selesai belajar.",
+        "Cara Mengulang: Evaluasi setiap soal yang salah dengan menuliskan alasannya: salah konsep, salah baca, atau kurang teliti.",
+        "Cek Paham: Luangkan 5 menit hening setelah membaca materi untuk merangkumnya di dalam pikiran sebelum beralih ke aktivitas lain."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Pelajari materi lebih awal (jangan sistem kebut semalam), karena otak reflektif membutuhkan waktu pengendapan (tidur dan jeda) agar ingatan menguat optimal.",
+        "h_min_1": "Lakukan evaluasi tenang atas catatan kesalahan latihan sebelumnya lalu tidur cukup agar kejernihan analisis tetap puncak.",
+        "hari_h": "Terapkan aturan waktu per soal: jika satu soal membuat ragu lebih dari 2 menit, beri tanda lalu lanjut ke soal berikutnya dan kembali lagi di akhir."
+      },
+      "narasi_friksi": "Duduk merenung terlalu lama dalam diam tanpa langsung berdiskusi atau mencoba tindakan justru membuat pikiran siswa buntu. Siswa lebih mudah menemukan kejelasan sambil berbicara atau langsung mempraktikkannya.",
+      "strategi_konversi": "Saat diberi tugas analisis mendalam atau refleksi panjang yang terasa berat, jangan memikirkan semuanya di dalam kepala saja: langsung tuangkan ide kasar di kertas coretan atau diskusikan singkat 5 menit untuk memancing alur pikiran keluar.",
+      "ekosistem_ritual": "Sediakan jadwal belajar yang tidak tergesa-gesa (minimal 10 menit waktu transisi tenang sebelum mulai) dan jurnal kecil untuk mencatat refleksi atau pertanyaan yang ingin ditanyakan ke guru.",
+      "rekomendasi_tools": [
+        "Buku jurnal belajar / buku analisis kesalahan soal",
+        "Timer ujian untuk melatih kecepatan pengambilan keputusan",
+        "Materi rangkuman pra-kelas (membaca 1 hari sebelum diajarkan guru)"
+      ],
+      "prompt_ai_belajar": "Bantu saya menganalisis materi [tulis topik bab] tingkat [SD/SMP/SMA] secara mendalam: jelaskan alasan logis di balik konsep utamanya, 3 miskonsepsi yang sering terjadi pada siswa, dan 3 pertanyaan reflektif untuk menguji kedalaman pemahaman saya.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Berikan waktu jeda 10-30 detik setelah melontarkan pertanyaan agar siswa sempat menyusun jawaban terbaiknya.",
+          "Informasikan topik diskusi atau rencana belajar lebih awal agar siswa merasa siap secara mental."
+        ],
+        "hindari": [
+          "Mendesak jawaban instan atau langsung menganggap diamnya anak sebagai tanda tidak paham.",
+          "Mengubah jadwal belajar atau menyuruh anak langsung perform secara mendadak tanpa persiapan."
+        ]
+      },
+      "aksi_mingguan": "Baca sekilas materi 10 menit pada malam sebelum pelajaran diajarkan di sekolah, dan siapkan 1 pertanyaan cerdas untuk diajukan di kelas."
     },
     "Lingkungan - Quiet": {
       "judul_dimensi": "Quiet (Sensitivitas Akustik Tinggi)",
-      "deskripsi_umum": "Ekosistem intelektual Anda menuntut keheningan absolut. Kognisi Anda beroperasi pada tingkat tertinggi saat terbebas dari polusi suara yang mendistraksi pemrosesan informasi.",
+      "klaster": "Lingkungan",
+      "deskripsi_umum": "Ekosistem belajar siswa menuntut ketenangan suara untuk mencapai daya konsentrasi puncak. Otaknya bekerja paling jernih dan efisien ketika terbebas dari kebisingan lingkungan, percakapan sekitar, maupun alunan musik berlirik.",
       "karakteristik_belajar": [
-        "Percakapan kecil, musik berlirik, atau kebisingan lingkungan secara instan memotong alur logika (train of thought) Anda.",
-        "Kapasitas *deep work* hanya terpicu dalam ruangan yang tenang dan terisolasi."
+        "Suara obrolan kecil, televisi, dering notifikasi, atau lagu berlirik langsung memutus alur pikiran yang sedang dibangun.",
+        "Mampu masuk ke kondisi fokus mendalam (deep work) dengan sangat cepat apabila berada di ruangan sunyi.",
+        "Lebih produktif belajar di jam-jam tenang (seperti pagi buta atau malam yang hening) atau di ruang perpustakaan.",
+        "Merasa cepat lelah kepala dan mudah tersulut emosi jika dipaksa mengerjakan PR di ruang keluarga yang ramai."
       ],
-      "rekomendasi_strategi": "Investasikan pada perangkat *Noise-Cancelling Headphones* atau penyumbat telinga (earplugs). Jadwalkan sesi belajar terberat Anda di larut malam atau dini hari."
+      "jebakan_belajar": [
+        "Cepat kehilangan fokus saat mengikuti ujian di kelas yang agak gaduh (misalnya suara kursi digeser, batuk, atau kendaraan dari luar).",
+        "Kesulitan belajar bersama teman jika suasana kelompok terlalu riuh dan bercanda."
+      ],
+      "rekomendasi_strategi": "Lindungi zona akustik belajar dengan pintu kamar tertutup, kesepakatan 'jam tenang' bersama keluarga, atau penggunaan penutup telinga/earplugs dan headphone peredam bising saat materi membutuhkan konsentrasi berat.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Jadwalkan tugas paling berat (seperti Matematika atau memahami bacaan padat) pada jam paling sunyi di rumah.",
+        "Cara Mengulang: Matikan suara notifikasi ponsel dan jauhkan gawai di luar jangkauan pandangan selama sesi fokus berlangsung.",
+        "Cek Paham: Jika lingkungan tidak bisa sepenuhnya sunyi, gunakan suara latar netral tanpa lirik (white noise/suara hujan pelan) untuk menutup suara percakapan sekitar."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Amankan slot 1 jam sunyi setiap hari khusus untuk persiapan ujian dan sepakati jadwal tersebut bersama anggota keluarga di rumah.",
+        "h_min_1": "Hindari belajar kelompok di tempat ramai sehari sebelum ujian; lakukan pemantapan akhir di kamar yang hening.",
+        "hari_h": "Latih teknik napas tenang 30 detik jika ruang ujian terdengar bising di awal, dan fokuskan pandangan penuh ke lembar soal agar otak memfilter suara luar."
+      },
+      "narasi_friksi": "Suasana yang terlalu sunyi dan sepi justru terasa mencekam, sepi, atau memicu kantuk bagi siswa. Sedikit dinamika suara latar atau suasana hidup membantu menjaga tingkat kewaspadaan otaknya tetap menyala.",
+      "strategi_konversi": "Saat harus belajar di tempat yang terasa terlalu sunyi seperti perpustakaan atau kamar sepi, nyalakan musik instrumental lembut (lo-fi/klasik tanpa lirik) menggunakan earphone dengan volume rendah atau belajar di area yang memiliki suasana hangat namun tetap terkendali.",
+      "ekosistem_ritual": "Pasang tanda 'Sedang Fokus Belajar' di pintu kamar, jauhkan meja belajar dari area TV atau jendela menghadap jalan raya, dan siapkan earplugs cadangan.",
+      "rekomendasi_tools": [
+        "Penutup telinga (soft earplugs) atau headphone peredam suara (ANC)",
+        "Aplikasi generator suara hujan / white noise (jika butuh menutup kebisingan luar)",
+        "Mode Do Not Disturb / Forest untuk mematikan gangguan notifikasi"
+      ],
+      "prompt_ai_belajar": "Buatkan jadwal sesi fokus belajar 60 menit (deep work) yang padat dan tenang untuk menuntaskan materi [tulis topik bab] tingkat [SD/SMP/SMA] agar saya bisa menyelesaikannya maksimal dalam suasana sunyi tanpa begadang.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Bangun kesepakatan 'Jam Tenang Keluarga' (misal pukul 19.00-20.30) dengan mengecilkan volume TV dan mengurangi panggilan mendadak saat anak belajar.",
+          "Sediakan sudut belajar yang terpisah dari lalu-lalang aktivitas utama rumah."
+        ],
+        "hindari": [
+          "Mengajak anak mengobrol santai atau memberi instruksi rumah tangga di tengah sesi fokusnya.",
+          "Menganggap anak 'terlalu sensitif' saat ia terganggu suara bising—sensitivitas akustik adalah karakter pemrosesan saraf yang nyata."
+        ]
+      },
+      "aksi_mingguan": "Sepakati 1 jam tenang harian bersama keluarga di rumah dan uji efeknya terhadap kecepatan menyelesaikan PR minggu ini."
     },
     "Lingkungan - Structured": {
       "judul_dimensi": "Structured (Terencana & Sistematis)",
-      "deskripsi_umum": "Anda menemukan keamanan psikologis melalui parameter belajar yang terencana. Silabus yang rigid, rubrik penilaian yang jelas, dan tenggat waktu yang tegas merupakan katalisator produktivitas Anda.",
+      "klaster": "Lingkungan",
+      "deskripsi_umum": "Siswa menemukan rasa aman psikologis dan performa puncak melalui kejelasan struktur. Jadwal yang rapi, daftar target yang terukur, rubrik penilaian yang transparan, dan batas waktu yang jelas menjadi mesin penggerak kedisiplinannya.",
       "karakteristik_belajar": [
-        "Sangat mahir mematuhi kalender akademik dan jarang mengalami keterlambatan pengumpulan tugas.",
-        "Mungkin mengalami kelumpuhan analisis (analysis paralysis) saat diberikan tugas bebas tanpa batas kriteria yang jelas."
+        "Sangat nyaman dengan kalender belajar, daftar tugas (to-do list), dan urutan kerja yang jelas dari awal hingga akhir.",
+        "Jarang menunda pengumpulan tugas apabila tenggat waktu dan kriteria penilaiannya sudah diketahui dengan pasti.",
+        "Merasa lebih tenang ketika ruang belajar dan buku-bukunya tertata rapi pada tempatnya masing-masing.",
+        "Dapat mengalami kebuntuan memulai (analysis paralysis) saat menerima tugas bebas tanpa pedoman atau contoh kriteria yang jelas."
       ],
-      "rekomendasi_strategi": "Setiap kali menerima tugas 'open-ended', buatlah struktur buatan Anda sendiri (pseudo-rubric) atau minta batasan spesifik dari guru/dosen pembimbing."
+      "jebakan_belajar": [
+        "Mudah stres atau kehilangan mood belajar apabila jadwal yang sudah disusun rapi tiba-tiba berantakan oleh hal tak terduga.",
+        "Terlalu kaku menghabiskan waktu merancang jadwal belajar yang sempurna, namun menunda eksekusi tugasnya sendiri."
+      ],
+      "rekomendasi_strategi": "Gunakan perencana mingguan dengan slot 'waktu cadangan' (buffer time) agar tetap tenang jika ada perubahan mendadak. Setiap kali mendapat tugas bebas, buat sendiri 3 kriteria target agar otak segera bisa mulai bekerja.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Beri tanggal, judul bab, dan penomoran teratur pada setiap catatan agar mudah dicari kembali menjelang ujian.",
+        "Cara Mengulang: Tulis 3 target spesifik di awal sesi (misal: '1. Baca hal 12-15, 2. Kerjakan 5 soal, 3. Rangkum 3 poin') lalu coret setiap kali selesai.",
+        "Cek Paham: Gunakan kalender mundur (countdown) untuk tugas besar atau proyek agar pekerjaan terbagi rata tanpa sistem kebut semalam."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Susun tabel jadwal belajar H-7 yang membagi semua mata pelajaran dan bab ke dalam blok 30-45 menit disertai 1 hari cadangan untuk revisi.",
+        "h_min_1": "Siapkan perlengkapan ujian, seragam, dan alat tulis malam sebelumnya agar pagi hari berjalan tenang tanpa kepanikan.",
+        "hari_h": "Bagi alokasi waktu ujian secara jelas (misalnya 30 menit pertama pilihan ganda, 20 menit uraian, 10 menit cek ulang)."
+      },
+      "narasi_friksi": "Jadwal yang terlalu ketat, aturan belajar yang kaku menit demi menit, dan daftar tugas panjang justru membuat siswa merasa tertekan dan ingin memberontak. Ia butuh ruang keluwesan dalam memilih urutan belajarnya.",
+      "strategi_konversi": "Ganti jadwal jam yang kaku dengan 'Menu Pilihan Belajar': tetapkan 2-3 target wajib minggu ini, lalu beri kebebasan kepada siswa untuk memilih mata pelajaran mana yang ingin dikerjakan lebih dulu sesuai suasana hatinya hari itu.",
+      "ekosistem_ritual": "Sediakan kalender dinding, kotak organizer alat tulis, dan papan daftar cek mingguan yang terlihat jelas di depan meja belajar.",
+      "rekomendasi_tools": [
+        "Kalender belajar mingguan / planner fisik",
+        "Aplikasi daftar tugas terstruktur (Google Calendar, TickTick, atau Todoist)",
+        "Map / folder warna terpisah untuk setiap mata pelajaran"
+      ],
+      "prompt_ai_belajar": "Buatkan rencana belajar terstruktur selama 7 hari (masing-masing 45 menit per hari) untuk menuntaskan persiapan ujian materi [tulis topik bab] tingkat [SD/SMP/SMA], lengkap dengan checklist harian dan target evaluasi diri.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Bantu anak menyusun jadwal mingguan yang realistis lengkap dengan jam istirahat dan waktu bermain yang jelas.",
+          "Sampaikan ekspektasi atau aturan rumah secara spesifik dan konsisten."
+        ],
+        "hindari": [
+          "Memberi tugas atau tambahan les secara mendadak yang mengacak-acak jadwal yang sudah disusun anak.",
+          "Memberi perintah kabur seperti 'pokoknya belajar yang rajin'—lebih baik spesifik seperti 'selesaikan 1 latihan bab ini sebelum jam 8'."
+        ]
+      },
+      "aksi_mingguan": "Buat jadwal belajar mingguan sederhana berisi 3 target harian realistis + 1 slot waktu cadangan untuk mengantisipasi perubahan mendadak."
     },
     "Lingkungan - Indoor": {
       "judul_dimensi": "Indoor (Terkendali & Formal)",
-      "deskripsi_umum": "Anda adalah puritan akademis yang lebih menyukai seting ruang belajar formal dan tertutup (seperti kelas, perpustakaan, meja belajar khusus) dibandingkan belajar di alam terbuka yang sarat akan distraksi visual.",
+      "klaster": "Lingkungan",
+      "deskripsi_umum": "Siswa belajar paling efektif di dalam ruang tertutup yang terkendali—seperti kamar belajar, perpustakaan, atau ruang kelas yang tertata. Batas fisik ruangan, suhu stabil, dan pencahayaan teratur membantu memusatkan energinya pada materi.",
       "karakteristik_belajar": [
-        "Pencahayaan buatan, suhu ruangan yang stabil, dan sekat fisik dinding membantu memusatkan fokus pikiran Anda.",
-        "Kurang menyukai kegiatan belajar *outdoor* karena terlalu banyak variabel lingkungan yang tidak bisa dikontrol."
+        "Suhu ruangan yang nyaman, meja belajar khusus, dan pencahayaan lampu yang baik menjadi pemicu fokus utamanya.",
+        "Lebih mudah menjaga konsentrasi di dalam ruangan tertutup dibandingkan belajar di taman, teras, atau area terbuka.",
+        "Cepat terdistraksi oleh variabel luar ruangan yang tidak bisa dikontrol seperti angin, panas, serangga, atau orang berlalu-lalang.",
+        "Mengasosiasikan meja belajar rapi di dalam ruangan sebagai tanda mental untuk masuk ke mode serius."
       ],
-      "rekomendasi_strategi": "Optimalkan ergonomi di zona belajar indoor Anda (kursi yang nyaman, pencahayaan lampu meja yang pas) untuk memicu kondisi mental siap-belajar secara instan."
+      "jebakan_belajar": [
+        "Cepat merasa jenuh atau lelah fisik (pegal/mengantuk) jika terlalu lama terkurung di dalam kamar tanpa cahaya alami dan sirkulasi udara yang baik.",
+        "Terkadang terbawa suasana santai jika area belajar terlalu menyatu dengan tempat tidur."
+      ],
+      "rekomendasi_strategi": "Pisahkan secara tegas fungsi meja belajar dan kasur (jangan belajar di atas tempat tidur), optimalkan kenyamanan kursi, pencahayaan lampu belajar, serta sirkulasi udara kamar agar fokus bertahan lama.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Selalu duduk di meja belajar yang ergonomis saat mengerjakan PR atau merangkum agar postur tubuh memberi sinyal fokus ke otak.",
+        "Cara Mengulang: Buka jendela atau keluar kamar 5 menit saat jam istirahat untuk menghirup udara segar sebelum kembali ke ruang belajar.",
+        "Cek Paham: Jaga meja tetap bersih dari benda hiburan (game/komik) agar otak langsung mengaitkan meja tersebut khusus untuk produktivitas."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Ciptakan suasana ruang belajar yang meniru kondisi nyaman ruang ujian (duduk tegak di meja, penerangan terang, alat tulis siap).",
+        "h_min_1": "Rapikan meja belajar sebelum tidur agar suasana ruang terasa lega dan menenangkan pikiran.",
+        "hari_h": "Pilih posisi duduk yang nyaman (jika memungkinkan) dan jaga fokus mata pada area meja sendiri tanpa terlalu terpengaruh situasi luar jendela."
+      },
+      "narasi_friksi": "Duduk terlalu lama di dalam ruangan tertutup yang kaku dan formal membuat energi siswa cepat merosot dan merasa terkekang. Sedikit variasi suasana terbuka atau berpindah sudut rumah justru menyegarkan pikirannya.",
+      "strategi_konversi": "Jika harus belajar di dalam rumah, pilih posisi dekat jendela yang terang dengan pemandangan luar, atau sesekali pindahkan sesi membaca santai ke teras, ruang keluarga yang lapang, atau perpustakaan berkonsep terbuka.",
+      "ekosistem_ritual": "Pastikan tinggi meja dan kursi ergonomis, gunakan lampu belajar warna putih hangat/netral yang tidak menyilaukan, dan jaga sirkulasi udara ruangan tetap sejuk.",
+      "rekomendasi_tools": [
+        "Lampu meja belajar LED yang ramah mata",
+        "Kursi belajar ergonomis & meja khusus terpisah dari kasur",
+        "Jam meja kecil (agar tidak perlu melihat jam lewat ponsel)"
+      ],
+      "prompt_ai_belajar": "Berikan panduan singkat cara menata meja belajar indoor yang ergonomis, minim distraksi, dan nyaman untuk siswa [SD/SMP/SMA], serta 3 gerakan peregangan duduk 2 menit agar tidak cepat pegal saat belajar.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Sediakan satu sudut belajar khusus di dalam rumah yang pencahayaan, kursi, dan suhunya nyaman meski ruangannya sederhana.",
+          "Ingatkan anak untuk sesekali berdiri dan menghirup udara segar di sela sesi belajar panjang."
+        ],
+        "hindari": [
+          "Membiarkan anak terbiasa belajar sambil rebahan di tempat tidur karena akan menurunkan kualitas konsentrasi dan merusak pola tidur.",
+          "Menempatkan meja belajar di area yang pengap atau minim cahaya."
+        ]
+      },
+      "aksi_mingguan": "Rapikan meja belajar khusus terpisah dari kasur, atur pencahayaan lampu agar nyaman di mata, dan uji aturan 'no belajar sambil rebahan' selama seminggu."
     },
     "Lingkungan - Stable": {
       "judul_dimensi": "Stable (Konsistensi Rutinitas)",
-      "deskripsi_umum": "Anda sangat bergantung pada memori yang terikat pada konteks (context-dependent memory). Belajar di tempat, waktu, dan suasana yang sama setiap hari akan memaksimalkan efisiensi otak Anda.",
+      "klaster": "Lingkungan",
+      "deskripsi_umum": "Siswa sangat mengandalkan kekuatan kebiasaan dan memori yang terikat konteks. Belajar pada jam yang sama, di sudut yang sama, dan dengan ritual pembuka yang konsisten berfungsi seperti tombol otomatis yang langsung menyalakan kesiapan otaknya.",
       "karakteristik_belajar": [
-        "Memiliki ritual pra-belajar yang konsisten yang berfungsi sebagai saklar otomatis untuk mengaktifkan fokus.",
-        "Perubahan jadwal mendadak atau keharusan berpindah lokasi belajar secara konstan akan menurunkan performa akademik."
+        "Performa belajar jauh lebih stabil ketika memiliki jadwal harian yang konsisten dan tempat belajar andalan yang tetap.",
+        "Memiliki ritual pembuka kecil (seperti minum air, merapikan pena, atau membuka agenda) yang membuat fokus lebih cepat menyala.",
+        "Perubahan jadwal mendadak, pindah tempat belajar terus-menerus, atau jam belajar yang acak mudah menurunkan daya serapnya.",
+        "Sangat tangguh menjaga konsistensi belajar jangka panjang begitu sebuah rutinitas positif berhasil terbentuk."
       ],
-      "rekomendasi_strategi": "Pertahankan rutinitas 'Spot Belajar Utama' Anda. Hindari bereksperimen dengan metode atau lokasi baru tepat saat minggu ujian akhir sudah dekat."
+      "jebakan_belajar": [
+        "Cenderung langsung gagal belajar seharian jika jam belajar rutinnya terlewat sedikit (pola pikir 'sudah telat, besok saja sekalian').",
+        "Sulit beradaptasi cepat saat harus belajar dalam situasi tidak biasa (misalnya saat bepergian atau jadwal sekolah berubah mendadak)."
+      ],
+      "rekomendasi_strategi": "Pertahankan satu 'Spot Belajar Utama' dan satu 'Jam Emas Belajar' setiap hari. Siapkan 'Ritual Mini 15 Menit' sebagai rencana cadangan apabila jadwal rutin terganggu agar rantai kebiasaan tidak putus.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Mulai setiap sesi belajar dengan ritual 2 menit yang sama (siapkan air minum, buka buku catatan, tulis tanggal dan tujuan hari ini).",
+        "Cara Mengulang: Kunci jam belajar yang sama di hari sekolah (misalnya 30-60 menit setiap sore atau malam) daripada belajar panjang secara acak hanya saat ada ulangan.",
+        "Cek Paham: Gunakan pelacak kebiasaan (habit tracker) sederhana di kalender untuk memberi tanda centang setiap hari rutinitas terpenuhi."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Pertahankan jam belajar dan jam tidur rutin yang sama—jangan mengubah drastis metode belajar atau lokasi belajar tepat saat minggu ujian.",
+        "h_min_1": "Jalankan rutinitas malam seperti biasa, tidur pada jam yang sama, dan hindari begadang karena perubahan ritme drastis justru menurunkan ketajaman memori.",
+        "hari_h": "Lakukan ritual pagi yang tenang dan akrab (sarapan menu biasa, datang lebih awal) agar otak memasuki ruang ujian dalam kondisi stabil."
+      },
+      "narasi_friksi": "Rutinitas yang terlalu sama persis setiap hari justru membuat siswa cepat jenuh dan kehilangan gairah belajar. Perubahan variasi suasana, urutan belajar, atau lokasi sesekali justru memicu semangat barunya.",
+      "strategi_konversi": "Alih-alih memaksakan cara yang persis sama tiap hari, terapkan 'Rutinitas Bervariasi': pertahankan konsistensi jam mulai, tetapi variasikan metodenya (Senin latihan soal, Selasa menonton video materi, Rabu belajar bersama teman atau di sudut ruangan lain).",
+      "ekosistem_ritual": "Tetapkan 1 tempat belajar tetap dan 3 langkah ritual pembuka yang selalu sama sebelum menyentuh buku agar otak segera mengenali sinyal 'waktunya fokus'.",
+      "rekomendasi_tools": [
+        "Kalender Habit Tracker cetak di dinding untuk menjaga rantai konsistensi",
+        "Alarm pengingat lembut untuk waktu mulai dan selesai belajar harian",
+        "Satu set alat tulis tetap yang selalu berada di meja belajar"
+      ],
+      "prompt_ai_belajar": "Bantu saya menyusun rutinitas belajar harian selama 45 menit yang stabil dan realistis untuk siswa [SD/SMP/SMA] setelah pulang sekolah, lengkap dengan ritual pembuka 2 menit dan versi cadangan 15 menit jika sedang banyak kegiatan.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Bantu menjaga konsistensi jam belajar dan jam tidur anak di rumah, terutama menjelang minggu ulangan.",
+          "Beri tahu lebih awal jika ada acara keluarga yang akan menggeser waktu belajar anak agar ia bisa menyiapkan sesi pengganti."
+        ],
+        "hindari": [
+          "Sering memindah-mindahkan area belajar anak atau mengubah aturan jam belajar setiap minggu tanpa alasan jelas.",
+          "Memaksa anak mencoba metode belajar baru yang belum pernah dilatih tepat sehari sebelum ujian."
+        ]
+      },
+      "aksi_mingguan": "Tentukan 1 'Jam Emas Belajar' dan 3 langkah ritual pembuka 2 menit, lalu jalankan konsisten minimal 5 hari minggu ini menggunakan tanda centang di kalender."
     },
     "Interaksi - Mandiri": {
       "judul_dimensi": "Mandiri / Solitary (Otonomi Intelektual)",
-      "deskripsi_umum": "Anda adalah pembelajar otonom yang menemukan pencerahan tertinggi saat berada dalam kesendirian. Interaksi dengan orang lain selama fase asimilasi informasi awal justru dianggap memperlambat ritme kognitif Anda.",
+      "klaster": "Interaksi",
+      "deskripsi_umum": "Siswa adalah pembelajar otonom yang mencapai kejernihan berpikir tertinggi saat belajar sendiri. Ia mampu mengatur ritme sendiri, mendalami materi secara independen, dan merasa interaksi sosial di tahap awal memahami konsep justru memecah konsentrasinya.",
       "karakteristik_belajar": [
-        "Sangat mandiri, memiliki inisiatif riset yang tinggi, dan memegang standar kontrol mutu pribadi atas hasil karya.",
-        "Cenderung merasa stres atau terbebani jika dipaksa mengerjakan tugas kelompok yang anggota timnya kurang kompeten."
+        "Sangat nyaman meneliti, membaca, dan memecahkan soal secara mandiri sesuai kecepatan berpikirnya sendiri.",
+        "Memiliki standar kualitas pribadi yang tinggi terhadap hasil PR atau proyek yang dikerjakan.",
+        "Cenderung merasa lelah atau terbebani dalam tugas kelompok apabila pembagian kerja tidak adil atau suasana tim terlalu ramai.",
+        "Cepat berkembang jika diberi kepercayaan dan sumber belajar yang jelas tanpa diawasi terus-menerus."
       ],
-      "rekomendasi_strategi": "Berikan porsi waktu isolasi (*solitude time*) yang cukup sebelum Anda bergabung dalam kerja kelompok, sehingga Anda bisa mengamankan penguasaan konsep dasar secara independen."
+      "jebakan_belajar": [
+        "Cenderung sungkan bertanya ketika benar-benar buntu sehingga menghabiskan waktu terlalu lama berkutat di satu soal sulit.",
+        "Risiko kehilangan sudut pandang lain atau kurang terlatih menyampaikan ide dalam dinamika kerja tim di sekolah."
+      ],
+      "rekomendasi_strategi": "Amankan waktu belajar mandiri (solo focus) untuk menguasai konsep dasar, namun pasang 'Aturan 15 Menit': jika sudah buntu lebih dari 15 menit pada satu konsep, segera catat pertanyaannya untuk ditanyakan ke guru atau teman.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Bangun sistem catatan pribadi yang paling cocok dengan logika sendiri tanpa harus meniru format teman.",
+        "Cara Mengulang: Gunakan teknik evaluasi mandiri (kerjakan latihan lalu koreksi sendiri dengan kunci pembahasan untuk melihat celah pemahaman).",
+        "Cek Paham: Sebelum masuk kerja kelompok di sekolah, kuasai bagian materi sendiri terlebih dahulu agar lebih percaya diri berkontribusi."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Susun target belajar mandiri yang jelas dan kerjakan paket try-out sendiri di kamar untuk mengukur kesiapan objektif.",
+        "h_min_1": "Lakukan review tenang secara pribadi; hindari ikut grup belajar panik sehari sebelum ujian yang justru menularkan kecemasan.",
+        "hari_h": "Andalkan ketenangan diri sendiri—jangan terpengaruh oleh obrolan tebak-tebakan soal teman tepat sebelum bel masuk berbunyi."
+      },
+      "narasi_friksi": "Belajar sendirian terlalu lama terasa sepi, berat, dan membuat motivasi siswa cepat turun. Siswa membutuhkan kehadiran teman bicara, pembimbing, atau umpan balik interaktif agar pikirannya tetap bersemangat.",
+      "strategi_konversi": "Saat terpaksa harus belajar sendiri di rumah, ciptakan rasa 'ditemani': gunakan video guru yang interaktif, lakukan sesi 'study with me' bersama teman via panggilan video singkat, atau minta orang tua duduk mendampingi 10 menit di awal sesi.",
+      "ekosistem_ritual": "Berikan ruang privasi belajar yang dihargai dan kontrol penuh atas cara menata catatan serta urutan tugas hariannya.",
+      "rekomendasi_tools": [
+        "Bank soal mandiri dengan kunci jawaban & pembahasan lengkap",
+        "Platform belajar mandiri sesuai kecepatan sendiri (self-paced learning)",
+        "Jurnal target pribadi & evaluasi skor mandiri"
+      ],
+      "prompt_ai_belajar": "Bertindaklah sebagai mitra latihan mandiri untuk materi [tulis topik bab] tingkat [SD/SMP/SMA]. Berikan saya 5 soal bertahap satu per satu; jangan langsung beri jawabannya, cukup beri petunjuk kecil jika saya salah agar saya bisa menemukannya sendiri.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Berikan kepercayaan dan ruang privasi saat anak belajar, lalu cek hasil atau kesulitannya setelah sesi belajar selesai.",
+          "Ingatkan bahwa meminta bantuan saat benar-benar buntu adalah tanda kecerdasan strategi, bukan kelemahan."
+        ],
+        "hindari": [
+          "Menunggui tepat di samping anak sambil mengomentari setiap goresan pensilnya saat ia sedang mengerjakan tugas.",
+          "Memaksa anak terus-menerus ikut belajar kelompok jika ia memang jauh lebih efektif belajar sendiri."
+        ]
+      },
+      "aksi_mingguan": "Terapkan 'Aturan Buntu 15 Menit': kerjakan soal secara mandiri penuh, namun jika macet lebih dari 15 menit, segera tulis di daftar pertanyaan untuk guru atau mentor."
     },
     "Interaksi - Kelompok": {
       "judul_dimensi": "Kelompok / Peer-Learning (Sosial & Kolaboratif)",
-      "deskripsi_umum": "Gaya kognitif Anda sangat sosial (socio-cognitive learning). Pertukaran ide yang dinamis, debat sehat, dan saling mengkalibrasi pemahaman dengan rekan sebaya adalah mesin penggerak pemahaman akademis Anda.",
+      "klaster": "Interaksi",
+      "deskripsi_umum": "Siswa adalah pembelajar sosial yang energinya menyala melalui pertukaran ide bersama teman sebaya. Berdiskusi, saling melempar pertanyaan, dan menjelaskan materi satu sama lain menjadi katalisator terkuat yang mengunci pemahamannya.",
       "karakteristik_belajar": [
-        "Mendapatkan pencerahan (aha-moment) dari perspektif teman yang seringkali tidak tertulis di buku teks.",
-        "Menjadikan sesi belajar kelompok sebagai wadah afirmasi verbal untuk mengecek retensi memori."
+        "Sering mendapat pencerahan mendadak (aha-moment) ketika mendengar cara teman lain menjelaskan suatu konsep dengan bahasa sebaya.",
+        "Semangat dan daya tahan belajarnya meningkat tajam saat belajar bersama teman dibandingkan belajar sendirian di kamar.",
+        "Mudah memahami materi secara mendalam ketika berperan membantu menjelaskan pelajaran kepada temannya.",
+        "Merasa lebih termotivasi menyelesaikan target jika ada teman seperjuangan yang saling mengingatkan."
       ],
-      "rekomendasi_strategi": "Berperanlah sebagai 'tutor sebaya' (mengajarkan materi kepada teman), karena tindakan mempresentasikan ulang materi akan mengunci pemahaman Anda secara permanen."
+      "jebakan_belajar": [
+        "Sesi belajar kelompok mudah berubah menjadi sesi mengobrol, bercanda, atau main gawai bersama tanpa ada materi yang tuntas.",
+        "Rentan ikut-ikutan jawaban teman saat mengerjakan latihan tanpa mengecek apakah dirinya benar-benar bisa mengerjakan sendiri saat ujian."
+      ],
+      "rekomendasi_strategi": "Gunakan format 'Belajar Kelompok Terstruktur' (maksimal 3-4 orang, durasi 60 menit dengan target bab jelas) dan jadikan metode 'Tutor Sebaya'—bergantian menjelaskan 1 sub-bab di depan teman—sebagai inti sesi.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Bandingkan catatan kelas dengan 1-2 teman dekat setelah sekolah untuk melengkapi poin penting yang mungkin terlewat.",
+        "Cara Mengulang: Lakukan sesi kuis saling lempar pertanyaan selama 15 menit bersama teman atau anggota keluarga.",
+        "Cek Paham: Setelah diskusi kelompok selesai, wajib uji diri dengan mengerjakan 2 soal secara mandiri penuh tanpa bertanya agar yakin benar-benar paham."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Bentuk kelompok belajar fokus berisi 2-3 teman dengan pembagian tugas: masing-masing menyiapkan 1 bab lalu saling mengajarkan.",
+        "h_min_1": "Lakukan sesi tebak-tebakan konsep ringan selama 30 menit bersama teman yang tenang (hindari teman yang terlalu panik).",
+        "hari_h": "Ingat kembali momen diskusi seru atau kalimat unik teman saat membahas materi tersebut untuk memicu memori jawaban di ruang ujian."
+      },
+      "narasi_friksi": "Dinamika kerja kelompok yang ramai, perbedaan kecepatan antar teman, atau keharusan sering berdiskusi justru menguras energi dan memperlambat ritme belajar siswa.",
+      "strategi_konversi": "Saat ada tugas kelompok wajib di sekolah, segera usulkan pembagian peran tertulis sejak menit pertama agar kamu bisa mengerjakan bagian tugasmu dengan tenang dan terfokus, lalu gabungkan hasilnya di akhir.",
+      "ekosistem_ritual": "Jadwalkan 1-2 sesi belajar bersama teman atau kuis keluarga per minggu dengan aturan jelas: 40 menit fokus materi, 10 menit istirahat ngobrol bebas.",
+      "rekomendasi_tools": [
+        "Kahoot / Quizizz untuk kuis interaktif bersama teman",
+        "Google Docs / Canva kolaboratif untuk berbagi ringkasan bab",
+        "Jadwal tutor sebaya (study buddy) bersama 1-2 teman sevisi"
+      ],
+      "prompt_ai_belajar": "Buatkan naskah permainan kuis belajar kelompok berdurasi 20 menit berisi 10 pertanyaan seru dan pembahasannya untuk materi [tulis topik bab] tingkat [SD/SMP/SMA] yang bisa saya mainkan bersama 2 teman saya.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Fasilitasi sesi belajar kelompok terarah di rumah (2-3 teman akrab) dengan target materi jelas dan camilan sehat agar tetap fokus.",
+          "Ajak anak berperan sebagai 'guru' yang menjelaskan ulang pelajaran sekolah kepada orang tua atau adiknya."
+        ],
+        "hindari": [
+          "Melarang total belajar bersama teman karena takut hanya bermain—lebih baik bantu buatkan batas waktu dan targetnya.",
+          "Membiarkan anak belajar sendirian terus-menerus saat ia tampak lesu dan kehilangan semangat."
+        ]
+      },
+      "aksi_mingguan": "Adakan 1 sesi belajar terarah 45 menit bersama 1-2 teman (atau orang tua) dengan metode saling menjelaskan 1 sub-bab dan saling memberi 3 pertanyaan kuis."
     },
     "Interaksi - Guru / Mentor": {
-      "judul_dimensi": "Guru / Otoritas Eksternal (Mentorship Driven)",
-      "deskripsi_umum": "Anda sangat menghargai validasi, otoritas intelektual, dan panduan langsung dari figur mentor ahli. Keterarahan (guided learning) memberikan jaminan kualitas atas proses belajar Anda.",
+      "judul_dimensi": "Guru / Mentor (Panduan Terarah)",
+      "klaster": "Interaksi",
+      "deskripsi_umum": "Siswa sangat menghargai arahan ahli, validasi terpercaya, dan bimbingan langsung dari guru, orang tua, atau tutor. Mendapatkan contoh pengerjaan yang benar serta umpan balik cepat dari figur pembimbing adalah pendorong utama rasa percaya diri akademiknya.",
       "karakteristik_belajar": [
-        "Memiliki rasa hormat yang tinggi terhadap hierarki pengetahuan dan instruksi silabus resmi.",
-        "Sangat termotivasi oleh ekspektasi dan umpan balik langsung (feedback) dari guru/dosen yang kompeten."
+        "Sangat termotivasi ketika mendapat pengakuan, pujian spesifik, dan umpan balik perbaikan langsung dari guru atau mentor.",
+        "Belajar jauh lebih cepat jika dibimbing langsung pada tahap awal memahami bab baru dibandingkan disuruh mencari sendiri tanpa arah.",
+        "Menghargai silabus resmi, penekanan materi dari guru di kelas, dan pedoman penilaian yang jelas.",
+        "Merasa lebih tenang menghadapi ujian jika sudah memastikan bahwa pemahaman dan jawabannya sesuai dengan standar guru."
       ],
-      "rekomendasi_strategi": "Manfaatkan secara optimal jam konsultasi (office hours). Jangan ragu mempresentasikan kerangka draf tugas Anda kepada mentor untuk mendapatkan umpan balik awal sebelum dieksekusi penuh."
+      "jebakan_belajar": [
+        "Terlalu bergantung pada validasi guru atau orang tua—ragu melangkah sebelum diyakinkan apakah caranya sudah benar.",
+        "Semangat belajarnya bisa turun drastis pada mata pelajaran yang gurunya terasa kurang ramah, kurang jelas mengajar, atau jarang memberi umpan balik."
+      ],
+      "rekomendasi_strategi": "Manfaatkan secara aktif waktu bertanya ke guru di kelas maupun setelah pelajaran, catat penekanan khusus yang sering diulang guru, dan latih kemandirian bertahap dengan selalu membawa 'draf percobaan sendiri' setiap kali berkonsultasi.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Beri tanda bintang khusus pada materi atau contoh soal yang ditekankan guru di kelas karena sering menjadi inti evaluasi.",
+        "Cara Mengulang: Siapkan 1-2 pertanyaan spesifik saat menemui kesulitan agar waktu bertanya ke guru atau tutor menjadi sangat efektif.",
+        "Cek Paham: Minta umpan balik awal atas kerangka tugas atau cara mengerjakan soal sebelum menyelesaikan seluruh paket tugas."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Minta kisi-kisi atau konfirmasi fokus materi kepada guru, lalu cek bersama mentor/orang tua bagian bab mana yang masih lemah.",
+        "h_min_1": "Review ulang catatan perbaikan (coretan umpan balik guru) dari tugas dan ulangan sebelumnya.",
+        "hari_h": "Ingat pesan penekanan dan tips pengerjaan dari guru pembimbing sebagai jangkar ketenangan saat mengerjakan soal sulit."
+      },
+      "narasi_friksi": "Pengawasan yang terlalu ketat atau bimbingan yang terlalu sering mendikte langkah demi langkah justru membuat siswa merasa kurang leluasa. Ia lebih suka diberi kebebasan mengeksplorasi cara sendiri lebih dulu.",
+      "strategi_konversi": "Jadikan guru atau mentor sebagai 'konsultan saat dibutuhkan', bukan pengawas terus-menerus: kerjakan dulu dengan caramu sendiri, lalu datang ke guru hanya untuk mengonfirmasi bagian paling krusial atau kisi-kisi penilaian.",
+      "ekosistem_ritual": "Jadwalkan sesi cek kemajuan singkat 10-15 menit bersama orang tua atau tutor seminggu sekali untuk membahas pencapaian dan kesulitan yang dihadapi.",
+      "rekomendasi_tools": [
+        "Buku khusus 'Daftar Pertanyaan untuk Guru / Tutor'",
+        "Bimbingan belajar privat/kelompok kecil atau kelas pengayaan sekolah",
+        "Video pembelajaran dari pengajar favorit yang gaya komunikasinya hangat"
+      ],
+      "prompt_ai_belajar": "Berperanlah sebagai guru pembimbing pribadi yang sabar untuk siswa [SD/SMP/SMA]. Saya sedang mempelajari [tulis topik bab]. Berikut jawaban percobaan saya: [tempel jawaban]. Tolong beri umpan balik mana yang sudah benar, mana yang perlu diperbaiki, dan jelaskan alasannya.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Berikan umpan balik yang spesifik dan hangat (sebutkan bagian usaha mana yang sudah bagus sebelum mengoreksi kesalahan).",
+          "Dampingi di 10 menit awal saat anak membuka materi baru yang sulit, lalu secara bertahap lepaskan agar ia mencoba sendiri."
+        ],
+        "hindari": [
+          "Langsung memberi jawaban jadi tanpa membiarkan anak mencoba—itu akan memperbesar ketergantungan pada pembimbing.",
+          "Memberi kritik pedas tanpa menunjukkan langkah perbaikan yang jelas."
+        ]
+      },
+      "aksi_mingguan": "Catat minimal 2 pertanyaan dari kesulitan belajar minggu ini, coba jawab dulu versimu sendiri, lalu tanyakan langsung ke guru atau tutor untuk mendapat umpan balik."
     },
     "Interaksi - Teknologi": {
-      "judul_dimensi": "Teknologi (Tech-Mediated Learning)",
-      "deskripsi_umum": "Anda adalah *digital native* yang memproses informasi secara eksponensial melalui perangkat digital. Batasan fisik literatur cetak tidak lagi relevan bagi gaya eksplorasi akademis Anda yang cepat.",
+      "judul_dimensi": "Teknologi (Digital & Interaktif)",
+      "klaster": "Interaksi",
+      "deskripsi_umum": "Siswa adalah pembelajar era digital yang kecepatan serapnya melesat saat didukung perangkat teknologi interaktif. Aplikasi latihan adaptif, video pembelajaran, simulasi digital, dan catatan berbasis cloud membuat proses belajarnya terasa jauh lebih hidup dan efisien.",
       "karakteristik_belajar": [
-        "Memanfaatkan platform *e-learning*, simulasi multimedia, dan *cloud-collaboration* sebagai ruang kelas tanpa batas.",
-        "Kapasitas belajar melesat ketika didukung oleh aplikasi cerdas (seperti Notion, Anki, atau AI asisten)."
+        "Cepat bosan dengan metode konvensional satu arah, namun langsung antusias saat belajar lewat aplikasi kuis, simulasi interaktif, atau video edukasi.",
+        "Terampil mencari penjelasan alternatif secara mandiri di internet ketika kurang memahami penjelasan di buku cetak.",
+        "Sangat terbantu oleh sistem pengulangan otomatis digital (seperti flashcard pintar atau grafik kemajuan skor).",
+        "Mampu menggabungkan berbagai sumber multimedia menjadi satu catatan atau proyek presentasi yang kreatif."
       ],
-      "rekomendasi_strategi": "Gunakan teknologi pemrosesan catatan tingkat lanjut dan platform manajemen proyek (seperti Trello/Asana) untuk menstrukturkan riset multi-sumber Anda secara efisien."
+      "jebakan_belajar": [
+        "Risiko tinggi terdistraksi oleh notifikasi media sosial, game, atau video rekomendasi lain di perangkat yang sama saat sedang belajar.",
+        "Terjebak 'ilusi paham' saat hanya menonton video edukasi secara pasif atau menyalin jawaban instan dari AI tanpa melatih otak berpikir sendiri."
+      ],
+      "rekomendasi_strategi": "Pisahkan profil browser khusus 'Mode Belajar' bebas media sosial, gunakan teknologi secara aktif (latihan kuis interaktif & simulasi), dan jadikan AI sebagai tutor tanya-jawab, bukan mesin pembuat contekan instan.",
+      "protokol_belajar_harian": [
+        "Cara Mencatat: Padukan catatan digital terorganisir (atau foto catatan rapi) dengan latihan soal di platform interaktif agar belajar tidak pasif.",
+        "Cara Mengulang: Gunakan aplikasi flashcard berbasis pengulangan terjadwal (Spaced Repetition) selama 10 menit setiap hari untuk mengunci hafalan.",
+        "Cek Paham: Setelah menonton 1 video pembelajaran, wajib jeda dan tuliskan 3 poin inti di kertas tanpa melihat layar agar bukan sekadar menonton pasif."
+      ],
+      "strategi_ujian": {
+        "h_min_7": "Gunakan aplikasi try-out online atau bank kuis digital untuk memetakan skor per bab secara otomatis sehingga tahu mana yang perlu diprioritaskan.",
+        "h_min_1": "Lakukan review cepat melalui kartu digital dan matikan seluruh layar gawai minimal 45 menit sebelum tidur agar kualitas istirahat terjaga.",
+        "hari_h": "Latih juga menuliskan jawaban di kertas fisik jauh-jauh hari jika ujian sekolah dilaksanakan secara tertulis agar tangan tetap terbiasa."
+      },
+      "narasi_friksi": "Terlalu banyak menatap layar gawai, berpindah-pindah aplikasi, atau belajar lewat video justru membuat mata cepat lelah dan fokus terpecah. Siswa lebih jernih dan nyaman belajar menggunakan buku cetak, kertas, dan alat tulis fisik.",
+      "strategi_konversi": "Ketika materi sekolah dibagikan dalam bentuk file PDF, slide, atau tugas digital yang melelahkan mata, cetak bagian pentingnya ke kertas atau salin poin utamanya ke buku tulis agar kamu tetap bisa belajar menggunakan media fisik yang nyaman.",
+      "ekosistem_ritual": "Terapkan aturan 'Satu Layar Satu Tujuan': tutup semua tab hiburan saat belajar, aktifkan pemblokir notifikasi, dan terapkan aturan 20-20-20 untuk menjaga kesehatan mata.",
+      "rekomendasi_tools": [
+        "Anki / Quizlet untuk hafalan terjadwal otomatis",
+        "Khan Academy / Zenius / Ruang Belajar / PhET untuk video & simulasi interaktif",
+        "Ekstensi fokus (Forest / Cold Turkey / profil browser khusus belajar)"
+      ],
+      "prompt_ai_belajar": "Jadilah tutor interaktif untuk materi [tulis topik bab] tingkat [SD/SMP/SMA]. Jelaskan konsep dasarnya dalam 5 kalimat singkat, lalu uji saya dengan kuis pilihan ganda satu per satu dan jelaskan alasannya setiap kali saya menjawab.",
+      "panduan_pendamping": {
+        "lakukan": [
+          "Arahkan ketertarikan anak pada gawai ke aplikasi belajar bermutu dan ajarkan etika memakai AI untuk belajar, bukan menyontek.",
+          "Sepakati batas waktu layar (screen time) dan posisikan belajar digital di area yang tetap terpantau secara sehat."
+        ],
+        "hindari": [
+          "Melarang total penggunaan perangkat digital untuk belajar, karena itu justru memotong salah satu kekuatan terbesarnya.",
+          "Membiarkan anak belajar dengan banyak tab media sosial atau game terbuka bersamaan."
+        ]
+      },
+      "aksi_mingguan": "Buat satu profil browser/mode fokus khusus belajar bebas notifikasi, lalu gunakan 15 menit sehari untuk kuis digital atau flashcard otomatis."
     }
   },
   "norma_kategorisasi_global": [
@@ -157,29 +970,42 @@
       "rentang_skor_persen": "76% - 100%",
       "kategori": "Sangat Dominan (Strong Preference)",
       "label_status": "PROFIL UTAMA",
-      "deskripsi_kondisi": "Moda dan gaya ini merupakan arteri utama (jalur primer) kognisi Anda dalam menyerap dan memproses informasi. Lingkungan atau metode yang memfasilitasi gaya ini akan melipatgandakan kecepatan belajar dan retensi memori Anda secara eksponensial.",
-      "implikasi_tindakan": "Wajib difasilitasi secara penuh sebagai metode belajar utama (primary learning strategy)."
+      "kode_warna": "navy",
+      "deskripsi_kondisi": "Dimensi ini merupakan jalur primer alami otak siswa dalam menyerap dan mengolah pelajaran. Memfasilitasi gaya ini secara konsisten akan melipatgandakan kecepatan paham, kenyamanan mental, dan daya tahan ingatan siswa.",
+      "implikasi_tindakan": "Jadikan sebagai senjata utama dalam rutinitas belajar harian dan persiapan ujian penting."
     },
     {
       "rentang_skor_persen": "51% - 75%",
       "kategori": "Dominan (Moderate Preference)",
       "label_status": "PENDUKUNG KUAT",
-      "deskripsi_kondisi": "Ini adalah zona preferensi sekunder Anda. Anda merasa cukup nyaman dan kompeten menggunakan gaya ini sebagai alternatif, dan sangat efektif apabila dikombinasikan secara silang (multimodal) dengan Profil Utama Anda.",
-      "implikasi_tindakan": "Gunakan sebagai metode penyokong ketika metode utama mengalami kebuntuan logis."
+      "kode_warna": "teal",
+      "deskripsi_kondisi": "Ini adalah zona preferensi sekunder siswa. Siswa cukup nyaman dan mampu menggunakan pendekatan ini sebagai alternatif yang sangat efektif apabila dipadukan dengan Profil Utama.",
+      "implikasi_tindakan": "Gunakan sebagai metode kombinasi untuk memperkaya variasi belajar atau sebagai cadangan saat metode utama menemui kebuntuan."
     },
     {
       "rentang_skor_persen": "26% - 50%",
       "kategori": "Rendah (Low Preference)",
       "label_status": "TRANSISIONAL",
-      "deskripsi_kondisi": "Gaya ini tidak merangsang ketertarikan natural Anda. Menggunakan metode ini membutuhkan energi mental tambahan, sehingga kurang efisien jika dipaksakan sebagai satu-satunya cara asimilasi materi kompleks.",
-      "implikasi_tindakan": "Dapat digunakan sesekali sebagai latihan adaptasi kognitif, namun bukan untuk menghadapi tekanan ujian besar."
+      "kode_warna": "amber",
+      "deskripsi_kondisi": "Gaya ini bukan pilihan alami utama siswa. Menggunakan metode ini membutuhkan energi mental ekstra sehingga kurang efisien jika dipaksakan sebagai satu-satunya cara mempelajari bab yang berat.",
+      "implikasi_tindakan": "Dapat dilatih sesekali untuk membangun kelenturan belajar, namun hindari menjadikannya tumpuan utama saat mengejar target ujian."
     },
     {
       "rentang_skor_persen": "0% - 25%",
       "kategori": "Sangat Rendah (Avoidance)",
       "label_status": "ZONA FRIKSI",
-      "deskripsi_kondisi": "Ini merupakan zona friksi (ketidaknyamanan kognitif) Anda. Memaksakan proses belajar 100% menggunakan metode ini akan menyebabkan stres akademik, kehilangan motivasi secara cepat, dan miskonsepsi materi parah.",
-      "implikasi_tindakan": "Hindari metode ini sebagai penentu akhir kelulusan (high-stakes learning). Segera konversikan format informasi ke metode Profil Utama Anda."
+      "kode_warna": "rose",
+      "deskripsi_kondisi": "Ini adalah zona ketidaknyamanan kognitif siswa. Memaksakan belajar sepenuhnya menggunakan pendekatan ini berisiko memicu kelelahan mental cepat, rasa bosan berat, hingga turunnya rasa percaya diri akademik.",
+      "implikasi_tindakan": "Jangan dipaksakan secara mentah; segera terapkan Protokol Konversi untuk menerjemahkan materi dari format ini ke format Profil Utama siswa."
     }
-  ]
+  ],
+  "catatan_tindak_lanjut": {
+    "mandiri_cukup": "Jika kesulitan belajar siswa terutama berupa rasa bosan, cepat lupa materi, atau nilai belum optimal meski sudah berusaha, penerapan rutin strategi dari Bab 4 hingga Bab 8 selama 30 hari bersama dukungan orang tua dan guru umumnya sudah memberikan peningkatan signifikan.",
+    "kapan_konsultasi_ahli": [
+      "Siswa mengalami kecemasan ujian berat (jantung berdebar hebat, mual, pikiran kosong total) atau menolak berangkat sekolah secara berulang.",
+      "Terdapat indikasi hambatan belajar spesifik yang menetap meskipun metode belajar sudah disesuaikan (misalnya kesulitan persisten dalam membaca/mengeja, berhitung dasar, atau menjaga perhatian di hampir semua situasi).",
+      "Terjadi penurunan motivasi drastis yang disertai perubahan suasana hati berkepanjangan, kelelahan emosional, atau konflik berat terkait tuntutan akademik di rumah."
+    ],
+    "penutup_profesional": "Gaya belajar bukanlah label permanen yang membatasi potensi anak. Gunakan laporan ini sebagai titik awal percakapan yang hangat antara siswa, orang tua, dan guru—bukan untuk membandingkan anak dengan orang lain, melainkan untuk membantu anak menemukan cara terbaiknya bertumbuh."
+  }
 }
