@@ -122,6 +122,19 @@
       box-shadow: 0 2px 8px rgba(5, 150, 105, 0.35);
     }
 
+    /* Demo Mode Notice Banner (Hidden in PDF/Print) */
+    .demo-banner {
+      display: none;
+      background: linear-gradient(90deg, #92400e 0%, #b45309 100%);
+      color: #fffbeb;
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      border-bottom: 1px solid #f59e0b;
+    }
+
     /* Main Report Canvas */
     .report-wrapper {
       max-width: 980px;
@@ -967,6 +980,11 @@
     </div>
   </div>
 
+  <!-- Banner Penanda Mode Uji Demo (?demo=1) - Tidak Ikut Tercetak di PDF -->
+  <div id="demo-mode-banner" class="demo-banner no-print">
+    MODE UJI DEMO AKTIF (?demo=1) &bull; Menggunakan data simulasi dummy. Pengiriman rekap ke Google Apps Script / Spreadsheet dinonaktifkan.
+  </div>
+
   <main class="report-wrapper">
     <div id="report-paper" class="report-paper">
 
@@ -1400,6 +1418,62 @@
     }
 
     /**
+     * Helper Mode Uji Demo (?demo=1): Profil peserta simulasi
+     */
+    function getDemoUserSession() {
+      return {
+        nama_lengkap: "Budi Santoso (Simulasi Demo)",
+        kode_akses: "DEMO-KS8-001",
+        jenis_kelamin: "Laki-laki",
+        asal_instansi: "PT Simulasi Asesmen Nusantara",
+        asal_kabupaten: "Jakarta Selatan",
+        asal_provinsi: "DKI Jakarta"
+      };
+    }
+
+    /**
+     * Helper Mode Uji Demo (?demo=1): Generator jawaban dummy proporsional
+     * Menghasilkan profil realistis (CTI ~74%) tanpa memicu peringatan jawaban monoton
+     */
+    function buildDemoAnswers(soalData) {
+      const demoAnswers = {};
+      const questions = (soalData && Array.isArray(soalData.questions)) ? soalData.questions : [];
+      const targetAccuracyByDim = {
+        "Deduction": 0.9,
+        "Interpretation": 0.8,
+        "Evaluation of Arguments": 0.7,
+        "Inference": 0.7,
+        "Recognition of Assumptions": 0.6
+      };
+
+      const groupedByDim = {};
+      questions.forEach(q => {
+        const kat = q.kategori || "Umum";
+        if (!groupedByDim[kat]) groupedByDim[kat] = [];
+        groupedByDim[kat].push(q);
+      });
+
+      Object.entries(groupedByDim).forEach(([kat, list]) => {
+        const ratio = targetAccuracyByDim[kat] !== undefined ? targetAccuracyByDim[kat] : 0.7;
+        const targetCorrect = Math.round(list.length * ratio);
+
+        list.forEach((q, idx) => {
+          const keyAns = Number(q.kunci_jawaban);
+          const safeKey = Number.isNaN(keyAns) ? 1 : keyAns;
+          if (idx < targetCorrect) {
+            demoAnswers[q.id] = safeKey;
+          } else {
+            // Pilih opsi salah yang bervariasi agar distribusi respons tetap valid
+            const wrongAns = (safeKey === 1) ? 2 : (safeKey === 2 ? 3 : 1);
+            demoAnswers[q.id] = wrongAns;
+          }
+        });
+      });
+
+      return demoAnswers;
+    }
+
+    /**
      * Render Inline Vector SVG Bell Curve untuk Posisi T-Score & Persentil
      */
     function renderBellCurveSVG(containerId, zScore, tScore, percentile) {
@@ -1476,6 +1550,15 @@
     }
 
     document.addEventListener("DOMContentLoaded", async () => {
+      // 0. Deteksi Link Rahasia Uji Demo (?demo=1)
+      const urlParams = new URLSearchParams(window.location.search);
+      const isDemoMode = urlParams.get("demo") === "1";
+
+      if (isDemoMode) {
+        const demoBanner = document.getElementById("demo-mode-banner");
+        if (demoBanner) demoBanner.style.display = "block";
+      }
+
       // 1. Kop Laporan
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -1492,10 +1575,12 @@
         logoElem.onerror = () => { logoElem.src = "../../assets/images/logo.png"; };
       }
 
-      // 2. Data Peserta dari Session
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
-        ? PATS_AUTH.getSession()
-        : null;
+      // 2. Data Peserta dari Session (atau Dummy jika Mode Demo aktif)
+      const user = isDemoMode
+        ? getDemoUserSession()
+        : ((typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+            ? PATS_AUTH.getSession()
+            : null);
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -1514,7 +1599,7 @@
 
       // 3. Ambil Jawaban & Jalankan Mesin Skoring KS8
       const rawAnswers = sessionStorage.getItem("pats_answers_KS8");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -1525,6 +1610,10 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
         const testInfo = soalData.test_info || {};
+
+        if (isDemoMode) {
+          answers = buildDemoAnswers(soalData);
+        }
 
         if (testInfo.nama_resmi) {
           document.getElementById("r-judul-tes").innerText = `LAPORAN HASIL ASESMEN ${testInfo.nama_resmi.toUpperCase()}`;
@@ -1537,14 +1626,18 @@
           return;
         }
 
-        if (user && typeof KS8_Scoring.sendRekapToGAS === "function") {
+        // Guard Pengiriman Rekap: HANYA kirim ke Google Apps Script jika BUKAN Mode Demo
+        if (!isDemoMode && user && typeof KS8_Scoring.sendRekapToGAS === "function") {
           KS8_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info("Mode Uji Demo KS8 (?demo=1): Pengiriman data ke Google Apps Script dilewati.");
         }
 
         // Metadata & Pengesahan (Prioritas sesuai rubrik.json: Tim Asesmen APACA & SIPP "-")
         const meta = result.metadata || {};
-        document.getElementById("meta-serial").innerText = meta.nomor_seri || "-";
-        document.getElementById("footer-serial").innerText = meta.nomor_seri || "-";
+        const serialDisplay = isDemoMode ? `${meta.nomor_seri || "APACA-KS8"}-DEMO` : (meta.nomor_seri || "-");
+        document.getElementById("meta-serial").innerText = serialDisplay;
+        document.getElementById("footer-serial").innerText = serialDisplay;
         document.getElementById("meta-tanggal").innerText = `Tanggal: ${meta.tanggal_laporan || "-"}`;
         document.getElementById("r-informasi-kognitif").innerText = meta.informasi_kognitif || "-";
         document.getElementById("r-catatan-etika").innerText = meta.catatan_etika_psikometri || "-";
