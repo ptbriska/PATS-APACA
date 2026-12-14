@@ -9,7 +9,7 @@
   "catatan_validitas_pengerjaan": {
     "valid": {
       "label": "Pola Respons Valid & Konsisten",
-      "deskripsi": "Distribusi jawaban pada seluruh butir pernyataan menunjukkan variasi yang wajar dan lolos uji konsistensi respons (invariance check). Profil hasil ini layak dijadikan pijakan awal untuk evaluasi kondisi stres kerja serta perencanaan pemulihan Anda saat ini."
+      "deskripsi": "Distribusi dari jawaban pada seluruh butir pernyataan menunjukkan variasi yang wajar dan lolos uji konsistensi respons (invariance check). Profil hasil ini layak dijadikan pijakan awal untuk evaluasi kondisi stres kerja serta perencanaan pemulihan Anda saat ini."
     },
     "invalid_invariance": {
       "label": "Indikasi Respons Seragam (Perlu Pengisian Ulang)",
