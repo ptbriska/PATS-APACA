@@ -1676,6 +1676,9 @@
   <script src="scoring.js"></script>
   <script>
     (function () {
+      const urlParams = new URLSearchParams(window.location.search);
+      const isDemoMode = urlParams.get("demo") === "1";
+
       function escapeHtml(str) {
         return String(str ?? "")
           .replace(/&/g, "&amp;")
@@ -1690,6 +1693,70 @@
         el.className = `ks9-alert-banner ${type}`;
         el.innerHTML = `<strong>${escapeHtml(title)}</strong><br>${escapeHtml(message)}`;
         el.style.display = "block";
+      }
+
+      function normalizeDemoKey(str) {
+        return String(str || "")
+          .toLowerCase()
+          .replace(/[-_]/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
+      /**
+       * Generator jawaban dummy realistis untuk ?demo=1
+       * Mengikuti struktur q.id & q.sub_dimensi langsung dari soal.json
+       * tanpa menyentuh sessionStorage maupun GAS Spreadsheet.
+       */
+      function buildDemoAnswers(soalData) {
+        const demoAnswers = {};
+        if (!soalData || !Array.isArray(soalData.questions)) return demoAnswers;
+
+        // Pola Likert (1-4) per sub-dimensi agar seluruh fitur 8 bab (dominan, sinergi, gesekan, hambatan, protokol) teruji
+        const profilePatterns = {
+          // Sumber Pembelajaran
+          "self directed": [4, 4, 4, 3],
+          "mentored learning": [3, 4, 3, 3],
+          "peer learning": [3, 3, 2, 3],
+          "collaborative learning": [2, 3, 2, 2],
+          "teacher directed": [2, 1, 2, 1],
+          // Aktivitas Utama
+          "problem based learning": [4, 4, 4, 4],
+          "inquiry based learning": [4, 3, 4, 4],
+          "project based learning": [4, 3, 3, 4],
+          "game based learning": [3, 4, 3, 3],
+          "discovery learning": [3, 3, 4, 3],
+          "case based learning": [3, 3, 3, 3],
+          "experiential learning": [3, 2, 3, 3],
+          "discussion based": [2, 3, 3, 2],
+          "simulation based": [2, 2, 3, 2],
+          "lecture based": [1, 2, 1, 2],
+          // Struktur Pembelajaran
+          "guided learning": [4, 4, 3, 4],
+          "semi structured": [3, 4, 3, 3],
+          "open ended learning": [3, 3, 3, 3],
+          "structured learning": [2, 2, 1, 2],
+          // Orientasi Pembelajaran
+          "problem oriented": [4, 4, 4, 3],
+          "skill oriented": [4, 3, 4, 3],
+          "exploration oriented": [3, 4, 3, 3],
+          "mastery oriented": [3, 3, 3, 2],
+          "knowledge oriented": [3, 2, 3, 2],
+          "performance oriented": [2, 1, 2, 2]
+        };
+
+        const subCounters = {};
+        soalData.questions.forEach((q, idx) => {
+          const normKey = normalizeDemoKey(q.sub_dimensi);
+          const count = subCounters[normKey] || 0;
+          subCounters[normKey] = count + 1;
+
+          const pattern = profilePatterns[normKey] || [3, 2, 3, 2];
+          const val = pattern[count % pattern.length];
+          demoAnswers[q.id ?? (idx + 1)] = val;
+        });
+
+        return demoAnswers;
       }
 
       document.addEventListener("DOMContentLoaded", async () => {
@@ -1714,10 +1781,20 @@
           };
         }
 
-        // 2. Data Sesi Peserta
-        const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+        // 2. Data Sesi Peserta (gunakan dummy biodata bila ?demo=1 aktif)
+        const sessionUser = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
           ? PATS_AUTH.getSession()
           : null;
+
+        const user = isDemoMode
+          ? {
+              nama_lengkap: "Andi Pratama (Mode Demo)",
+              kode_akses: "DEMO-KS9-001",
+              asal_instansi: "SMA Negeri 1 Makassar (Simulasi)",
+              asal_kabupaten: "Makassar",
+              asal_provinsi: "Sulawesi Selatan"
+            }
+          : sessionUser;
 
         const namaPeserta = user?.nama_lengkap || "Peserta Asesmen";
         document.getElementById("r-nama").innerText = namaPeserta;
@@ -1735,12 +1812,14 @@
         });
 
         // 3. Ambil Jawaban & Muat soal.json + rubrik.json
-        const rawAnswers = sessionStorage.getItem("pats_answers_KS9");
         let answers = {};
-        try {
-          answers = rawAnswers ? JSON.parse(rawAnswers) : {};
-        } catch (e) {
-          answers = {};
+        if (!isDemoMode) {
+          const rawAnswers = sessionStorage.getItem("pats_answers_KS9");
+          try {
+            answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+          } catch (e) {
+            answers = {};
+          }
         }
 
         try {
@@ -1755,6 +1834,11 @@
 
           const soalData = await resSoal.json();
           const rubrikData = await resRubrik.json();
+
+          // Isi jawaban dummy secara dinamis saat Mode Demo (?demo=1)
+          if (isDemoMode) {
+            answers = buildDemoAnswers(soalData);
+          }
 
           // Jalankan Mesin Scoring v2.0 (menyertakan objek user untuk narasi personal)
           const result = KS9_Scoring.evaluate(answers, soalData, rubrikData, user);
@@ -1777,8 +1861,15 @@
             return;
           }
 
-          // Peringatan halus jika halaman dibuka tanpa data jawaban di sessionStorage
-          if (Object.keys(answers).length === 0) {
+          // Notifikasi Mode Demo (tersembunyi saat print/PDF) atau peringatan sesi kosong
+          if (isDemoMode) {
+            showAlert(
+              "warning",
+              "Mode Uji Demo Aktif (?demo=1)",
+              "Laporan ini menggunakan data simulasi (dummy) untuk pengecekan tampilan dan uji cetak PDF. Pengiriman rekap ke Google Sheets (GAS) dinonaktifkan otomatis."
+            );
+            document.getElementById("ks9-alert").classList.add("no-print");
+          } else if (Object.keys(answers).length === 0) {
             showAlert(
               "warning",
               "Perhatian: Data Jawaban Sesi Tidak Ditemukan",
@@ -1786,9 +1877,11 @@
             );
           }
 
-          // Kirim Rekap ke GAS (sudah anti-duplikat di scoring.js v2.0)
-          if (user && Object.keys(answers).length > 0 && typeof KS9_Scoring.sendRekapToGAS === "function") {
+          // Kirim Rekap ke GAS (diblokir otomatis saat ?demo=1 agar tidak mengganggu Spreadsheet)
+          if (!isDemoMode && user && Object.keys(answers).length > 0 && typeof KS9_Scoring.sendRekapToGAS === "function") {
             KS9_Scoring.sendRekapToGAS(answers, user, result);
+          } else if (isDemoMode) {
+            console.log("Mode Demo KS9 (?demo=1): Pengiriman rekap ke Google Sheets (GAS) dinonaktifkan.");
           }
 
           // ==================================================================
