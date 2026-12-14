@@ -1,280 +1,1004 @@
 {
   "kode_tes": "KS11",
   "nama_tes": "APACA Learning Strategy Inventory (LSI)",
+  "versi_rubrik": "2.0-Premium",
   "psikolog_penanggung_jawab": {
-    "nama": "Dra. Fitriani Rahayu, M.Psi., Psikolog",
-    "sipp": "2026-0819-PSI-01"
+    "nama": "Tim Asesmen APACA",
+    "sipp": "-"
   },
-  "informasi_umum": "APACA Learning Strategy Inventory (LSI) mengukur dan memetakan kapasitas regulasi belajar mandiri (Self-Regulated Learning / SRL) pada ranah eksekutif dan metakognitif. Instrumen ini mengidentifikasi sejauh mana individu secara aktif merencanakan, mengontrol, memantau, dan menyesuaikan proses belajarnya demi mencapai puncak performa akademik.",
+  "informasi_umum": "APACA Learning Strategy Inventory (LSI) memetakan kapasitas regulasi belajar mandiri (Self-Regulated Learning / SRL) pada ranah fungsi eksekutif dan metakognitif. Instrumen ini mengukur seberapa efektif Anda merencanakan target, mengeksekusi fokus, memantau pemahaman, mengevaluasi kesalahan, mengelola energi, serta menyesuaikan strategi demi mencapai performa akademik yang stabil dan berkelanjutan.",
+  "panduan_membaca_laporan": [
+    "Skor dalam laporan ini bukan merupakan vonis kecerdasan (IQ) atau bakat bawaan, melainkan potret kebiasaan strategi belajar Anda saat ini yang sepenuhnya dapat dilatih dan ditingkatkan.",
+    "Jangan hanya terpaku pada satu angka indeks global. Perhatikan pola naik-turun antar 8 dimensi dan titik hambatan (bottleneck), karena di sanalah kunci perbaikan tercepat Anda berada.",
+    "Fokuskan perubahan pada 1 hingga 2 kebiasaan mikro terlebih dahulu melalui Peta Jalan 4 Minggu di bagian akhir laporan agar transformasi berjalan realistis dan konsisten."
+  ],
+  "validitas_respon": {
+    "valid_konsisten": {
+      "label": "Valid & Proporsional",
+      "badge_type": "success",
+      "deskripsi": "Pola jawaban menunjukkan variasi respons yang wajar, reflektif, dan konsisten di seluruh 96 butir pernyataan.",
+      "catatan_interpretasi": "Hasil asesmen ini merepresentasikan profil strategi belajar Anda secara akurat dan dapat dijadikan rujukan langsung untuk perencanaan pengembangan diri."
+    },
+    "cenderung_ekstrem_tinggi": {
+      "label": "Valid dengan Catatan (Cenderung Ideal/Sangat Tinggi)",
+      "badge_type": "warning",
+      "deskripsi": "Sebagian besar jawaban Anda (lebih dari 85%) berada pada pilihan tertinggi. Hal ini dapat mencerminkan kedisiplinan belajar yang memang sangat matang, atau adanya kecenderungan menjawab sesuai standar ideal yang diharapkan.",
+      "catatan_interpretasi": "Bandingkan hasil ini dengan realitas nilai, ketepatan deadline, dan tingkat kelelahan belajar Anda dalam 3 bulan terakhir untuk memastikan objektivitas evaluasi diri."
+    },
+    "cenderung_ekstrem_rendah": {
+      "label": "Valid dengan Catatan (Sangat Kritis terhadap Diri)",
+      "badge_type": "warning",
+      "deskripsi": "Sebagian besar jawaban Anda (lebih dari 85%) berada pada pilihan terendah. Kondisi ini dapat menandakan hambatan belajar yang nyata, atau adanya kelelahan emosional dan sikap menilai diri terlalu keras saat mengisi asesmen.",
+      "catatan_interpretasi": "Gunakan laporan ini sebagai peta pemulihan bertahap tanpa menghakimi diri sendiri. Fokuskan energi pada satu langkah kecil yang paling mudah dicapai."
+    },
+    "cenderung_tengah": {
+      "label": "Valid dengan Catatan (Cenderung Moderat/Aman)",
+      "badge_type": "info",
+      "deskripsi": "Lebih dari 80% jawaban Anda terkonsentrasi pada pilihan tengah (ragu-ragu atau situasional). Hal ini biasanya menandakan kebiasaan belajar yang belum menetap dan sangat bergantung pada suasana hati atau tingkat kesulitan mata pelajaran.",
+      "catatan_interpretasi": "Perhatikan bagian simulasi skenario dan dimensi terendah untuk menemukan area mana yang paling sering goyah saat tekanan akademik meningkat."
+    },
+    "invalid_seragam": {
+      "label": "Tidak Valid (Respon Seragam)",
+      "badge_type": "danger",
+      "deskripsi": "Seluruh 96 butir pernyataan dijawab dengan pilihan angka yang sama persis tanpa variasi.",
+      "catatan_interpretasi": "Profil tidak dapat diinterpretasikan secara psikometris. Disarankan untuk mengulang pengisian asesmen dalam kondisi tenang dan fokus."
+    }
+  },
   "norma_kategorisasi_global": [
     {
       "rentang_skor_persen": "81% - 100%",
       "t_score": "T ≥ 63",
       "kategori": "Sangat Mandiri (Advanced SRL)",
       "label_status": "OPTIMAL",
-      "deskripsi_kondisi": "Memiliki kematangan fungsi eksekutif belajar yang sangat luar biasa. Anda mampu mengendalikan seluruh siklus belajar secara penuh, otonom, dan efektif tanpa bergantung pada dorongan eksternal.",
-      "dampak_akademik": "Konsistensi prestasi tinggi, resiliensi tinggi terhadap tekanan ujian, dan efisiensi waktu belajar yang sangat tinggi.",
-      "tindakan_lanjutan": "Pertahankan otensitas regulasi dan ambil peran sebagai mentor belajar atau pemimpin dalam proyek riset/kelompok."
+      "deskripsi_kondisi": "Anda memiliki kematangan fungsi eksekutif dan metakognitif belajar yang sangat tinggi. Anda mampu mengendalikan seluruh siklus belajar secara otonom, terukur, dan efektif tanpa bergantung pada dorongan atau pengawasan eksternal.",
+      "dampak_akademik": "Konsistensi prestasi tinggi, ketangguhan mental yang kuat saat menghadapi tekanan ujian, serta efisiensi waktu belajar yang jauh di atas rata-rata.",
+      "tindakan_lanjutan": "Pertahankan stabilitas sistem belajar Anda, mulai eksplorasi materi tingkat tinggi (HOTS) atau proyek riset mandiri, serta ambil peran sebagai mentor belajar bagi rekan sebaya untuk mempertajam penguasaan konsep."
     },
     {
       "rentang_skor_persen": "61% - 80%",
       "t_score": "55 ≤ T < 63",
       "kategori": "Mandiri (Competent SRL)",
       "label_status": "KOMPETEN",
-      "deskripsi_kondisi": "Mampu mengatur strategi belajar dengan baik dan terstruktur. Anda telah memiliki kesadaran metakognitif yang memadai dan hanya membutuhkan sedikit pengawasan pada situasi yang sangat bertekanan.",
-      "dampak_akademik": "Performa akademik stabil, mampu memenuhi target harian, namun sesekali masih mengalami penurunan fokus saat kelelahan.",
-      "tindakan_lanjutan": "Pertajam kemampuan adaptasi strategi dan optimalkan teknik pemantauan diri saat menghadapi materi tingkat tinggi (HOTS)."
+      "deskripsi_kondisi": "Anda mampu mengatur strategi belajar secara terstruktur dan bertanggung jawab. Kesadaran metakognitif Anda sudah memadai untuk belajar secara mandiri, dan hanya sesekali membutuhkan penyesuaian saat beban tugas menumpuk atau stamina menurun.",
+      "dampak_akademik": "Performa akademik cenderung stabil dan target harian umumnya tercapai, namun kualitas fokus atau ketelitian masih bisa menurun ketika menghadapi materi kompleks atau kelelahan.",
+      "tindakan_lanjutan": "Pertajam fleksibilitas strategi pada 1 sampai 2 dimensi terendah Anda, dan optimalkan teknik pemantauan diri saat mengerjakan soal analisis tingkat tinggi (HOTS)."
     },
     {
       "rentang_skor_persen": "41% - 60%",
       "t_score": "45 ≤ T < 55",
       "kategori": "Moderat (Developing SRL)",
       "label_status": "BERKEMBANG",
-      "deskripsi_kondisi": "Kapasitas regulasi belajar cukup berkembang, namun penerapannya masih sering inkonsisten. Anda sering kali mahir dalam merencanakan namun lemah dalam eksekusi, atau sebaliknya.",
-      "dampak_akademik": "Hasil akademik cenderung berfluktuasi naik-turun tergantung pada tingkat kesusahan mata pelajaran dan dorongan lingkungan.",
-      "tindakan_lanjutan": "Perlu pendampingan khusus pada fase eksekusi (*task initiation*) serta penyederhanaan jadwal belajar harian."
+      "deskripsi_kondisi": "Kapasitas regulasi belajar Anda sedang berkembang, namun penerapannya masih bersifat situasional dan belum konsisten. Anda cenderung kuat pada sebagian tahapan siklus belajar, tetapi masih mudah kehilangan ritme pada tahapan lainnya.",
+      "dampak_akademik": "Hasil akademik cenderung naik-turun bergantung pada tingkat kesulitan mata pelajaran, kejelasan instruksi pengajar, dan tingkat motivasi pada minggu tersebut.",
+      "tindakan_lanjutan": "Sederhanakan jadwal belajar harian, perkuat fase inisiasi tugas (memulai tanpa menunda), serta bangun rutinitas evaluasi singkat setiap akhir pekan."
     },
     {
       "rentang_skor_persen": "21% - 40%",
       "t_score": "37 ≤ T < 45",
       "kategori": "Rendah (Guided SRL)",
       "label_status": "MEMBUTUHKAN BANTUAN",
-      "deskripsi_kondisi": "Mengalami kesulitan signifikan dalam mengatur proses belajar secara otonom. Anda sangat bergantung pada instruksi ketat, teguran, atau dorongan dari luar (orang tua/guru).",
-      "dampak_akademik": "Rentan mengalami prokrastinasi kronis, pola belajar SKS (Sistem Kebut Semalam), serta kebingungan saat pengerjaan tugas mandiri.",
-      "tindakan_lanjutan": "Diperlukan intervensi coaching fungsi eksekutif (*Executive Function Coaching*) dan pembuatan struktur belajar harian yang rigid."
+      "deskripsi_kondisi": "Anda masih mengalami hambatan signifikan dalam memimpin proses belajar secara mandiri. Saat ini, ritme belajar Anda masih sangat bergantung pada batas waktu yang mepet, instruksi ketat, atau pengingat dari lingkungan luar.",
+      "dampak_akademik": "Rentan mengalami prokrastinasi berulang, pola belajar Sistem Kebut Semalam (SKS), stres menjelang ujian, serta kebingungan saat diberi tugas terbuka tanpa panduan langkah demi langkah.",
+      "tindakan_lanjutan": "Diperlukan pendampingan fungsi eksekutif (Executive Function Coaching) secara terstruktur, penyusunan rutinitas harian yang sederhana namun konsisten, serta pemecahan tugas besar menjadi target mikro harian."
     },
     {
       "rentang_skor_persen": "0% - 20%",
       "t_score": "T < 37",
       "kategori": "Sangat Rendah (Passive SRL)",
       "label_status": "KRITIS",
-      "deskripsi_kondisi": "Hampir tidak memiliki kendali atau regulasi atas proses belajar pribadi. Belajar dihayati sebagai beban yang pasif dan dihindari sejauh mungkin.",
-      "dampak_akademik": "Berisiko tinggi mengalami kegagalan akademik masif, kecemasan ujian ekstrem, dan kehilangan motivasi belajar.",
-      "tindakan_lanjutan": "Diperlukan konseling akademik darurat bersama Konselor/Psikolog untuk membenahi motivasi dasar dan hambatan psikologis."
+      "deskripsi_kondisi": "Saat ini kendali atas proses belajar pribadi berada pada titik yang sangat rendah. Aktivitas belajar cenderung dirasakan sebagai beban berat yang memicu kelelahan mental sehingga sering dihindari.",
+      "dampak_akademik": "Berisiko tinggi mengalami ketertinggalan materi secara beruntun, kecemasan ujian yang intens, dan penurunan rasa percaya diri akademik.",
+      "tindakan_lanjutan": "Sangat disarankan menjalani sesi konseling akademik atau pendampingan intensif bersama konselor, guru pembimbing, atau psikolog untuk mengurai hambatan motivasi dasar dan membangun kembali fondasi kebiasaan belajar dari langkah paling ringan."
     }
   ],
+  "indeks_keseimbangan_profil": {
+    "seimbang": {
+      "label": "Profil Seimbang (Balanced Profile)",
+      "kriteria": "Selisih dimensi tertinggi dan terendah ≤ 20%",
+      "deskripsi": "Seluruh 8 komponen regulasi belajar Anda berkembang pada level yang relatif setara tanpa jurang ketimpangan yang tajam. Kekuatan profil ini adalah stabilitas ritme kerja; fokus pengembangan selanjutnya adalah menaikkan seluruh standar siklus secara bertahap."
+    },
+    "variatif_moderat": {
+      "label": "Profil Variatif Moderat (Selective Strengths)",
+      "kriteria": "Selisih dimensi tertinggi dan terendah 21% - 35%",
+      "deskripsi": "Anda memiliki area keunggulan yang jelas sekaligus beberapa titik lemah yang mulai terasa menghambat performa. Profil ini sangat responsif terhadap intervensi: memperbaiki 2 dimensi terendah saja biasanya langsung mendongkrak hasil belajar secara signifikan."
+    },
+    "spiky_timpang": {
+      "label": "Profil Timpang Ekstrem (Spiky / Bottleneck-Prone)",
+      "kriteria": "Selisih dimensi tertinggi dan terendah > 35%",
+      "deskripsi": "Terdapat kesenjangan lebar antara dimensi terkuat dan terlemah Anda. Kondisi ini sering menimbulkan frustrasi karena Anda merasa sudah berusaha keras di satu sisi, tetapi hasilnya bocor di sisi lain. Menambal dimensi terendah adalah prioritas mutlak sebelum menambah jam belajar."
+    }
+  },
+  "arketipe_pembelajar": {
+    "strategic_architect": {
+      "id": "strategic_architect",
+      "nama": "The Strategic Architect",
+      "julukan_id": "Arsitek Belajar Strategis",
+      "motto": "Merancang dengan presisi, mengeksekusi dengan tenang, menyempurnakan lewat refleksi.",
+      "karakter_inti": "Anda mengoperasikan seluruh siklus belajar seperti sistem yang saling terhubung. Anda tahu apa yang ingin dicapai, bagaimana membaginya ke dalam jadwal realistis, kapan harus mengecek pemahaman, dan kapan harus mengganti taktik.",
+      "kekuatan_khas": "Kemandirian penuh, kontrol diri tinggi terhadap distraksi, dan kecepatan belajar yang konsisten pada materi baru.",
+      "titik_rawan": "Rentan perfeksionisme ringan atau menanggung terlalu banyak proyek sekaligus karena merasa mampu menangani semuanya sendiri.",
+      "pesan_psikolog": "Kapasitas regulasi Anda sudah berada di kelas atas. Tantangan Anda bukan lagi soal disiplin dasar, melainkan menjaga keberlanjutan energi jangka panjang dan memperluas dampak ke tantangan akademik berlevel tinggi."
+    },
+    "competent_navigator": {
+      "id": "competent_navigator",
+      "nama": "The Competent Navigator",
+      "julukan_id": "Navigator Mandiri yang Stabil",
+      "motto": "Terarah, dapat diandalkan, dan siap naik ke level presisi berikutnya.",
+      "karakter_inti": "Anda telah memiliki kompas dan kemudi belajar yang bekerja dengan baik. Anda mampu menuntaskan tanggung jawab akademik secara mandiri tanpa perlu dikejar-kejar, meski pada situasi bertekanan tinggi beberapa kebiasaan masih bisa dioptimalkan.",
+      "kekuatan_khas": "Stabilitas eksekusi harian, tanggung jawab personal yang baik, dan fondasi strategi yang mudah dikembangkan.",
+      "titik_rawan": "Cenderung bertahan di zona nyaman saat nilai sudah dianggap aman, sehingga potensi puncak pada soal-soal HOTS belum tergarap penuh.",
+      "pesan_psikolog": "Anda hanya berjarak beberapa penyesuaian taktis menuju performa puncak. Fokuslah memoles 2 dimensi terendah agar seluruh mesin belajar bekerja di kecepatan yang sama."
+    },
+    "perfectionist_dreamer": {
+      "id": "perfectionist_dreamer",
+      "nama": "The Visionary Planner",
+      "julukan_id": "Perencana Visioner yang Tertahan di Garis Start",
+      "motto": "Peta sudah sangat rapi, kini saatnya menjejakkan langkah pertama.",
+      "karakter_inti": "Kekuatan terbesar Anda terletak pada visi, penetapan target, dan kemampuan menyusun rencana di atas kertas. Namun, saat tiba waktunya mengeksekusi atau menjaga stamina di tengah proses, gesekan mental sering membuat Anda menunda.",
+      "kekuatan_khas": "Mampu melihat gambaran besar, menyusun prioritas secara logis, dan memiliki standar pencapaian yang jelas.",
+      "titik_rawan": "Terjebak over-planning (terlalu lama merapikan jadwal atau catatan) sebagai pelarian halus dari rasa takut memulai tugas yang sulit.",
+      "pesan_psikolog": "Anda tidak kekurangan niat maupun kecerdasan merencana. Kunci terobosan Anda adalah menurunkan standar kesempurnaan di 10 menit pertama agar aksi nyata bisa segera berjalan."
+    },
+    "tactical_grinder": {
+      "id": "tactical_grinder",
+      "nama": "The Tactical Grinder",
+      "julukan_id": "Eksekutor Tangguh Berdaya Kerja Tinggi",
+      "motto": "Kerja keras sudah menjadi modal kuat; arah dan strategi tepat akan melipatgandakan hasilnya.",
+      "karakter_inti": "Anda unggul dalam daya juang dan kemampuan duduk menyelesaikan tugas. Akan tetapi, fase perencanaan di awal atau refleksi evaluasi setelahnya belum sekuat tenaga eksekusi Anda, sehingga sebagian energi terbuang untuk usaha yang kurang strategis.",
+      "kekuatan_khas": "Etos kerja tinggi, tahan duduk lama, dan tidak mudah menyerah saat menghadapi tumpukan tugas.",
+      "titik_rawan": "Rentan kelelahan (burnout), belajar terlalu luas tanpa prioritas, atau terus mengulang cara lama yang sebenarnya kurang efisien.",
+      "pesan_psikolog": "Disiplin kerja keras adalah aset langka yang sudah Anda miliki. Luangkan 10% waktu Anda untuk merancang prioritas dan membedah kesalahan ujian agar hasil Anda melonjak tanpa harus menambah jam begadang."
+    },
+    "reflective_observer": {
+      "id": "reflective_observer",
+      "nama": "The Reflective Observer",
+      "julukan_id": "Pemikir Reflektif yang Butuh Struktur Aksi",
+      "motto": "Kesadaran diri yang tajam adalah kompas terbaik begitu dipasangkan dengan rutinitas harian.",
+      "karakter_inti": "Anda paling kuat pada sisi kesadaran reflektif, kemampuan mengevaluasi hasil, keterbukaan terhadap masukan, atau fleksibilitas melihat sudut pandang baru. Tantangan utamanya adalah menerjemahkan kesadaran tersebut menjadi jadwal dan eksekusi harian yang disiplin.",
+      "kekuatan_khas": "Objektif menilai kelemahan diri, terbuka pada bantuan dan perbaikan, serta tidak keras kepala terhadap umpan balik.",
+      "titik_rawan": "Sering tahu persis apa masalah belajarnya dan apa yang seharusnya dilakukan, tetapi gagal membangun sistem eksekusi harian yang mengikat.",
+      "pesan_psikolog": "Kesadaran diri Anda merupakan fondasi emas dalam psikologi belajar. Kini tugas utama Anda adalah mengubah wawasan reflektif menjadi jadwal mikro yang otomatis dijalankan setiap hari."
+    },
+    "agile_improviser": {
+      "id": "agile_improviser",
+      "nama": "The Agile Improviser",
+      "julukan_id": "Pembelajar Adaptif Bergaya Spontan",
+      "motto": "Cepat beradaptasi di lapangan, semakin tak terhentikan jika ditopang peta rencana.",
+      "karakter_inti": "Anda cukup luwes menyesuaikan diri dengan berbagai tuntutan tugas dan bisa bergerak cepat saat situasi mendesak. Namun, karena perencanaan awal masih longgar, ritme belajar Anda sering bergantung pada adrenalin deadline.",
+      "kekuatan_khas": "Fleksibel terhadap perubahan, cepat menangkap konteks praktis, dan mampu bertahan dalam situasi dinamis.",
+      "titik_rawan": "Inkonsistensi kualitas tugas, sering terburu-buru di menit akhir, dan kurang optimal pada materi yang menuntut akumulasi pemahaman jangka panjang.",
+      "pesan_psikolog": "Keluwesan adalah keunggulan Anda. Tambahkan struktur perencanaan ringan berdurasi 10 menit per minggu agar energi adaptif Anda bekerja proaktif, bukan sekadar memadamkan kebakaran menjelang deadline."
+    },
+    "developing_explorer": {
+      "id": "developing_explorer",
+      "nama": "The Developing Explorer",
+      "julukan_id": "Penjelajah Strategi yang Sedang Bertumbuh",
+      "motto": "Fondasi sudah terbentuk; konsistensi sistem akan mengubah potensi menjadi prestasi stabil.",
+      "karakter_inti": "Seluruh fase belajar Anda berada pada tahap berkembang secara merata. Anda sudah mengenal beberapa kebiasaan belajar yang baik, tetapi penerapannya masih naik-turun mengikuti tingkat minat, kesulitan materi, dan kondisi lingkungan sekitar.",
+      "kekuatan_khas": "Tidak memiliki hambatan ekstrem yang melumpuhkan dan memiliki ruang pertumbuhan yang sangat luas di berbagai lini.",
+      "titik_rawan": "Mudah kembali ke kebiasaan belajar pasif ketika beban tugas meningkat atau ketika tidak ada pengawasan langsung.",
+      "pesan_psikolog": "Anda berada di persimpangan terbaik untuk melakukan lompatan. Begitu Anda mengunci 2 rutinitas dasar secara konsisten selama 4 minggu, skor seluruh dimensi lain akan ikut terangkat."
+    },
+    "passive_drifter": {
+      "id": "passive_drifter",
+      "nama": "The Overwhelmed Drifter",
+      "julukan_id": "Pembelajar yang Membutuhkan Pemulihan Struktur",
+      "motto": "Langkah kecil yang terarah hari ini jauh lebih kuat daripada menunggu motivasi besar esok hari.",
+      "karakter_inti": "Saat ini seluruh fase regulasi belajar sedang berada dalam kondisi terbebani atau pasif. Anda mungkin sering merasa bingung harus mulai dari mana, cepat lelah saat menghadapi materi sulit, dan cenderung menunda hingga batas akhir.",
+      "kekuatan_khas": "Mengikuti asesmen ini adalah bukti bahwa Anda (atau pendamping Anda) memiliki kepedulian nyata untuk keluar dari pola lama dan memulai pembenahan.",
+      "titik_rawan": "Lingkaran setan antara penundaan, kecemasan, hasil yang kurang memuaskan, lalu menurunnya rasa percaya diri akademik.",
+      "pesan_psikolog": "Jangan mencoba memperbaiki semua hal sekaligus dalam seminggu. Bangun kembali rasa kendali diri mulai dari target yang sangat kecil, lingkungan meja belajar yang tenang, dan pendampingan rutin yang suportif."
+    }
+  },
+  "fase_siklus_srl": {
+    "forethought": {
+      "judul": "Fase 1: Persiapan & Arah (Forethought)",
+      "subjudul": "Goal Setting + Planning",
+      "dimensi_terkait": ["Goal Setting", "Planning"],
+      "deskripsi": "Mengukur kualitas navigasi sebelum belajar dimulai: kejelasan target, skala prioritas, urutan materi, dan rancangan alokasi waktu.",
+      "interpretasi": {
+        "tinggi": "Anda memulai sesi belajar dengan peta yang jelas dan realistis, sehingga energi mental langsung diarahkan ke materi prioritas.",
+        "sedang": "Anda memiliki gambaran umum tentang apa yang harus dikerjakan, tetapi rencana harian masih sering bersifat spontan dan belum terukur tajam.",
+        "rendah": "Sesi belajar cenderung dimulai tanpa arah maupun urutan prioritas yang jelas, memicu kebingungan keputusan dan ketergantungan pada SKS."
+      }
+    },
+    "performance": {
+      "judul": "Fase 2: Eksekusi & Kendali Diri (Performance)",
+      "subjudul": "Execution + Monitoring + Resource Management",
+      "dimensi_terkait": ["Execution", "Monitoring", "Resource Management"],
+      "deskripsi": "Mengukur ketangguhan mesin kerja saat sesi belajar berlangsung: memulai tanpa menunda, menjaga fokus, memantau pemahaman nyata, dan mengelola energi serta lingkungan.",
+      "interpretasi": {
+        "tinggi": "Mesin eksekusi Anda bekerja efisien: Anda mampu memulai tepat waktu, menyadari kapan fokus meleset, dan menjaga kondisi fisik-lingkungan tetap kondusif.",
+        "sedang": "Anda mampu menjalankan sesi belajar, tetapi efisiensi masih kerap terpotong oleh distraksi gawai, kelelahan stamina, atau membaca tanpa mengecek pemahaman.",
+        "rendah": "Terjadi kemacetan utama saat eksekusi berlangsung, baik berupa hambatan berat untuk memulai, mudah terdistraksi, kelelahan, maupun ilusi merasa paham saat membaca."
+      }
+    },
+    "self_reflection": {
+      "judul": "Fase 3: Refleksi & Adaptasi (Self-Reflection)",
+      "subjudul": "Evaluation + Adaptation + Help-Seeking",
+      "dimensi_terkait": ["Evaluation", "Adaptation", "Help-Seeking"],
+      "deskripsi": "Mengukur kecerdasan belajar dari pengalaman: membedah akar kesalahan, berani memodifikasi metode yang gagal, serta mencari bantuan secara strategis.",
+      "interpretasi": {
+        "tinggi": "Siklus belajar Anda terus bertumbuh karena setiap kesalahan dibedah menjadi umpan balik, strategi cepat diperbarui, dan bantuan dicari secara tepat sasaran.",
+        "sedang": "Anda sesekali mengevaluasi hasil belajar, tetapi tindak lanjut untuk mengganti metode atau berkonsultasi lebih awal masih dilakukan secara pasif.",
+        "rendah": "Umpan balik pasca-tugas atau ujian belum dimanfaatkan secara optimal. Anda berisiko mengulang pola kesalahan yang sama dan memendam kebingungan sendirian."
+      }
+    }
+  },
   "rubrik_dimensi": {
     "Goal Setting": {
       "judul_dimensi": "Goal Setting (Penetapan Target & Prioritas)",
-      "deskripsi_umum": "Mengukur kemampuan menentukan arah, penetapan target pencapaian spesifik, penyusunan skala prioritas, serta memecah tujuan besar menjadi unit-unit kecil yang terukur.",
+      "judul_singkat": "Penetapan Target",
+      "fase_srl": "forethought",
+      "deskripsi_umum": "Mengukur kemampuan menentukan arah pencapaian spesifik, menyusun skala prioritas berdasarkan bobot materi, serta memecah target besar menjadi unit harian yang terukur.",
+      "aset_jembatan": "Gunakan kekuatan Anda dalam menetapkan target terukur untuk memecah area kelemahan Anda menjadi tantangan harian berdurasi singkat dengan skor keberhasilan yang jelas.",
+      "aksi_mingguan": "Tuliskan 1 target harian berbasis output konkret (misal: selesai 10 soal + ringkasan 1 halaman) sebelum membuka buku, bukan target berbasis durasi duduk.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Target Jelas & Terstruktur Presisi",
-          "karakteristik": "Anda selalu memulai sesi belajar dengan kejelasan standar nilai dan target spesifik. Mampu menguraikan silabus tebal menjadi batasan harian yang realistis.",
-          "dampak_akademik": "Memiliki dorongan internal (*intrinsic drive*) yang kuat dan fokus belajar yang tidak mudah terombang-ambing.",
-          "rekomendasi_taktis": "Pertahankan kebiasaan menuliskan target SMART (Specific, Measurable, Achievable, Relevant, Time-bound) sebelum memulai bab baru."
+          "karakteristik": "Anda memulai sesi belajar dengan standar capaian yang spesifik dan terukur. Anda mampu memilah mana materi inti yang berdampak besar pada nilai dan memecah silabus padat menjadi batasan harian yang realistis.",
+          "ciri_harian": [
+            "Mengetahui secara pasti bab, sub-bab, atau jumlah soal yang ingin dituntaskan sebelum duduk belajar.",
+            "Mampu membedakan tugas berprioritas tinggi dari aktivitas tambahan yang bisa dikerjakan belakangan.",
+            "Memiliki standar nilai atau indikator penguasaan pribadi yang jelas, bukan sekadar asal selesai."
+          ],
+          "dampak_akademik": "Dorongan internal (intrinsic drive) kuat, arah fokus terjaga, dan progres pencapaian materi mudah dilacak dari minggu ke minggu.",
+          "potensi_atau_risiko": "Potensi besar untuk menaklukkan target kompetitif (seperti ujian masuk PTN, olimpiade, atau IPK puncak), selama Anda menjaga agar standar target tidak berubah menjadi perfeksionisme yang kaku.",
+          "micro_habit": "Di akhir setiap sesi belajar (2 menit), beri centang pada target yang tercapai dan langsung tulis 1 target spesifik untuk sesi berikutnya.",
+          "rekomendasi_taktis": "Pertahankan formulasi target SMART (Specific, Measurable, Achievable, Relevant, Time-bound) dan mulai tambahkan target berbasis kualitas pemahaman, bukan hanya kuantitas soal."
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Target Umum namun Kurang Spesifik",
-          "karakteristik": "Memiliki keinginan untuk sukses, namun target yang dibuat sering kali bersifat abstrak (misal: 'yang penting nilainya bagus') tanpa rincian angka terukur.",
-          "dampak_akademik": "Mudah merasa puas lebih awal atau sebaliknya bingung menentukan kapan sebuah sesi belajar dianggap selesai.",
-          "rekomendasi_taktis": "Ubah target abstrak menjadi indikator konkret, misalnya: 'Menyelesaikan 15 latihan soal matematika tanpa salah dalam 45 menit'."
+          "karakteristik": "Anda memiliki keinginan kuat untuk berprestasi, namun target yang ditetapkan masih sering bersifat abstrak (seperti ingin nilai bagus atau ingin belajar Biologi) tanpa rincian indikator selesai yang konkret.",
+          "ciri_harian": [
+            "Sering membuka buku lalu baru memutuskan di tempat halaman mana yang akan dibaca.",
+            "Kadang berhenti belajar lebih cepat karena merasa sudah cukup, padahal belum jelas apakah materi sudah dikuasai.",
+            "Penetapan target baru menjadi serius ketika jadwal ujian sudah di depan mata."
+          ],
+          "dampak_akademik": "Arah belajar mudah melebar ke hal kurang penting dan progres penguasaan materi sulit diukur secara objektif.",
+          "potensi_atau_risiko": "Risiko menghabiskan waktu belajar yang lama tetapi tetap merasa ragu menjelang ujian karena tidak memiliki tolok ukur tuntas yang pasti.",
+          "micro_habit": "Gunakan rumus 1-Kalimat Target di secarik kertas tempel (post-it) sebelum mulai: 'Dalam 30 menit ini, saya harus mampu menjelaskan atau menyelesaikan X'.",
+          "rekomendasi_taktis": "Ubah setiap target abstrak menjadi indikator angka atau output nyata, misalnya mengganti 'belajar matematika' menjadi 'menuntaskan 12 soal latihan fungsi komposisi dengan akurasi minimal 80%'."
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Tanpa Arah Target (Reaktif)",
-          "karakteristik": "Belajar murni karena paksaan jadwal atau teguran guru tanpa memiliki gambaran pencapaian pribadi yang ingin diraih.",
-          "dampak_akademik": "Sangat rentan kehilangan motivasi dan menganggap rutinitas belajar sebagai gugur kewajiban formalitas semata.",
-          "rekomendasi_taktis": "Mulai dengan target mikro harian yang sangat mudah (micro-goals), seperti menguasai 3 istilah baru per hari untuk membangun momentum."
+          "karakteristik": "Aktivitas belajar Anda saat ini lebih banyak digerakkan oleh paksaan jadwal, batas waktu mendesak, atau pengingat dari luar daripada gambaran pencapaian pribadi yang jelas.",
+          "ciri_harian": [
+            "Sering bingung menentukan pelajaran mana yang harus didahulukan saat punya waktu luang.",
+            "Belajar hanya ketika ada PR mendesak atau pengumuman ulangan esok hari.",
+            "Cepat bosan dan kehilangan semangat di tengah sesi karena tidak melihat tujuan nyata dari materi yang dipelajari."
+          ],
+          "dampak_akademik": "Motivasi sangat fluktuatif, beban tugas mudah menumpuk, dan rutinitas belajar terasa seperti formalitas yang melelahkan.",
+          "potensi_atau_risiko": "Jika dibiarkan, Anda rentan tertinggal di mata pelajaran berjenjang karena tidak pernah membangun target penguasaan fondasi sejak awal semester.",
+          "micro_habit": "Terapkan Micro-Goal 5 Menit: Setiap sore, pilih tepat 1 tugas paling kecil atau 3 konsep inti saja untuk dituntaskan hari itu guna membangun rasa kendali.",
+          "rekomendasi_taktis": "Buat daftar prioritas mingguan maksimal 3 hal terpenting (Top 3 Priorities) setiap Minggu sore agar otak tidak kewalahan menghadapi seluruh daftar tugas sekaligus."
         }
       }
     },
     "Planning": {
       "judul_dimensi": "Planning (Perencanaan & Alur Belajar)",
-      "deskripsi_umum": "Mengukur kapasitas merancang alur pengerjaan tugas, penentuan urutan materi, alokasi waktu, pemilihan sumber bacaan, serta taktik belajar sebelum melangkah ke sesi eksekusi.",
+      "judul_singkat": "Perencanaan Alur",
+      "fase_srl": "forethought",
+      "deskripsi_umum": "Mengukur kapasitas merancang alur pengerjaan tugas, penentuan urutan materi dari mudah ke sulit, alokasi waktu realistis, serta persiapan sumber belajar sebelum eksekusi.",
+      "aset_jembatan": "Manfaatkan kecakapan Anda menyusun jadwal untuk menyelipkan slot khusus berdurasi pendek (15 menit) yang didedikasikan melatih dimensi terlemah Anda secara rutin.",
+      "aksi_mingguan": "Setiap Minggu malam (15 menit), petakan seluruh tugas, ulangan, dan 3 blok waktu belajar utama untuk 7 hari ke depan.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Perencana Strategis Metodis",
-          "karakteristik": "Sangat mahir memeta-petakan alokasi jam harian, memperhitungkan tingkat kesulitan materi, dan menyiapkan seluruh peralatan sebelum belajar.",
-          "dampak_akademik": "Minim kepanikan mendekati deadline, pengerjaan tugas teratur, dan efisiensi energi kognitif tinggi.",
-          "rekomendasi_taktis": "Kombinasikan perencanaan jadwal dengan metode Time-Blocking pada kalender digital untuk menjaga konsistensi harian."
+          "karakteristik": "Anda piawai memetakan alokasi waktu harian, memperkirakan bobot kesulitan tiap tugas, serta menyiapkan buku, catatan, dan sumber belajar sebelum sesi dimulai.",
+          "ciri_harian": [
+            "Memiliki jadwal atau agenda belajar mingguan yang memperhitungkan jeda istirahat dan kegiatan lain.",
+            "Memecah tugas besar atau persiapan ujian beberapa hari sebelumnya agar tidak menumpuk di hari terakhir.",
+            "Jarang kebingungan mencari bahan bacaan atau urutan langkah saat mulai mengerjakan tugas."
+          ],
+          "dampak_akademik": "Minim kepanikan menjelang deadline, pengerjaan tugas lebih tenang dan rapi, serta efisiensi energi kognitif tetap tinggi.",
+          "potensi_atau_risiko": "Sangat siap menghadapi beban akademik tinggi. Pastikan rencana Anda menyisakan ruang cadangan (buffer time) agar tidak panik jika muncul jadwal mendadak.",
+          "micro_habit": "Sediakan 1 slot 'Buffer 30 Menit' setiap 3 hari di jadwal Anda khusus untuk menampung tugas yang molor agar keseluruhan rencana tetap utuh.",
+          "rekomendasi_taktis": "Kombinasikan perencanaan mingguan dengan metode Time-Blocking di kalender digital dan beri kode warna berdasarkan tingkat tuntutan fokus (fokus berat vs. tugas ringan)."
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Perencanaan Situasional",
-          "karakteristik": "Menyusun rencana hanya saat menghadapi tugas-tugas besar atau minggu ujian, namun cenderung belajar secara acak pada hari biasa.",
-          "dampak_akademik": "Sering kehabisan waktu di akhir pekan akibat akumulasi tugas-tugas kecil yang terabaikan di awal minggu.",
-          "rekomendasi_taktis": "Buat matriks perencanaan mingguan setiap hari Minggu malam untuk memetakan beban tugas 7 hari ke depan."
+          "karakteristik": "Anda mampu menyusun rencana dengan cukup baik saat menghadapi ujian besar atau proyek penting, namun pada hari-hari biasa pola belajar Anda kembali berjalan acak dan spontan.",
+          "ciri_harian": [
+            "Sering merasa hari biasa lengang, lalu mendadak kewalahan di akhir pekan karena akumulasi tugas kecil.",
+            "Kadang membuat jadwal belajar yang terlalu ambisius (padat sekali), lalu berhenti mengikutinya setelah 2 hari.",
+            "Baru memikirkan urutan pengerjaan tugas ketika sudah mulai duduk di meja belajar."
+          ],
+          "dampak_akademik": "Alokasi waktu tidak merata antara mata pelajaran mudah dan sulit, sehingga kualitas tugas sering menurun di menit-menit terakhir.",
+          "potensi_atau_risiko": "Risiko jatuh ke pola SKS pada minggu-minggu padat karena tidak adanya sistem peringatan dini atas tumpukan tugas kecil.",
+          "micro_habit": "Lakukan 'Cek Peta 3 Menit' setiap malam sebelum tidur: tuliskan urutan 3 hal yang akan dikerjakan esok hari (1-2-3).",
+          "rekomendasi_taktis": "Susun matriks perencanaan mingguan sederhana setiap hari Minggu malam dengan membatasi jadwal belajar maksimal 70% dari kapasitas waktu luang agar tetap realistis."
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Tanpa Perencanaan (Spontan / SKS)",
-          "karakteristik": "Langsung menyentuh buku atau tugas tanpa tahu urutan pengerjaan, sering terdistraksi oleh materi mana yang harus didahulukan.",
-          "dampak_akademik": "Sering mengalami kebingungan keputusan (*decision fatigue*) dan mengandalkan Sistem Kebut Semalam (SKS).",
-          "rekomendasi_taktis": "Terapkan Aturan 5 Menit Perencanaan: Luangkan 5 menit pertama sebelum membuka buku hanya untuk menuliskan alur pengerjaan 1-2-3."
+          "karakteristik": "Anda cenderung langsung menyentuh buku atau tugas tanpa peta alur pengerjaan, sering bingung menentukan materi mana yang harus didahulukan, dan mengandalkan dorongan detik terakhir.",
+          "ciri_harian": [
+            "Kerap lupa jadwal kuis atau tenggat pengumpulan tugas sampai diingatkan teman di hari H-1.",
+            "Sering berpindah-pindah antar beberapa mata pelajaran dalam satu jam tanpa ada satu pun yang benar-benar tuntas.",
+            "Mengandalkan Sistem Kebut Semalam (SKS) saat menjelang ujian atau pengumpulan makalah."
+          ],
+          "dampak_akademik": "Kelelahan keputusan (decision fatigue), manajemen waktu kacau, dan daya serap materi jangka panjang sangat rapuh.",
+          "potensi_atau_risiko": "Jika pola spontan ini terus berlanjut pada jenjang materi yang makin kompleks, stres akademik akan meningkat drastis setiap memasuki pekan ujian.",
+          "micro_habit": "Terapkan Aturan 5 Menit Perencanaan: Sebelum membuka buku, luangkan 5 menit murni hanya untuk menuliskan urutan langkah 1, 2, dan 3 di kertas.",
+          "rekomendasi_taktis": "Gunakan satu tempat pencatatan tunggal (kalender dinding, planner fisik, atau aplikasi pengingat) untuk semua tanggal deadline agar otak tidak terbebani mengingat semuanya."
         }
       }
     },
     "Execution": {
       "judul_dimensi": "Execution (Eksekusi, Inisiasi & Fokus)",
-      "deskripsi_umum": "Mengukur ketangguhan fungsi eksekutif dalam memrakarsai tindakan belajar (*task initiation*), mempertahankan daya fokus, mengelola distraksi, dan menjaga ritme kerja kognitif.",
+      "judul_singkat": "Eksekusi & Fokus",
+      "fase_srl": "performance",
+      "deskripsi_umum": "Mengukur ketangguhan fungsi eksekutif dalam memulai tindakan belajar tanpa menunda (task initiation), menjaga kedalaman fokus, menahan distraksi, dan menuntaskan sesi sesuai rencana.",
+      "aset_jembatan": "Gunakan daya eksekusi dan ketekunan duduk belajar Anda untuk mempraktikkan rutinitas terstruktur pada dimensi yang masih lemah tanpa perlu menunggu mood sempurna.",
+      "aksi_mingguan": "Jalankan minimal 1 sesi fokus bebas ponsel (25 menit Pomodoro) per hari dengan memulai lewat Aturan 2 Menit begitu jam belajar tiba.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Eksekutor Andal & Bebas Prokrastinasi",
-          "karakteristik": "Mampu langsung memulai pengerjaan tugas saat jam belajar tiba. Memiliki benteng pertahanan fokus yang kuat terhadap godaan gawai/hiburan.",
-          "dampak_akademik": "Tugas selalu selesai tepat waktu, tingkat ketelitian tinggi, dan stamina kerja mental sangat stabil.",
-          "rekomendasi_taktis": "Pertahankan ritme eksekusi dan gunakan teknik Pomodoro (25 menit fokus, 5 menit istirahat) untuk menjaga stamina jangka panjang."
+          "karakteristik": "Anda mampu langsung memulai pengerjaan tugas begitu jam belajar tiba. Anda memiliki kendali diri yang kuat terhadap godaan ponsel, media sosial, atau penundaan berlarut-larut.",
+          "ciri_harian": [
+            "Dapat memulai tugas sulit tanpa harus menunggu suasana hati membaik terlebih dahulu.",
+            "Mampu bertahan fokus dalam satu blok waktu (25-45 menit) tanpa refleks membuka notifikasi ponsel.",
+            "Tugas dan target harian umumnya tuntas tepat waktu dengan ketelitian terjaga."
+          ],
+          "dampak_akademik": "Output belajar produktif, tenggat waktu selalu aman, dan stamina kerja mental stabil dalam jangka panjang.",
+          "potensi_atau_risiko": "Modal eksekusi yang luar biasa. Pastikan ketekunan ini selalu diimbangi strategi yang tepat dan istirahat cukup agar tidak berubah menjadi kerja keras yang melelahkan.",
+          "micro_habit": "Sisipkan jeda istirahat aktif 5 menit (berdiri, minum air, tanpa layar) setiap selesai 1 blok fokus 45 menit untuk menjaga kualitas konsentrasi tetap puncak.",
+          "rekomendasi_taktis": "Pertahankan ritme eksekusi Anda dan gunakan teknik Deep Work (blok 45-60 menit) khusus untuk materi tersulit pada jam biologis paling segar."
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Eksekusi Rentan Distraksi",
-          "karakteristik": "Dapat memulai belajar, tetapi sering mengalami penundaan singkat (15-30 menit awal) dan kerap teralihkan oleh notifikasi media sosial.",
-          "dampak_akademik": "Waktu yang dihabiskan di meja belajar lama, namun durasi kerja efektif yang benar-benar fokus tergolong pendek.",
-          "rekomendasi_taktis": "Gunakan aplikasi pemblokir situs/notifikasi gawai selama sesi fokus dan letakkan ponsel di ruangan terpisah saat belajar."
+          "karakteristik": "Anda tetap mampu memulai dan menyelesaikan tugas, namun sering mengalami penundaan pemanasan di 15-30 menit awal serta mudah terpecah konsentrasinya oleh notifikasi gawai atau kebosanan singkat.",
+          "ciri_harian": [
+            "Duduk di meja belajar selama 2 jam, tetapi waktu fokus efektif yang benar-benar produktif hanya sekitar 45 menit.",
+            "Sering mengecek ponsel sebentar di sela membaca, lalu tanpa sadar terhanyut 20 menit.",
+            "Cepat terdistraksi ketika bertemu soal yang agak macet atau membosankan."
+          ],
+          "dampak_akademik": "Efisiensi waktu rendah: Anda merasa sudah belajar lama dan lelah, tetapi volume materi yang tuntas belum sebanding.",
+          "potensi_atau_risiko": "Kebocoran fokus berulang menyebabkan waktu istirahat ikut tergerus karena tugas yang seharusnya selesai 1 jam molor menjadi 3 jam.",
+          "micro_habit": "Terapkan 'Zona Bebas Layar 25 Menit': Aktifkan mode pesawat atau letakkan ponsel di luar jangkauan tangan selama 1 siklus Pomodoro saja.",
+          "rekomendasi_taktis": "Gunakan aplikasi pemblokir situs/notifikasi saat belajar, dan sediakan kertas 'Parkir Pikiran' di samping buku untuk mencatat hal acak yang terlintas tanpa harus langsung mengeceknya di internet."
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Paralisis Inisiasi & Prokrastinasi Kronis",
-          "karakteristik": "Mengalami hambatan berat untuk sekadar mulai membuka lembar tugas. Menunda-nunda hingga batas waktu terakhir karena merasa terbebani.",
-          "dampak_akademik": "Sering terlambat mengumpulkan tugas, hasil pengerjaan terburu-buru, dan tingkat stres akademis sangat tinggi.",
-          "rekomendasi_taktis": "Gunakan Aturan 2 Menit (*2-Minute Rule*): Komitmenkan diri untuk mengerjakan tugas selama 2 menit saja. Biasanya begitu dimulai, gesekan inisiasi akan hilang."
+          "karakteristik": "Anda mengalami hambatan mental yang berat hanya untuk memulai langkah pertama. Tugas sering terasa terlalu besar di kepala sehingga memicu penundaan hingga detik terakhir.",
+          "ciri_harian": [
+            "Sering menunda membuka buku atau laptop sambil mencari aktivitas pengalih seperti merapikan kamar atau menonton video pendek.",
+            "Merasa bersalah karena belum mulai belajar, tetapi rasa bersalah itu justru membuat makin malas dan cemas.",
+            "Baru bisa bergerak cepat ketika tekanan deadline sudah ekstrem."
+          ],
+          "dampak_akademik": "Risiko tinggi keterlambatan tugas, pengerjaan tergesa-gesa penuh salah ketik/hitung, dan stres emosional berulang.",
+          "potensi_atau_risiko": "Prokrastinasi kronis bukan soal kemalasan, melainkan kesulitan regulasi emosi terhadap tugas yang dianggap berat. Jika dibiarkan, ini akan mengikis rasa percaya diri Anda secara sistematis.",
+          "micro_habit": "Jalankan Aturan 2 Menit (2-Minute Rule): Komitmenkan diri mengerjakan tugas hanya selama 2 menit (misal: cukup buka dokumen dan tulis judul + 2 baris pertama). Setelah mulai, hambatan awal biasanya langsung turun.",
+          "rekomendasi_taktis": "Gunakan teknik Body Doubling (belajar di perpustakaan, kafe tenang, atau bersama teman yang juga fokus) dan pecah tugas menjadi sub-langkah sekecil mungkin agar tidak terasa mengancam."
         }
       }
     },
     "Monitoring": {
       "judul_dimensi": "Monitoring (Pemantauan Metakognitif Diri)",
-      "deskripsi_umum": "Mengukur kesadaran metakognitif dalam menyadari tingkat pemahaman secara riil, mendeteksi kebingungan di tengah membaca, menilai taraf konsentrasi, dan mengawasi kecerobohan.",
+      "judul_singkat": "Pemantauan Diri",
+      "fase_srl": "performance",
+      "deskripsi_umum": "Mengukur kesadaran metakognitif secara real-time untuk mendeteksi apakah materi benar-benar dipahami, menyadari saat pikiran mulai melamun, serta mengawasi kecerobohan langkah pengerjaan.",
+      "aset_jembatan": "Gunakan kepekaan metakognitif Anda untuk menjadi radar peringatan dini: begitu melihat gejala lemahnya dimensi lain muncul, segera aktifkan protokol koreksi singkat.",
+      "aksi_mingguan": "Di akhir setiap sub-bab, tutup buku selama 60 detik dan ucapkan ulang 3 poin utamanya dengan bahasa sendiri untuk menguji pemahaman asli.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Kesadaran Metakognitif Tajam",
-          "karakteristik": "Sangat peka saat pikirannya mulai melamun atau ketika ada paragraf yang belum benar-benar dipahami. Secara aktif berhenti untuk mengecek ulang.",
-          "dampak_akademik": "Terhindar dari ilusi pemahaman (*illusion of competence*), tingkat kecerobohan hitungan sangat rendah.",
-          "rekomendasi_taktis": "Pertahankan kebiasaan melakukan self-questioning di setiap jeda bab: 'Apakah saya bisa menjelaskan kembali bagian ini tanpa mengintip?'."
+          "karakteristik": "Anda sangat peka menyadari kapan pikiran mulai melayang dan langsung mendeteksi bagian paragraf atau langkah rumus yang belum benar-benar dipahami, lalu berhenti untuk mengecek ulang.",
+          "ciri_harian": [
+            "Sering menguji diri sendiri di tengah sesi belajar dengan menutup catatan dan mencoba menjelaskan ulang konsepnya.",
+            "Cepat menyadari jika mata sedang membaca teks sementara pikiran melamun, lalu segera menarik fokus kembali.",
+            "Mampu membedakan antara materi yang benar-benar dikuasai dan materi yang baru sekadar familiar di mata."
+          ],
+          "dampak_akademik": "Terhindar dari ilusi pemahaman (illusion of competence), akurasi pengerjaan ujian tinggi, dan minim kesalahan ceroboh.",
+          "potensi_atau_risiko": "Keterampilan kunci untuk menguasai mata pelajaran konseptual tingkat tinggi. Jaga agar pemantauan diri tetap proporsional dan tidak membuat Anda berhenti terlalu sering pada detail sepele.",
+          "micro_habit": "Gunakan skala pemahaman cepat (1-5) di sudut halaman catatan setelah selesai belajar; bab bernilai 3 ke bawah otomatis masuk daftar ulangan besok.",
+          "rekomendasi_taktis": "Pertahankan kebiasaan self-questioning secara aktif dan terapkan teknik Feynman (menjelaskan konsep rumit dengan bahasa sederhana seolah mengajari orang awam)."
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Pemantauan Reaktif (Pasca-Latihan)",
-          "karakteristik": "Baru menyadari ketidakpahamannya setelah mengerjakan latihan soal dan melihat hasilnya salah, bukan saat proses membaca berlangsung.",
-          "dampak_akademik": "Kadang merasa sudah menguasai materi saat membaca, tetapi bingung saat dihadapkan pada variasi soal ujian.",
-          "rekomendasi_taktis": "Gunakan teknik menandai teks (*check-marking*): Beri tanda tanya kecil pada margin buku di baris kalimat yang membuat ragu."
+          "karakteristik": "Anda umumnya baru menyadari bahwa ada konsep yang belum dipahami setelah mengerjakan latihan soal dan melihat hasilnya keliru, bukan secara proaktif ketika proses membaca sedang berlangsung.",
+          "ciri_harian": [
+            "Merasa paham saat mendengar penjelasan pengajar atau membaca ringkasan, tetapi mendadak bingung saat menghadapi variasi soal baru.",
+            "Cenderung menandai atau menyorot teks dengan stabilo tanpa benar-benar menguji apakah isi teks bisa diingat kembali.",
+            "Kadang kehilangan ketelitian pada soal-soal hitungan atau instruksi panjang."
+          ],
+          "dampak_akademik": "Sering merasa sudah siap menghadapi ujian, namun nilai akhir berada di bawah ekspektasi ketika soal dimodifikasi.",
+          "potensi_atau_risiko": "Rentan mengandalkan rasa familiar terhadap teks sebagai bukti pemahaman, yang berbahaya pada soal penalaran dan aplikasi.",
+          "micro_habit": "Terapkan Check-Marking saat membaca: beri tanda centang (✓) di pinggir paragraf yang jelas, dan tanda tanya (?) pada kalimat yang membuat dahi berkerut.",
+          "rekomendasi_taktis": "Ubah porsi belajar Anda menjadi minimal 50% uji mandiri (active recall/latihan soal tutup buku) daripada sekadar membaca ulang catatan dari awal sampai akhir."
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Rendah Kesadaran Metakognitif (Pasif)",
-          "karakteristik": "Membaca teks dari awal hingga akhir seperti 'robot' tanpa menyerap maknanya. Tidak sadar jika pikiran sudah melayang ke mana-mana.",
-          "dampak_akademik": "Sangat rentan terjebak ilusi pemahaman (merasa sudah belajar lama padahal tidak ada materi yang tersangkut di otak).",
-          "rekomendasi_taktis": "Lakukan jeda paksa di setiap akhir halaman: Tutup buku dan sebutkan 1 kata kunci utama sebelum diperbolehkan balik halaman."
+          "karakteristik": "Anda sering membaca materi atau menyalin catatan secara otomatis seperti mode autopilot tanpa menyerap maknanya, dan sering tidak menyadari bahwa fokus sudah buyar sejak beberapa halaman lalu.",
+          "ciri_harian": [
+            "Selesai membaca 2-3 halaman lalu sadar sama sekali tidak ingat apa isi yang baru saja dibaca.",
+            "Sering terkejut saat mendapat nilai rendah padahal merasa sudah menghabiskan banyak waktu membaca.",
+            "Jarang memeriksa ulang jawaban ujian meskipun waktu masih tersisa."
+          ],
+          "dampak_akademik": "Sangat rentan terjebak ilusi pemahaman dan tingkat kecerobohan tinggi saat mengerjakan ujian berwaktu.",
+          "potensi_atau_risiko": "Tanpa pemantauan aktif, menambah durasi belajar tidak akan otomatis menaikkan nilai karena informasi tidak masuk ke memori jangka panjang.",
+          "micro_habit": "Jeda Paksa Tiap 1 Halaman: Setiap selesai 1 halaman atau 1 slide, tutup mata 15 detik dan sebutkan 1 kata kunci utamanya sebelum boleh lanjut ke halaman berikutnya.",
+          "rekomendasi_taktis": "Wajibkan penggunaan Self-Questioning Checklist di setiap sesi belajar: (1) Apa inti halaman ini? (2) Bagian mana yang masih kabur? (3) Contoh nyatanya apa?"
         }
       }
     },
     "Evaluation": {
       "judul_dimensi": "Evaluation (Evaluasi & Analisis Akar Masalah)",
-      "deskripsi_umum": "Mengukur kemampuan menilai luaran belajar secara objektif, membandingkan hasil kerja dengan standar target, serta melakukan bedah akar kesalahan (*root cause analysis*).",
+      "judul_singkat": "Evaluasi Diri",
+      "fase_srl": "self_reflection",
+      "deskripsi_umum": "Mengukur kemampuan menilai hasil belajar secara objektif pasca-tugas atau ujian, membandingkan capaian dengan standar target, serta membedah akar penyebab kesalahan (root cause analysis).",
+      "aset_jembatan": "Gunakan objektivitas analitis Anda dalam mengevaluasi hasil untuk melacak progres perbaikan pada dimensi terlemah setiap akhir pekan layaknya sebuah eksperimen ilmiah.",
+      "aksi_mingguan": "Ambil 3 hingga 5 soal yang salah dari latihan atau ujian terakhir, lalu catat di Jurnal Kesalahan: salah di mana, mengapa salah, dan aturan pencegahannya.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Evaluator Objektif & Analitis",
-          "karakteristik": "Selalu memeriksa kembali lembar koreksi ujian. Mampu memetakan apakah kesalahan terjadi akibat kurang teliti, salah rumus, atau lupa konsep.",
-          "dampak_akademik": "Jarang mengulangi jenis kesalahan yang sama pada tes berikutnya; pola pertumbuhan belajar (*growth mindset*) sangat pesat.",
-          "rekomendasi_taktis": "Buat buku Error Log (Jurnal Kesalahan) untuk mendokumentasikan soal salah, jawaban benar, dan penyebab kekeliruannya."
+          "karakteristik": "Anda memandang nilai dan lembar koreksi sebagai data berharga. Anda mampu memilah apakah sebuah kesalahan muncul karena lupa konsep, salah baca instruksi, kurang latihan, atau kehabisan waktu.",
+          "ciri_harian": [
+            "Selalu memeriksa kembali butir soal yang salah setelah hasil ujian atau tugas dibagikan.",
+            "Mencatat pola kesalahan pribadi agar tidak mengulanginya pada evaluasi berikutnya.",
+            "Mampu menilai secara jujur bagian mana dari persiapan belajar yang efektif dan mana yang kurang maksimal."
+          ],
+          "dampak_akademik": "Kurva peningkatan nilai sangat cepat karena jenis kesalahan yang sama jarang terulang dua kali; pola pikir bertumbuh (growth mindset) sangat kuat.",
+          "potensi_atau_risiko": "Kemampuan evaluasi ini adalah mesin akselerasi jangka panjang. Pastikan Anda juga merayakan hal-hal yang sudah berhasil, bukan hanya menyoroti kesalahan.",
+          "micro_habit": "Tambahkan 1 baris 'Yang Sudah Berhasil Minggu Ini' di samping daftar evaluasi kesalahan agar motivasi tetap terjaga.",
+          "rekomendasi_taktis": "Kelola buku Error Log (Jurnal Kesalahan) yang mengelompokkan kesalahan ke dalam 3 kategori: Salah Konsep, Salah Strategi/Rumus, dan Kurang Teliti, lalu review 2 hari sebelum ujian."
         },
         "Sedang (41% - 60%)": {
-          "kondisi": "Evaluasi Sepintas",
-          "karakteristik": "Melihat nilai ujian yang didapat, namun hanya melihat skor akhir tanpa mau mendalami lembar pengerjaan mana yang salah secara detail.",
-          "dampak_akademik": "Progres peningkatan nilai cenderung lambat karena celah kelemahan materi tidak pernah benar-benar ditutup.",
-          "rekomendasi_taktis": "Alokasikan waktu khusus 15 menit pasca-pembagian nilai ujian murni untuk membahas kembali nomor-nomor yang salah."
+          "kondisi": "Evaluasi Sepintas (Fokus Skor Akhir)",
+          "karakteristik": "Anda memperhatikan skor akhir yang diperoleh, tetapi sering berhenti pada angka tersebut tanpa membedah secara rinci letak kekeliruan dan penyebab proses belajar yang mendasarinya.",
+          "ciri_harian": [
+            "Saat lembar ujian dibagikan, melihat angka nilai lalu langsung menyimpannya ke dalam tas.",
+            "Tahu bahwa ada mata pelajaran yang nilainya turun, namun hanya menyimpulkan 'harus belajar lebih giat' tanpa tahu bagian mana yang harus diubah.",
+            "Baru mau membahas soal salah jika dipandu langsung oleh guru atau dosen di kelas."
+          ],
+          "dampak_akademik": "Kenaikan nilai cenderung lambat dan stagnan karena celah pemahaman lama terbawa terus ke bab berikutnya.",
+          "potensi_atau_risiko": "Risiko menghabiskan tenaga mengulang materi yang sebenarnya sudah dikuasai, sementara titik lemah asli tetap tidak tersentuh.",
+          "micro_habit": "Aturan 10 Menit Pasca-Ujian: Setiap menerima nilai kuis atau latihan, wajib bedah minimal 2 nomor yang salah sebelum menutup lembar tersebut.",
+          "rekomendasi_taktis": "Biasakan melakukan refleksi mingguan 3 pertanyaan tiap akhir pekan: Apa yang berjalan baik? Di mana saya sering keliru? Apa 1 hal yang akan saya perbaiki minggu depan?"
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Defensif / Menghindari Evaluasi",
-          "karakteristik": "Cenderung acuh tak acuh atau kecewa ekstrem saat nilai buruk, serta menyalahkan faktor luar (soal terlalu susah, guru tidak adil) dibanding introspeksi.",
-          "dampak_akademik": "Sering terjebak pada lingkaran kesalahan yang sama berulang kali dalam setiap ujian.",
-          "rekomendasi_taktis": "Ubah sudut pandang terhadap kesalahan: Pandang nilai buruk bukan sebagai vonis kemampuan, melainkan umpan balik peta lokasi yang harus diperbaiki."
+          "karakteristik": "Anda cenderung menghindari melihat kembali pekerjaan yang nilainya kurang memuaskan karena memicu rasa kecewa atau malu, atau lebih cepat menyalahkan faktor luar dibanding membedah proses belajar sendiri.",
+          "ciri_harian": [
+            "Enggan membuka kembali lembar ujian atau komentar revisi jika hasilnya di bawah harapan.",
+            "Cepat menyimpulkan soal terlalu sulit, waktu tidak adil, atau merasa dirinya memang tidak berbakat.",
+            "Sering mengulang tipe kesalahan yang sama persis dari satu ujian ke ujian lain."
+          ],
+          "dampak_akademik": "Terjebak pada stagnasi akademik dan sensitivitas emosional tinggi terhadap umpan balik.",
+          "potensi_atau_risiko": "Menghindari evaluasi membuat kesalahan kecil menumpuk menjadi lubang pemahaman besar yang makin sulit dikejar di akhir semester.",
+          "micro_habit": "Pisahkan Diri dari Angka: Saat melihat soal salah, ucapkan kalimat netral 'Ini data petunjuk bagian mana yang perlu dilatih', lalu tulis 1 kalimat perbaikan saja.",
+          "rekomendasi_taktis": "Mulailah mengevaluasi hasil dari latihan mandiri tanpa nilai resmi terlebih dahulu agar otak terbiasa menerima koreksi tanpa merasa dihakimi."
         }
       }
     },
     "Adaptation": {
       "judul_dimensi": "Adaptation (Fleksibilitas Strategi & Agilitas)",
-      "deskripsi_umum": "Mengukur fleksibilitas kognitif untuk menguji, mengubah, memodifikasi, atau mengganti strategi, jadwal, dan pendekatan belajar ketika cara awal terbukti gagal.",
+      "judul_singkat": "Adaptasi Strategi",
+      "fase_srl": "self_reflection",
+      "deskripsi_umum": "Mengukur kelincahan kognitif untuk menguji, memodifikasi, atau mengganti metode belajar, media, dan pola jadwal ketika pendekatan awal terbukti tidak lagi efektif.",
+      "aset_jembatan": "Gunakan keterbukaan Anda terhadap metode baru untuk menguji eksperimen kecil selama 7 hari khusus guna menambal dimensi terlemah Anda.",
+      "aksi_mingguan": "Pilih 1 mata pelajaran tersulit dan ganti cara belajar lama Anda dengan 1 metode baru (misal: flashcard atau peta konsep) selama 1 minggu penuh lalu bandingkan hasilnya.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Agil & Fleksibel Kognitif",
-          "karakteristik": "Cepat tanggap merubah taktik belajar begitu mendapati nilainya stagnan. Berani mencoba metode baru (seperti flashcard, Feynman, atau latihan HOTS).",
-          "dampak_akademik": "Sangat adaptif terhadap berbagai tipe mengajar guru/dosen dan mampu bertahan di lingkungan akademik yang keras.",
-          "rekomendasi_taktis": "Eksplorasi variasi gaya belajar mutakhir dan sesuaikan dengan karakteristik khusus masing-masing mata pelajaran."
+          "karakteristik": "Anda sigap mendeteksi saat sebuah cara belajar tidak menghasilkan progres, lalu berani menyesuaikan taktik sesuai karakter mata pelajaran dan gaya mengajar pengajar.",
+          "ciri_harian": [
+            "Membedakan strategi belajar untuk materi hafalan, hitungan, dan analisis esai.",
+            "Tidak ragu mencoba teknik baru seperti mind-mapping, flashcard, atau video visual ketika buku teks terasa buntu.",
+            "Cepat beradaptasi saat beban kurikulum meningkat atau sistem penilaian berubah."
+          ],
+          "dampak_akademik": "Tangguh di berbagai lingkungan akademik dan jarang terjebak kebuntuan panjang pada mata pelajaran baru.",
+          "potensi_atau_risiko": "Sangat unggul menghadapi tantangan modern. Pastikan Anda tetap memberi waktu uji coba cukup (minimal 1 minggu) sebelum mengganti sebuah metode agar tidak terlalu sering lompat teknik.",
+          "micro_habit": "Catat 'Resep Strategi' terbaik per mata pelajaran di halaman depan buku catatan agar dapat langsung dipakai ulang saat ujian akhir.",
+          "rekomendasi_taktis": "Eksplorasi variasi teknik tingkat lanjut (seperti interleaved practice atau sintesis lintas-bab) yang disesuaikan dengan tuntutan spesifik tiap mata pelajaran."
         },
         "Sedang (41% - 60%)": {
-          "kondisi": "Adaptasi Lambat / Ragu-ragu",
-          "karakteristik": "Menyadari bahwa cara belajarnya kurang efektif, namun enggan mengubahnya karena sudah terbiasa dengan kenyamanan cara lama.",
-          "dampak_akademik": "Membutuhkan waktu transisi yang lama untuk bisa menyesuaikan diri dengan kenaikan tingkat kesulitan materi pelajaran baru.",
-          "rekomendasi_taktis": "Lakukan eksperimen strategi kecil (*small strategy trial*) selama 1 minggu sebelum memutuskan mengadopsi cara belajar baru secara penuh."
+          "kondisi": "Adaptasi Lambat / Ragu Mengubah Kebiasaan",
+          "karakteristik": "Anda sebenarnya cukup sadar ketika cara belajar saat ini kurang memberikan hasil optimal, namun masih ragu mengubahnya karena merasa lebih nyaman dengan pola lama yang sudah akrab.",
+          "ciri_harian": [
+            "Menggunakan cara belajar yang hampir sama untuk semua mata pelajaran meskipun hasilnya berbeda jauh.",
+            "Pernah tertarik mencoba teknik belajar baru, tetapi cepat kembali ke cara lama begitu merasa agak repot di hari pertama.",
+            "Membutuhkan waktu transisi cukup lama setiap kali naik jenjang atau menemui tipe soal baru."
+          ],
+          "dampak_akademik": "Performa sangat baik pada materi yang cocok dengan gaya lama Anda, tetapi tertinggal pada mata pelajaran dengan tuntutan kognitif berbeda.",
+          "potensi_atau_risiko": "Risiko merasa cepat mentok ketika materi beralih dari hafalan dasar ke analisis tingkat tinggi.",
+          "micro_habit": "Lakukan Eksperimen 1 Bab: Terapkan satu metode alternatif hanya pada 1 bab kecil terlebih dahulu tanpa perlu mengubah seluruh kebiasaan sekaligus.",
+          "rekomendasi_taktis": "Jadwalkan uji coba strategi kecil (small strategy trial) berdurasi 7 hari pada 1 mata pelajaran paling menantang, lalu ukur hasilnya dengan kuis singkat."
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Kaku (Rigid) & Memaksa Cara Lama",
-          "karakteristik": "Terus-menerus menggunakan satu cara belajar (misal: sekadar membaca ulang) meskipun terbukti membuat nilainya anjlok berkali-kali.",
-          "dampak_akademik": "Mudah frustrasi dan merasa 'tidak berbakat' di suatu pelajaran, padahal masalah utamanya ada pada kekakuan strategi.",
-          "rekomendasi_taktis": "Minta bantuan guru BK/Tutor untuk memberikan demonstrasi langsung cara belajar alternatif yang sesuai dengan mata pelajaran tersebut."
+          "karakteristik": "Anda cenderung bertahan pada satu pola belajar yang sama (seperti sekadar membaca ulang atau menyalin teks) meskipun cara tersebut berulang kali gagal meningkatkan pemahaman maupun nilai.",
+          "ciri_harian": [
+            "Ketika nilai buruk, respons utamanya hanya memperpanjang jam belajar dengan cara yang sama persis.",
+            "Merasa enggan atau skeptis saat disarankan mencoba metode belajar visual, latihan aktif, atau diskusi.",
+            "Mudah menyimpulkan diri sendiri 'tidak cocok' di suatu bidang, padahal masalah utamanya ada pada ketidakcocokan metode."
+          ],
+          "dampak_akademik": "Frustrasi tinggi karena usaha terasa berat namun hasil jalan di tempat, serta rentan kehilangan minat belajar.",
+          "potensi_atau_risiko": "Kekakuan strategi adalah penyebab paling umum dari keyakinan keliru bahwa seseorang tidak cerdas di mata pelajaran tertentu.",
+          "micro_habit": "Tukar 15 Menit Membaca dengan 15 Menit Menulis Poin dari Ingatan (tutup buku) pada 1 sesi belajar hari ini untuk merasakan langsung perbedaannya.",
+          "rekomendasi_taktis": "Minta demonstrasi langsung dari tutor, guru BK, atau teman berprestasi tentang cara mereka membedah 1 topik sulit, lalu tiru persis langkahnya minimal 3 kali."
         }
       }
     },
     "Resource Management": {
       "judul_dimensi": "Resource Mgmt (Pengelolaan Sumber Daya & Lingkungan)",
-      "deskripsi_umum": "Mengukur kapasitas mengelola waktu, lingkungan fisik belajar, tingkat stamina/energi kognitif, kebersihan meja kerja, serta alat dan media belajar digital.",
+      "judul_singkat": "Manajemen Energi & Ruang",
+      "fase_srl": "performance",
+      "deskripsi_umum": "Mengukur kemampuan menata lingkungan fisik belajar, menjaga stamina dan kualitas tidur, mengorganisasi catatan serta file digital, dan memanfaatkan waktu secara selaras dengan jam energi otak.",
+      "aset_jembatan": "Gunakan keteraturan ruang belajar dan kebugaran energi Anda sebagai panggung yang mempermudah kebiasaan dimensi lemah berjalan tanpa hambatan teknis.",
+      "aksi_mingguan": "Lakukan Staging Meja Belajar (5 menit merapikan permukaan meja dan menata file catatan) serta kunci jam tidur konsisten agar otak belajar dalam kondisi segar.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Manajer Sumber Daya Efisien",
-          "karakteristik": "Sangat piawai menciptakan kondisi fisik dan mental belajar yang kondusif. Mampu menjaga pola tidur, kebersihan file digital, dan kecukupan stamina.",
-          "dampak_akademik": "Daya tahan belajar lama tanpa mudah lelah (*burnout*), pencarian materi dokumen cepat dan terorganisir.",
-          "rekomendasi_taktis": "Pertahankan manajemen fisik dan susun folder materi digital menggunakan penamaan standar yang rapi."
+          "karakteristik": "Anda cermat menyiapkan kondisi fisik, pencahayaan, kerapian ruang kerja, organisasi file digital, serta ritme istirahat sehingga otak selalu bekerja dalam ekosistem yang mendukung fokus.",
+          "ciri_harian": [
+            "Meja belajar bersih dari benda pengalih dan bahan belajar mudah ditemukan dalam hitungan detik.",
+            "Memahami jam-jam paling segar (peak energy) dan menjadwalkan materi tersulit pada waktu tersebut.",
+            "Menjaga kecukupan tidur, hidrasi, dan kerapian folder catatan digital maupun fisik."
+          ],
+          "dampak_akademik": "Daya tahan konsentrasi panjang tanpa mudah lelah (burnout), pencarian referensi cepat, dan daya ingat jangka panjang terbantu oleh kualitas tidur yang baik.",
+          "potensi_atau_risiko": "Fondasi kesehatan kognitif yang sangat kuat. Pertahankan disiplin pemulihan stamina terutama saat memasuki minggu ujian.",
+          "micro_habit": "Lakukan 'Reset Meja 2 Menit' setiap selesai belajar agar keesokan harinya Anda langsung disambut ruang kerja yang siap pakai.",
+          "rekomendasi_taktis": "Pertahankan tata kelola fisik dan bangun sistem penamaan folder digital yang konsisten (misal: Semester_Mapel_Bab) untuk mempercepat proses review menjelang ujian."
         },
         "Sedang (41% - 60%)": {
-          "kondisi": "Pengelolaan Cukup (Kadang Terganggu Fisik)",
-          "karakteristik": "Tempat belajar cukup rapi, namun sering kali memaksakan belajar dalam kondisi fisik yang sangat lelah atau mengantuk.",
-          "dampak_akademik": "Efektivitas penyerapan materi berkurang drastis saat stamina tubuh berada di titik rendah.",
-          "rekomendasi_taktis": "Dahulukan pemulihan stamina (tidur singkat 20 menit) sebelum memaksakan diri masuk ke sesi belajar malam."
+          "kondisi": "Pengelolaan Cukup (Sering Terkuras Fisik)",
+          "karakteristik": "Lingkungan dan alat belajar Anda pada dasarnya cukup memadai, namun Anda masih sering memaksakan diri belajar saat tubuh sangat lelah, mengantuk, atau membiarkan catatan menumpuk tidak teratur.",
+          "ciri_harian": [
+            "Sering belajar larut malam dalam kondisi mengantuk sehingga materi sulit menempel di ingatan.",
+            "Kadang membuang waktu 10-15 menit hanya untuk mencari catatan, file PDF, atau charger sebelum mulai.",
+            "Posisi belajar kadang berpindah ke tempat tidur yang memicu rasa kantuk dan fokus dangkal."
+          ],
+          "dampak_akademik": "Kualitas penyerapan materi turun drastis pada jam-jam lelah meskipun durasi belajar terlihat panjang.",
+          "potensi_atau_risiko": "Memaksakan otak belajar saat kurang tidur justru menghambat proses konsolidasi memori yang terjadi ketika tidur.",
+          "micro_habit": "Aturan Pemulihan: Jika mata mulai berat, ambil tidur singkat (power nap) 15-20 menit atau jalan kaki 5 menit sebelum melanjutkan sesi belajar.",
+          "rekomendasi_taktis": "Tetapkan satu zona khusus untuk belajar (hindari kasur) dan alokasikan 10 menit setiap Jumat untuk merapikan berkas tugas fisik maupun digital."
         },
         "Rendah (0% - 40%)": {
           "kondisi": "Lingkungan Kacau & Stamina Buruk",
-          "karakteristik": "Belajar di lingkungan yang penuh gangguan (meja berantakan, suara bising), file catatan tercecer di mana-mana, serta pola tidur tidak teratur.",
-          "dampak_akademik": "Sering kehilangan dokumen penting, mudah lelah dalam 15 menit pertama, dan pikiran cepat terdistraksi.",
-          "rekomendasi_taktis": "Lakukan 'Staging Belajar': Luangkan 10 menit untuk merapikan meja dan mengumpulkan semua buku yang dibutuhkan sebelum duduk belajar."
+          "karakteristik": "Aktivitas belajar berlangsung dalam kondisi fisik atau ruang yang penuh gesekan: meja berantakan, suasana bising, catatan tercecer di banyak tempat, serta pola tidur dan energi yang tidak terjaga.",
+          "ciri_harian": [
+            "Sering kehilangan lembar tugas, catatan penting, atau lupa menyimpan nama file materi.",
+            "Cepat merasa pusing, mengantuk, atau lelah mental baru 15 menit setelah membuka buku.",
+            "Belajar di tengah kebisingan TV, obrolan, atau tumpukan barang yang terus memancing distraksi visual."
+          ],
+          "dampak_akademik": "Energi otak habis terkuras untuk melawan gangguan lingkungan dan rasa lelah sebelum sempat mencerna materi utama.",
+          "potensi_atau_risiko": "Lingkungan yang kacau secara langsung menaikkan beban kognitif dan memicu prokrastinasi karena otak mengasosiasikan ruang belajar dengan rasa tidak nyaman.",
+          "micro_habit": "Staging Belajar 5 Menit: Sebelum duduk, kosongkan meja dari semua benda selain buku materi hari itu, siapkan segelas air minum, dan atur pencahayaan yang terang.",
+          "rekomendasi_taktis": "Perbaiki jam tidur sebagai prioritas pertama, kumpulkan seluruh catatan ke dalam satu binder atau satu folder utama, dan gunakan earplug atau suara latar netral jika lingkungan rumah ramai."
         }
       }
     },
     "Help-Seeking": {
       "judul_dimensi": "Help-Seeking (Pencarian Bantuan Strategis)",
-      "deskripsi_umum": "Mengukur kepekaan proaktif dalam mengenali batas kemampuan diri serta keberanian mencari dukungan berkualitas dari guru, tutor, teman sebaya, atau media tambahan.",
+      "judul_singkat": "Pencarian Bantuan",
+      "fase_srl": "self_reflection",
+      "deskripsi_umum": "Mengukur kematangan proaktif dalam mengenali batas pemahaman diri, keberanian meminta klarifikasi pada waktu yang tepat, serta kecakapan memanfaatkan guru, tutor, teman, dan sumber belajar tambahan.",
+      "aset_jembatan": "Gunakan keberanian Anda membangun kolaborasi dan mencari masukan untuk menjadikan teman, mentor, atau guru sebagai partner akuntabilitas pada dimensi terlemah Anda.",
+      "aksi_mingguan": "Terapkan Aturan Buntu 20 Menit: jika macet pada 1 soal lebih dari 20 menit, catat letak bingungnya lalu segera tanyakan ke teman, guru, atau forum diskusi.",
       "analisis_tingkat_skor": {
         "Tinggi (61% - 100%)": {
           "kondisi": "Pencari Bantuan Proaktif & Taktis",
-          "karakteristik": "Tidak ragu bertanya saat menemui jalan buntu. Menyiapkan daftar pertanyaan spesifik sebelum menemui guru/tutor sehingga diskusi efektif.",
-          "dampak_akademik": "Masalah kebingungan materi terselesaikan dengan cepat, jaringan kolaborasi belajar luas.",
-          "rekomendasi_taktis": "Manfaatkan sesi konsultasi untuk menanyakan soal-soal tingkat tinggi (HOTS) guna memperdalam wawasan."
+          "karakteristik": "Anda tidak ragu mencari bantuan saat menemui kebuntuan konsep, dan melakukannya secara cerdas dengan mencoba terlebih dahulu lalu membawa pertanyaan spesifik yang langsung tepat sasaran.",
+          "ciri_harian": [
+            "Menyiapkan poin pertanyaan konkret sebelum menemui guru, dosen, atau tutor.",
+            "Aktif bertukar catatan, berdiskusi konsep, atau memanfaatkan sumber penjelasan alternatif ketika satu buku terasa sulit.",
+            "Meminta bantuan untuk memahami proses penyelesaian, bukan sekadar menyalin jawaban jadi."
+          ],
+          "dampak_akademik": "Kebuntuan materi cepat terurai tanpa menumpuk, wawasan terbuka luas, dan jaringan dukungan akademik terbangun kuat.",
+          "potensi_atau_risiko": "Aset kolaborasi yang sangat bernilai hingga dunia perkuliahan dan kerja. Tetap jaga porsi usaha mandiri awal sebelum bertanya agar kemandirian berpikir terus terasah.",
+          "micro_habit": "Gunakan format bertanya 2-Langkah: 'Saya sudah mencoba sampai langkah A, tapi hasilnya macet di bagian B—di mana letak kekeliruan logika saya?'",
+          "rekomendasi_taktis": "Manfaatkan sesi konsultasi bukan hanya untuk soal yang tidak bisa dikerjakan, tetapi juga untuk membedah soal-soal tingkat tinggi (HOTS) dan meminta umpan balik kualitas analisis."
         },
         "Sedang (41% - 60%)": {
           "kondisi": "Bertanya Saat Situasi Darurat",
-          "karakteristik": "Baru mau bertanya atau mencari bantuan kelompok belajar ketika mendekati hari H ujian atau saat nilai sudah terlanjur jatuh.",
-          "dampak_akademik": "Waktu perbaikan terbatas sehingga penanganan kebingungan materi kurang maksimal.",
-          "rekomendasi_taktis": "Tetapkan batas toleransi pengerjaan mandiri: Jika bingung pada 1 soal lebih dari 20 menit, segera catat dan tanyakan ke teman/guru."
+          "karakteristik": "Anda bersedia mencari bantuan dari teman atau pengajar, namun biasanya baru bergerak ketika jadwal ujian sudah sangat dekat atau ketika kebingungan sudah menumpuk cukup lama.",
+          "ciri_harian": [
+            "Menyimpan pertanyaan di dalam hati saat di kelas dengan niat mencari tahu sendiri nanti, tetapi sering lupa.",
+            "Baru menghubungi teman atau bergabung di kelompok belajar pada H-2 sebelum ujian.",
+            "Masih agak selektif dan hanya mau bertanya kepada satu atau dua orang terdekat saja."
+          ],
+          "dampak_akademik": "Waktu perbaikan pemahaman menjadi sempit sehingga klarifikasi yang diterima sering tidak sempat dilatih ulang sebelum ujian.",
+          "potensi_atau_risiko": "Menunda bertanya membuat konsep dasar yang kabur mengganggu pemahaman bab-bab lanjutan di minggu berikutnya.",
+          "micro_habit": "Sediakan 'Bank Pertanyaan' di halaman belakang buku catatan; setiap minggu wajib tuntaskan minimal 2 pertanyaan dari daftar itu bersama guru atau teman.",
+          "rekomendasi_taktis": "Tetapkan batas toleransi pengerjaan mandiri selama 20 menit: jika setelah 20 menit masih buntu total, segera tandai dan jadwalkan klarifikasi di hari yang sama."
         },
         "Rendah (0% - 40%)": {
-          "kondisi": "Terisolasi & Malu / Gengsi Bertanya",
-          "karakteristik": "Memendam kebingungan sendirian karena malu dianggap tidak pintar atau takut mengganggu orang lain.",
-          "dampak_akademik": "Kebingungan materi menumpuk seperti bola salju, menyebabkan keputusasaan sebelum ujian.",
-          "rekomendasi_taktis": "Gunakan sarana bertanya yang lebih nyaman (seperti mengirim pesan pribadi ke guru/tutor atau berdiskusi lewat forum daring anonim)."
+          "kondisi": "Terisolasi & Enggan / Gengsi Bertanya",
+          "karakteristik": "Anda cenderung memendam kesulitan belajar seorang diri karena khawatir dianggap kurang mampu, takut mengganggu orang lain, atau tidak tahu harus bertanya kepada siapa.",
+          "ciri_harian": [
+            "Tetap diam saat tidak paham penjelasan di kelas dan berharap bisa mengerti sendiri nanti.",
+            "Bisa menghabiskan berjam-jam menatap satu soal yang macet hingga akhirnya menyerah dan menutup buku.",
+            "Jarang berdiskusi materi pelajaran bersama teman sebaya atau memanfaatkan jam konsultasi pengajar."
+          ],
+          "dampak_akademik": "Kebingungan materi menumpuk seperti efek bola salju, memicu rasa putus asa dan kesepian akademik menjelang ujian.",
+          "potensi_atau_risiko": "Belajar mandiri bukan berarti belajar sendirian. Isolasi berkepanjangan memperbesar risiko kecemasan dan menghambat perkembangan akademik jauh di bawah potensi sebenarnya.",
+          "micro_habit": "Mulai dari kanal paling nyaman: kirim 1 pertanyaan singkat lewat pesan tertulis (chat) ke teman tepercaya atau guru setelah jam kelas, tanpa harus mengangkat tangan di depan umum.",
+          "rekomendasi_taktis": "Jadwalkan minimal 1 sesi diskusi terstruktur per minggu bersama 1-2 teman belajar yang suportif atau tutor pendamping agar kebuntuan materi langsung cair setiap pekan."
         }
       }
     }
   },
   "matriks_pola_bottleneck": [
     {
+      "id": "planner_without_execution",
       "nama_pola": "The Planner without Execution (Perencana Tanpa Eksekusi)",
       "kriteria_skor": "Planning ≥ 65% dan Execution ≤ 45%",
-      "analisis_klinis": "Siswa sangat canggih dalam membuat jadwal, merancang target, dan merapikan agenda belajar, namun mengalami paralisis berat saat harus memulainya. Mengalihkan kecemasan dengan terus-menerus 'merencanakan' daripada 'bekerja'.",
-      "rekomendasi_khusus": "Hentikan pembuatan jadwal baru! Fokus murni pada Task Initiation 15 menit pertama. Kecilkan skala target hingga titik di mana tidak ada alasan untuk menunda."
+      "tingkat_urgensi": "Tinggi",
+      "analisis_klinis": "Anda sangat cakap menyusun jadwal, merapikan agenda, dan memetakan target belajar, tetapi mengalami hambatan berat begitu harus mulai mengeksekusinya. Energi habis pada tahap persiapan, sementara aksi nyata tertunda.",
+      "akar_psikologis": "Sering kali muncul dari kecemasan perfeksionis: otak mengalihkan rasa takut gagal dengan terus-menerus merencanakan agar merasa sibuk dan produktif, padahal pekerjaan inti belum dimulai.",
+      "rekomendasi_khusus": "Hentikan sementara pembuatan jadwal baru atau perapian catatan! Fokus murni pada inisiasi aksi 10 menit pertama. Turunkan target awal hingga terasa terlalu mudah untuk ditunda.",
+      "fokus_minggu_1": "Terapkan Aturan 2 Menit setiap kali jam belajar dimulai tanpa boleh mengubah jadwal yang sudah ada."
     },
     {
+      "id": "busy_doer_without_direction",
       "nama_pola": "The Busy Doer without Direction (Pekerja Keras Tanpa Arah)",
-      "kriteria_skor": "Execution ≥ 65% dan Goal Setting / Planning ≤ 45%",
-      "analisis_klinis": "Siswa sangat rajin duduk di meja belajar dan menghabiskan jam-jam panjang, namun tidak memiliki target spesifik dan alur kerja yang rapi. Energi habis untuk aktivitas yang kurang esensial.",
-      "rekomendasi_khusus": "Dahulukan penetapan prioritas! Ajarkan prinsip Pareto 80/20 (fokus pada 20% materi paling esensial yang menghasilkan 80% dampak nilai)."
+      "kriteria_skor": "Execution ≥ 65% dan (Goal Setting ≤ 45% atau Planning ≤ 45%)",
+      "tingkat_urgensi": "Tinggi",
+      "analisis_klinis": "Anda sangat rajin duduk di meja belajar dan sanggup menghabiskan jam-jam panjang, namun tidak ditopang target spesifik maupun urutan prioritas yang rapi. Banyak tenaga terpakai untuk materi berimbas kecil.",
+      "akar_psikologis": "Ketergantungan pada kuantitas waktu duduk sebagai ukuran rasa aman, sehingga langsung bekerja tanpa sempat berhenti sejenak untuk menentukan arah strategis.",
+      "rekomendasi_khusus": "Sebelum menyentuh buku, wajibkan jeda 5 menit penetapan prioritas! Terapkan Prinsip Pareto 80/20: identifikasi 20% materi paling esensial yang menyumbang 80% bobot penilaian.",
+      "fokus_minggu_1": "Wajib menuliskan Top 3 Prioritas harian sebelum mulai mengerjakan tugas apa pun."
     },
     {
+      "id": "rigid_executor",
       "nama_pola": "The Rigid Executor (Eksekutor Kaku)",
       "kriteria_skor": "Execution ≥ 65% dan Adaptation ≤ 45%",
-      "analisis_klinis": "Siswa sangat disiplin menjalankan rutinitas, namun memaksakan metode belajar yang sama meski terbukti tidak memberikan hasil positif. Enggan keluar dari zona nyaman metode lama.",
-      "rekomendasi_khusus": "Lakukan uji coba metode belajar baru secara terbatas selama 1 minggu. Evaluasi hasil sebelum dan sesudah untuk membuktikan efektivitas cara baru."
+      "tingkat_urgensi": "Menengah-Tinggi",
+      "analisis_klinis": "Anda sangat disiplin menjalankan rutinitas belajar, tetapi terus memaksakan satu metode lama yang sama meskipun hasilnya mulai stagnan. Anda enggan keluar dari zona nyaman teknik yang sudah biasa dipakai.",
+      "akar_psikologis": "Mengasosiasikan pergantian metode dengan risiko buang waktu, sehingga memilih bekerja lebih keras dengan cara lama daripada bereksperimen dengan cara yang lebih cerdas.",
+      "rekomendasi_khusus": "Lakukan uji coba satu metode belajar alternatif (seperti Active Recall atau Feynman) pada 1 mata pelajaran tersulit selama 7 hari penuh, lalu bandingkan skor latihan sebelum dan sesudahnya.",
+      "fokus_minggu_1": "Ganti 30% durasi membaca ulang dengan latihan soal tutup buku dan evaluasi hasilnya di akhir minggu."
     },
     {
+      "id": "isolated_struggler",
       "nama_pola": "The Isolated Struggler (Petarung Terisolasi)",
-      "kriteria_skor": "Help-Seeking ≤ 40% dan Monitoring / Evaluation ≤ 45%",
-      "analisis_klinis": "Siswa memendam seluruh kesulitan akademik seorang diri, tidak peka atas celah kelemahannya, dan enggan meminta bantuan hingga situasi menjadi kritis.",
-      "rekomendasi_khusus": "Wajibkan masuk ke dalam kelompok belajar terstruktur dan fasilitasi sesi konsultasi rutin bersama guru pembimbing/mentor."
+      "kriteria_skor": "Help-Seeking ≤ 40% dan (Monitoring ≤ 45% atau Evaluation ≤ 45%)",
+      "tingkat_urgensi": "Tinggi",
+      "analisis_klinis": "Anda memendam kesulitan akademik seorang diri, sekaligus belum memiliki radar internal yang tajam untuk membedah letak celah pemahaman. Kebingungan dibiarkan menumpuk hingga situasi menjadi kritis.",
+      "akar_psikologis": "Kombinasi rasa sungkan atau takut dinilai kurang mampu saat bertanya, diperberat oleh minimnya umpan balik objektif dari luar untuk meluruskan konsep yang keliru.",
+      "rekomendasi_khusus": "Bangun sistem dukungan terstruktur: jadwalkan minimal 1 sesi diskusi rutin mingguan bersama mentor, guru pembimbing, atau 1-2 teman belajar dengan membawa minimal 2 pertanyaan tertulis.",
+      "fokus_minggu_1": "Kumpulkan minimal 3 poin materi yang masih kabur dan wajib diskusikan dengan teman atau pengajar sebelum akhir pekan."
+    },
+    {
+      "id": "burnout_grinder",
+      "nama_pola": "The Burnout Grinder (Pekerja Keras Rentan Kelelahan)",
+      "kriteria_skor": "Execution ≥ 65% dan Resource Management ≤ 45%",
+      "tingkat_urgensi": "Tinggi",
+      "analisis_klinis": "Daya eksekusi dan kemauan belajar Anda tinggi, tetapi Anda mengabaikan pengelolaan stamina, pola tidur, dan kerapian ruang kerja. Mesin otak dipacu kencang tanpa bahan bakar dan pendinginan yang memadai.",
+      "akar_psikologis": "Dorongan kuat untuk menuntaskan semua tuntutan akademik dengan mengorbankan waktu istirahat, yang dalam jangka menengah justru menurunkan kecepatan berpikir dan daya ingat.",
+      "rekomendasi_khusus": "Perlakukan tidur dan penataan ruang sebagai bagian dari strategi belajar, bukan kemewahan. Hentikan sesi belajar larut malam saat fokus sudah turun dan mulai rapikan meja kerja sebelum belajar.",
+      "fokus_minggu_1": "Kunci jam tidur konsisten dan wajibkan Staging Meja 5 menit sebelum memulai sesi belajar utama."
+    },
+    {
+      "id": "passive_illusionist",
+      "nama_pola": "The Passive Illusionist (Terjebak Ilusi Pemahaman)",
+      "kriteria_skor": "Execution ≥ 60% dan Monitoring ≤ 45%",
+      "tingkat_urgensi": "Tinggi",
+      "analisis_klinis": "Anda sanggup duduk belajar cukup lama, tetapi prosesnya berjalan pasif tanpa pengecekan pemahaman secara aktif. Anda sering merasa sudah paham saat membaca, namun kesulitan ketika harus menjelaskan ulang atau mengerjakan variasi soal ujian.",
+      "akar_psikologis": "Otak tertipu oleh efek familiaritas (fluency illusion): karena teks terasa akrab saat dibaca berulang kali, otak keliru menyimpulkan materi sudah tersimpan di memori jangka panjang.",
+      "rekomendasi_khusus": "Ubah rasio belajar menjadi 40% membaca dan 60% menguji diri sendiri tanpa melihat buku. Setiap selesai 1 sub-bab, wajib tuliskan rangkuman poin kunci dari ingatan.",
+      "fokus_minggu_1": "Terapkan jeda uji diri 60 detik di setiap akhir sub-bab dengan menutup buku dan menyebut ulang 3 konsep utamanya."
+    },
+    {
+      "id": "stagnant_loop",
+      "nama_pola": "The Stagnant Loop (Lingkaran Kesalahan Berulang)",
+      "kriteria_skor": "Evaluation ≤ 45% dan Adaptation ≤ 45%",
+      "tingkat_urgensi": "Menengah-Tinggi",
+      "analisis_klinis": "Fase refleksi pasca-belajar belum berjalan: kesalahan pada tugas atau ujian jarang dibedah akarnya, dan strategi belajar yang sama terus diulang tanpa penyesuaian. Akibatnya progres nilai cenderung jalan di tempat.",
+      "akar_psikologis": "Kecenderungan langsung melupakan pengalaman ujian yang kurang menyenangkan tanpa mengubahnya menjadi umpan balik taktis untuk siklus berikutnya.",
+      "rekomendasi_khusus": "Mulai buku Error Log (Jurnal Kesalahan) sederhana. Setiap kali ada soal yang salah, catat penyebabnya dan tetapkan 1 perubahan metode belajar yang akan diuji minggu berikutnya.",
+      "fokus_minggu_1": "Bedah 5 soal salah terakhir ke dalam Jurnal Kesalahan dan pilih 1 teknik belajar baru untuk diuji selama 7 hari."
+    },
+    {
+      "id": "goal_blind_drifter",
+      "nama_pola": "The Goal-Blind Drifter (Belajar Tanpa Kompas)",
+      "kriteria_skor": "Goal Setting ≤ 45% dan Planning ≤ 45%",
+      "tingkat_urgensi": "Tinggi",
+      "analisis_klinis": "Seluruh fase persiapan (Forethought) berada pada level rendah. Anda masuk ke aktivitas belajar tanpa target capaian maupun peta jadwal, sehingga arah belajar sepenuhnya dikendalikan oleh hal yang paling mendesak saja.",
+      "akar_psikologis": "Ketiadaan kejelasan tujuan membuat otak tidak merasakan urgensi sampai tekanan deadline muncul, yang akhirnya memicu kebiasaan SKS berulang.",
+      "rekomendasi_khusus": "Bangun kompas belajar paling sederhana: setiap Minggu malam tetapkan 3 target utama minggu ini dan pecah menjadi 1 aksi kecil per hari di kalender.",
+      "fokus_minggu_1": "Buat daftar Top 3 Target Mingguan dan lakukan Aturan 5 Menit Perencanaan sebelum membuka buku setiap hari."
     }
   ],
+  "status_non_bottleneck": {
+    "harmonis_optimal": {
+      "judul": "Siklus Regulasi Harmonis & Tangguh",
+      "badge_type": "success",
+      "deskripsi": "Tidak ditemukan ketimpangan kritis (bottleneck ekstrem) pada siklus regulasi belajar Anda. Seluruh tahapan—dari persiapan, eksekusi, hingga refleksi—bekerja selaras menopang kemandirian belajar.",
+      "saran": "Pertahankan keseimbangan ini dan arahkan energi Anda untuk menguasai tantangan akademik tingkat lanjut (HOTS) serta mempertajam 1-2 dimensi yang skornya masih di bawah 80%."
+    },
+    "moderat_merata": {
+      "judul": "Pola Moderat Tanpa Kebocoran Ekstrem",
+      "badge_type": "info",
+      "deskripsi": "Tidak terdeteksi pola ketimpangan tajam antar dimensi, namun kapasitas regulasi Anda secara keseluruhan masih berada pada level berkembang (moderat). Artinya, seluruh fase belajar perlu dinaikkan standarnya secara bertahap agar lebih konsisten.",
+      "saran": "Fokuslah menaikkan 2 dimensi terendah Anda terlebih dahulu hingga melewati ambang mandiri (≥ 65%) melalui rutinitas mikro harian."
+    },
+    "hambatan_merata": {
+      "judul": "Hambatan Fondasi Merata (Perlu Pemulihan Bertahap)",
+      "badge_type": "warning",
+      "deskripsi": "Tidak muncul ketimpangan parsial karena sebagian besar dimensi regulasi belajar saat ini sama-sama berada pada level rendah. Kondisi ini menandakan perlunya pembenahan fondasi belajar secara menyeluruh dan bertahap, bukan sekadar menambal satu sisi.",
+      "saran": "Hindari mencoba memperbaiki 8 hal sekaligus. Mulai dari fondasi paling mendasar: menata lingkungan belajar, menetapkan 1 target mikro per hari, dan melibatkan pendamping rutin."
+    }
+  },
+  "simulasi_skenario_akademik": {
+    "belajar_harian": {
+      "judul": "Skenario 1: Saat Belajar Rutin Harian",
+      "dimensi_penentu": ["Planning", "Resource Management", "Execution"],
+      "tinggi": {
+        "label_pola": "Ritme Terkontrol & Efisien",
+        "prediksi_perilaku": "Anda tahu kapan harus mulai belajar, meja kerja siap pakai, dan fokus terjaga hingga target harian tuntas tanpa mengorbankan jam tidur.",
+        "risiko_tersembunyi": "Rentan bosan jika rutinitas terlalu monoton atau terlalu padat tanpa variasi istirahat.",
+        "trik_penyelamat": "Selipkan jeda pemulihan 5-10 menit antar blok belajar dan variasikan urutan mata pelajaran setiap beberapa hari."
+      },
+      "sedang": {
+        "label_pola": "Konsisten di Awal, Goyah saat Lelah",
+        "prediksi_perilaku": "Pada hari biasa Anda bisa mulai belajar, tetapi durasi efektif sering terpotong oleh cek ponsel, mencari catatan, atau rasa kantuk di malam hari.",
+        "risiko_tersembunyi": "Merasa sudah duduk belajar 2 jam namun progres materi baru berjalan setengahnya.",
+        "trik_penyelamat": "Jauhkan ponsel ke luar jangkauan tangan dan terapkan 1 blok Pomodoro 25 menit murni sebelum mengecek notifikasi."
+      },
+      "rendah": {
+        "label_pola": "Spontan, Mudah Teralihkan & Cepat Lelah",
+        "prediksi_perilaku": "Waktu belajar harian sering habis untuk menunda, bingung mulai dari materi mana, atau terhenti baru 15 menit karena meja berantakan dan energi tubuh sudah turun.",
+        "risiko_tersembunyi": "Materi harian menumpuk diam-diam dan meledak menjadi stres berat menjelang pekan ujian.",
+        "trik_penyelamat": "Rapikan meja 3 menit, tulis tepat 1 tugas terkecil, lalu mulai dengan Aturan 2 Menit tanpa menunggu mood."
+      }
+    },
+    "tugas_deadline": {
+      "judul": "Skenario 2: Saat Menghadapi Tugas Besar & Deadline",
+      "dimensi_penentu": ["Goal Setting", "Execution", "Help-Seeking"],
+      "tinggi": {
+        "label_pola": "Proaktif & Terpecah Rapi",
+        "prediksi_perilaku": "Anda langsung memecah proyek besar menjadi bagian-bagian kecil sejak awal, mengerjakannya bertahap, dan sigap berkonsultasi jika menemui kendala teknis.",
+        "risiko_tersembunyi": "Kadang menghabiskan terlalu banyak waktu menyempurnakan detail minor pada tahap akhir.",
+        "trik_penyelamat": "Tetapkan batas selesai (draft final) di H-1 agar ada ruang review tenang tanpa revisi berlebihan."
+      },
+      "sedang": {
+        "label_pola": "Berjalan di Tengah, Ngebut di Akhir",
+        "prediksi_perilaku": "Anda memahami gambaran tugasnya, tetapi eksekusi sering baru kencang di paruh akhir tenggat waktu dan baru mencari bantuan ketika sudah agak mepet.",
+        "risiko_tersembunyi": "Kualitas penyuntingan akhir kurang maksimal karena waktu habis untuk mengejar penyelesaian dasar.",
+        "trik_penyelamat": "Buat 'Deadline Palsu' 2 hari lebih awal khusus untuk menyelesaikan 50% draf pertama agar momentum langsung terbentuk."
+      },
+      "rendah": {
+        "label_pola": "Tertahan di Awal & Panik di Menit Akhir",
+        "prediksi_perilaku": "Tugas besar terasa menakutkan di kepala sehingga terus ditunda, kebingungan dipendam sendiri, lalu dikerjakan tergesa-gesa di malam terakhir sebelum dikumpulkan.",
+        "risiko_tersembunyi": "Kualitas hasil jauh di bawah kemampuan asli serta menyisakan kelelahan mental pasca-deadline.",
+        "trik_penyelamat": "Pada hari tugas diberikan, pecah menjadi 5 potongan kecil dan tanyakan bagian yang membingungkan dalam 24 jam pertama."
+      }
+    },
+    "ujian_hots": {
+      "judul": "Skenario 3: Saat Menghadapi Ujian & Materi Sulit (HOTS)",
+      "dimensi_penentu": ["Monitoring", "Evaluation", "Adaptation"],
+      "tinggi": {
+        "label_pola": "Analitis, Adaptif & Tahan Tekanan",
+        "prediksi_perilaku": "Anda peka mendeteksi konsep yang belum matang sebelum ujian, belajar dari kesalahan latihan sebelumnya, dan mampu mengganti strategi saat soal keluar dengan pola baru.",
+        "risiko_tersembunyi": "Sesekali terlalu lama menganalisis satu soal sulit hingga mengurangi margin waktu untuk pengecekan akhir.",
+        "trik_penyelamat": "Terapkan batas waktu per soal: lewati sementara soal macet lebih dari 2 menit, lalu kembali di putaran kedua."
+      },
+      "sedang": {
+        "label_pola": "Aman di Soal Rutin, Goyah di Variasi Baru",
+        "prediksi_perilaku": "Anda mampu menjawab soal yang mirip contoh latihan, namun mudah ragu saat soal dimodifikasi atau menuntut penalaran lintas-konsep karena kebiasaan uji mandiri belum rutin.",
+        "risiko_tersembunyi": "Terkejut saat nilai ujian lebih rendah dari perkiraan padahal merasa sudah membaca seluruh bab.",
+        "trik_penyelamat": "H-3 sebelum ujian, wajib kerjakan minimal 1 set simulasi soal variasi tanpa melihat catatan lalu bedah semua nomor yang salah."
+      },
+      "rendah": {
+        "label_pola": "Terjebak Hafalan Pasif & Blank saat Ujian",
+        "prediksi_perilaku": "Persiapan terlalu bertumpu pada membaca ulang secara pasif. Saat menghadapi soal sulit atau tipe baru, pikiran cepat buntu dan pola kesalahan dari ujian sebelumnya mudah terulang.",
+        "risiko_tersembunyi": "Memicu kecemasan ujian dan keyakinan keliru bahwa diri sendiri tidak mampu menguasai materi tersebut.",
+        "trik_penyelamat": "Ganti pola baca berulang dengan teknik Feynman (jelaskan ulang dengan suara keras) dan buat Jurnal Kesalahan dari latihan soal."
+      }
+    }
+  },
+  "toolkit_belajar": {
+    "metode_rekomendasi": [
+      {
+        "id": "smart_micro_goals",
+        "nama": "SMART Micro-Goals (Target Berbasis Output)",
+        "kategori": "Arah & Prioritas",
+        "target_dimensi": ["Goal Setting"],
+        "alasan_cocok": "Mengubah target abstrak menjadi indikator selesai yang konkret sehingga otak tahu persis kapan sebuah sesi tuntas.",
+        "cara_terapkan": "Sebelum belajar, tulis 1 output terukur di kertas tempel (contoh: 'Selesai 10 soal + pahami 2 rumus inti dalam 30 menit')."
+      },
+      {
+        "id": "weekly_time_blocking",
+        "nama": "Weekly Matrix & Time-Blocking Ringan",
+        "kategori": "Perencanaan Waktu",
+        "target_dimensi": ["Planning"],
+        "alasan_cocok": "Mencegah penumpukan tugas di akhir pekan dan menghilangkan kebingungan memilih pelajaran yang harus didahulukan.",
+        "cara_terapkan": "Luangkan 15 menit setiap Minggu malam untuk memetakan deadline 7 hari ke depan dan kunci 3-5 blok belajar tetap di kalender."
+      },
+      {
+        "id": "pomodoro_2min",
+        "nama": "Kombinasi 2-Minute Rule + Pomodoro (25/5)",
+        "kategori": "Eksekusi & Anti-Prokrastinasi",
+        "target_dimensi": ["Execution"],
+        "alasan_cocok": "Menurunkan gesekan mental saat memulai tugas berat sekaligus menjaga fokus tetap tajam tanpa kelelahan.",
+        "cara_terapkan": "Mulai tugas selama 2 menit pertama tanpa menuntut sempurna; begitu bergerak, lanjutkan hingga 25 menit bebas ponsel lalu istirahat 5 menit."
+      },
+      {
+        "id": "active_recall_feynman",
+        "nama": "Active Recall & Teknik Feynman",
+        "kategori": "Metakognitif & Pemahaman Dalam",
+        "target_dimensi": ["Monitoring"],
+        "alasan_cocok": "Menghancurkan ilusi pemahaman dengan menguji seberapa jauh otak benar-benar mampu memanggil kembali informasi tanpa mengintip.",
+        "cara_terapkan": "Setiap selesai 1 sub-bab, tutup buku lalu jelaskan ulang konsepnya dengan bahasa sederhana di kertas kosong; bagian yang macet langsung dipelajari ulang."
+      },
+      {
+        "id": "error_log_journal",
+        "nama": "Error Log Journal (Jurnal Bedah Kesalahan)",
+        "kategori": "Evaluasi & Pertumbuhan",
+        "target_dimensi": ["Evaluation"],
+        "alasan_cocok": "Mengubah setiap kesalahan soal menjadi peta perbaikan presisi agar jenis kekeliruan yang sama tidak terulang saat ujian.",
+        "cara_terapkan": "Buat tabel 4 kolom khusus soal yang salah: Nomor/Topik | Kesalahan Saya | Akar Penyebab (Konsep/Teliti/Rumus) | Aturan Pencegahan."
+      },
+      {
+        "id": "strategy_trial_spaced",
+        "nama": "Small Strategy Trial & Spaced Repetition",
+        "kategori": "Agilitas Strategi",
+        "target_dimensi": ["Adaptation"],
+        "alasan_cocok": "Melatih fleksibilitas memilih metode terbaik per mata pelajaran serta menguatkan ingatan jangka panjang lewat pengulangan berjarak.",
+        "cara_terapkan": "Uji 1 metode baru (misal: flashcard atau peta konsep) selama 7 hari pada 1 mata pelajaran sulit, dan ulangi review materi di Hari ke-1, ke-3, dan ke-7."
+      },
+      {
+        "id": "energy_first_staging",
+        "nama": "Energy-First Scheduling & Desk Staging",
+        "kategori": "Manajemen Energi & Ruang",
+        "target_dimensi": ["Resource Management"],
+        "alasan_cocok": "Memastikan materi paling berat dikerjakan saat otak paling segar di lingkungan bebas hambatan visual.",
+        "cara_terapkan": "Rapikan meja 5 menit sebelum mulai, jauhkan gangguan, dan jadwalkan materi tersulit pada jam biologis paling bugar (bukan larut malam saat mengantuk)."
+      },
+      {
+        "id": "rule20_peer_consult",
+        "nama": "Aturan 20 Menit & Konsultasi Terstruktur",
+        "kategori": "Kolaborasi & Bantuan",
+        "target_dimensi": ["Help-Seeking"],
+        "alasan_cocok": "Memutus kebuntuan lebih awal sebelum rasa frustrasi menumpuk menjadi bola salju.",
+        "cara_terapkan": "Jika buntu pada 1 konsep lebih dari 20 menit, tulis letak spesifik kebingungannya lalu segera tanyakan ke teman, guru, atau mentor."
+      },
+      {
+        "id": "interleaved_hots",
+        "nama": "Interleaved Practice & Simulasi HOTS",
+        "kategori": "Pengayaan Tingkat Lanjut",
+        "target_dimensi": ["Optimal"],
+        "alasan_cocok": "Sangat efektif bagi pembelajar mandiri untuk melatih otak memilih rumus dan konsep yang tepat pada soal ujian campuran.",
+        "cara_terapkan": "Campurkan soal dari 2-3 bab berbeda dalam satu sesi latihan berwaktu daripada mengerjakan satu tipe soal berulang-ulang."
+      }
+    ],
+    "kebiasaan_dihindari": [
+      {
+        "id": "avoid_passive_reread",
+        "nama": "Membaca Ulang Pasif & Menstabilo Hampir Seluruh Halaman",
+        "trigger_dimensi": ["Monitoring", "Adaptation"],
+        "alasan": "Menciptakan ilusi merasa paham yang kuat, padahal ingatan cepat hilang saat dihadapkan pada soal ujian tutup buku."
+      },
+      {
+        "id": "avoid_overplanning",
+        "nama": "Merombak Jadwal dan Merapikan Catatan Berulang Kali Tanpa Mulai",
+        "trigger_dimensi": ["Execution"],
+        "alasan": "Menjadi bentuk penundaan terselubung yang menguras energi mental sebelum pekerjaan inti benar-benar tersentuh."
+      },
+      {
+        "id": "avoid_tired_marathon",
+        "nama": "Belajar Maraton Larut Malam dalam Kondisi Mengantuk (SKS)",
+        "trigger_dimensi": ["Resource Management", "Planning"],
+        "alasan": "Kurang tidur langsung merusak konsolidasi memori otak dan menaikkan kecerobohan pada hari ujian."
+      },
+      {
+        "id": "avoid_silent_stuck",
+        "nama": "Memendam Kebingungan Sendirian Sampai Menjelang Ujian",
+        "trigger_dimensi": ["Help-Seeking", "Evaluation"],
+        "alasan": "Celah konsep di bab awal akan merusak pemahaman bab-bab lanjutan dan memicu kepanikan mendadak."
+      },
+      {
+        "id": "avoid_unfocused_multitask",
+        "nama": "Belajar Sambil Membuka Notifikasi Chat dan Media Sosial",
+        "trigger_dimensi": ["Execution", "Goal Setting"],
+        "alasan": "Setiap perpindahan fokus membutuhkan waktu pemulihan konsentrasi ulang sekitar 15-20 menit, membuat belajar terasa lama namun dangkal."
+      }
+    ]
+  },
+  "template_roadmap_4_minggu": {
+    "mode_perbaikan": {
+      "minggu_1_judul": "Minggu 1: Stabilisasi & Pemutus Hambatan Utama",
+      "minggu_1_fokus_umum": "Menambal titik kebocoran paling mendesak dengan aturan super ringan agar momentum langsung terbentuk.",
+      "minggu_2_judul": "Minggu 2: Membangun Ritme pada Prioritas Kedua",
+      "minggu_2_fokus_umum": "Mempertahankan kebiasaan Minggu 1 sambil mengaktifkan latihan mikro pada dimensi prioritas kedua.",
+      "minggu_3_judul": "Minggu 3: Integrasi Strategi & Uji Coba Nyata",
+      "minggu_3_fokus_umum": "Menggabungkan toolkit belajar pilihan ke jadwal rutin dan mulai mendokumentasikan progres lewat Error Log atau cek pemahaman.",
+      "minggu_3_aksi": "Terapkan minimal 2 metode dari Toolkit Belajar Personal pada mata pelajaran tersulit Anda, serta lakukan evaluasi 10 menit di hari Minggu untuk mencatat perubahan fokus dan ketuntasan tugas.",
+      "minggu_4_judul": "Minggu 4: Evaluasi 30 Hari & Penguncian Sistem",
+      "minggu_4_fokus_umum": "Mengukur perubahan nyata sebelum dan sesudah 30 hari serta merapikan sistem agar bertahan jangka panjang.",
+      "minggu_4_aksi": "Bandingkan ketepatan deadline, tingkat ketenangan menjelang kuis, dan durasi fokus Anda dibanding 4 minggu lalu. Pertahankan kebiasaan yang terbukti berhasil dan sesuaikan yang masih terasa berat."
+    },
+    "mode_akselerasi": {
+      "minggu_1_judul": "Minggu 1: Audit Efisiensi & Penajaman Area Terendah",
+      "minggu_1_fokus_umum": "Menyelaraskan 1-2 dimensi yang skornya masih di bawah standar puncak Anda agar seluruh siklus bekerja di level optimal.",
+      "minggu_2_judul": "Minggu 2: Eksperimen Teknik Belajar Tingkat Lanjut",
+      "minggu_2_fokus_umum": "Meningkatkan kualitas kedalaman pemahaman dari sekadar tuntas menjadi penguasaan analitis (HOTS).",
+      "minggu_3_judul": "Minggu 3: Simulasi Tekanan Tinggi & Peer-Teaching",
+      "minggu_3_fokus_umum": "Menguji ketangguhan strategi melalui latihan soal campuran berwaktu (interleaved practice) dan menjelaskan materi ke rekan sebaya.",
+      "minggu_3_aksi": "Lakukan 2 sesi latihan soal HOTS campuran berwaktu tanpa catatan dan ajarkan 1 topik tersulit kepada teman atau buat ringkasan visual 1 halaman.",
+      "minggu_4_judul": "Minggu 4: Kalibrasi Energi & Konsolidasi Jangka Panjang",
+      "minggu_4_fokus_umum": "Memastikan performa puncak tetap berkelanjutan tanpa risiko burnout menjelang evaluasi besar.",
+      "minggu_4_aksi": "Review Jurnal Kesalahan secara menyeluruh, evaluasi keseimbangan jam belajar vs. jam istirahat, dan tetapkan target tantangan akademik untuk kuartal berikutnya."
+    }
+  },
   "protokol_coaching_eksekutif": {
-    "cut_off_execution": "Jika skor Execution < 45%, siswa wajib masuk ke program 'Task Initiation Protocol' (pendampingan 15 menit awal sesi belajar).",
-    "cut_off_monitoring": "Jika skor Monitoring < 45%, siswa diwajibkan menggunakan lembar kontrol 'Self-Questioning Checklist' di setiap sesi bacaan."
+    "cut_off_execution": "Karena skor Eksekusi berada di bawah 45%, Anda sangat disarankan menjalankan program Task Initiation Protocol: pendampingan atau komitmen 15 menit awal sesi belajar bersama partner akuntabilitas untuk memutus hambatan memulai.",
+    "cut_off_monitoring": "Karena skor Pemantauan Diri berada di bawah 45%, Anda disarankan menggunakan lembar kontrol Self-Questioning Checklist di setiap sesi bacaan agar terhindar dari ilusi pemahaman.",
+    "cut_off_resource": "Karena skor Pengelolaan Sumber Daya berada di bawah 45%, Anda disarankan menerapkan Energy & Environment Reset: penataan ulang zona meja belajar bebas gangguan dan perbaikan jadwal tidur sebelum menaikkan target jam belajar.",
+    "cut_off_help_seeking": "Karena skor Pencarian Bantuan berada di bawah 45%, Anda disarankan masuk ke skema Structured Study Check-in: sesi tanya-jawab singkat terjadwal 1 kali per minggu bersama mentor, guru pembimbing, atau teman belajar.",
+    "persyaratan_kelas_mandiri": "Sebagai tolok ukur kesiapan belajar otonom penuh (termasuk program akselerasi atau persiapan ujian kompetitif mandiri), targetkan skor dimensi Eksekusi dan Pemantauan Diri minimal Pdim ≥ 65%.",
+    "protokol_detail": [
+      {
+        "dimensi": "Execution",
+        "ambang_batas": 45,
+        "nama_program": "Task Initiation Protocol (Protokol Inisiasi Eksekusi)",
+        "deskripsi": "Pendampingan khusus 15 menit pertama sesi belajar menggunakan Aturan 2 Menit dan pemecahan tugas mikro untuk melatih otak memulai tanpa menunggu motivasi.",
+        "langkah_praktis": "Siapkan 1 tugas terkecil, aktifkan timer 15 menit, singkirkan ponsel, dan laporkan bukti mulai (bukan bukti selesai) kepada pendamping atau partner belajar."
+      },
+      {
+        "dimensi": "Monitoring",
+        "ambang_batas": 45,
+        "nama_program": "Self-Questioning Checklist (Protokol Radar Metakognitif)",
+        "deskripsi": "Latihan berhenti sejenak di setiap akhir halaman atau sub-bab untuk menguji pemahaman riil sebelum melangkah ke materi berikutnya.",
+        "langkah_praktis": "Jawab 3 pertanyaan singkat dengan buku tertutup: (1) Apa ide utamanya? (2) Bagaimana kaitannya dengan bab sebelumnya? (3) Bagian mana yang belum bisa saya jelaskan?"
+      },
+      {
+        "dimensi": "Resource Management",
+        "ambang_batas": 45,
+        "nama_program": "Energy & Environment Reset (Protokol Ruang & Stamina)",
+        "deskripsi": "Restrukturisasi ekosistem fisik dan pola istirahat agar energi kognitif tidak habis sebelum sesi belajar efektif dimulai.",
+        "langkah_praktis": "Tetapkan satu meja belajar khusus bebas barang tak relevan, rapikan semua materi ke 1 folder/binder, dan kunci waktu berhenti belajar maksimal 60 menit sebelum tidur."
+      },
+      {
+        "dimensi": "Help-Seeking",
+        "ambang_batas": 45,
+        "nama_program": "Structured Study Check-in (Protokol Dukungan Aktif)",
+        "deskripsi": "Membangun saluran konsultasi yang aman dan rutin agar kebingungan konsep tidak dibiarkan menumpuk dalam isolasi.",
+        "langkah_praktis": "Tulis minimal 2 pertanyaan setiap minggu dari materi yang membingungkan dan jadwalkan waktu khusus 15 menit untuk mengklarifikasinya ke pengajar atau teman."
+      }
+    ]
+  },
+  "panduan_pendamping": {
+    "optimal_kompeten": {
+      "peran_ideal": "Partner Diskusi & Pemberi Tantangan (Mentor Strategis)",
+      "lakukan": [
+        "Berikan otonomi dan kepercayaan dalam mengatur jadwal belajar hariannya tanpa pengawasan mikro yang berlebihan.",
+        "Ajak berdiskusi tentang strategi menghadapi materi tingkat tinggi (HOTS), target jangka panjang, atau pengelolaan keseimbangan istirahat.",
+        "Apresiasi proses perbaikan strategi dan ketekunannya, bukan semata-mata angka nilai akhir."
+      ],
+      "hindari": [
+        "Mengambil alih penyusunan jadwalnya secara sepihak karena justru dapat melemahkan rasa kepemilikan belajarnya.",
+        "Memberikan tekanan perfeksionisme tambahan yang memicu kelelahan emosional atau takut membuat kesalahan.",
+        "Menganggap ia tidak butuh dukungan emosional hanya karena skor kemandiriannya sudah tinggi."
+      ]
+    },
+    "berkembang": {
+      "peran_ideal": "Partner Akuntabilitas & Penguat Konsistensi (Co-Pilot)",
+      "lakukan": [
+        "Lakukan check-in ringan 5-10 menit di awal minggu untuk menanyakan apa target utamanya dan di bagian mana ia membutuhkan bantuan.",
+        "Bantu menciptakan lingkungan rumah atau belajar yang minim gangguan pada jam-jam fokus yang sudah disepakati bersama.",
+        "Ajak merefleksikan apa strategi yang berhasil setiap kali ia meraih kemajuan kecil agar rasa percaya dirinya menguat."
+      ],
+      "hindari": [
+        "Mengingatkan secara berulang dengan nada mengomel saat ia menunda; ganti dengan pertanyaan terbuka seperti 'Langkah terkecil apa yang bisa dimulai dalam 5 menit ini?'.",
+        "Membandingkan kebiasaan belajarnya dengan saudara atau teman lain yang memiliki karakter berbeda.",
+        "Menuntut perubahan drastis pada semua mata pelajaran dalam waktu bersamaan."
+      ]
+    },
+    "butuh_bantuan_kritis": {
+      "peran_ideal": "Pendamping Struktur Awal & Pengaman Emosional (Scaffolding Guide)",
+      "lakukan": [
+        "Hadir mendampingi secara tenang di 10-15 menit pertama sesi belajar (body doubling) untuk membantunya melewati fase tersulit, yaitu memulai.",
+        "Bantu memecah tugas besar yang terasa menakutkan menjadi potongan target harian yang sangat kecil dan jelas indikator selesainya.",
+        "Jalin komunikasi suportif dengan guru pembimbing atau konselor akademik jika muncul tanda kecemasan belajar atau kelelahan mental berkepanjangan."
+      ],
+      "hindari": [
+        "Memberi label negatif seperti 'malas' atau 'tidak niat', karena hambatan fungsi eksekutif adalah soal keterampilan strategi yang belum terlatih.",
+        "Membiarkannya berjuang sendirian tanpa struktur harian lalu baru bereaksi keras ketika nilai rapor atau ujian sudah keluar.",
+        "Menyita seluruh waktu istirahat dan hiburannya sebagai hukuman, karena hal itu justru memperkuat asosiasi negatif terhadap belajar."
+      ]
+    }
   }
 }
