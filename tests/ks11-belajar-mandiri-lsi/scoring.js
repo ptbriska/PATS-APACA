@@ -1,6 +1,6 @@
 /* ==========================================================================
    PATS PORTAL - SCORING ENGINE KS11: APACA Learning Strategy Inventory (LSI)
-   Versi 2.0-Premium | Mesin Diagnostik Mendalam & Automated Rekap System
+   Versi 2.0-Premium | Mesin Diagnostik Mendalam & Automated Rekap Systemm
    ========================================================================== */
 
 const REKAP_GAS_ENDPOINT = "https://script.google.com/macros/s/AKfycbxMq4NjUbe0YCiYRrMXG4TvztEi8B7xpc04Te3JNNV7BBnQSCMFD1CgB0lRBUFDINWY/exec";
