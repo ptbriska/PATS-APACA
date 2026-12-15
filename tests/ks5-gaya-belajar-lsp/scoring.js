@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PATS PORTAL - SCORING ENGINE KS5 (v2.0):
+   PATS PORTAL - SCORING ENGINE KS5 (v2.0)::
    Learning Style Preference Test (LSP) - Executive Student Profiler (SD-SMA)
    ========================================================================== */
 
