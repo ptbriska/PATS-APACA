@@ -1,7 +1,7 @@
 /* ==========================================================================
    PATS PORTAL - SCORING ENGINE KS4 (Versi 2.0)
    APACA Overseas & Independent Study Readiness Inventory (AOISRI)
-   Sinkron 100% dengan rubrik.json v2.0
+   Sinkron 100% dengan rubrik.json v2.0.
    ========================================================================== */
 
 const REKAP_GAS_ENDPOINT = "https://script.google.com/macros/s/AKfycbxMq4NjUbe0YCiYRrMXG4TvztEi8B7xpc04Te3JNNV7BBnQSCMFD1CgB0lRBUFDINWY/exec";
