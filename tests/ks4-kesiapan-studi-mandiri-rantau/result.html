@@ -1848,6 +1848,63 @@
   <script>
     let currentPdfFileName = "Laporan_Eksekutif_KS4_AOISRI.pdf";
 
+    // ==================== MODE UJI DEMO RAHASIA (?demo=1) ====================
+    function isDemoModeActive() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        return params.get("demo") === "1";
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function getDemoUserSession() {
+      return {
+        nama_lengkap: "Andi Pratama (Mode Demo)",
+        kode_akses: "DEMO-KS4-001",
+        jenis_kelamin: "Laki-laki",
+        asal_instansi: "SMA Negeri 1 Makassar (Simulasi)",
+        asal_kabupaten: "Kota Makassar",
+        asal_provinsi: "Sulawesi Selatan"
+      };
+    }
+
+    function generateDemoAnswers(soalData) {
+      const dummyAnswers = {};
+      if (!soalData || !Array.isArray(soalData.questions)) return dummyAnswers;
+
+      // Pola skor target (nilai akhir 1..4) per dimensi agar menghasilkan profil realistis,
+      // valid & konsisten, serta menampilkan variasi kekuatan & titik buta secara jelas.
+      const dimensionPatterns = {
+        "Independence":             [4, 3, 4, 3, 4, 3, 3, 4, 3, 4], // ~83% (Tinggi)
+        "Stress Resilience":        [2, 3, 2, 2, 3, 2, 2, 3, 2, 2], // ~43% (Sedang / Blindspot)
+        "Openness":                 [3, 4, 3, 4, 4, 3, 4, 3, 3, 3], // ~80% (Tinggi)
+        "Cultural Intelligence":    [3, 3, 4, 3, 3, 3, 3, 3, 4, 3], // ~73% (Tinggi)
+        "Academic Self-Regulation": [3, 3, 4, 3, 3, 3, 4, 3, 3, 3]  // ~73% (Tinggi)
+      };
+
+      const dimCursor = {};
+
+      soalData.questions.forEach((q, idx) => {
+        const canonicalKat = (typeof KS4_Scoring !== "undefined" && typeof KS4_Scoring._normalizeKategori === "function")
+          ? KS4_Scoring._normalizeKategori(q.kategori)
+          : String(q.kategori || "").trim();
+
+        const pattern = dimensionPatterns[canonicalKat] || [3, 3, 2, 3, 4, 3, 2, 3, 3, 3];
+        const pos = dimCursor[canonicalKat] || 0;
+        dimCursor[canonicalKat] = pos + 1;
+
+        const targetScore = pattern[pos % pattern.length];
+        const isUnfavorable = String(q.type || "").trim().toLowerCase() === "unfavorable";
+        // Balikkan ke nilai mentah input user agar konsisten dengan rumus scoring.js
+        const rawAns = isUnfavorable ? (5 - targetScore) : targetScore;
+
+        dummyAnswers[q.id ?? (idx + 1)] = rawAns;
+      });
+
+      return dummyAnswers;
+    }
+
     function escapeHtml(str) {
       if (str === null || str === undefined) return "";
       return String(str)
@@ -1916,6 +1973,8 @@
     }
 
     document.addEventListener("DOMContentLoaded", async () => {
+      const isDemoMode = isDemoModeActive();
+
       const todayFormatted = formatTanggalIndonesia(new Date());
       document.getElementById("r-tanggal-laporan").innerText = todayFormatted;
       document.getElementById("r-sign-date").innerText = `Diterbitkan pada ${todayFormatted}`;
@@ -1939,10 +1998,12 @@
         logoElem.onerror = () => { logoElem.style.display = "none"; };
       }
 
-      // 2. Ambil Sesi Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
-        ? PATS_AUTH.getSession()
-        : null;
+      // 2. Ambil Sesi Peserta (gunakan dummy otomatis jika ?demo=1 aktif)
+      const user = isDemoMode
+        ? getDemoUserSession()
+        : ((typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+            ? PATS_AUTH.getSession()
+            : null);
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -1967,10 +2028,12 @@
       // 3. Ambil Jawaban & Master JSON
       const rawAnswers = sessionStorage.getItem("pats_answers_KS4");
       let answers = {};
-      try {
-        answers = rawAnswers ? JSON.parse(rawAnswers) : {};
-      } catch (parseErr) {
-        answers = {};
+      if (!isDemoMode) {
+        try {
+          answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+        } catch (parseErr) {
+          answers = {};
+        }
       }
 
       try {
@@ -1986,6 +2049,11 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
 
+        // Jika Mode Demo (?demo=1), isi jawaban dummy otomatis tanpa menyentuh sessionStorage
+        if (isDemoMode) {
+          answers = generateDemoAnswers(soalData);
+        }
+
         // 4. Hitung Skor via KS4_Scoring Engine v2.0
         const result = KS4_Scoring.evaluate(answers, soalData, rubrikData, user);
 
@@ -1997,13 +2065,17 @@
           return;
         }
 
-        // Kirim Rekap ke Google Sheets (dengan proteksi anti-duplikasi di scoring.js)
-        if (user && typeof KS4_Scoring.sendRekapToGAS === "function") {
+        // Kirim Rekap ke Google Sheets (dinonaktifkan otomatis saat ?demo=1 agar tidak masuk Spreadsheet)
+        if (!isDemoMode && user && typeof KS4_Scoring.sendRekapToGAS === "function") {
           KS4_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info("Mode Demo (?demo=1) aktif: Pengiriman data rekap ke Google Sheets (GAS) dinonaktifkan.");
         }
 
         // Versi chip
-        document.getElementById("r-versi-chip").innerText = `VERSI RUBRIK ${result.versi_laporan || "2.0"}`;
+        document.getElementById("r-versi-chip").innerText = isDemoMode
+          ? `VERSI RUBRIK ${result.versi_laporan || "2.0"} • DEMO`
+          : `VERSI RUBRIK ${result.versi_laporan || "2.0"}`;
 
         // ==================== RENDER BAGIAN 0: VALIDITAS ====================
         const val = result.validitas || {};
