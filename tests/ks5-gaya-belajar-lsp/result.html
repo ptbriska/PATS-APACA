@@ -1792,7 +1792,67 @@
       banner.style.display = "block";
     }
 
+    // Helper Mode Demo (?demo=1): Susun jawaban dummy realistis dari struktur soal.json
+    // tanpa menyentuh sessionStorage dan tanpa memicu submit ke GAS/Spreadsheet
+    function buildDemoAnswers(soalData) {
+      const questions = soalData?.questions || [];
+      const targetTierByCategory = {
+        "Modalitas - Visual": 4,
+        "Modalitas - Kinestetik": 3,
+        "Modalitas - Auditori": 2,
+        "Modalitas - Verbal / Textual": 1,
+        "Pemrosesan - Global": 4,
+        "Pemrosesan - Intuitive": 3,
+        "Pemrosesan - Concrete": 2,
+        "Pemrosesan - Reflective": 1,
+        "Lingkungan - Structured": 4,
+        "Lingkungan - Quiet": 4,
+        "Lingkungan - Indoor": 2,
+        "Lingkungan - Stable": 2,
+        "Interaksi - Kelompok": 4,
+        "Interaksi - Teknologi": 3,
+        "Interaksi - Guru / Mentor": 3,
+        "Interaksi - Mandiri": 1
+      };
+
+      const catCounters = {};
+      const demoAnswers = {};
+
+      questions.forEach((q, idx) => {
+        const kat = q.kategori || "";
+        const c = catCounters[kat] || 0;
+        catCounters[kat] = c + 1;
+
+        let desiredItemScore;
+        if (kat.toLowerCase().includes("validasi")) {
+          // Menjaga Indeks Validitas di zona Tinggi
+          desiredItemScore = (c % 4 === 3) ? 3 : 4;
+        } else {
+          const tier = targetTierByCategory[kat];
+          if (tier === 4) {
+            desiredItemScore = (c % 3 === 2) ? 3 : 4;      // ~83% - 92% (Profil Utama)
+          } else if (tier === 3) {
+            desiredItemScore = (c % 4 === 2) ? 4 : 3;      // ~70% - 75% (Pendukung Kuat)
+          } else if (tier === 2) {
+            desiredItemScore = (c % 2 === 0) ? 2 : 3;      // ~45% - 50% (Transisional)
+          } else if (tier === 1) {
+            desiredItemScore = (c % 4 === 1) ? 2 : 1;      // ~8% - 17% (Zona Friksi)
+          } else {
+            desiredItemScore = (idx % 3) + 2;
+          }
+        }
+
+        // Balik nilai mentah jika item Unfavorable agar hasil skoring akhir sesuai profil simulasi
+        demoAnswers[q.id] = q.type === "Unfavorable" ? (5 - desiredItemScore) : desiredItemScore;
+      });
+
+      return demoAnswers;
+    }
+
     document.addEventListener("DOMContentLoaded", async () => {
+      // Deteksi Link Rahasia Mode Demo (?demo=1)
+      const isDemoMode = new URLSearchParams(window.location.search).get("demo") === "1";
+
       // 1. Render Kop Organisasi
       if (typeof PATS_CONFIG !== "undefined" && PATS_CONFIG.organization) {
         const org = PATS_CONFIG.organization;
@@ -1811,10 +1871,16 @@
         logoElem.onerror = () => { logoElem.style.display = "none"; };
       }
 
-      // 2. Ambil Sesi Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
-        ? PATS_AUTH.getSession()
-        : null;
+      // 2. Ambil Sesi Peserta (gunakan profil simulasi jika Mode Demo ?demo=1 aktif)
+      const user = isDemoMode
+        ? {
+            nama_lengkap: "Budi Santoso (Mode Demo)",
+            kode_akses: "DEMO-KS5-001",
+            asal_instansi: "SMA Negeri 1 Makassar (Simulasi)"
+          }
+        : ((typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+            ? PATS_AUTH.getSession()
+            : null);
 
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
@@ -1824,8 +1890,8 @@
       document.getElementById("r-tanggal").innerText = formatTanggalID(new Date());
 
       // 3. Ambil Jawaban & Muat JSON
-      const rawAnswers = sessionStorage.getItem("pats_answers_KS5");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      const rawAnswers = !isDemoMode ? sessionStorage.getItem("pats_answers_KS5") : null;
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -1840,6 +1906,11 @@
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
 
+        // Jika Mode Demo (?demo=1), generate jawaban dummy dari soal.json
+        if (isDemoMode) {
+          answers = buildDemoAnswers(soalData);
+        }
+
         // 4. Evaluasi Lengkap via KS5_Scoring v2.0
         const result = KS5_Scoring.evaluate(answers, soalData, rubrikData);
 
@@ -1849,10 +1920,13 @@
         }
 
         // Kirim rekap ke GAS sekali per sesi agar reload halaman tidak mengirim data ganda
+        // Mode Demo (?demo=1) tidak akan pernah mengirim data ke Google Apps Script / Spreadsheet
         const sentFlagKey = `pats_rekap_sent_KS5_${user?.kode_akses || "guest"}`;
-        if (user && typeof KS5_Scoring.sendRekapToGAS === "function" && !sessionStorage.getItem(sentFlagKey)) {
+        if (!isDemoMode && user && typeof KS5_Scoring.sendRekapToGAS === "function" && !sessionStorage.getItem(sentFlagKey)) {
           KS5_Scoring.sendRekapToGAS(answers, user, result);
           sessionStorage.setItem(sentFlagKey, "1");
+        } else if (isDemoMode) {
+          console.info("Mode Demo KS5 (?demo=1) aktif: Data simulasi ditampilkan, pengiriman ke GAS dinonaktifkan.");
         }
 
         // --- RENDER BAB 1 ---
