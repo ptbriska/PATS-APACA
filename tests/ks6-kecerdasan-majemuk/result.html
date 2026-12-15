@@ -1521,6 +1521,52 @@
       return `${dateObj.getDate()} ${bulan[dateObj.getMonth()]} ${dateObj.getFullYear()}`;
     }
 
+    // ==================== HELPER MODE UJI DEMO (?demo=1) ====================
+    function isDemoQueryActive() {
+      const params = new URLSearchParams(window.location.search);
+      return params.get("demo") === "1";
+    }
+
+    function getDemoUserSession() {
+      return {
+        nama_lengkap: "Peserta Uji Demo (Simulasi)",
+        kode_akses: "DEMO-KS6-001",
+        asal_instansi: "Mode Simulasi Internal (Non-Submit)"
+      };
+    }
+
+    function generateDemoAnswers(soalData) {
+      const targetPatterns = {
+        "Logika-Matematika": [4, 4, 4, 4, 3, 4, 4, 3, 3, 3],
+        "Visual-Spasial":    [4, 4, 3, 4, 3, 4, 3, 3, 3, 2],
+        "Linguistik":        [4, 3, 4, 3, 3, 4, 2, 3, 2, 2],
+        "Intrapersonal":     [4, 3, 3, 2, 3, 3, 2, 3, 2, 2],
+        "Interpersonal":     [4, 2, 3, 1, 3, 2, 3, 2, 3, 2],
+        "Naturalis":         [3, 2, 1, 3, 2, 3, 2, 2, 3, 2],
+        "Kinestetik":        [2, 1, 2, 1, 3, 2, 1, 2, 2, 2],
+        "Musikal":           [1, 1, 2, 1, 2, 1, 2, 1, 2, 1]
+      };
+      const defaultPattern = [3, 2, 3, 2, 4, 2, 3, 1, 3, 2];
+      const dimCounters = {};
+      const dummyAnswers = {};
+
+      if (soalData && Array.isArray(soalData.questions)) {
+        soalData.questions.forEach(q => {
+          const cat = q.kategori;
+          const idx = dimCounters[cat] || 0;
+          dimCounters[cat] = idx + 1;
+
+          const pattern = targetPatterns[cat] || defaultPattern;
+          const desiredScore = pattern[idx % pattern.length];
+
+          // Balik jawaban jika item bertipe Unfavorable agar skor efektif sesuai profil simulasi
+          dummyAnswers[q.id] = q.type === "Unfavorable" ? (5 - desiredScore) : desiredScore;
+        });
+      }
+
+      return dummyAnswers;
+    }
+
     function exportExecutivePDF() {
       const nama = (document.getElementById("r-nama").innerText || "Peserta").replace(/[^a-zA-Z0-9_-]/g, "_");
       const filename = `Laporan_KS6_AMII_${nama}.pdf`;
@@ -1603,6 +1649,11 @@
     }
 
     document.addEventListener("DOMContentLoaded", async () => {
+      const isDemoMode = isDemoQueryActive();
+      if (isDemoMode) {
+        document.title = "[DEMO] " + document.title;
+      }
+
       // Toggle catatan orang tua / mentor sebelum cetak PDF
       const toggleMentor = document.getElementById("toggle-mentor-section");
       const mentorWrapper = document.getElementById("mentor-guidance-wrapper");
@@ -1629,10 +1680,12 @@
         };
       }
 
-      // 2. Ambil Sesi Peserta
-      const user = (typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
-        ? PATS_AUTH.getSession()
-        : null;
+      // 2. Ambil Sesi Peserta (atau Data Dummy saat ?demo=1)
+      const user = isDemoMode
+        ? getDemoUserSession()
+        : ((typeof PATS_AUTH !== "undefined" && typeof PATS_AUTH.getSession === "function")
+            ? PATS_AUTH.getSession()
+            : null);
       if (user) {
         document.getElementById("r-nama").innerText = user.nama_lengkap || "-";
         document.getElementById("r-kode").innerText = user.kode_akses || user.kode_kegiatan || "-";
@@ -1640,8 +1693,8 @@
       }
 
       // 3. Ambil Jawaban & Data JSON
-      const rawAnswers = sessionStorage.getItem("pats_answers_KS6");
-      const answers = rawAnswers ? JSON.parse(rawAnswers) : {};
+      const rawAnswers = isDemoMode ? null : sessionStorage.getItem("pats_answers_KS6");
+      let answers = rawAnswers ? JSON.parse(rawAnswers) : {};
 
       try {
         const [resSoal, resRubrik] = await Promise.all([
@@ -1651,6 +1704,11 @@
 
         const soalData = await resSoal.json();
         const rubrikData = await resRubrik.json();
+
+        // Bangkitkan jawaban dummy otomatis jika mode ?demo=1 aktif
+        if (isDemoMode) {
+          answers = generateDemoAnswers(soalData);
+        }
 
         // 4. Evaluasi via KS6_Scoring v2.0
         const result = KS6_Scoring.evaluate(answers, soalData, rubrikData);
@@ -1663,9 +1721,11 @@
           return;
         }
 
-        // Kirim rekap Google Sheets jika sesi aktif
-        if (user && typeof KS6_Scoring.sendRekapToGAS === "function") {
+        // Kirim rekap Google Sheets jika sesi aktif & BUKAN mode uji demo
+        if (!isDemoMode && user && typeof KS6_Scoring.sendRekapToGAS === "function") {
           KS6_Scoring.sendRekapToGAS(answers, user, result);
+        } else if (isDemoMode) {
+          console.info("Mode Uji Demo (?demo=1) aktif: Pengiriman data ke Google Apps Script dilewati.");
         }
 
         // ==================== RENDER BAGIAN I ====================
