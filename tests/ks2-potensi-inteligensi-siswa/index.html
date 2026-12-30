@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pilihan Jenis Tes IQ - PATS APACA</title>
+  <title>Pilihan Jenis Tes - PATS APACA</title>
   
   <style>
     :root {
@@ -165,6 +165,7 @@
       justify-content: space-between;
       transition: all 0.3s ease;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+      position: relative;
     }
 
     .test-card:hover {
@@ -173,15 +174,59 @@
       box-shadow: 0 12px 30px rgba(255, 30, 67, 0.25);
     }
 
-    .card-header {
-      margin-bottom: 16px;
+    .card-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
     }
 
     .card-name {
       font-size: 1.25rem;
       font-weight: 800;
       color: #ffffff;
-      margin-bottom: 6px;
+      line-height: 1.2;
+    }
+
+    /* Price / Tier Badges */
+    .price-badge {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .price-free {
+      background: linear-gradient(135deg, #10b981, #047857);
+      color: #ffffff;
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+    }
+
+    .price-75k {
+      background: linear-gradient(135deg, #f59e0b, #b45309);
+      color: #ffffff;
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.4);
+    }
+
+    .price-250k {
+      background: linear-gradient(135deg, #8b5cf6, #5b21b6);
+      color: #ffffff;
+      box-shadow: 0 0 10px rgba(139, 92, 246, 0.45);
+    }
+
+    .card-header {
+      margin-bottom: 14px;
+    }
+
+    .card-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
     }
 
     .card-meta {
@@ -314,11 +359,11 @@
       <div class="badge-status">Pilih Instrumen Tes</div>
       <div id="display-kode" class="test-code">KS2</div>
       <h2 id="display-nama" class="test-title">Potensi Inteligensi Siswa</h2>
-      <p id="display-resmi" class="test-fullname">Silakan pilih jenis alat tes IQ sesuai jenjang peserta</p>
+      <p id="display-resmi" class="test-fullname">Silakan pilih jenis alat tes sesuai jenjang peserta</p>
     </div>
 
     <!-- Panel Pilihan Jenis Tes -->
-    <h3 class="section-heading">Pilihan Jenis Tes IQ</h3>
+    <h3 class="section-heading">Pilihan Jenis Tes</h3>
     <div id="test-grid" class="test-grid">
       <!-- Kartu dirender otomatis oleh JavaScript -->
     </div>
@@ -341,10 +386,48 @@
   <script src="../../config.js"></script>
   
   <script>
-    // Data Pilihan Jenis Tes IQ
-    const iqTests = [
+    // Data Pilihan Jenis Tes
+    const allTests = [
+      // Kategori Gratis (EQ, CQ, AQ)
+      {
+        nama: "EQ",
+        desc: "Emotional Quotient (Kecerdasan Emosional)",
+        harga: "GRATIS",
+        hargaClass: "price-free",
+        jumlahSoal: "Kuesioner Skala Likert",
+        sd: { ok: true, note: "" },
+        smp: { ok: true, note: "" },
+        sma: { ok: true, note: "" },
+        targetUrl: "eq.html"
+      },
+      {
+        nama: "CQ",
+        desc: "Creativity Quotient (Kecerdasan Kreativitas)",
+        harga: "GRATIS",
+        hargaClass: "price-free",
+        jumlahSoal: "Kuesioner Skala Likert",
+        sd: { ok: true, note: "" },
+        smp: { ok: true, note: "" },
+        sma: { ok: true, note: "" },
+        targetUrl: "cq.html"
+      },
+      {
+        nama: "AQ",
+        desc: "Adversity Quotient (Daya Juang)",
+        harga: "GRATIS",
+        hargaClass: "price-free",
+        jumlahSoal: "Kuesioner Skala Likert",
+        sd: { ok: true, note: "" },
+        smp: { ok: true, note: "" },
+        sma: { ok: true, note: "" },
+        targetUrl: "aq.html"
+      },
+      // Kategori 75k (CPM, SPM, CFIT)
       {
         nama: "Raven's CPM",
+        desc: "Coloured Progressive Matrices",
+        harga: "Rp 75.000",
+        hargaClass: "price-75k",
         jumlahSoal: "36 soal (3 set)",
         sd: { ok: true, note: "" },
         smp: { ok: false, note: "" },
@@ -353,6 +436,9 @@
       },
       {
         nama: "Raven's SPM",
+        desc: "Standard Progressive Matrices",
+        harga: "Rp 75.000",
+        hargaClass: "price-75k",
         jumlahSoal: "60 soal (5 set)",
         sd: { ok: false, note: "" },
         smp: { ok: true, note: "" },
@@ -361,6 +447,9 @@
       },
       {
         nama: "CFIT Skala 2",
+        desc: "Culture Fair Intelligence Test",
+        harga: "Rp 75.000",
+        hargaClass: "price-75k",
         jumlahSoal: "46 soal (4 subtes)",
         sd: { ok: true, note: "(kls 3–6)" },
         smp: { ok: true, note: "(12–13 th)" },
@@ -369,14 +458,21 @@
       },
       {
         nama: "CFIT Skala 3",
+        desc: "Culture Fair Intelligence Test",
+        harga: "Rp 75.000",
+        hargaClass: "price-75k",
         jumlahSoal: "50 soal (4 subtes)",
         sd: { ok: false, note: "" },
         smp: { ok: true, note: "" },
         sma: { ok: true, note: "" },
         targetUrl: "cfit-3.html"
       },
+      // Kategori 250k (IST, WISC, WAIS)
       {
         nama: "IST",
+        desc: "Intelligenz Struktur Test",
+        harga: "Rp 250.000",
+        hargaClass: "price-250k",
         jumlahSoal: "176 soal (9 subtes)",
         sd: { ok: false, note: "" },
         smp: { ok: true, note: "(kls 9)" },
@@ -385,6 +481,9 @@
       },
       {
         nama: "WISC",
+        desc: "Wechsler Intelligence Scale for Children",
+        harga: "Rp 250.000",
+        hargaClass: "price-250k",
         jumlahSoal: "10–15 subtes",
         sd: { ok: true, note: "" },
         smp: { ok: true, note: "" },
@@ -393,6 +492,9 @@
       },
       {
         nama: "WAIS",
+        desc: "Wechsler Adult Intelligence Scale",
+        harga: "Rp 250.000",
+        hargaClass: "price-250k",
         jumlahSoal: "10–15 subtes",
         sd: { ok: false, note: "" },
         smp: { ok: false, note: "" },
@@ -433,11 +535,15 @@
 
       // 2. Render Panel Kartu Pilihan Jenis Tes
       const gridContainer = document.getElementById("test-grid");
-      gridContainer.innerHTML = iqTests.map(test => `
+      gridContainer.innerHTML = allTests.map(test => `
         <div class="test-card">
           <div>
             <div class="card-header">
-              <div class="card-name">${test.nama}</div>
+              <div class="card-top-row">
+                <div class="card-name">${test.nama}</div>
+                <span class="price-badge ${test.hargaClass}">${test.harga}</span>
+              </div>
+              <div class="card-desc">${test.desc}</div>
               <div class="card-meta">📝 Jumlah Soal: <strong>${test.jumlahSoal}</strong></div>
             </div>
 
